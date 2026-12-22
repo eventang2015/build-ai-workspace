@@ -1,0 +1,252 @@
+{
+  "card": {
+    "role": "default",
+    "repo": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+    "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+    "license": "Apache-2.0",
+    "parameters": 1540000000,
+    "context": 32768,
+    "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "bytes": 1117320736,
+    "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+  },
+  "build": "b13569",
+  "readyMs": 2127,
+  "ms": 7318,
+  "base": {
+    "model": "qwen-local",
+    "temperature": 0,
+    "max_tokens": 128,
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "listTickets",
+          "description": "列出项目本周工单",
+          "parameters": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "project": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "project"
+            ]
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "getTicket",
+          "description": "按完整工单编号查详情",
+          "parameters": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "project": {
+                "type": "string"
+              },
+              "id": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "project",
+              "id"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "messages": [
+    {
+      "role": "system",
+      "content": "请调用一个合适的工具查询。"
+    },
+    {
+      "role": "user",
+      "content": "请查 PAY 项目的 PAY-103 详情。"
+    }
+  ],
+  "assistant": {
+    "role": "assistant",
+    "content": "",
+    "tool_calls": [
+      {
+        "type": "function",
+        "function": {
+          "name": "getTicket",
+          "arguments": "{\"project\": \"PAY\", \"id\": \"PAY-103\"}"
+        },
+        "id": "16t83qyJG4R1QAM0aINoXkh6B4Jz67Ww"
+      }
+    ]
+  },
+  "direct": {
+    "id": "PAY-103",
+    "status": "阻塞",
+    "note": "脱敏回调样本已延期。",
+    "source": "D",
+    "version": 1
+  },
+  "result": {
+    "callId": "00a01bee-2eda-4177-ab4f-e9bfb941b5e5",
+    "status": "ok",
+    "action": {
+      "name": "getTicket",
+      "args": {
+        "project": "PAY",
+        "id": "PAY-103"
+      }
+    },
+    "data": {
+      "id": "PAY-103",
+      "status": "阻塞",
+      "note": "脱敏回调样本已延期。",
+      "source": "D",
+      "version": 1
+    }
+  },
+  "feedback": {
+    "role": "tool",
+    "tool_call_id": "16t83qyJG4R1QAM0aINoXkh6B4Jz67Ww",
+    "content": "{\"callId\":\"00a01bee-2eda-4177-ab4f-e9bfb941b5e5\",\"status\":\"ok\",\"action\":{\"name\":\"getTicket\",\"args\":{\"project\":\"PAY\",\"id\":\"PAY-103\"}},\"data\":{\"id\":\"PAY-103\",\"status\":\"阻塞\",\"note\":\"脱敏回调样本已延期。\",\"source\":\"D\",\"version\":1}}"
+  },
+  "answer": {
+    "role": "assistant",
+    "content": "PAY 项目的 PAY-103 工单的详细信息如下：\n\n- 工单编号：PAY-103\n- 状态：阻塞\n- 备注：脱敏回调样本已延期。\n- 来源：D\n- 版本：1"
+  },
+  "paths": [
+    "/projects/PAY/tickets/PAY-103",
+    "/projects/PAY/tickets/PAY-103"
+  ],
+  "usage": [
+    {
+      "completion_tokens": 30,
+      "prompt_tokens": 251,
+      "total_tokens": 281,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    {
+      "completion_tokens": 61,
+      "prompt_tokens": 390,
+      "total_tokens": 451,
+      "prompt_tokens_details": {
+        "cached_tokens": 280
+      }
+    }
+  ],
+  "wire": [
+    {
+      "jsonrpc": "2.0",
+      "method": "initialize",
+      "params": {
+        "protocolVersion": "2025-06-18",
+        "capabilities": {},
+        "clientInfo": {
+          "name": "pay",
+          "version": "1.0.0"
+        }
+      },
+      "id": 1
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "result": {
+        "protocolVersion": "2025-06-18",
+        "capabilities": {
+          "tools": {}
+        },
+        "serverInfo": {
+          "name": "pay-reader",
+          "version": "1.0.0"
+        }
+      }
+    },
+    {
+      "jsonrpc": "2.0",
+      "method": "notifications/initialized"
+    },
+    {
+      "jsonrpc": "2.0",
+      "method": "tools/list",
+      "params": {},
+      "id": 2
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 2,
+      "result": {
+        "tools": [
+          {
+            "name": "listTickets",
+            "description": "列出项目本周工单",
+            "inputSchema": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "project": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "project"
+              ]
+            }
+          },
+          {
+            "name": "getTicket",
+            "description": "按完整工单编号查详情",
+            "inputSchema": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "project": {
+                  "type": "string"
+                },
+                "id": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "project",
+                "id"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "jsonrpc": "2.0",
+      "method": "tools/call",
+      "params": {
+        "name": "getTicket",
+        "arguments": {
+          "project": "PAY",
+          "id": "PAY-103"
+        }
+      },
+      "id": 3
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 3,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":{\"id\":\"PAY-103\",\"status\":\"阻塞\",\"note\":\"脱敏回调样本已延期。\",\"source\":\"D\",\"version\":1}}"
+          }
+        ]
+      }
+    }
+  ]
+}

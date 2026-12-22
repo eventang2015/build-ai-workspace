@@ -19,7 +19,8 @@
     "eval:score": "node lessons/018/score.ts",
     "tools": "node lessons/019/compare.ts",
     "loop": "node lessons/020/compare.ts",
-    "harness": "node lessons/021/run.ts"
+    "harness": "node lessons/021/run.ts",
+    "mcp": "node lessons/022/run.ts"
   },
   "devDependencies": {
     "@types/node": "24.10.1",

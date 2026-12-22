@@ -27,6 +27,13 @@
 | [lesson-018](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-018.zip) | `ddfd23750d5abe6bb50d79e19a6928a7f2eaaec2` | 通过 | 一致 | 71 测试、16 次真实推理、空目录复算、错数及第二领域对照通过 |
 | [lesson-019](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-019.zip) | `e38d7fca564fda89d83542a2692dabead1d2e9c0` | 通过 | 一致 | 75 测试、两种协议真实请求与回传、查单及空结果通过 |
 | [lesson-020](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-020.zip) | `c9f639dc98147d081dfe76d3c0977050f5ef6c57` | 通过 | 一致 | 80 测试、四条真实轨迹及私稿复核、早停和多余查询回放通过 |
+| [lesson-021](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-021.zip) | `d2d8ad02764181f493cad9094b1bde7c85157a03` | 通过 | 一致 | 85 测试、真实取消、正常生成、七种故障与四条周报轨迹通过 |
+
+## [022 让 Agent 通过 MCP 发现工具](../lessons/022/README.md) · lesson-022
+
+- 019、021 → 回环 HTTP、MCP 标准输入输出子进程、发现后按定义筛选。个人题区分工具可见和允许执行。
+- Windows x64 / Node 24.21.0，006 的 CPU 和本机模型，`npm run mcp` [实测](../lessons/022/observed.json)原生动作与回传，直连及 MCP 五字段一致，HTTP 与 MCP 断连分判。无接口费用，未测首令牌和峰值。
+- 89 测试通过。固定应答复验 weekly 接口，原周报模拟回归 2 和 PAY-103。通用互操作、真人、8 GB、整机断网待验。023 区分工作方法与执行权限。
 
 ## [021 把执行边界放进 Harness](../lessons/021/README.md) · lesson-021
 
