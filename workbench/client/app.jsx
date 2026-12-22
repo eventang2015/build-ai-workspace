@@ -6,6 +6,8 @@ import {Edition} from './edition.jsx'
 import {subscribe} from './stream.mjs'
 import {createRoot} from 'react-dom/client'
 
+const tenant=document.documentElement.dataset.tenant
+
 async function request(session,path,body,key) {
   const response=await fetch('/api/'+path,{
     method:body?'POST':'GET',headers:{...(body?{'Content-Type':'application/json'}:{}),
@@ -13,6 +15,8 @@ async function request(session,path,body,key) {
     body:body?JSON.stringify(body):undefined
   })
   const result=await response.json()
+  if(response.status===401&&tenant&&session)
+    window.dispatchEvent(new CustomEvent('pay-session-ended',{detail:session.token}))
   if(!response.ok) throw Object.assign(Error(result.message??'请求失败'),{status:response.status})
   return result
 }
@@ -30,7 +34,19 @@ function App() {
   const [project,setProject]=useState(session?.projects[0])
   const [error,fail]=useState('')
   const [busy,wait]=useState(false)
-  async function change(handle) {
+  useEffect(()=>{
+    const expired=event=>{
+      if(session&&event.detail===session.token) {
+        sessionStorage.removeItem('pay')
+        setSession(null)
+        setProject(null)
+        fail('会话已失效，请重新登录')
+      }
+    }
+    window.addEventListener('pay-session-ended',expired)
+    return ()=>window.removeEventListener('pay-session-ended',expired)
+  },[session])
+  async function change(handle,password) {
     wait(true)
     fail('')
     try {
@@ -38,13 +54,30 @@ function App() {
         try { await request(session,'logout',{}) }
         finally { sessionStorage.removeItem('pay');setSession(null);setProject(null) }
       } else {
-        const next=await request(null,'login',{handle})
+        const next=await request(null,'login',tenant?{handle,password}:{handle})
         sessionStorage.setItem('pay',JSON.stringify(next))
         setSession(next)
         setProject(next.projects[0])
       }
     } catch(e) {fail(e.message)} finally {wait(false)}
   }
+  if(!session&&tenant) return <main className="login">
+    {brand}
+    <h1>{tenant} · 周报工作台</h1>
+    <p>使用本次启动分配的本地账号与临时口令。切换企业请打开相应的本机地址。</p>
+    <form className="identity" onSubmit={e=>{
+      e.preventDefault()
+      const form=e.currentTarget
+      const data=new FormData(form)
+      form.elements.namedItem('password').value=''
+      change(String(data.get('handle')),String(data.get('password')))
+    }}>
+      <label>本地账号<input name="handle" maxLength={40} autoComplete="username" required/></label>
+      <label>临时口令<input name="password" type="password" autoComplete="current-password" maxLength={128} required/></label>
+      {error&&<p role="alert">{error}</p>}
+      <button className="primary" disabled={busy}>{busy?'正在核对…':'登录工作台'}</button>
+    </form>
+  </main>
   if(!session) return <main className="login">
     {brand}<h1>周报工作台</h1><p>仅使用随课虚构资料。选择教学身份进入本机项目。</p>
     <div className="roles">{[['author','林','作者'],['member','陈','同组成员'],['guest','访客','无项目权限']].map(([id,name,role])=>
@@ -56,7 +89,7 @@ function App() {
     {error&&<p role="alert">{error}</p>}</main>
   return <>
     <header><div className="shell bar">{brand}
-      <div className="access"><span className="local">本机运行</span>
+      <div className="access"><span className="local">{tenant||'本机运行'}</span>
         {session.user==='林'&&<a href="#flows">审核待办</a>}
         {session.user==='陈'&&<a href="#reviews">待办</a>}
         {session.user==='陈'&&!link.startsWith('#receive/')&&<a href="#receive/">收件箱</a>}

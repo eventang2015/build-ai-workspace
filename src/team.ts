@@ -71,7 +71,14 @@ export function sessionDigest(token:string) {
 export function login(db:DatabaseSync,input:unknown) {
   if(!input || typeof input!=='object' || Object.keys(input).length!==1 ||
      !('handle' in input) || typeof input.handle!=='string') throw new InvalidRequest('请指定教学身份')
-  const account=db.prepare('SELECT user FROM accounts WHERE handle=?').get(input.handle)
+  if(db.prepare("SELECT 1 FROM sqlite_schema WHERE type='table' AND name='tenant_identity'").get())
+    throw new LoginRequired()
+  return issueSession(db,input.handle)
+}
+
+// 只供已完成验证的本机服务签发。调用方不得把请求体直接传到这里。
+export function issueSession(db:DatabaseSync,handle:string) {
+  const account=db.prepare('SELECT user FROM accounts WHERE handle=?').get(handle)
   if(!account) throw new LoginRequired()
   const token=randomBytes(32).toString('hex')
   const user=String(account.user)

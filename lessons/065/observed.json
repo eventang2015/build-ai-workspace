@@ -1,0 +1,58 @@
+[
+  {
+    "label": "旧教学会话",
+    "status": 401
+  },
+  {
+    "label": "旧身份按钮",
+    "status": 401
+  },
+  {
+    "label": "另一企业的口令",
+    "status": 401
+  },
+  {
+    "label": "增加主体字段",
+    "status": 401
+  },
+  {
+    "label": "north 本人周报",
+    "status": 200
+  },
+  {
+    "label": "south 本人周报",
+    "status": 200
+  },
+  {
+    "label": "南风会话请求北辰",
+    "status": 401
+  },
+  {
+    "label": "北辰会话请求南风",
+    "status": 401
+  },
+  {
+    "label": "北辰按南风编号取稿",
+    "status": 404
+  },
+  {
+    "label": "南风按北辰编号取稿",
+    "status": 404
+  },
+  {
+    "label": "任务请求更换主体",
+    "status": 400
+  },
+  {
+    "label": "退出项目后重读",
+    "status": 403
+  },
+  {
+    "label": "另一企业同名成员不受影响",
+    "status": 200
+  },
+  {
+    "label": "会话到期",
+    "status": 401
+  }
+]

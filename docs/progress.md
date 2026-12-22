@@ -70,6 +70,14 @@
 | [lesson-061](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-061.zip) | `d65942e1eaa5897a21cc822d67e3073de81f97f1` | 通过 | 一致 | 212 根测试、五项图测试。三进程重放只保留一个新版批准，撤权后三次拒绝，图恢复重试无新增批准，工作台重启与六人收件通过 |
 | [lesson-062](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-062.zip) | `59f737cc81ffbbcfdf8d7c7b57344af40e9d67c4` | 通过 | 一致 | 215 根测试。CPU 提议 ticket、minutes，两次单独批准后各读取一次，v5 获一次确认。重启与六人收件回归通过 |
 | [lesson-063](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-063.zip) | `de014f5729d94dc21642340eb03668fee570d897` | 通过 | 一致 | 218 根测试、四题与两份额外错稿，冲突和缺证均停止，程序拒绝两份错稿。重启和六人收件通过 |
+| [lesson-064](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-064.zip) | `18447d7075d58a9994e86824436b6dcd672b8987` | 通过 | 一致 | 222 根测试。九组同输入复跑，单 Agent 三题通过。另两条路线不可加载时工作台仍完成核数复审，旧批准拒绝，六人收件通过 |
+
+## [065 把模拟用户换成可验证的登录身份](../lessons/065/README.md) · lesson-065
+
+- 前置 047、052、056。原理分清身份、企业和项目资格，技术用 Passport 本地策略与 SQLite 服务端会话，工程验证旧入口、轮换及跨企业访问。产品增加[双企业登录页](../lessons/065/login.png)。个人项目为同名门店编写隔离测试。
+- [十四次请求](../lessons/065/observed.json)中，跨企业会话为 401，跨库编号为 404，更换任务主体为 400，退出项目后原成员为 403。另一个林仍能读。过期后重新登录恢复原稿。四次 Qwen 请求，原答分别为本批两项、PAY-103 阻塞与本周首次完成 12 项，生成两份私稿。未接 OIDC，未人工抄录终端口令。
+- 第十篇结束后复核 000 至 064 的 65 个注释标签、130 份 ZIP，33,854 个文件条目与对应提交一致。064 三次 Word 的 21 段差异只涉及私稿号、上传文件号及内容摘要。
+- 根测试 222 项、分块测试两项、本地身份测试两项通过。Edge 145.0.3800.82 在隔离教学库的工作台回归完成两份文档的权限隔离、偏好与遗忘、Word 读回（11,340 字节）。重启后原回执仍只有一张，六位接收人读到同版，访客被拒，恢复未再请求模型。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。下一课用三种角色验证同一版本的读、审、导出权限。
 
 ## [064 比较固定流程、单 Agent 和多 Agent](../lessons/064/README.md) · lesson-064
 

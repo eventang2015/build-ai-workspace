@@ -1,3 +1,4 @@
+import { localIdentity,configured } from './identity.mjs'
 import { initRiskReports,report,reportView } from '../src/risk-report.ts'
 import { initStudies,inquiry,plan,execute } from '../src/investigation.ts'
 import 'reflect-metadata'
@@ -39,7 +40,7 @@ async function respond(action) {
   try { return await action() }
   catch(error) {
     if(error instanceof InvalidRequest) throw new HttpException(error.message,400)
-    if(error instanceof LoginRequired) throw new HttpException('请重新选择教学身份',401)
+    if(error instanceof LoginRequired) throw new HttpException('请重新登录或核对账号口令',401)
     if(error instanceof ReportDenied) throw new HttpException('无访问权',403)
     if(error instanceof MissingTask) throw new HttpException('未找到任务',404)
     if(error instanceof EditConflict) throw new HttpException({
@@ -59,7 +60,7 @@ class TeamController {
     if(!this.team.encode) throw new InvalidRequest('请使用工作台入口')
     return this.team.db
   }
-  login(req) { return respond(()=>login(this.team.db,req.body)) }
+  login(req) { return respond(()=>this.team.signIn?this.team.signIn(req):login(this.team.db,req.body)) }
   logout(req) {
     return respond(()=>{
       logout(this.team.db,bearer(req))
@@ -254,9 +255,10 @@ for(const [name,route] of [['login',Post('login')],['logout',Post('logout')],
 Controller('api')(TeamController)
 
 export async function startTeam(path,engine,options={}) {
-  const {encode,assets}=options
+  const {encode,assets,tenant}=options
   const db=openTeam(path,encode?openVectors:undefined)
   try {
+    if(configured(db)&&!tenant) throw Error('本库只允许本地账号登录')
     if(encode) {
       initEditions(db)
       await prepareFiles(db,encode)
@@ -265,6 +267,7 @@ export async function startTeam(path,engine,options={}) {
       initStudies(db)
       initRiskReports(db)
     }
+    const identity=tenant?await localIdentity(db,tenant):null
     const submit=taskService(db,engine,encode)
     const connections=new Set()
     const pending=new Set()
@@ -272,8 +275,8 @@ export async function startTeam(path,engine,options={}) {
       pending.add(work)
       work.catch(error=>console.error('异步任务停止',error.message)).finally(()=>pending.delete(work))
     }
-    const site=await listen([TeamController],[{provide:service,useValue:{db,submit,encode,connections,track,engine}}],assets)
-    return {origin:site.origin,db,pending,close:async()=>{
+    const site=await listen([TeamController],[{provide:service,useValue:{signIn:identity?.signIn,db,submit,encode,connections,track,engine}}],assets)
+    return {origin:site.origin,db,pending,codes:identity?.codes,close:async()=>{
       for(const close of connections) close()
       try { await site.close(); await Promise.allSettled(pending) }
       finally { db.close() }
