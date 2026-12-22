@@ -1,29 +1,30 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [045 区分查一个问题与汇总全部文档](lessons/045/README.md)**
+**当前快照 · [046 把命令行周报提炼成可复用的应用服务](lessons/046/README.md)**
 
-用同一批资料查交样责任，再按授权清单逐份汇总。首次完成数、处理覆盖率和模型原答分开核对。只看覆盖可跳过模型准备和最后一步。
+同一个生成函数供 CLI 和本地 NestJS 调用。核对首次完成数、来源版本与资料缺口，并确认越界请求不会触发推理。
 
-完整 ZIP 解压后，在根目录使用 [Node.js 24](lessons/001/README.md#install)，按 [006](lessons/006/README.md) 准备本机 Qwen 或导入离线资源。无需旧库、独显或密钥。
+在完整快照根目录用 [Node 24](lessons/001/README.md#install) 安装两份锁文件。先跑固定契约，再按 [006](lessons/006/README.md) 准备本机 CPU Qwen 复验。首次联网及离线缓存步骤见本课。无需旧库、独显或付费接口。
 
 ```sh
 npm ci
-npm run models:prepare
+npm ci --prefix workbench --ignore-scripts
 node lessons/000/check.mjs
 npm test
 npm run demo -- --model mock
 npm run pay -- --ticket PAY-103
-npm run terms
-npm run week -- --count
-npm run snapshot
 npm run brief -- --list
-npm run brief
+npm run reports -- --fixed
+npm run reports:check -- --fixed
+npm run models:prepare
+npm run reports:check
 ```
 
-预期 BRIEF PASS 12 3/5。可见文件中一份失败、一份待处理，无法宣称已完成全量汇总。
+预期 REPORTS PASS qwen 12 6 2 6。单独打开 HTTP 入口与手动请求见讲义。
 
 ## 选课与下载
 
+- [046 把命令行周报提炼成可复用的应用服务](lessons/046/README.md)
 - [045 区分查一个问题与汇总全部文档](lessons/045/README.md)
 - [044 为一份周报冻结获准使用的证据快照](lessons/044/README.md)
 - [043 从十六条事件复算本周首次完成数](lessons/043/README.md)

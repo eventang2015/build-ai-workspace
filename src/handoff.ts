@@ -3,7 +3,7 @@ import { complete, type Message } from './model.ts'
 export type Passage = {id:string,project:string,text:string}
 const unknown = '未核实'
 export const fields = ['blocked','owner','due','source'] as const
-const schema = {type:'object',required:fields,additionalProperties:false,
+export const schema = {type:'object',required:fields,additionalProperties:false,
   properties:Object.fromEntries(fields.map(key => [key,{type:'string'}]))}
 
 // 仅覆盖这批教学材料里的明确句式，不推断参与人和日期。

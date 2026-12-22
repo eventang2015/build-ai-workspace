@@ -51,6 +51,13 @@
 | [lesson-042](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-042.zip) | `fd66f5d2cd6039926232f2c2e9c7f9fce0e16b3d` | 通过 | 一致 | 157 测试、四时点重放、双边界一毫秒、门店迁移和工具回归通过 |
 | [lesson-043](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-043.zip) | `68b4455a56cfc55eb96fb7cc6df66c7c71e7920c` | 通过 | 一致 | 162 测试、CPU Qwen 原答和程序均为 12、重开与跨周边界、迁移与工具回归通过 |
 | [lesson-044](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-044.zip) | `4fca26848466f64a82de9f6f549845fe685e1d28` | 通过 | 一致 | 166 测试、C51 和 C52 分别复算、重开数据库、两种撤权及工具回归通过 |
+| [lesson-045](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-045.zip) | `22b7c2c018898183a3997f9555073d2fbf3a875c` | 通过 | 一致 | 170 测试、本机生成 12 项、3/5 覆盖及两种缺失、交样原答两字段拦截和撤权回归通过 |
+
+## [046 把命令行周报提炼成可复用的应用服务](../lessons/046/README.md) · lesson-046
+
+- 前置 026、045。原理区分任务与成果，技术为 NestJS 注入同一应用服务，工程用固定契约和真实模型双验。产品复用周报 Skill、MCP、偏好、检索与 C51，个人项目给出门店入口约定。
+- Windows x64 / Node 24.21.0，173 测试通过。CLI 与 HTTP 均交付 12 项、6 来源、2 缺口。六次 CPU Qwen 原答中工单和统计四次通过，交样期限和来源两次拦截。非法项目零生成，HTTP 顺序覆盖后恢复风险优先。MCP 中途失权、旧入口和覆盖回归通过。
+- 只用内存教学身份，HTTP 由脚本启动与关闭，未验人工双终端操作。应用层限制外连，付费 API 费用 0。物理断网、低配、真人、生产待验。下一课加入会话、任务持久化与请求幂等。
 
 ## [045 区分查一个问题与汇总全部文档](../lessons/045/README.md) · lesson-045
 

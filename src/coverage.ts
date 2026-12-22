@@ -119,9 +119,11 @@ export async function brief(db:DatabaseSync,s:Subject,
   const ms=Math.round(performance.now()-start)
   check()
   const delivery=deliverWeek(view.current,response.content)
-  const report=[delivery.report,'[C51 / D v1] '+ticket.body,'[T17-E1] '+delay.body+'延期原因未核实。',
-    coverageText(pack),...pack.ready.map(quote)].join('\n')
-  return {question,top:top.map(h=>h.chunk.key),answer,items:pack.items,
+  const risk=['[C51 / D v'+ticket.version+'] '+ticket.body,'[T17-E1] '+delay.body+'延期原因未核实。']
+  const documents=[coverageText(pack),...pack.ready.map(quote)]
+  const sections={summary:delivery.report,risk,documents}
+  const report=[sections.summary,...risk,...documents].join('\n')
+  return {question,sections,top:top.map(h=>h.chunk.key),answer,items:pack.items,
     results:pack.results.map(({chunks,...r})=>({...r,lines:chunks.length})),
     messages,response,ms,accepted:delivery.accepted,report}
 }

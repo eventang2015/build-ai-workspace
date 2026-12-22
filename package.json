@@ -35,6 +35,8 @@
     "reranker:capture": "node lessons/033/capture.ts",
     "rerank": "node lessons/033/run.ts",
     "rag:run": "node lessons/034/run.ts",
+    "reports": "node workbench/main.mjs",
+    "reports:check": "node lessons/046/check.mjs",
     "brief": "node lessons/045/run.ts",
     "snapshot": "node lessons/044/run.ts",
     "week": "node lessons/043/run.ts",
