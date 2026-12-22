@@ -6,7 +6,11 @@
   "scripts": {
     "start": "node src/cli.ts",
     "demo": "node src/cli.ts",
-    "test": "tsc --noEmit && node --test test/*.test.ts"
+    "test": "tsc --noEmit && node --test test/*.test.ts",
+    "doctor": "node scripts/local.ts doctor",
+    "models:prepare": "node scripts/local.ts prepare",
+    "model:start": "node scripts/local.ts start",
+    "model:verify": "node scripts/verify.ts"
   },
   "devDependencies": {
     "@types/node": "24.10.1",

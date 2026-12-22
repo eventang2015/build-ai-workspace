@@ -1,5 +1,5 @@
 import { parseArgs } from 'node:util'
-import { readTickets, count, prompt, review } from './report.ts'
+import { readTickets, count, prompt, factsPrompt, review } from './report.ts'
 import { mock, qwen } from './model.ts'
 
 const start = performance.now()
@@ -8,8 +8,12 @@ try {
   const { values } = parseArgs({ options: {
     model: { type: 'string', default: 'qwen' },
     file: { type: 'string' },
+    'facts-first': { type: 'boolean' },
+    'timeout-ms': { type: 'string', default: '60000' },
     sample: { type: 'string' }
   } })
+  const timeout = Number(values['timeout-ms'])
+  if (!Number.isInteger(timeout) || timeout < 1 || timeout > 600000) throw Error('超时应为 1 至 600000 毫秒的整数')
   const mode = values.model
   if (mode !== 'qwen' && mode !== 'mock') throw Error('请选择 qwen 或 mock')
   if (values.sample !== undefined && mode !== 'mock') throw Error('样例仅限 mock')
@@ -18,11 +22,12 @@ try {
 
   const rows = readTickets(values.file ?? new URL('../lessons/000/pay.json', import.meta.url))
   const facts = count(rows)
-  const input = prompt(rows)
-  console.log('模式', mode, '| 提示 pay-v1 | 输入', input)
+  const first = values['facts-first']
+  const input = first ? factsPrompt(facts) : prompt(rows)
+  console.log('模式', mode, '| 提示', first ? 'facts-v1' : 'pay-v1', '| 输入', input)
   console.log('程序统计', JSON.stringify(facts))
   if (mode === 'qwen') attempts++
-  const raw = mode === 'mock' ? mock[sample] : await qwen(input)
+  const raw = mode === 'mock' ? mock[sample] : await qwen(input, timeout)
   console.log('原答（说明待核）', JSON.stringify(raw))
   const result = review(facts, raw)
   if ('error' in result) {

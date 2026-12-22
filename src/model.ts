@@ -17,7 +17,9 @@ export async function qwen(input: string, timeoutMs = 60_000, send = fetch) {
     if (typeof content !== 'string' || !content.trim()) throw Error('响应缺少正文')
     return content
   } catch (error) {
-    const reason = error instanceof Error ? error.message : String(error)
+    const reason = error instanceof Error && error.name === 'TimeoutError'
+      ? '请求超时 ' + timeoutMs + ' ms'
+      : error instanceof Error ? error.message : String(error)
     throw Error(`本机 Qwen 请求失败（${endpoint}）。请检查服务、端口和超时。原因：${reason}`)
   }
 }

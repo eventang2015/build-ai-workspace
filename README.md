@@ -1,24 +1,28 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [005 为周报选择合适的模型](lessons/005/README.md)**
+**当前快照 · [006 让同一份脚本连接本地推理服务](lessons/006/README.md)**
 
-用两份 Qwen 模型卡检验“按参数估算能放下，实际文件就能放下”这条假设。
+第 1 篇的命令行周报已接入真实 Qwen。比较模型自行统计与程序先统计的两份结果，亲手停一次服务。[查看 CPU 实测和原答](lessons/006/results.md)。
 
-解压完整 ZIP，在含 package.json 的目录使用 [Node.js 24 与 npm](lessons/001/README.md#install)。首次联网安装或按链接准备离线缓存。无需模型和数据库。
+解压完整 ZIP，在项目根目录使用 [Node.js 24 和 npm](lessons/001/README.md#install)。准备 Windows x64 CPU 环境、curl、tar 和模型缓存。[下载、校验和离线导入](lessons/006/README.md) 后无需付费 API。
 
 ```sh
 npm ci
 npm test
 node lessons/000/check.mjs
 npm run demo -- --model mock
-node lessons/005/estimate.ts
-node lessons/005/estimate.ts 800000000
+npm run models:prepare
+npm run doctor
+npm run model:verify
 ```
 
-周报回归应交付 2 项、阻塞 PAY-103。默认候选的理想值为 770 MB，第二次检查却显示单文件超预算。传入整数字节数。 若找不到 tsc，请在根目录安装开发依赖。`npm start` 仍默认请求[本机 Qwen](lessons/001/README.md#local)。
+模拟回归应显示完成 2 项、阻塞 PAY-103。真实验收会自行启动和关闭实例。原题可能报错，换单应核对 1、PAY-201 和 PAY-203。超时和停机必须停止交付。看 `.local/verify-default.json` 中的原答和判定。若提示端口占用，先确认 18081 上是否已有自己的服务。
+
+手动运行请先在终端 A 用 `npm run model:start`，再在 B 用 `npm start` 和 `npm start -- --facts-first`。在 A 停掉自己的实例，重跑 B 应退出 1。
 
 ## 选课与下载
 
+- [006 让同一份脚本连接本地推理服务](lessons/006/README.md)
 - [005 为周报选择合适的模型](lessons/005/README.md)
 - [004 一次参数更新里发生了什么](lessons/004/README.md)
 - [003 从历史工单学一个风险分类器](lessons/003/README.md)

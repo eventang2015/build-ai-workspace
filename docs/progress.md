@@ -11,6 +11,13 @@
 | [lesson-002](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-002.zip) | `1da74cc26f4474da423eeeaa9a7e849335e959c6` | 通过 | 一致 | 11 测试、三张卡、错误说明及周报回归通过 |
 | [lesson-003](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-003.zip) | `c011c532983f2d91d2135323f2c5ebbfe3834c0a` | 通过 | 一致 | 15 测试、风险预测、去除完成日和周报回归通过 |
 | [lesson-004](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-004.zip) | `f904b407272a42ad8c03ee0e939d59bb27ea5f1a` | 通过 | 一致 | 18 测试、两条曲线、风险与周报回归通过 |
+| [lesson-005](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-005.zip) | `c7167df485c270b0ca6aed7c66b8ae490041d81c` | 通过 | 一致 | 20 测试、模型卡预算、004 推理与周报回归通过 |
+
+## [006 让同一份脚本连接本地推理服务](../lessons/006/README.md) · lesson-006
+
+- 前置 001、005。五条主线为权重与推理、本机回环服务、资源校验和超时、命令行真实周报、客服交接决策草图。个人项目先区分可核实事实和待观察结果。
+- `npm run model:verify` 在 Windows x64、Node 24.21.0、b13569、CPU 四线程、窗口 2048 下运行。[两种 Qwen 的实测记录](../lessons/006/results.md) 含摘要及峰值。原题和换单的 pay-v1 都报错数，均拦截。facts-v1 对照保留两项事实，宿主交付，说明仍有无据内容。超时与停机都未降级。24 项测试、导读和模拟回归通过。
+- 第 1 阶段已从同一入口验证替换工单、统计和停机诊断。应用离线模式与拒绝外连探针已验证。宿主机整体断网、8 GB、Ubuntu、真人及生产待验。下课复查真实模板与分词。
 
 ## [005 为周报选择合适的模型](../lessons/005/README.md) · lesson-005
 

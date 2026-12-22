@@ -31,6 +31,15 @@ export function prompt(rows: Ticket[]) {
   ].join('\n')
 }
 
+export function factsPrompt(facts: Facts) {
+  return [
+    '将这两行已核实的统计原样输出，在第三行补充一句中文说明。只输出三行纯文本，每行结尾不要空格。',
+    '完成数：' + facts.done,
+    '阻塞编号：' + (facts.blocked.join(',') || '无'),
+    '说明：请概括当前进展，不要猜测原因或时间。'
+  ].join('\n')
+}
+
 export function review(facts: Facts, raw: string) {
   const match = /^完成数[：:] *(0|[1-9]\d*)\n阻塞编号[：:] *([^\n]+)\n说明[：:] *([^\n]+)$/u
     .exec(raw.trim().replaceAll('\r\n', '\n'))
