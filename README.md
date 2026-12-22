@@ -1,23 +1,25 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [001 三张工单与第一份 AI 周报](lessons/001/README.md)**
+**当前快照 · [002 规则、机器学习和生成模型各能做什么](lessons/002/README.md)**
 
-PAY 负责人想知道本批完成几项、卡在哪张单。用 TypeScript 请求候选周报，再从原始数据复核。适合会一门语言、初学 AI 的开发者。
+PAY-103 受阻，是否就该写成已延期？画出两个可能结局，再跑三张任务卡。
 
-解压到新目录，在含 package.json 的根目录使用 [Node.js 24 和 npm](lessons/000/README.md#setup)。没有数据库。首次安装需联网，也可[预备离线缓存](lessons/001/README.md#install)。
+解压完整 ZIP，在含 package.json 的目录使用 [Node.js 24 与 npm](lessons/001/README.md#install)。首次联网安装或按链接准备离线缓存。无需模型和数据库。
 
 ```sh
 npm ci
 npm test
 node lessons/000/check.mjs
 npm run demo -- --model mock
-npm run demo -- --model mock --sample wrong
+node lessons/002/cards.ts
+node lessons/002/cards.ts "PAY-103 已延期。"
 ```
 
-前四步成功，模拟周报应显示完成 2 项、阻塞 PAY-103。最后一步故意报 3 项，应看到“完成数不符”，退出 2。`npm start` 默认请求[本机 Qwen](lessons/001/README.md#local)，未开服务会提示地址并退出 1。找不到 tsc 时检查是否在根目录安装了开发依赖。
+周报回归应交付 2 项、阻塞 PAY-103。第一次实验显示阻塞为真、未来结果未知。最后一条故意越过证据，应拒绝并退出 2。 若找不到 tsc，请在根目录安装开发依赖。`npm start` 仍默认请求[本机 Qwen](lessons/001/README.md#local)。
 
 ## 选课与下载
 
+- [002 规则、机器学习和生成模型各能做什么](lessons/002/README.md)
 - [001 三张工单与第一份 AI 周报](lessons/001/README.md)
 - [000 导读](lessons/000/README.md) · [样本](lessons/000/pay.json) · [进度与已复验下载](docs/progress.md)
 - 在 [GitHub Tags](https://github.com/eventang2015/build-ai-workspace/tags) 找 `lesson-NNN`，选 ZIP 获得该课完整项目。只拷讲义文件夹会丢失共用代码。`main` 随写作推进，重现实验请选对应标签。

@@ -7,6 +7,13 @@
 | 标签与下载 | 提交 | 本地归档 | 远端提交与标签 | 下载复验 |
 |---|---|---|---|---|
 | [lesson-000](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-000.zip) | `f3a8587d61e3327f7d28503b15789f834e4bfbd9` | 通过 | 一致 | 自测通过，9 个文件一致 |
+| [lesson-001](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-001.zip) | `fe99b300556ab00f6754d0468f418883d3effe29` | 通过 | 一致 | 8 测试、模拟正反例、换单、停机及客服迁移通过 |
+
+## [002 规则、机器学习和生成模型各能做什么](../lessons/002/README.md) · lesson-002
+
+- 前置 001。五条主线为判别与生成、任务卡实验、截止边界与误拒、PAY 现状句、客服回访改约。个人练习给自己的任务各写一个错例。封闭句式会误拒同义句，保留为独立实验。
+- Windows x64 / Node 24.21.0，`node lessons/002/cards.ts` 使用三单 v1 和固定时刻，单次 2.33 ms。阻塞为真，尚未到期，拒绝“已延期”和同义改写。类型检查和 11 测试通过，`npm run demo -- --model mock` 仍报 2 和 PAY-103。
+- 实验无提示和推理，付费 API 费用 0。无真实生成、回放、扩展、真人或生产测量。下一课用历史结果学阈值。
 
 ## [001 三张工单与第一份 AI 周报](../lessons/001/README.md) · lesson-001
 
