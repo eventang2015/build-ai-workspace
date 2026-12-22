@@ -40,6 +40,13 @@
 | [lesson-031](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-031.zip) | `2163b1daacbbacf32c992ff31ee00ee32c5d30e0` | 通过 | 一致 | 112 测试、离线安装、CPU 真编码与重启查距、撤权、拒绝混查及 030 本机 Qwen 回归通过 |
 | [lesson-032](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-032.zip) | `ca2d877e884e52021b1e9019d12bf45205e652fc` | 通过 | 一致 | 115 测试、双路真实检索、同分与空榜、回查失权和工具回归通过 |
 | [lesson-033](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-033.zip) | `71ed1d3732733f4c305916a936e6d9afb3eed8f1` | 通过 | 一致 | 118 测试、CPU 两批规则与重排分数复算、交叉编码器实测、撤回与工具回归通过 |
+| [lesson-034](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-034.zip) | `1e7a87df62458b22b35dcf6e2579c7d7bbacf621` | 通过 | 一致 | 122 测试、四路判分、BGE 与 16 次本机 Qwen 采集、记录复算和工具回归通过 |
+
+## [035 文档更正或撤权后旧索引还能用吗](../lessons/035/README.md) · lesson-035
+
+- 前置 028、034。原理区分可见与存在。技术按档案暂存、增量构建和事务发布。工程验证中断重启、同文更名、过期构建和撤权。产品接通周报 Skill 与只读页面。个人项目对照客服公告和过期干扰。
+- 第五篇验收，Windows x64 / Node 24.21.0，127 测试通过。四路复算见 034。真实 BGE 编入新资料，重启后问保存多久，命中 NEW 第 1 页。Edge 145 五档宽度、断连与撤权检查通过。第一轮 Qwen 漏“前”和 M1，第二轮引入异题格式示例后原答通过。另用独立连接撤权，旧候选重放和重新生成均无旧原文，PAY-103 仍阻塞。原件未物理清除。
+- 本机 CPU，应用层限制外连，付费 API 费用 0。整机断网、峰值、低配、真人与生产未验。下一课区分会话、长期偏好和项目事实。
 
 ## [034 给检索和生成分别打分](../lessons/034/README.md) · lesson-034
 

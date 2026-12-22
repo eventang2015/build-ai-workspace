@@ -1,0 +1,128 @@
+{
+  "readyMs": 2166,
+  "before": {
+    "keys": [
+      "MIN:2:2:line:11:40",
+      "NEAR:1:1:line:0:29",
+      "REQ:2:1:line:10:15"
+    ],
+    "distances": [
+      {
+        "key": "HISTORY:1:1:line:0:29",
+        "distance": 0.21905988454818726
+      },
+      {
+        "key": "MIN:2:2:line:11:40",
+        "distance": 0.22196295857429504
+      },
+      {
+        "key": "NEAR:1:1:line:0:29",
+        "distance": 0.23214039206504822
+      },
+      {
+        "key": "REQ:2:1:line:10:15",
+        "distance": 0.4175441861152649
+      },
+      {
+        "key": "NEAR:1:1:line:30:52",
+        "distance": 0.45035403966903687
+      }
+    ]
+  },
+  "addition": {
+    "keys": [
+      "NEW:1:1:line:7:30",
+      "NEW:1:1:line:0:6",
+      "REQ:2:1:line:17:50"
+    ],
+    "distances": [
+      {
+        "key": "NEW:1:1:line:7:30",
+        "distance": 0.27028751373291016
+      },
+      {
+        "key": "NEW:1:1:line:0:6",
+        "distance": 0.4838658273220062
+      },
+      {
+        "key": "REQ:2:1:line:59:91",
+        "distance": 0.4907267987728119
+      },
+      {
+        "key": "REQ:2:1:line:17:50",
+        "distance": 0.5258016586303711
+      },
+      {
+        "key": "MIN:2:2:line:41:57",
+        "distance": 0.5775511860847473
+      }
+    ]
+  },
+  "reports": [
+    {
+      "messages": [
+        {
+          "role": "system",
+          "content": "只根据已核周报与所附原文。回答 JSON。blocked 写阻塞编号，owner 写交样负责组，due 写截止日期（保留前字），source 写交样段落编号。仅参会不代表负责。证据不足时 owner、due 均写未核实，source 写无。"
+        },
+        {
+          "role": "user",
+          "content": "阻塞编号：EX-8\n原文：[M7] EX-8。样例组须在10月5日前提供脱敏回调样本。"
+        },
+        {
+          "role": "assistant",
+          "content": "{\"blocked\":\"EX-8\",\"owner\":\"样例组\",\"due\":\"10月5日前\",\"source\":\"M7\"}"
+        },
+        {
+          "role": "user",
+          "content": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：PAY-103\n- PAY-103 · 脱敏回调样本已延期。 [D v1]\n问题：脱敏回调样本由谁负责、什么时候交？\n原文：[M1] PAY-103。验证组须在12月26日前提供脱敏回调样本。"
+        }
+      ],
+      "raw": "{\"blocked\":\"PAY-103\",\"owner\":\"验证组\",\"due\":\"12月26日前\",\"source\":\"M1\"}",
+      "errors": [],
+      "ms": 3466,
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：PAY-103\n- PAY-103 · 脱敏回调样本已延期。 [D v1]\n交样责任：验证组 · 期限：12月26日前 [M1]\n[M1] MIN:2:2:line:11:40 PAY-103。验证组须在12月26日前提供脱敏回调样本。",
+      "key": "MIN:2:2:line:11:40"
+    },
+    {
+      "messages": [
+        {
+          "role": "system",
+          "content": "只根据已核周报与所附原文。回答 JSON。blocked 写阻塞编号，owner 写交样负责组，due 写截止日期（保留前字），source 写交样段落编号。仅参会不代表负责。证据不足时 owner、due 均写未核实，source 写无。"
+        },
+        {
+          "role": "user",
+          "content": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：PAY-103\n- PAY-103 · 脱敏回调样本已延期。 [D v1]\n问题：脱敏回调样本由谁负责、什么时候交？\n原文：无"
+        }
+      ],
+      "raw": "{\n  \"blocked\": \"PAY-103\",\n  \"owner\": \"未核实\",\n  \"due\": \"未核实\",\n  \"source\": \"无\"\n}",
+      "errors": [],
+      "ms": 2848,
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：PAY-103\n- PAY-103 · 脱敏回调样本已延期。 [D v1]\n交样责任：未核实 · 期限：未核实"
+    },
+    {
+      "messages": [
+        {
+          "role": "system",
+          "content": "只根据已核周报与所附原文。回答 JSON。blocked 写阻塞编号，owner 写交样负责组，due 写截止日期（保留前字），source 写交样段落编号。仅参会不代表负责。证据不足时 owner、due 均写未核实，source 写无。"
+        },
+        {
+          "role": "user",
+          "content": "阻塞编号：EX-8\n原文：[M7] EX-8。样例组须在10月5日前提供脱敏回调样本。"
+        },
+        {
+          "role": "assistant",
+          "content": "{\"blocked\":\"EX-8\",\"owner\":\"样例组\",\"due\":\"10月5日前\",\"source\":\"M7\"}"
+        },
+        {
+          "role": "user",
+          "content": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：PAY-103\n- PAY-103 · 脱敏回调样本已延期。 [D v1]\n问题：脱敏回调样本由谁负责、什么时候交？\n原文：无"
+        }
+      ],
+      "raw": "{\"blocked\":\"PAY-103\",\"owner\":\"未核实\",\"due\":\"未核实\",\"source\":\"无\"}",
+      "errors": [],
+      "ms": 2383,
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：PAY-103\n- PAY-103 · 脱敏回调样本已延期。 [D v1]\n交样责任：未核实 · 期限：未核实"
+    }
+  ]
+}

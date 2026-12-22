@@ -18,6 +18,10 @@ export function initLibrary(db:DatabaseSync) {
       id TEXT PRIMARY KEY, project TEXT NOT NULL, audience TEXT NOT NULL,
       active INTEGER NOT NULL DEFAULT 1 CHECK(active IN (0,1))
     ) STRICT;
+    CREATE TABLE IF NOT EXISTS staged (
+      id TEXT PRIMARY KEY REFERENCES sources(id), token TEXT NOT NULL, base INTEGER NOT NULL,
+      file TEXT NOT NULL, bytes BLOB NOT NULL, kind TEXT NOT NULL CHECK(kind IN ('add','rename','correct'))
+    ) STRICT;
     CREATE TABLE IF NOT EXISTS versions (
       id TEXT NOT NULL REFERENCES sources(id), version INTEGER NOT NULL CHECK(version > 0),
       file TEXT NOT NULL, hash TEXT NOT NULL, PRIMARY KEY(id,version)
@@ -98,6 +102,7 @@ export function readablePages(db:DatabaseSync,scope:Scope):Page[] {
   return db.prepare(`SELECT s.id,s.project,s.audience,v.version,v.file,v.hash,p.page,p.body
     FROM sources s JOIN versions v ON v.id=s.id JOIN pages p ON p.id=v.id AND p.version=v.version
     WHERE s.project=? AND s.audience=? AND s.active=1 AND p.status='ready'
+      AND NOT EXISTS (SELECT 1 FROM staged t WHERE t.id=s.id AND t.kind='correct')
       AND v.version=(SELECT max(version) FROM versions WHERE id=s.id)
     ORDER BY s.id,p.page`).all(scope.project,scope.audience) as Page[]
 }

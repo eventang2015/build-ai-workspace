@@ -26,11 +26,12 @@ export function verify(passage:Passage|undefined,raw:string) {
 }
 
 export async function supplement(draft:string,passage?:Passage,
-  ask = async (messages:Message[]) => (await complete(messages,{schema})).content) {
+  ask = async (messages:Message[]) => (await complete(messages,{schema})).content,examples:Message[] = []) {
   if (!draft.split('\n').includes('阻塞编号：PAY-103')) throw Error('需要已核实的 PAY-103 阻塞记录')
   const evidence = binding(passage)
   const messages:Message[] = [
     {role:'system',content:'只根据已核周报与所附原文。回答 JSON。blocked 写阻塞编号，owner 写交样负责组，due 写截止日期（保留前字），source 写交样段落编号。仅参会不代表负责。证据不足时 owner、due 均写未核实，source 写无。'},
+    ...examples,
     {role:'user',content:draft + '\n问题：脱敏回调样本由谁负责、什么时候交？\n原文：' +
       (passage ? '[' + passage.id + '] ' + passage.text : '无')}
   ]

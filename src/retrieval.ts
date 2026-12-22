@@ -14,7 +14,8 @@ export function retrieve(db:DatabaseSync) {
   return {docs,exact,top}
 }
 
-export async function enrich(db:DatabaseSync,draft:string,keys:string[],ask?:Parameters<typeof supplement>[2]) {
+export async function enrich(db:DatabaseSync,draft:string,keys:string[],
+  ask?:Parameters<typeof supplement>[2],examples?:Parameters<typeof supplement>[3]) {
   let selected:{passage:Passage,chunk:Chunk}|undefined
   for (const key of keys.slice(0,3)) {
     const chunk = readableChunks(db,team,'line',key)[0]
@@ -25,10 +26,10 @@ export async function enrich(db:DatabaseSync,draft:string,keys:string[],ask?:Par
       break
     }
   }
-  const report = await supplement(draft,selected?.passage,ask)
+  const report = await supplement(draft,selected?.passage,ask,examples)
   if (selected && !readableChunks(db,team,'line',selected.chunk.key).length) {
     throw Error('交付前引用已失效')
   }
   const citation = selected ? '\n[M1] ' + selected.chunk.key + ' ' + selected.passage.text : ''
-  return {...report,markdown:report.markdown + citation}
+  return {...report,key:selected?.chunk.key,markdown:report.markdown + citation}
 }

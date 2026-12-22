@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [034 给检索和生成分别打分](lessons/034/README.md)**
+**当前快照 · [035 文档更正或撤权后旧索引还能用吗](lessons/035/README.md)**
 
-四张榜单，同一批问题。即使找齐依据，Qwen 仍可能在拒答的同时猜出审批人。解压完整 ZIP 后，先用 `npm ci` 和 `npm run rag:score` 复算 16 份原答。
+从空库导入资料，故意中断更正，再重启并发布。使用 [006](lessons/006/README.md) 的本机 Qwen 和 031 的 BGE，在周报查看交样原文。
 
 在完整 ZIP 根目录使用 [Node.js 24 和 npm](lessons/001/README.md#install)。首次联网安装，按 [031](lessons/031/README.md) 准备和校验 BGE 或导入离线资源。无需旧库、独显或密钥。
 
@@ -16,15 +16,20 @@ npm run demo -- --model mock
 npm run vector -- doctor
 npm run models:prepare
 npm run rag:score
-npm run rag:run
-npm run rag:score -- .local/retrieval.json
-npm run rerank
+npm run revise -- init
+npm run revise -- interrupt
+npm run revise -- status
+npm run revise -- resume
+npm run revise -- add lessons/035/retention.md
+npm run revise -- find "支付凭据要保存多久？"
+npm run desk:library
 ```
 
-真实生成还需 [006](lessons/006/README.md) 的本机 Qwen。默认复算包内记录，采集另写 .local。四组都没通过完整答案核验。模拟周报应完成 2、阻塞 PAY-103。
+在终端给出的网址点“生成周报”，核对验证组、12 月 26 日前、amended.md 第 2 页。按 [035](lessons/035/README.md) 从另一个终端撤权后再生成，交样改为未核实，工单仍阻塞。每轮使用全新目录，按 Ctrl+C 结束页面服务。
 
 ## 选课与下载
 
+- [035 文档更正或撤权后旧索引还能用吗](lessons/035/README.md)
 - [034 给检索和生成分别打分](lessons/034/README.md)
 - [033 用 Rerank 比较规则排序与模型评分](lessons/033/README.md)
 - [032 用 Hybrid Search 融合关键词和向量排名](lessons/032/README.md)
