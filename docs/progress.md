@@ -64,6 +64,13 @@
 | [lesson-055](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-055.zip) | `c7873806484a1540ef7d7e6003288bdb6ca88809` | 通过 | 一致 | 200 测试、Edge 双窗口并发和访客拒绝、五条评论绑定 v4、v5 保存后冲突返回 409 且保留输入。CPU Qwen、BGE、工作台重启、Word 与六人收件回归通过 |
 | [lesson-056](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-056.zip) | `b29f6dd1d8389bdd1e2ea9caf7b7279065ec8357` | 通过 | 一致 | 204 测试、五份新版复核后交付，五个不同撤权时点零交付，浏览器两次复核及十二条收件记录、工作台重启、Word、十份受限稿回归通过 |
 | [lesson-057](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-057.zip) | `ad5d928c0a1b83f41f4b7ea9e7f5df934e4f89c1` | 通过 | 一致 | 207 测试、八对模拟计时与关键错数复算、36 次真实 CPU 请求，事实联动与措辞隔离、双版重审、并发冲突、撤权、重启与六人收件通过 |
+| [lesson-058](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-058.zip) | `d356c054f05cc1130db3b1550928b87cecca4344` | 通过 | 一致 | 210 测试，三份工作流任务各在两个新进程重放，版本数 1、2、1，审批数 1、1、0。取消、回滚、工作台重启及六人同版交付回归通过 |
+
+## [059 用 LangGraph 重组补证流程](../lessons/059/README.md) · lesson-059
+
+- 前置 058。原理对照条件边与循环出口，技术在独立 graph 包使用 LangGraph JS，工程检查每次候选读取和停止位置。产品沿用周报私稿、补证和转交。个人项目提交三组签收证据的双路线轨迹。
+- [六份任务](../lessons/059/observed.json)使用 12 次 CPU Qwen 请求。原答工单完成 2 项，周报 12 项。两条路线逐组核对五段正文、出处和状态，前两组补入第 2 页原句，均为 v5 待复审。第三组把 MIN 放到第三位，两条路线都只查前两份，均为 v4 退回，零批准、零交付。
+- 首次按 npm 子目录入口跑测试报 ENOENT，已修正工作目录并复测。根测试 210 项、分块测试两项、独立图测试两项通过。Edge 145.0.3800.82 工作台回归完成两份文档的权限隔离、偏好与遗忘、Word 读回（11,337 字节）。重启后原回执仍只有一张，六位接收人读到同版，访客被拒，恢复未再请求模型。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。下一课比较图检查点在进程退出后能否恢复。
 
 ## [058 用状态机管理周报审核](../lessons/058/README.md) · lesson-058
 

@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [058 用状态机管理周报审核](lessons/058/README.md)**
+**当前快照 · [059 用 LangGraph 重组补证流程](lessons/059/README.md)**
 
-用三份独立周报分别演练直接通过、退回补证和取消。让两个新进程重放已处理的操作，用 SQLite 逐项清点版本与批准。
+分别用手写循环和 LangGraph 处理三组候选资料。逐步对照两个程序在哪里补证、哪里停止，以及它们留给复核人的版本和出处。
 
 在完整快照根目录使用 [Node 24](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 和 [031](lessons/031/README.md) 准备 CPU 模型或导入资源。工作台依赖、手动试用与浏览器复验见本课。
 
@@ -19,13 +19,16 @@ npm run pay -- --ticket PAY-103
 npm run brief -- --list
 npm run reports:check -- --fixed
 npm run team:check -- --fixed
-node lessons/058/check.mjs
+npm ci --prefix graph --registry=https://registry.npmjs.org --ignore-scripts
+npm test --prefix graph
+node graph/check.mjs
 ```
 
 本课使用独立实验库，无需启动工作台。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/product.mjs`。
 
 ## 选课与下载
 
+- [059 用 LangGraph 重组补证流程](lessons/059/README.md)
 - [058 用状态机管理周报审核](lessons/058/README.md)
 - [057 这套工作台到底为谁节省了时间](lessons/057/README.md)
 - [056 让审核只对确认过的版本和受众生效](lessons/056/README.md)

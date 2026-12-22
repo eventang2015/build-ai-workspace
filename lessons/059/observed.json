@@ -1,0 +1,252 @@
+[
+  {
+    "key": "hand-MIN",
+    "task": "232c3355-cb79-4728-a92a-9f80dbcd1bbe",
+    "ms": 11123,
+    "stage": "resubmitted",
+    "attempts": [
+      {
+        "id": "MIN",
+        "version": 1,
+        "locator": "minutes.pdf 第 2 页"
+      }
+    ],
+    "proof": {
+      "id": "MIN",
+      "version": 1,
+      "locator": "minutes.pdf 第 2 页"
+    },
+    "trace": [
+      "generate",
+      "verify",
+      "search",
+      "verify",
+      "attach"
+    ],
+    "result": "review",
+    "risk": [
+      "PAY-103 阻塞 脱敏回调样本已延期。 [2]",
+      "T17 联调计划推迟。延期原因未核实。 [3]",
+      "PAY-103。测试组须在12月22日前提供脱敏回调样本。 [4]"
+    ],
+    "references": [
+      "[1] NOW v1 · 首次完成-v1 [2026-12-14, 2026-12-21) 截至 2026-12-21T09:00:00+08:00",
+      "[2] D v1 · 工单记录",
+      "[3] T17-E1 v1 · 联调记录",
+      "[4] MIN v1 · minutes.pdf 第 2 页",
+      "[5] NOW v1 · T01/E01、T02/E02、T03/E03、T04/E04、T05/E05、T06/E06、T07/E07、T08/E08、T09/E09、T10/E10、T11/E11、T12/E12",
+      "[6] KEEP v1 · retention.md · 第 1 页 · KEEP:1:1:line:7:30"
+    ]
+  },
+  {
+    "key": "graph-MIN",
+    "task": "9007a83e-daa0-44d4-8205-74dbd57d7e62",
+    "ms": 2105,
+    "stage": "resubmitted",
+    "attempts": [
+      {
+        "id": "MIN",
+        "version": 1,
+        "locator": "minutes.pdf 第 2 页"
+      }
+    ],
+    "proof": {
+      "id": "MIN",
+      "version": 1,
+      "locator": "minutes.pdf 第 2 页"
+    },
+    "trace": [
+      "generate",
+      "verify",
+      "search",
+      "verify",
+      "attach"
+    ],
+    "result": "review",
+    "risk": [
+      "PAY-103 阻塞 脱敏回调样本已延期。 [2]",
+      "T17 联调计划推迟。延期原因未核实。 [3]",
+      "PAY-103。测试组须在12月22日前提供脱敏回调样本。 [4]"
+    ],
+    "references": [
+      "[1] NOW v1 · 首次完成-v1 [2026-12-14, 2026-12-21) 截至 2026-12-21T09:00:00+08:00",
+      "[2] D v1 · 工单记录",
+      "[3] T17-E1 v1 · 联调记录",
+      "[4] MIN v1 · minutes.pdf 第 2 页",
+      "[5] NOW v1 · T01/E01、T02/E02、T03/E03、T04/E04、T05/E05、T06/E06、T07/E07、T08/E08、T09/E09、T10/E10、T11/E11、T12/E12",
+      "[6] KEEP v1 · retention.md · 第 1 页 · KEEP:1:1:line:7:30"
+    ]
+  },
+  {
+    "key": "hand-REQ-MIN",
+    "task": "14c65491-60eb-49c4-9018-8aeab0a71d31",
+    "ms": 2106,
+    "stage": "resubmitted",
+    "attempts": [
+      {
+        "id": "REQ",
+        "version": 1,
+        "locator": null
+      },
+      {
+        "id": "MIN",
+        "version": 1,
+        "locator": "minutes.pdf 第 2 页"
+      }
+    ],
+    "proof": {
+      "id": "MIN",
+      "version": 1,
+      "locator": "minutes.pdf 第 2 页"
+    },
+    "trace": [
+      "generate",
+      "verify",
+      "search",
+      "verify",
+      "search",
+      "verify",
+      "attach"
+    ],
+    "result": "review",
+    "risk": [
+      "PAY-103 阻塞 脱敏回调样本已延期。 [2]",
+      "T17 联调计划推迟。延期原因未核实。 [3]",
+      "PAY-103。测试组须在12月22日前提供脱敏回调样本。 [4]"
+    ],
+    "references": [
+      "[1] NOW v1 · 首次完成-v1 [2026-12-14, 2026-12-21) 截至 2026-12-21T09:00:00+08:00",
+      "[2] D v1 · 工单记录",
+      "[3] T17-E1 v1 · 联调记录",
+      "[4] MIN v1 · minutes.pdf 第 2 页",
+      "[5] NOW v1 · T01/E01、T02/E02、T03/E03、T04/E04、T05/E05、T06/E06、T07/E07、T08/E08、T09/E09、T10/E10、T11/E11、T12/E12",
+      "[6] KEEP v1 · retention.md · 第 1 页 · KEEP:1:1:line:7:30"
+    ]
+  },
+  {
+    "key": "graph-REQ-MIN",
+    "task": "406786ea-f232-42e7-8ea4-85325831abe9",
+    "ms": 1906,
+    "stage": "resubmitted",
+    "attempts": [
+      {
+        "id": "REQ",
+        "version": 1,
+        "locator": null
+      },
+      {
+        "id": "MIN",
+        "version": 1,
+        "locator": "minutes.pdf 第 2 页"
+      }
+    ],
+    "proof": {
+      "id": "MIN",
+      "version": 1,
+      "locator": "minutes.pdf 第 2 页"
+    },
+    "trace": [
+      "generate",
+      "verify",
+      "search",
+      "verify",
+      "search",
+      "verify",
+      "attach"
+    ],
+    "result": "review",
+    "risk": [
+      "PAY-103 阻塞 脱敏回调样本已延期。 [2]",
+      "T17 联调计划推迟。延期原因未核实。 [3]",
+      "PAY-103。测试组须在12月22日前提供脱敏回调样本。 [4]"
+    ],
+    "references": [
+      "[1] NOW v1 · 首次完成-v1 [2026-12-14, 2026-12-21) 截至 2026-12-21T09:00:00+08:00",
+      "[2] D v1 · 工单记录",
+      "[3] T17-E1 v1 · 联调记录",
+      "[4] MIN v1 · minutes.pdf 第 2 页",
+      "[5] NOW v1 · T01/E01、T02/E02、T03/E03、T04/E04、T05/E05、T06/E06、T07/E07、T08/E08、T09/E09、T10/E10、T11/E11、T12/E12",
+      "[6] KEEP v1 · retention.md · 第 1 页 · KEEP:1:1:line:7:30"
+    ]
+  },
+  {
+    "key": "hand-REQ-KEEP-MIN",
+    "task": "4d6f02ca-4dc3-4d6c-8431-ac76ebddf705",
+    "ms": 1943,
+    "stage": "returned",
+    "attempts": [
+      {
+        "id": "REQ",
+        "version": 1,
+        "locator": null
+      },
+      {
+        "id": "KEEP",
+        "version": 1,
+        "locator": null
+      }
+    ],
+    "proof": null,
+    "trace": [
+      "generate",
+      "verify",
+      "search",
+      "verify",
+      "search",
+      "verify",
+      "handoff"
+    ],
+    "result": "human",
+    "risk": [
+      "PAY-103 阻塞 脱敏回调样本已延期。 [2]",
+      "T17 联调计划推迟。延期原因未核实。 [3]"
+    ],
+    "references": [
+      "[1] NOW v1 · 首次完成-v1 [2026-12-14, 2026-12-21) 截至 2026-12-21T09:00:00+08:00",
+      "[2] D v1 · 工单记录",
+      "[3] T17-E1 v1 · 联调记录",
+      "[4] NOW v1 · T01/E01、T02/E02、T03/E03、T04/E04、T05/E05、T06/E06、T07/E07、T08/E08、T09/E09、T10/E10、T11/E11、T12/E12",
+      "[5] KEEP v1 · retention.md · 第 1 页 · KEEP:1:1:line:7:30"
+    ]
+  },
+  {
+    "key": "graph-REQ-KEEP-MIN",
+    "task": "ed07cf8d-3af2-4e5b-b176-ea70d8b7e18c",
+    "ms": 1885,
+    "stage": "returned",
+    "attempts": [
+      {
+        "id": "REQ",
+        "version": 1,
+        "locator": null
+      },
+      {
+        "id": "KEEP",
+        "version": 1,
+        "locator": null
+      }
+    ],
+    "proof": null,
+    "trace": [
+      "generate",
+      "verify",
+      "search",
+      "verify",
+      "search",
+      "verify",
+      "handoff"
+    ],
+    "result": "human",
+    "risk": [
+      "PAY-103 阻塞 脱敏回调样本已延期。 [2]",
+      "T17 联调计划推迟。延期原因未核实。 [3]"
+    ],
+    "references": [
+      "[1] NOW v1 · 首次完成-v1 [2026-12-14, 2026-12-21) 截至 2026-12-21T09:00:00+08:00",
+      "[2] D v1 · 工单记录",
+      "[3] T17-E1 v1 · 联调记录",
+      "[4] NOW v1 · T01/E01、T02/E02、T03/E03、T04/E04、T05/E05、T06/E06、T07/E07、T08/E08、T09/E09、T10/E10、T11/E11、T12/E12",
+      "[5] KEEP v1 · retention.md · 第 1 页 · KEEP:1:1:line:7:30"
+    ]
+  }
+]
