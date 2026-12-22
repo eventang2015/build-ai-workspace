@@ -11,7 +11,8 @@
     "models:prepare": "node scripts/local.ts prepare",
     "model:start": "node scripts/local.ts start",
     "model:verify": "node scripts/verify.ts",
-    "report:why": "node src/why.ts"
+    "report:why": "node src/why.ts",
+    "chat": "node src/chat.ts"
   },
   "devDependencies": {
     "@types/node": "24.10.1",

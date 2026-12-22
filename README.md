@@ -1,26 +1,25 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [012 答案很流畅，事实从哪里来](lessons/012/README.md)**
+**当前快照 · [013 追问时，模型还记得什么](lessons/013/README.md)**
 
-第 2 篇验收。给 PAY-103 增加四组延期材料，分别判定模型原答、程序接管和可交付内容。
+同样问“谁负责交样”，比较原会话、新会话、换账号和清空后的实际消息。
 
-使用 [Node.js 24、npm](lessons/001/README.md#install) 和 [006 的本机 Qwen 资源](lessons/006/README.md)。解压完整项目后，在根目录执行。预置后保留本机回环，端口 18081 需空闲。
+在完整 ZIP 的项目根目录使用 [Node.js 24 和 npm](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 准备本机 CPU 运行器与 Qwen。预置后保留回环，端口 18081 需空闲。
 
 ```sh
 npm ci
 npm run models:prepare
-npm run report:why
 npm test
 node lessons/000/check.mjs
-node lessons/011/decode.ts
 npm run demo -- --model mock
-node --test --test-name-pattern=同日 test/evidence.test.ts
+npm run chat
 ```
 
-四题业务结论依次为原因未知、原因未知、规则变更、记录冲突。原答可能不同，查看 `.local/why.json`。若全部判为未知，分开查原答和实际传入的材料。最后一条检查把同日发生写成因果时能否被拒绝。模拟周报仍交付 2 和 PAY-103。
+模拟回归应交付 2 和 PAY-103。看 .local/chat.json 的五组消息数 2、4、2、2、2。用 `npm run chat -- --interactive` 逐次输入 blocked、owner、clear、owner、quit。清空后应要求指定工单。 若服务无法启动，用 `npm run doctor` 核对文件和端口。
 
 ## 选课与下载
 
+- [013 追问时，模型还记得什么](lessons/013/README.md)
 - [012 答案很流畅，事实从哪里来](lessons/012/README.md)
 - [011 同一问题为什么会有不同答案](lessons/011/README.md)
 - [010 Transformer 怎样读取前文](lessons/010/README.md)

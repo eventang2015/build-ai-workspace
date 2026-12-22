@@ -1,0 +1,122 @@
+{
+  "card": {
+    "role": "default",
+    "repo": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+    "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+    "license": "Apache-2.0",
+    "parameters": 1540000000,
+    "context": 32768,
+    "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "bytes": 1117320736,
+    "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+  },
+  "build": "b13569",
+  "readyMs": 2183,
+  "version": "chat-v1",
+  "demo": "A1 → A2 → B1 → 清空 A1",
+  "rows": [
+    {
+      "session": {
+        "user": "A",
+        "topic": "1"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "只根据对话中的工单回答，缺少依据时说未知。"
+        },
+        {
+          "role": "user",
+          "content": "哪张工单阻塞？已核数据：{\"done\":2,\"blocked\":[\"PAY-103\"]}"
+        }
+      ],
+      "raw": "PAY-103",
+      "delivery": "阻塞工单为 PAY-103",
+      "elapsedMs": 657
+    },
+    {
+      "session": {
+        "user": "A",
+        "topic": "1"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "只根据对话中的工单回答，缺少依据时说未知。"
+        },
+        {
+          "role": "user",
+          "content": "哪张工单阻塞？已核数据：{\"done\":2,\"blocked\":[\"PAY-103\"]}"
+        },
+        {
+          "role": "assistant",
+          "content": "阻塞工单为 PAY-103"
+        },
+        {
+          "role": "user",
+          "content": "谁负责交样？"
+        }
+      ],
+      "raw": "未知",
+      "delivery": "PAY-103 的交样负责人未知，请补交分工记录。",
+      "elapsedMs": 322
+    },
+    {
+      "session": {
+        "user": "A",
+        "topic": "2"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "只根据对话中的工单回答，缺少依据时说未知。"
+        },
+        {
+          "role": "user",
+          "content": "谁负责交样？"
+        }
+      ],
+      "raw": "未知",
+      "delivery": "请先指定工单。",
+      "elapsedMs": 201
+    },
+    {
+      "session": {
+        "user": "B",
+        "topic": "1"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "只根据对话中的工单回答，缺少依据时说未知。"
+        },
+        {
+          "role": "user",
+          "content": "谁负责交样？"
+        }
+      ],
+      "raw": "未知",
+      "delivery": "请先指定工单。",
+      "elapsedMs": 108
+    },
+    {
+      "session": {
+        "user": "A",
+        "topic": "1"
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "只根据对话中的工单回答，缺少依据时说未知。"
+        },
+        {
+          "role": "user",
+          "content": "谁负责交样？"
+        }
+      ],
+      "raw": "未知",
+      "delivery": "请先指定工单。",
+      "elapsedMs": 94
+    }
+  ]
+}

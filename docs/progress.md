@@ -18,6 +18,13 @@
 | [lesson-009](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-009.zip) | `c86e56793947bde670aeaa6c64ff25fc8111b3fb` | 通过 | 一致 | 32 测试、权重及向量实验和周报回归通过 |
 | [lesson-010](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-010.zip) | `c27a6dc5b2b8d40be1e2f631e38e2aaec7d5b02a` | 通过 | 一致 | 35 测试、因果掩码反例、权重与周报回归通过 |
 | [lesson-011](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-011.zip) | `1e4291b25f4345b59d10ec319739d9461e929281` | 通过 | 一致 | 38 测试、手算路径、四次真实采样与周报回归通过 |
+| [lesson-012](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-012.zip) | `40489e75fb1fc26bb0331d0474efe833a5c95893` | 通过 | 一致 | 45 测试、四组真实证据问题与错误归因拦截通过 |
+
+## [013 追问时，模型还记得什么](../lessons/013/README.md) · lesson-013
+
+- 前置 007、012。五条主线为历史和参数、角色消息、隔离与清空竞态、PAY 追问、客服换班。个人练习区分会话与分工依据。
+- Windows x64 / Node 24.21.0，`npm run chat` 用 006 默认 Qwen、chat-v1 五次真实请求，[发送内容与耗时](../lessons/013/observed.json) 可查。仅原会话带 PAY-103，负责人未知。交互八条命令与 49 测试通过。模拟周报仍交付 2 和 PAY-103，付费 API 费用 0。
+- 教学账号是本地会话分区，真实登录、真人和生产待验。下一课对比零样本提示。
 
 ## [012 答案很流畅，事实从哪里来](../lessons/012/README.md) · lesson-012
 

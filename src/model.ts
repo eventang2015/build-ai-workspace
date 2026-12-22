@@ -1,12 +1,18 @@
 export const endpoint = 'http://127.0.0.1:18081/v1/chat/completions'
 
+export type Message = { role: 'system' | 'user' | 'assistant', content: string }
+
 export async function qwen(input: string, timeoutMs = 60_000, send = fetch) {
+  return chat([{ role: 'user', content: input }], timeoutMs, send)
+}
+
+export async function chat(messages: Message[], timeoutMs = 60_000, send = fetch): Promise<string> {
   try {
     const response = await send(endpoint, {
       method: 'POST', redirect: 'error',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        model: 'qwen-local', messages: [{ role: 'user', content: input }],
+        model: 'qwen-local', messages,
         temperature: 0, max_tokens: 128
       }),
       signal: AbortSignal.timeout(timeoutMs)
