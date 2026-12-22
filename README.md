@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [032 用 Hybrid Search 融合关键词和向量排名](lessons/032/README.md)**
+**当前快照 · [033 用 Rerank 比较规则排序与模型评分](lessons/033/README.md)**
 
-在同一批获准片段上同时核对两个排名，以及融合是否真的找对了资料。
+给检索命中的五段资料重排，区分旧约定排在前面和当前约定已经缺席。
 
 在完整 ZIP 根目录使用 [Node.js 24 和 npm](lessons/001/README.md#install)。首次联网安装，按 [031](lessons/031/README.md) 准备和校验 BGE 或导入离线资源。无需旧库、独显或密钥。
 
@@ -15,15 +15,16 @@ node lessons/000/check.mjs
 npm run demo -- --model mock
 npm run vector -- doctor
 npm run vector -- build
-npm run hybrid
-npm run hybrid -- "PAY-999"
-node --test test/hybrid.test.ts
+npm run rerank -- rules
+npm run rerank
+node --test test/rerank.test.ts test/rerank-record.test.ts
 ```
 
-模拟周报仍完成 2 项、阻塞 PAY-103。查 PAY-999 时关键词零命中，五个向量邻居都不支持该单。 若报缺少向量，请核对资源和本次建库结果。
+模拟周报仍完成 2 项、阻塞 PAY-103。默认重建候选并复算已有重排记录。规则将当前约定从第二升到第一，撤回后应显示召回失败。选做交叉编码器另按讲义准备。 若报缺少向量，请核对资源和本次建库结果。
 
 ## 选课与下载
 
+- [033 用 Rerank 比较规则排序与模型评分](lessons/033/README.md)
 - [032 用 Hybrid Search 融合关键词和向量排名](lessons/032/README.md)
 - [031 用 BGE 与 sqlite-vec 找回不同措辞的资料](lessons/031/README.md)
 - [030 用 BM25 替代手工挑选证据](lessons/030/README.md)

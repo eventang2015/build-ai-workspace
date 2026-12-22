@@ -38,6 +38,13 @@
 | [lesson-029](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-029.zip) | `e70702c01954543d7daeb2dda01e80bbd3171883` | 通过 | 一致 | 106 测试、三种切法、同名跨页回读、档案与工单回归通过 |
 | [lesson-030](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-030.zip) | `53cc62ae1be396fc3fb8f3fac905d9fbeb9cb256` | 通过 | 一致 | 109 测试、BM25 与 FTS5 排序、真实 Qwen 删除前后及跨页回读通过 |
 | [lesson-031](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-031.zip) | `2163b1daacbbacf32c992ff31ee00ee32c5d30e0` | 通过 | 一致 | 112 测试、离线安装、CPU 真编码与重启查距、撤权、拒绝混查及 030 本机 Qwen 回归通过 |
+| [lesson-032](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-032.zip) | `ca2d877e884e52021b1e9019d12bf45205e652fc` | 通过 | 一致 | 115 测试、双路真实检索、同分与空榜、回查失权和工具回归通过 |
+
+## [033 用 Rerank 比较规则排序与模型评分](../lessons/033/README.md) · lesson-033
+
+- 前置 032。原理区分截断、召回和重排。技术使用编号和版本规则、交叉编码器联合评分。工程检查身份、版本与候选快照。产品 `npm run rerank` 复算三榜并列，当前保留规则对照。个人项目以客服编号复验截断。
+- Windows x64 / Node 24.21.0，118 测试通过。CPU 句向量沿用 031。规则将现行约定从第二提到第一，撤回后召回失败。本机 `npm run reranker:capture` 真实运行 Xenova/bge-reranker-base q8，两组各 5 对。峰值 904004 KiB。模型把过期纪要排第一。默认重排模型分数为记录复算。
+- npm 离线缓存、应用层断外连，无付费 API。整机断网、8 GB、真人与生产待验。复核 000–032 共 66 份 ZIP 的 7960 个文件条目与提交一致。下一课分别测检索与生成。
 
 ## [032 用 Hybrid Search 融合关键词和向量排名](../lessons/032/README.md) · lesson-032
 

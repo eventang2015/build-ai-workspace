@@ -1,0 +1,123 @@
+{
+  "query": "PAY-103 的脱敏回调样本最迟哪天由哪个部门提交？",
+  "scorer": {
+    "card": {
+      "repo": "Xenova/bge-reranker-base",
+      "revision": "280bcc27a84e0b898c251e06fddb25171bd9b101",
+      "files": {
+        "config.json": "b6575b9d5be20d6747417c8e20c5a0db1636356e0b6d422d7244c628423c4d4c",
+        "tokenizer_config.json": "a1d6bc8734a6f635dc158508bef000f8e2e5a759c7d92f984b2c86e5ff53425b",
+        "tokenizer.json": "48564c5c7d3fa64d85d95e65414a542385f88b0f128fd8d4163fd7a57f2be05c",
+        "onnx/model_quantized.onnx": "dd98f3e67837d23210a6b7550c08cced4f61845b940ac45be3565840a10f3244"
+      }
+    },
+    "transformers": "4.3.2",
+    "dtype": "q8",
+    "device": "cpu",
+    "pair": "query,text",
+    "maxPositions": 512,
+    "batch": 1
+  },
+  "platform": "win32",
+  "arch": "x64",
+  "node": "v24.21.0",
+  "bytes": 296400381,
+  "intraOp": 4,
+  "interOp": 1,
+  "loadMs": 2314,
+  "peakKiB": 904004,
+  "results": [
+    {
+      "removed": false,
+      "snapshot": "c36a28782ebb765570dacb619e2018d0add5fca1732e0f59c2887bbe3a0493de",
+      "rows": [
+        {
+          "key": "HISTORY:1:1:line:0:29",
+          "text": "PAY-103。产品组须在12月15日前提供脱敏回调样本。",
+          "version": 1,
+          "valid": false,
+          "logit": 6.992239952087402,
+          "ms": 66.7
+        },
+        {
+          "key": "MIN:1:2:line:61:90",
+          "text": "PAY-103。测试组须在12月22日前提供脱敏回调样本。",
+          "version": 1,
+          "valid": true,
+          "logit": 6.616517543792725,
+          "ms": 30
+        },
+        {
+          "key": "MIN:1:2:line:54:60",
+          "text": "脱敏回调样本",
+          "version": 1,
+          "valid": true,
+          "logit": 1.663313865661621,
+          "ms": 23.5
+        },
+        {
+          "key": "NEAR:1:1:line:0:29",
+          "text": "PAY-104。联调组须在12月23日前提供脱敏回调样本。",
+          "version": 1,
+          "valid": true,
+          "logit": 2.6812758445739746,
+          "ms": 24
+        },
+        {
+          "key": "MIN:1:1:line:139:185",
+          "text": "PAY-101、PAY-102 已完成。PAY-103 仍处于阻塞状态。交样登记显示，脱敏回",
+          "version": 1,
+          "valid": true,
+          "logit": -1.19280207157135,
+          "ms": 29.9
+        }
+      ]
+    },
+    {
+      "removed": true,
+      "snapshot": "d93fa35bf0ebe8433bc4cd88265c0768f38d3e039fe6dd0ccbbea598d6d336fc",
+      "rows": [
+        {
+          "key": "HISTORY:1:1:line:0:29",
+          "text": "PAY-103。产品组须在12月15日前提供脱敏回调样本。",
+          "version": 1,
+          "valid": false,
+          "logit": 6.992239952087402,
+          "ms": 26.6
+        },
+        {
+          "key": "NEAR:1:1:line:0:29",
+          "text": "PAY-104。联调组须在12月23日前提供脱敏回调样本。",
+          "version": 1,
+          "valid": true,
+          "logit": 2.6812758445739746,
+          "ms": 29.2
+        },
+        {
+          "key": "REQ:1:1:line:10:15",
+          "text": "## 脱敏",
+          "version": 1,
+          "valid": true,
+          "logit": -0.5635359287261963,
+          "ms": 17.4
+        },
+        {
+          "key": "REQ:1:1:line:17:50",
+          "text": "交付给联调人员的测试样本必须移除账户和联系方式，保留响应码和时序。",
+          "version": 1,
+          "valid": true,
+          "logit": -6.844727516174316,
+          "ms": 27.9
+        },
+        {
+          "key": "NEAR:1:1:line:30:52",
+          "text": "PAY-102。产品组负责补齐退款验收截图。",
+          "version": 1,
+          "valid": true,
+          "logit": -5.899892330169678,
+          "ms": 26.1
+        }
+      ]
+    }
+  ]
+}
