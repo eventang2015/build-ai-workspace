@@ -86,6 +86,13 @@
 | [lesson-077](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-077.zip) | `7f01005a6689bbfe95836e9d2c231be83e021e99` | 通过 | 一致 | 250 根测试及五项图测试。同稿直接路径尝试 2 次、队列 3 次，各一张交付回执，撤回后 403。终止接管、故障恢复和通知补投通过 |
 | [lesson-078](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-078.zip) | `ecd419df24fa24bd8d3b754777f4d73d7e98cc34` | 通过 | 一致 | 254 根测试。分页十次六次拦截，追加后再查为 3。MCP 详情与原数据一致，跨项目被拒，权限和工作台回归通过 |
 | [lesson-079](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-079.zip) | `a146ed17a7ce374c1618bcf953f6cabae8286de9` | 通过 | 一致 | 258 根测试。两人重复投递，退订后只剩一份私稿、一条提醒。跨人读取 404，长期偏好未变，无自动发布 |
+| [lesson-080](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-080.zip) | `94247506aa2159fa483f37ec1365418ae3393cec` | 通过 | 一致 | 262 根测试。换目标 409，重审后 POST 已提交但丢响应，先查 503 再查 200，独立库只一张工单。权限和工作台通过 |
+
+## [081 比较 Saga、TCC 与混合发布](../lessons/081/README.md) · lesson-081
+
+- 前置 056、068、076、077、079、080。原理是跨库补偿与预留，技术用两个独立 HTTP 服务。工程核验取消先到、重复确认和更正，产品支持发布和撤回。个人项目交付主动规则、退出与禁止动作证据。
+- [实测](../lessons/081/observed.json)原答本批完成 2、阻塞 PAY-103、周首次完成 12。九组只有 Saga 三组提前可读。工作台撤回后新旧入口均为 403，保留通知与更正。复测退订和跟进单。
+- 根测试 262 项、分块测试两项、本地身份测试两项、接收端测试两项、发布资源测试两项通过。Edge 145.0.3800.82 在隔离教学库的工作台回归完成两份文档的权限隔离、偏好与遗忘、Word 读回（11,339 字节）。重启后原回执仍只有一张，六位接收人读到同版，访客被拒，恢复未再请求模型。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。下一课分开判定硬约束与语义质量。
 
 ## [080 审批后只创建一张跟进工单](../lessons/080/README.md) · lesson-080
 

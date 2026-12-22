@@ -1,3 +1,4 @@
+import { publisher } from './publication.mjs'
 import { initFollowups,followup,act } from '../src/followup.ts'
 import { tickets } from './ticket-receiver.mjs'
 import { changeRule,initSubscriptions,subscription } from '../src/subscriptions.ts'
@@ -233,6 +234,27 @@ class TeamController {
   receive(req) {
     return respond(()=>receive(this.workspace(),bearer(req),req.params.id))
   }
+  publishing() {
+    if(!this.team.publications) throw new ReportDenied()
+    return this.team.publications
+  }
+  publication(req) {
+    return respond(()=>this.publishing().status(bearer(req),req.params.id))
+  }
+  publish(req) {
+    return respond(()=>this.publishing().command(bearer(req),req.params.id,req.body))
+  }
+  copy(req) {
+    return respond(()=>this.publishing().read(bearer(req),req.params.id))
+  }
+  copyWord(req,res) {
+    return respond(()=>this.publishing().word(bearer(req),req.params.id,req.headers['x-download-id'],bytes=>{
+      res.setHeader('Cache-Control','no-store')
+      res.setHeader('Content-Type','application/vnd.openxmlformats-officedocument.wordprocessingml.document')
+      res.setHeader('Content-Disposition','attachment; filename="PAY-v4.docx"')
+      res.send(bytes)
+    }))
+  }
   followup(req) {
     return respond(()=>{
       if(!this.team.tickets) throw new ReportDenied()
@@ -310,6 +332,7 @@ Inject(service)(TeamController,undefined,0)
 const proto=TeamController.prototype
 Res()(proto,'events',1)
 Res()(proto,'word',1)
+Res()(proto,'copyWord',1)
 for(const [name,route] of [['login',Post('login')],['logout',Post('logout')],
   ['investigation',Get('flows/:id/study')],['proposeQuery',Post('flows/:id/plan')],
   ['executeQuery',Post('flows/:id/query')],
@@ -328,6 +351,8 @@ for(const [name,route] of [['login',Post('login')],['logout',Post('logout')],
   ['freeze',Post('tasks/:id/v4')],['edition',Get('tasks/:id/v4')],['word',Get('tasks/:id/v4/word')],
   ['start',Post('jobs')],['events',Get('jobs/:id/events')],['cancel',Post('jobs/:id/cancel')],
   ['create',Post('tasks')],['read',Get('tasks/:id')],
+  ['publication',Get('deliveries/:id/publication')],['publish',Post('deliveries/:id/publication')],
+  ['copy',Get('copies/:id')],['copyWord',Get('copies/:id/word')],
   ['followup',All('flows/:id/followup')],
   ['subscription',Get('subscription')],['subscribe',Post('subscription')],['friday',Post('subscription/replay')],
   ['home',Get('projects/:project')],['file',Get('projects/:project/files/:id')],
@@ -340,7 +365,7 @@ Controller('api')(TeamController)
 
 export async function startTeam(path,engine,options={}) {
   const {encode,assets,tenant}=options
-  let receiver
+  let receiver,publications
   const db=openTeam(path,encode?openVectors:undefined)
   try {
     if(configured(db)&&!tenant) throw Error('本库只允许本地账号登录')
@@ -370,14 +395,15 @@ export async function startTeam(path,engine,options={}) {
       work.catch(error=>console.error('异步任务停止',error.message)).finally(()=>pending.delete(work))
     }
     if(tenant) receiver=await tickets(path===':memory:'?path:path+'.tickets.sqlite',options.ticketFaults)
-    const site=await listen([TeamController],[{provide:service,useValue:{tickets:receiver,signIn:identity?.signIn,policy,afterQueued:options.afterQueued,beforeSend:options.beforeSend,db,submit,encode,connections,track,engine}}],assets)
-    return {origin:site.origin,db,pending,policy,ticketCalls:receiver?.calls,codes:identity?.codes,close:async()=>{
+    if(tenant) publications=await publisher(db,path,policy)
+    const site=await listen([TeamController],[{provide:service,useValue:{publications,tickets:receiver,signIn:identity?.signIn,policy,afterQueued:options.afterQueued,beforeSend:options.beforeSend,db,submit,encode,connections,track,engine}}],assets)
+    return {origin:site.origin,db,pending,policy,publications,ticketCalls:receiver?.calls,codes:identity?.codes,close:async()=>{
       for(const close of connections) close()
       try { await site.close(); await Promise.allSettled(pending) }
-      finally { try {await receiver?.close()} finally {db.close()} }
+      finally { try {await Promise.all([publications?.close(),receiver?.close()])} finally {db.close()} }
     }}
   } catch(error) {
-    try {await receiver?.close()} finally {db.close()}
+    try {await Promise.all([publications?.close(),receiver?.close()])} finally {db.close()}
     throw error
   }
 }

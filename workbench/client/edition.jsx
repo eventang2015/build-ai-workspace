@@ -1,3 +1,4 @@
+import { Publication } from './publication.jsx'
 import {useState} from 'react'
 
 export function Edition({draft,busy,run,api,session,replaceDraft}) {
@@ -80,7 +81,9 @@ function Share({busy,run,api,path,digest,replaceDraft,version}) {
       {plan.action==='confirm'&&!plan.receipt&&plan.approval&&<>
         <p>请核对五段内容和来源说明，确认不含额外的受限信息。</p>
         <button className="primary" onClick={confirm} disabled={!!busy}>确认向六人交付</button></>}
-      {plan.receipt&&<p role="status">交付回执 · 链接仅限收件人打开　<a href={'#receive/'+plan.receipt}>{plan.receipt}</a></p>}
+      {plan.receipt&&<p role="status">交付回执 · 查看当前权限　<a href={'#receive/'+plan.receipt}>{plan.receipt}</a></p>}
+      {document.documentElement.dataset.tenant&&plan.receipt&&version===4&&
+        <Publication key={plan.receipt} {...{api,busy,run,digest}} delivery={plan.receipt}/>}
     </>}
   </section>
 }

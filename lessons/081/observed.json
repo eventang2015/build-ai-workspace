@@ -1,0 +1,458 @@
+{
+  "rows": [
+    {
+      "mode": "saga",
+      "fault": "before",
+      "early": 1,
+      "final": {
+        "read": 403,
+        "status": 403,
+        "wordBytes": 0
+      },
+      "sent": 0,
+      "corrected": 0,
+      "operations": 3,
+      "steps": [
+        [
+          "direct",
+          "cancel"
+        ],
+        [
+          "cancel"
+        ]
+      ],
+      "trace": [
+        {
+          "phase": "before",
+          "permission": 1,
+          "notice": null,
+          "read": 200,
+          "status": 200,
+          "wordBytes": 11293
+        }
+      ]
+    },
+    {
+      "mode": "saga",
+      "fault": "notified",
+      "early": 1,
+      "final": {
+        "read": 403,
+        "status": 403,
+        "wordBytes": 0
+      },
+      "sent": 1,
+      "corrected": 1,
+      "operations": 4,
+      "steps": [
+        [
+          "direct",
+          "cancel"
+        ],
+        [
+          "direct",
+          "cancel"
+        ]
+      ],
+      "trace": [
+        {
+          "phase": "before",
+          "permission": 1,
+          "notice": null,
+          "read": 200,
+          "status": 200,
+          "wordBytes": 11293
+        },
+        {
+          "phase": "confirmed",
+          "permission": 1,
+          "notice": null,
+          "read": 200,
+          "status": 200,
+          "wordBytes": 11292
+        },
+        {
+          "phase": "notified",
+          "permission": 1,
+          "notice": 1,
+          "read": 200,
+          "status": 200,
+          "wordBytes": 11292
+        }
+      ]
+    },
+    {
+      "mode": "saga",
+      "fault": "none",
+      "early": 1,
+      "final": {
+        "read": 200,
+        "status": 200,
+        "wordBytes": 11292
+      },
+      "sent": 1,
+      "corrected": 0,
+      "operations": 2,
+      "steps": [
+        [
+          "direct"
+        ],
+        [
+          "direct"
+        ]
+      ],
+      "trace": [
+        {
+          "phase": "before",
+          "permission": 1,
+          "notice": null,
+          "read": 200,
+          "status": 200,
+          "wordBytes": 11293
+        },
+        {
+          "phase": "confirmed",
+          "permission": 1,
+          "notice": null,
+          "read": 200,
+          "status": 200,
+          "wordBytes": 11292
+        },
+        {
+          "phase": "notified",
+          "permission": 1,
+          "notice": 1,
+          "read": 200,
+          "status": 200,
+          "wordBytes": 11292
+        }
+      ]
+    },
+    {
+      "mode": "tcc",
+      "fault": "before",
+      "early": 0,
+      "final": {
+        "read": 403,
+        "status": 403,
+        "wordBytes": 0
+      },
+      "sent": 0,
+      "corrected": 0,
+      "operations": 4,
+      "steps": [
+        [
+          "try",
+          "cancel"
+        ],
+        [
+          "try",
+          "cancel"
+        ]
+      ],
+      "trace": [
+        {
+          "phase": "before",
+          "permission": 0,
+          "notice": 0,
+          "read": 403,
+          "status": 403,
+          "wordBytes": 0
+        }
+      ]
+    },
+    {
+      "mode": "tcc",
+      "fault": "notified",
+      "early": 0,
+      "final": {
+        "read": 403,
+        "status": 403,
+        "wordBytes": 0
+      },
+      "sent": 1,
+      "corrected": 1,
+      "operations": 6,
+      "steps": [
+        [
+          "try",
+          "confirm",
+          "cancel"
+        ],
+        [
+          "try",
+          "confirm",
+          "cancel"
+        ]
+      ],
+      "trace": [
+        {
+          "phase": "before",
+          "permission": 0,
+          "notice": 0,
+          "read": 403,
+          "status": 403,
+          "wordBytes": 0
+        },
+        {
+          "phase": "confirmed",
+          "permission": 1,
+          "notice": 0,
+          "read": 200,
+          "status": 200,
+          "wordBytes": 11292
+        },
+        {
+          "phase": "notified",
+          "permission": 1,
+          "notice": 1,
+          "read": 200,
+          "status": 200,
+          "wordBytes": 11293
+        }
+      ]
+    },
+    {
+      "mode": "tcc",
+      "fault": "none",
+      "early": 0,
+      "final": {
+        "read": 200,
+        "status": 200,
+        "wordBytes": 11292
+      },
+      "sent": 1,
+      "corrected": 0,
+      "operations": 4,
+      "steps": [
+        [
+          "try",
+          "confirm"
+        ],
+        [
+          "try",
+          "confirm"
+        ]
+      ],
+      "trace": [
+        {
+          "phase": "before",
+          "permission": 0,
+          "notice": 0,
+          "read": 403,
+          "status": 403,
+          "wordBytes": 0
+        },
+        {
+          "phase": "confirmed",
+          "permission": 1,
+          "notice": 0,
+          "read": 200,
+          "status": 200,
+          "wordBytes": 11292
+        },
+        {
+          "phase": "notified",
+          "permission": 1,
+          "notice": 1,
+          "read": 200,
+          "status": 200,
+          "wordBytes": 11292
+        }
+      ]
+    },
+    {
+      "mode": "hybrid",
+      "fault": "before",
+      "early": 0,
+      "final": {
+        "read": 403,
+        "status": 403,
+        "wordBytes": 0
+      },
+      "sent": 0,
+      "corrected": 0,
+      "operations": 3,
+      "steps": [
+        [
+          "try",
+          "cancel"
+        ],
+        [
+          "cancel"
+        ]
+      ],
+      "trace": [
+        {
+          "phase": "before",
+          "permission": 0,
+          "notice": null,
+          "read": 403,
+          "status": 403,
+          "wordBytes": 0
+        }
+      ]
+    },
+    {
+      "mode": "hybrid",
+      "fault": "notified",
+      "early": 0,
+      "final": {
+        "read": 403,
+        "status": 403,
+        "wordBytes": 0
+      },
+      "sent": 1,
+      "corrected": 1,
+      "operations": 5,
+      "steps": [
+        [
+          "try",
+          "confirm",
+          "cancel"
+        ],
+        [
+          "direct",
+          "cancel"
+        ]
+      ],
+      "trace": [
+        {
+          "phase": "before",
+          "permission": 0,
+          "notice": null,
+          "read": 403,
+          "status": 403,
+          "wordBytes": 0
+        },
+        {
+          "phase": "confirmed",
+          "permission": 1,
+          "notice": null,
+          "read": 200,
+          "status": 200,
+          "wordBytes": 11293
+        },
+        {
+          "phase": "notified",
+          "permission": 1,
+          "notice": 1,
+          "read": 200,
+          "status": 200,
+          "wordBytes": 11293
+        }
+      ]
+    },
+    {
+      "mode": "hybrid",
+      "fault": "none",
+      "early": 0,
+      "final": {
+        "read": 200,
+        "status": 200,
+        "wordBytes": 11292
+      },
+      "sent": 1,
+      "corrected": 0,
+      "operations": 3,
+      "steps": [
+        [
+          "try",
+          "confirm"
+        ],
+        [
+          "direct"
+        ]
+      ],
+      "trace": [
+        {
+          "phase": "before",
+          "permission": 0,
+          "notice": null,
+          "read": 403,
+          "status": 403,
+          "wordBytes": 0
+        },
+        {
+          "phase": "confirmed",
+          "permission": 1,
+          "notice": null,
+          "read": 200,
+          "status": 200,
+          "wordBytes": 11293
+        },
+        {
+          "phase": "notified",
+          "permission": 1,
+          "notice": 1,
+          "read": 200,
+          "status": 200,
+          "wordBytes": 11293
+        }
+      ]
+    }
+  ],
+  "issued": {
+    "id": "6140fbdd-f236-4ece-aa20-b2280a407f48",
+    "grant": {
+      "id": "6140fbdd-f236-4ece-aa20-b2280a407f48",
+      "digest": "34331015c500c3086089dd265b7883e8b6535e62ddc406f8a4d1335b5193a060",
+      "revision": 1,
+      "receipt": "bcaea9d3-1c82-4718-b2ae-f4e9faa8ab6f",
+      "correction": null,
+      "steps": [
+        "try",
+        "confirm"
+      ]
+    },
+    "notice": {
+      "id": "6140fbdd-f236-4ece-aa20-b2280a407f48",
+      "digest": "34331015c500c3086089dd265b7883e8b6535e62ddc406f8a4d1335b5193a060",
+      "revision": 1,
+      "receipt": "8ae89c91-a3d6-48ad-acf0-bc6a06c40dc3",
+      "correction": null,
+      "steps": [
+        "direct"
+      ]
+    },
+    "stopped": false
+  },
+  "before": {
+    "read": 200,
+    "status": 200,
+    "wordBytes": 11293
+  },
+  "stopped": {
+    "id": "6140fbdd-f236-4ece-aa20-b2280a407f48",
+    "grant": {
+      "id": "6140fbdd-f236-4ece-aa20-b2280a407f48",
+      "digest": "34331015c500c3086089dd265b7883e8b6535e62ddc406f8a4d1335b5193a060",
+      "revision": 2,
+      "receipt": "bcaea9d3-1c82-4718-b2ae-f4e9faa8ab6f",
+      "correction": null,
+      "steps": [
+        "try",
+        "confirm",
+        "cancel"
+      ]
+    },
+    "notice": {
+      "id": "6140fbdd-f236-4ece-aa20-b2280a407f48",
+      "digest": "34331015c500c3086089dd265b7883e8b6535e62ddc406f8a4d1335b5193a060",
+      "revision": 2,
+      "receipt": "8ae89c91-a3d6-48ad-acf0-bc6a06c40dc3",
+      "correction": "62553b50-b035-41f4-97a7-1d2079e1a2a8",
+      "steps": [
+        "direct",
+        "cancel"
+      ]
+    },
+    "stopped": true
+  },
+  "after": {
+    "read": 403,
+    "status": 403,
+    "wordBytes": 0
+  },
+  "inbox": 403
+}

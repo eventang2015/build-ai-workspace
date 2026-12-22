@@ -102,6 +102,8 @@ function App() {
       <Flow key={session.user+link} {...{link,request,session}}/>:
       /^#(reviews$|comment\/|thread\/)/.test(link)?
       <Review key={session.user+link} {...{link,request,session}}/>:
+      tenant&&link.startsWith('#published/')?
+      <Inbox key={session.user+link} id={link.slice(11)} published session={session} request={request}/>:
       link.startsWith('#receive/')||!['陈','林','访客'].includes(session.user)?
       <Inbox key={session.user+link} id={link.slice(9)} session={session} request={request}/>:
       project?<Project key={project} {...{project,session,setProject}}/>:

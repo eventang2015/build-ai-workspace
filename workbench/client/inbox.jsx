@@ -2,12 +2,12 @@ import {Readings} from './readings.jsx'
 import {useEffect,useState} from 'react'
 import {Contents} from './edition.jsx'
 
-export function Inbox({session,id,request}) {
+export function Inbox({session,id,request,published}) {
   const [result,set]=useState()
   const [error,fail]=useState('')
   useEffect(()=>{
     if(id && !/^[0-9a-f-]{36}$/.test(id)) {fail('链接格式错误');return}
-    request(session,id?'deliveries/'+id:'deliveries').then(set,e=>fail(e.message))
+    request(session,id?(published?'copies/':'deliveries/')+id:'deliveries').then(set,e=>fail(e.message))
   },[id,session,request])
   return <main className="shell inbox">
     <h1>收件箱</h1>
@@ -21,7 +21,7 @@ export function Inbox({session,id,request}) {
         {!result.length?<p>尚未收到周报</p>:result.map(r=>
           <p key={r.id}><a href={'#receive/'+r.id}>PAY 周报 v{r.version} · {r.id}</a></p>)}
       </section>}
-    {document.documentElement.dataset.tenant&&result&&!error&&
+    {document.documentElement.dataset.tenant&&result&&!error&&!published&&
       <Readings delivery={id} session={session} request={request}/>}
   </main>
 }

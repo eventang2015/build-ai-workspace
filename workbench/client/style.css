@@ -133,3 +133,8 @@ a:focus-visible,summary:focus-visible {outline-offset:2px}
 .followup select {margin:8px}
 .followup [aria-live] {background:#f5f6fb;padding:16px;border-radius:12px}
 .followup [aria-live] p {margin:8px 0 0}
+
+.publication{margin:1rem 0 0;background:#f1f8f6;color:#153f3d;padding:1rem 1.25rem;border-left:4px solid #237771;overflow-wrap:anywhere}
+.publication button{margin:.25rem .6rem .25rem 0}
+.publication label{display:block;margin:.75rem 0}
+.publication input{width:auto;margin-right:.5rem}
