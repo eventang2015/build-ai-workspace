@@ -132,8 +132,15 @@ export function deliver(db:DatabaseSync,token:string,task:string,input:unknown,v
 }
 
 export function receive(db:DatabaseSync,token:string,id:string) {
+  return transaction(db,()=>receivedBy(db,member(db,token,'PAY').user,id))
+}
+
+// 只供已认证的收件箱和受信执行进程共用。执行进程的 user 必须来自任务所有者。
+export function receivedBy(db:DatabaseSync,user:string,id:string) {
   return transaction(db,()=>{
-    const {project,user}=member(db,token,'PAY')
+    const project='PAY'
+    if(!db.prepare('SELECT 1 FROM memberships WHERE project=? AND user=?').get(project,user))
+      throw new ReportDenied()
     const row=db.prepare(`SELECT d.task,d.version,d.digest,e.payload,e.digest AS expected
       FROM inbox i JOIN deliveries d ON i.delivery=d.id
       JOIN editions e ON e.task=d.task AND e.version=d.version

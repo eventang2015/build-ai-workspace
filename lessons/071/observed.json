@@ -1,0 +1,222 @@
+{
+  "race": [
+    {
+      "worker": "A",
+      "pid": 32220,
+      "start": 1797969339344,
+      "end": 1797969339479,
+      "won": true,
+      "inside": [
+        1,
+        0
+      ]
+    },
+    {
+      "worker": "B",
+      "pid": 18464,
+      "start": 1797969339344,
+      "end": 1797969339491,
+      "won": false
+    }
+  ],
+  "afterFailure": [
+    1,
+    0,
+    0
+  ],
+  "retry": {
+    "worker": "C",
+    "pid": 28752,
+    "start": 1797969342634,
+    "end": 1797969342651,
+    "won": true,
+    "receipt": "4e7d22ad-d9c5-4dc5-b4cd-a6f14afc1371"
+  },
+  "final": [
+    1,
+    1,
+    1
+  ],
+  "original": {
+    "vectors": 30,
+    "checks": [
+      {
+        "user": "陈",
+        "visible": [
+          "MIN",
+          "REQ"
+        ],
+        "inbox": true,
+        "lists": [
+          [
+            {
+              "key": "MIN:1:1:line:194:223",
+              "distance": 0.37056294083595276
+            },
+            {
+              "key": "MIN:1:1:line:33:54",
+              "distance": 0.37988996505737305
+            },
+            {
+              "key": "MIN:1:2:line:91:126",
+              "distance": 0.39670872688293457
+            }
+          ],
+          [
+            {
+              "key": "REQ:1:1:line:59:91",
+              "distance": 0.24783165752887726
+            },
+            {
+              "key": "REQ:1:1:line:52:57",
+              "distance": 0.38207632303237915
+            },
+            {
+              "key": "MIN:1:2:line:91:126",
+              "distance": 0.4936475157737732
+            }
+          ]
+        ]
+      },
+      {
+        "user": "周",
+        "visible": [
+          "REQ"
+        ],
+        "inbox": false,
+        "lists": [
+          [
+            {
+              "key": "REQ:1:1:line:17:50",
+              "distance": 0.5042448043823242
+            },
+            {
+              "key": "REQ:1:1:line:59:91",
+              "distance": 0.5190877318382263
+            },
+            {
+              "key": "REQ:1:1:line:0:8",
+              "distance": 0.5342841744422913
+            }
+          ],
+          [
+            {
+              "key": "REQ:1:1:line:59:91",
+              "distance": 0.24783165752887726
+            },
+            {
+              "key": "REQ:1:1:line:52:57",
+              "distance": 0.38207632303237915
+            },
+            {
+              "key": "REQ:1:1:line:17:50",
+              "distance": 0.5355578064918518
+            }
+          ]
+        ]
+      }
+    ],
+    "jobs": [
+      {
+        "id": "2ae3edcd-1b15-4f0b-8fd0-57cb28dfcaed",
+        "owner": "陈",
+        "delivery": "a53e3f12-175c-4b9e-94c5-7ea819749f49",
+        "origin": "c84b15ffb65b9063f07fb8b9a1722c3c252dc7161fef99550040173bda587a37",
+        "state": "queued",
+        "digest": null,
+        "receipt": null
+      }
+    ]
+  },
+  "restored": {
+    "vectors": 30,
+    "checks": [
+      {
+        "user": "陈",
+        "visible": [
+          "MIN",
+          "REQ"
+        ],
+        "inbox": true,
+        "lists": [
+          [
+            {
+              "key": "MIN:1:1:line:194:223",
+              "distance": 0.37056294083595276
+            },
+            {
+              "key": "MIN:1:1:line:33:54",
+              "distance": 0.37988996505737305
+            },
+            {
+              "key": "MIN:1:2:line:91:126",
+              "distance": 0.39670872688293457
+            }
+          ],
+          [
+            {
+              "key": "REQ:1:1:line:59:91",
+              "distance": 0.24783165752887726
+            },
+            {
+              "key": "REQ:1:1:line:52:57",
+              "distance": 0.38207632303237915
+            },
+            {
+              "key": "MIN:1:2:line:91:126",
+              "distance": 0.4936475157737732
+            }
+          ]
+        ]
+      },
+      {
+        "user": "周",
+        "visible": [
+          "REQ"
+        ],
+        "inbox": false,
+        "lists": [
+          [
+            {
+              "key": "REQ:1:1:line:17:50",
+              "distance": 0.5042448043823242
+            },
+            {
+              "key": "REQ:1:1:line:59:91",
+              "distance": 0.5190877318382263
+            },
+            {
+              "key": "REQ:1:1:line:0:8",
+              "distance": 0.5342841744422913
+            }
+          ],
+          [
+            {
+              "key": "REQ:1:1:line:59:91",
+              "distance": 0.24783165752887726
+            },
+            {
+              "key": "REQ:1:1:line:52:57",
+              "distance": 0.38207632303237915
+            },
+            {
+              "key": "REQ:1:1:line:17:50",
+              "distance": 0.5355578064918518
+            }
+          ]
+        ]
+      }
+    ],
+    "jobs": [
+      {
+        "id": "2ae3edcd-1b15-4f0b-8fd0-57cb28dfcaed",
+        "owner": "陈",
+        "delivery": "a53e3f12-175c-4b9e-94c5-7ea819749f49",
+        "origin": "c84b15ffb65b9063f07fb8b9a1722c3c252dc7161fef99550040173bda587a37",
+        "state": "complete",
+        "digest": "812468b9b5cd56d00bec63967330fb5c56da5452ccb846b02cf1c703b0c6d921",
+        "receipt": "4e7d22ad-d9c5-4dc5-b4cd-a6f14afc1371"
+      }
+    ]
+  }
+}
