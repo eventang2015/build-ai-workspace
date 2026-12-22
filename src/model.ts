@@ -10,7 +10,7 @@ export async function chat(messages: Message[], timeoutMs = 60_000, send = fetch
   return (await complete(messages, {}, timeoutMs, send)).content
 }
 
-export async function complete(messages: Message[], options: { maxTokens?: number, schema?: object },
+export async function complete(messages: Message[], options: { maxTokens?: number, schema?: object, signal?: AbortSignal },
   timeoutMs = 60_000, send = fetch) {
   try {
     const response = await send(endpoint, {
@@ -23,7 +23,7 @@ export async function complete(messages: Message[], options: { maxTokens?: numbe
           type: 'json_schema', json_schema: { name: 'draft', strict: true, schema: options.schema }
         }
       }),
-      signal: AbortSignal.timeout(timeoutMs)
+      signal: options.signal ? AbortSignal.any([options.signal, AbortSignal.timeout(timeoutMs)]) : AbortSignal.timeout(timeoutMs)
     })
     if (!response.ok) throw Error('HTTP ' + response.status)
     const result = await response.json()

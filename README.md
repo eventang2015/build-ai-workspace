@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [020 从一次调用走到 Agent Loop](lessons/020/README.md)**
+**当前快照 · [021 把执行边界放进 Harness](lessons/021/README.md)**
 
-用本周三单和无阻塞批次比较固定流程与模型循环。检查每轮查询、停止与最终私稿。
+统一限制轮数、权限、时间和重试。用七组注入与一次真实取消验证停止行为。
 
 在完整 ZIP 的项目根目录使用 [Node.js 24 和 npm](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 准备本机 CPU 运行器与 Qwen。预置后保留回环，端口 18081 需空闲。
 
@@ -12,13 +12,14 @@ npm run models:prepare
 npm test
 node lessons/000/check.mjs
 npm run demo -- --model mock
-npm run loop
+npm run harness
 ```
 
-模拟回归应交付 2 和 PAY-103。`node lessons/020/check.ts .local/loop.json` 应确认四条轨迹一致。`node --test test/loop.test.ts` 复验提前停止、多余查询和五轮上限。 若服务无法启动，用 `npm run doctor` 核对文件和端口。
+模拟回归应交付 2 和 PAY-103。真实首轮返回后取消应为零读取。运行 `npm run loop` 和 `node lessons/020/check.ts .local/loop.json`，复查正常流程。 若服务无法启动，用 `npm run doctor` 核对文件和端口。
 
 ## 选课与下载
 
+- [021 把执行边界放进 Harness](lessons/021/README.md)
 - [020 从一次调用走到 Agent Loop](lessons/020/README.md)
 - [019 让模型申请调用第一个业务工具](lessons/019/README.md)
 - [018 建立会随课程长大的评测集](lessons/018/README.md)

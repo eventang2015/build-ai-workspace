@@ -26,6 +26,13 @@
 | [lesson-017](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-017.zip) | `e073ec0ed3db7f9bd5ce87a19d616362131e0deb` | 通过 | 一致 | 66 测试、三种窗口边界、零生成和五轮会话通过 |
 | [lesson-018](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-018.zip) | `ddfd23750d5abe6bb50d79e19a6928a7f2eaaec2` | 通过 | 一致 | 71 测试、16 次真实推理、空目录复算、错数及第二领域对照通过 |
 | [lesson-019](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-019.zip) | `e38d7fca564fda89d83542a2692dabead1d2e9c0` | 通过 | 一致 | 75 测试、两种协议真实请求与回传、查单及空结果通过 |
+| [lesson-020](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-020.zip) | `c9f639dc98147d081dfe76d3c0977050f5ef6c57` | 通过 | 一致 | 80 测试、四条真实轨迹及私稿复核、早停和多余查询回放通过 |
+
+## [021 把执行边界放进 Harness](../lessons/021/README.md) · lesson-021
+
+- 017、020 → 提取 Harness，两个入口共用会话、预算、限次重试和取消信号。个人项目自查撤销前后的调用计数。
+- Windows x64 / Node 24.21.0，006 的 CPU 配置。`npm run harness` [实测](../lessons/021/observed.json)首轮返回后取消零读取，新任务交付 2 和 PAY-103。[七组注入](../lessons/021/injected.json)与模型结果分列。无接口费用，未测峰值与首令牌。
+- 85 测试通过，五轮上限、重试共享总时限、未授权零次、旧周报回归。未测真人、8 GB、整机断网或远端强停。022 接入 MCP 发现和调用。
 
 ## [020 从一次调用走到 Agent Loop](../lessons/020/README.md) · lesson-020
 

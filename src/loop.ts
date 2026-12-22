@@ -1,10 +1,11 @@
+import { Harness, Stopped, type Policy } from './harness.ts'
 import { count, type Ticket } from './report.ts'
 import { complete, type Message } from './model.ts'
-import { actionSchema, demoSession, dispatch, type Detail, type ReadTool } from './tools.ts'
+import { actionSchema, type Detail, type ReadTool } from './tools.ts'
 
-export type Generate = (messages:Message[], schema:object) => Promise<string>
-export const generate:Generate = async (messages,schema) =>
-  (await complete(messages,{schema,maxTokens:128})).content
+export type Generate = (messages:Message[], schema:object, signal?:AbortSignal) => Promise<string>
+export const generate:Generate = async (messages,schema,signal) =>
+  (await complete(messages,{schema,maxTokens:128,signal})).content
 
 const menu = {oneOf:[...actionSchema.oneOf, {
   type:'object',additionalProperties:false,required:['name','args'],
@@ -48,47 +49,55 @@ export function draftFrom(state:State, raw:string) {
     '阻塞编号：' + (expected.blocked.join('、') || '无'),...sources].join('\n')
 }
 
-export async function weekly(mode:'fixed'|'agent', read:ReadTool, ask:Generate = generate) {
+export async function weekly(mode:'fixed'|'agent', read:ReadTool, ask:Generate = generate, policy:Policy = {}) {
+  const guard = new Harness(policy)
   const state:State = {details:[]}
   const trace:object[] = []
   let calls = 0
-  const end = (stop:string,markdown?:string) => ({mode,stop,trace,calls,markdown})
-  for (let round = 1; round <= 5; round++) {
-    const messages = question(state)
-    if (mode === 'agent') calls++
-    const raw = mode === 'agent' ? await ask(messages,menu) : JSON.stringify(fixed(state))
-    const decision = {round,raw,messages:mode === 'agent' ? messages : undefined}
-    let action
-    try { action = JSON.parse(raw) } catch {
-      trace.push(decision)
-      return end('动作无法解析')
+  const end = (stop:string,markdown?:string) => ({mode,stop,trace,calls,markdown,events:guard.events})
+  try {
+    while (true) {
+      const round = guard.next()
+      const messages = question(state)
+      if (mode === 'agent') calls++
+      const raw = mode === 'agent' ? await guard.run(signal => ask(messages,menu,signal)) : JSON.stringify(fixed(state))
+      const decision = {round,raw,messages:mode === 'agent' ? messages : undefined}
+      let action
+      try { action = JSON.parse(raw) } catch {
+        trace.push(decision)
+        return end('动作无法解析')
+      }
+      if (action?.name === 'finish') {
+        trace.push(decision)
+        if (Object.keys(action).length !== 2 || !action.args || Array.isArray(action.args) ||
+            typeof action.args !== 'object' || Object.keys(action.args).length) return end('停止参数错误')
+        if (!state.rows || pending(state)?.length) return end('证据不足')
+        const request:Message[] = [{role:'user',content:'把已核周报事实原样输出为 JSON。' + JSON.stringify(count(state.rows))}]
+        calls++
+        const answer = await guard.run(signal => ask(request,totals,signal))
+        trace.push({round,request,answer})
+        const markdown = draftFrom(state,answer)
+        return markdown ? end('完成',markdown) : end('周报事实错误')
+      }
+      if (action?.name === 'getTicket' && !pending(state)?.includes(action.args?.id)) {
+        trace.push(decision)
+        return end('多余详情请求')
+      }
+      const result = await guard.execute(action,read)
+      trace.push({...decision,result})
+      if (result.status !== 'ok') return end(result.status)
+      if (result.action.name === 'listTickets' && Array.isArray(result.data)) {
+        if (state.rows && JSON.stringify(result.data) !== JSON.stringify(state.rows)) return end('列表已变化')
+        state.rows = result.data
+      } else if (result.action.name === 'getTicket' && !Array.isArray(result.data) &&
+          result.data.id === result.action.args.id && result.data.status === '阻塞') {
+        state.details.push(result.data)
+      } else return end('工具返回不匹配')
     }
-    if (action?.name === 'finish') {
-      trace.push(decision)
-      if (Object.keys(action).length !== 2 || !action.args || Array.isArray(action.args) ||
-          typeof action.args !== 'object' || Object.keys(action.args).length) return end('停止参数错误')
-      if (!state.rows || pending(state)?.length) return end('证据不足')
-      const request:Message[] = [{role:'user',content:'把已核周报事实原样输出为 JSON。' + JSON.stringify(count(state.rows))}]
-      calls++
-      const answer = await ask(request,totals)
-      trace.push({round,request,answer})
-      const markdown = draftFrom(state,answer)
-      return markdown ? end('完成',markdown) : end('周报事实错误')
-    }
-    if (action?.name === 'getTicket' && !pending(state)?.includes(action.args?.id)) {
-      trace.push(decision)
-      return end('多余详情请求')
-    }
-    const result = await dispatch(demoSession,action,read)
-    trace.push({...decision,result})
-    if (result.status !== 'ok') return end(result.status)
-    if (result.action.name === 'listTickets' && Array.isArray(result.data)) {
-      if (state.rows && JSON.stringify(result.data) !== JSON.stringify(state.rows)) return end('列表已变化')
-      state.rows = result.data
-    } else if (result.action.name === 'getTicket' && !Array.isArray(result.data) &&
-        result.data.id === result.action.args.id && result.data.status === '阻塞') {
-      state.details.push(result.data)
-    } else return end('工具返回不匹配')
+  } catch (error) {
+    if (error instanceof Stopped) return end(error.message)
+    throw error
+  } finally {
+    guard.close()
   }
-  return end('五轮上限')
 }

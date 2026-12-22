@@ -52,15 +52,17 @@ export function ticketStore(rows:Ticket[] = readTickets(new URL('../lessons/000/
   }
 }
 
-export type ReadTool = (action:Action) => Promise<Ticket[] | Detail | undefined>
+export type ReadTool = (action:Action, signal?:AbortSignal) => Promise<Ticket[] | Detail | undefined>
 export function localReader(store = ticketStore()):ReadTool {
   return async action => action.name === 'listTickets'
     ? store.listTickets() : store.getTicket(action.args.id)
 }
 
-export async function dispatch(session:Session, proposal:unknown, read:ReadTool) {
+export async function dispatch(session:Session, proposal:unknown, read:ReadTool,
+  allowed:readonly Action['name'][] = toolNames) {
   const action = authorize(session,proposal)
   if (typeof action === 'string') return {status:'denied', reason:action} as const
+  if (!allowed.includes(action.name)) return {status:'denied',reason:'工具不在允许范围'} as const
   const callId = randomUUID()
   try {
     const data = await read(action)

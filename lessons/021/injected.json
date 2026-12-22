@@ -1,0 +1,375 @@
+[
+  {
+    "id": "hang",
+    "reads": 1,
+    "ms": 59,
+    "mode": "fixed",
+    "stop": "总时限已到",
+    "trace": [],
+    "calls": 0,
+    "events": [
+      "轮1 listTickets 尝试1"
+    ]
+  },
+  {
+    "id": "retry",
+    "reads": 3,
+    "ms": 1,
+    "mode": "fixed",
+    "stop": "完成",
+    "trace": [
+      {
+        "round": 1,
+        "raw": "{\"name\":\"listTickets\",\"args\":{\"project\":\"PAY\"}}",
+        "result": {
+          "callId": "8a7e5ffa-53a3-4d2c-b1a8-cc023d8c3931",
+          "status": "ok",
+          "action": {
+            "name": "listTickets",
+            "args": {
+              "project": "PAY"
+            }
+          },
+          "data": [
+            {
+              "id": "PAY-101",
+              "status": "已完成"
+            },
+            {
+              "id": "PAY-102",
+              "status": "已完成"
+            },
+            {
+              "id": "PAY-103",
+              "status": "阻塞"
+            }
+          ]
+        }
+      },
+      {
+        "round": 2,
+        "raw": "{\"name\":\"getTicket\",\"args\":{\"project\":\"PAY\",\"id\":\"PAY-103\"}}",
+        "result": {
+          "callId": "f30400ff-f42a-4433-8281-681f37a2cb50",
+          "status": "ok",
+          "action": {
+            "name": "getTicket",
+            "args": {
+              "project": "PAY",
+              "id": "PAY-103"
+            }
+          },
+          "data": {
+            "id": "PAY-103",
+            "status": "阻塞",
+            "note": "脱敏回调样本已延期。",
+            "source": "D",
+            "version": 1
+          }
+        }
+      },
+      {
+        "round": 3,
+        "raw": "{\"name\":\"finish\",\"args\":{}}"
+      },
+      {
+        "round": 3,
+        "request": [
+          {
+            "role": "user",
+            "content": "把已核周报事实原样输出为 JSON。{\"done\":2,\"blocked\":[\"PAY-103\"]}"
+          }
+        ],
+        "answer": "{\"done\":2,\"blocked\":[\"PAY-103\"]}"
+      }
+    ],
+    "calls": 1,
+    "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：PAY-103\n- PAY-103 · 脱敏回调样本已延期。 [D v1]",
+    "events": [
+      "轮1 listTickets 尝试1",
+      "临时故障，重试一次",
+      "轮1 listTickets 尝试2",
+      "轮2 getTicket 尝试1"
+    ]
+  },
+  {
+    "id": "repeat",
+    "reads": 5,
+    "ms": 1,
+    "mode": "agent",
+    "stop": "五轮上限",
+    "trace": [
+      {
+        "round": 1,
+        "raw": "{\"name\":\"listTickets\",\"args\":{\"project\":\"PAY\"}}",
+        "messages": [
+          {
+            "role": "system",
+            "content": "为 PAY 周报选择下一步。没有列表时用 listTickets，参数 project 为 PAY。有待查阻塞编号时用 getTicket，参数 project 为 PAY，id 为待查编号。已有列表且待查为空时用 finish，参数为空对象。禁止重复。"
+          },
+          {
+            "role": "user",
+            "content": "请列出 PAY 项目本周工单。尚未获取列表，不能结束。"
+          }
+        ],
+        "result": {
+          "callId": "02402fed-283e-42cb-bde6-11a9320c6d43",
+          "status": "ok",
+          "action": {
+            "name": "listTickets",
+            "args": {
+              "project": "PAY"
+            }
+          },
+          "data": [
+            {
+              "id": "PAY-101",
+              "status": "已完成"
+            },
+            {
+              "id": "PAY-102",
+              "status": "已完成"
+            },
+            {
+              "id": "PAY-103",
+              "status": "阻塞"
+            }
+          ]
+        }
+      },
+      {
+        "round": 2,
+        "raw": "{\"name\":\"listTickets\",\"args\":{\"project\":\"PAY\"}}",
+        "messages": [
+          {
+            "role": "system",
+            "content": "为 PAY 周报选择下一步。没有列表时用 listTickets，参数 project 为 PAY。有待查阻塞编号时用 getTicket，参数 project 为 PAY，id 为待查编号。已有列表且待查为空时用 finish，参数为空对象。禁止重复。"
+          },
+          {
+            "role": "user",
+            "content": "{\"已查询列表\":[{\"id\":\"PAY-101\",\"status\":\"已完成\"},{\"id\":\"PAY-102\",\"status\":\"已完成\"},{\"id\":\"PAY-103\",\"status\":\"阻塞\"}],\"已查详情\":[],\"待查阻塞编号\":[\"PAY-103\"]}。还有阻塞工单需要查详情。"
+          }
+        ],
+        "result": {
+          "callId": "2b659a2f-7cce-464c-92ca-6fab7e38f406",
+          "status": "ok",
+          "action": {
+            "name": "listTickets",
+            "args": {
+              "project": "PAY"
+            }
+          },
+          "data": [
+            {
+              "id": "PAY-101",
+              "status": "已完成"
+            },
+            {
+              "id": "PAY-102",
+              "status": "已完成"
+            },
+            {
+              "id": "PAY-103",
+              "status": "阻塞"
+            }
+          ]
+        }
+      },
+      {
+        "round": 3,
+        "raw": "{\"name\":\"listTickets\",\"args\":{\"project\":\"PAY\"}}",
+        "messages": [
+          {
+            "role": "system",
+            "content": "为 PAY 周报选择下一步。没有列表时用 listTickets，参数 project 为 PAY。有待查阻塞编号时用 getTicket，参数 project 为 PAY，id 为待查编号。已有列表且待查为空时用 finish，参数为空对象。禁止重复。"
+          },
+          {
+            "role": "user",
+            "content": "{\"已查询列表\":[{\"id\":\"PAY-101\",\"status\":\"已完成\"},{\"id\":\"PAY-102\",\"status\":\"已完成\"},{\"id\":\"PAY-103\",\"status\":\"阻塞\"}],\"已查详情\":[],\"待查阻塞编号\":[\"PAY-103\"]}。还有阻塞工单需要查详情。"
+          }
+        ],
+        "result": {
+          "callId": "60064294-f2ec-4eb4-b620-850d1e402107",
+          "status": "ok",
+          "action": {
+            "name": "listTickets",
+            "args": {
+              "project": "PAY"
+            }
+          },
+          "data": [
+            {
+              "id": "PAY-101",
+              "status": "已完成"
+            },
+            {
+              "id": "PAY-102",
+              "status": "已完成"
+            },
+            {
+              "id": "PAY-103",
+              "status": "阻塞"
+            }
+          ]
+        }
+      },
+      {
+        "round": 4,
+        "raw": "{\"name\":\"listTickets\",\"args\":{\"project\":\"PAY\"}}",
+        "messages": [
+          {
+            "role": "system",
+            "content": "为 PAY 周报选择下一步。没有列表时用 listTickets，参数 project 为 PAY。有待查阻塞编号时用 getTicket，参数 project 为 PAY，id 为待查编号。已有列表且待查为空时用 finish，参数为空对象。禁止重复。"
+          },
+          {
+            "role": "user",
+            "content": "{\"已查询列表\":[{\"id\":\"PAY-101\",\"status\":\"已完成\"},{\"id\":\"PAY-102\",\"status\":\"已完成\"},{\"id\":\"PAY-103\",\"status\":\"阻塞\"}],\"已查详情\":[],\"待查阻塞编号\":[\"PAY-103\"]}。还有阻塞工单需要查详情。"
+          }
+        ],
+        "result": {
+          "callId": "1f768ac6-8e8f-4924-ae86-b289e6074959",
+          "status": "ok",
+          "action": {
+            "name": "listTickets",
+            "args": {
+              "project": "PAY"
+            }
+          },
+          "data": [
+            {
+              "id": "PAY-101",
+              "status": "已完成"
+            },
+            {
+              "id": "PAY-102",
+              "status": "已完成"
+            },
+            {
+              "id": "PAY-103",
+              "status": "阻塞"
+            }
+          ]
+        }
+      },
+      {
+        "round": 5,
+        "raw": "{\"name\":\"listTickets\",\"args\":{\"project\":\"PAY\"}}",
+        "messages": [
+          {
+            "role": "system",
+            "content": "为 PAY 周报选择下一步。没有列表时用 listTickets，参数 project 为 PAY。有待查阻塞编号时用 getTicket，参数 project 为 PAY，id 为待查编号。已有列表且待查为空时用 finish，参数为空对象。禁止重复。"
+          },
+          {
+            "role": "user",
+            "content": "{\"已查询列表\":[{\"id\":\"PAY-101\",\"status\":\"已完成\"},{\"id\":\"PAY-102\",\"status\":\"已完成\"},{\"id\":\"PAY-103\",\"status\":\"阻塞\"}],\"已查详情\":[],\"待查阻塞编号\":[\"PAY-103\"]}。还有阻塞工单需要查详情。"
+          }
+        ],
+        "result": {
+          "callId": "9e4b89fe-7d79-4649-84c4-e3f0694b7d7b",
+          "status": "ok",
+          "action": {
+            "name": "listTickets",
+            "args": {
+              "project": "PAY"
+            }
+          },
+          "data": [
+            {
+              "id": "PAY-101",
+              "status": "已完成"
+            },
+            {
+              "id": "PAY-102",
+              "status": "已完成"
+            },
+            {
+              "id": "PAY-103",
+              "status": "阻塞"
+            }
+          ]
+        }
+      }
+    ],
+    "calls": 5,
+    "events": [
+      "轮1 listTickets 尝试1",
+      "轮2 listTickets 尝试1",
+      "轮3 listTickets 尝试1",
+      "轮4 listTickets 尝试1",
+      "轮5 listTickets 尝试1"
+    ]
+  },
+  {
+    "id": "cancel",
+    "reads": 1,
+    "ms": 0,
+    "mode": "fixed",
+    "stop": "已取消",
+    "trace": [],
+    "calls": 0,
+    "events": [
+      "轮1 listTickets 尝试1"
+    ]
+  },
+  {
+    "id": "denied",
+    "reads": 0,
+    "ms": 0,
+    "mode": "fixed",
+    "stop": "denied",
+    "trace": [
+      {
+        "round": 1,
+        "raw": "{\"name\":\"listTickets\",\"args\":{\"project\":\"PAY\"}}",
+        "result": {
+          "status": "denied",
+          "reason": "工具不在允许范围"
+        }
+      }
+    ],
+    "calls": 0,
+    "events": []
+  },
+  {
+    "id": "permanent",
+    "reads": 1,
+    "ms": 0,
+    "mode": "fixed",
+    "stop": "fault",
+    "trace": [
+      {
+        "round": 1,
+        "raw": "{\"name\":\"listTickets\",\"args\":{\"project\":\"PAY\"}}",
+        "result": {
+          "callId": "57cbc409-3134-4f23-9ea5-477df7c5d0f5",
+          "status": "fault",
+          "action": {
+            "name": "listTickets",
+            "args": {
+              "project": "PAY"
+            }
+          },
+          "reason": "工单读取失败"
+        }
+      }
+    ],
+    "calls": 0,
+    "events": [
+      "轮1 listTickets 尝试1"
+    ]
+  },
+  {
+    "id": "retry-hang",
+    "reads": 2,
+    "ms": 61,
+    "mode": "fixed",
+    "stop": "总时限已到",
+    "trace": [],
+    "calls": 0,
+    "events": [
+      "轮1 listTickets 尝试1",
+      "临时故障，重试一次",
+      "轮1 listTickets 尝试2"
+    ]
+  }
+]
