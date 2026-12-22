@@ -93,6 +93,13 @@
 | [lesson-084](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-084.zip) | `040ac99ef3e09dd3a06b6ccbc8def77140c2f8e9` | 通过 | 一致 | 268 根测试。两轮固定与动态配置核对、禁用缓存复验、故障降级与停止、交互问答、调查和周五后台均通过。权限和工作台通过 |
 | [lesson-085](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-085.zip) | `106ca879651619244213d130d10db65c6fd7736e` | 通过 | 一致 | 270 根测试。三版提示逐题评分，回退六题判定恢复。权限与工作台回归通过 |
 | [lesson-086](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-086.zip) | `bc4798734499b55898acf7b4dafee0d44400f1d2` | 通过 | 一致 | 272 根测试。四组三次对照均未答对，检索遗漏与输入丢失按记录区分。权限和工作台通过 |
+| [lesson-087](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-087.zip) | `02c4f9482bc788dfdd8806e7dc0a7ee96bbb8816` | 通过 | 一致 | 275 根测试。首十条后恢复九十条，开发目录与两份独立 ZIP 的百项判定逐条一致。配置追踪、权限与工作台通过 |
+
+## [088 从 TypeScript 数组到 Python 张量](../lessons/088/README.md) · lesson-088
+
+- 前置 006、007、087。原理手算相邻预测，技术对照 TypeScript 数组与 PyTorch 张量，工程按摘要离线安装并核对掩码。产品保留 Qwen，个人项目练习右侧填充。
+- [实测](../lessons/088/observed.json)两行有效长度 7、15，右侧填充后为 2 × 15，有效目标 6、14。四项 Python 测试通过，跨语言编号一致，少列、类型错误和中间填充均被拒绝。
+- 根测试 275 项、分块测试两项、本地身份测试两项、接收端测试两项、发布资源测试两项、追踪测试两项通过。Edge 145.0.3800.82 在隔离教学库的工作台回归完成两份文档的权限隔离、偏好与遗忘、Word 读回（11,340 字节）。重启后原回执仍只有一张，六位接收人读到同版，访客被拒，恢复未再请求模型。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。下一课在 CPU 上核对梯度和更新。
 
 ## [087 为风险分类建立微调前基线](../lessons/087/README.md) · lesson-087
 

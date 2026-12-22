@@ -1,12 +1,21 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [087 为风险分类建立微调前基线](lessons/087/README.md)**
+**当前快照 · [088 从 TypeScript 数组到 Python 张量](lessons/088/README.md)**
 
-用一百个交接事件测三种风险分类办法。按编号断点续跑，分开核算误报、漏报和证据缺失，写下试训前的采用条件。
+从两张长短不同的交接单开始，在 TypeScript 与 Python 中逐字对号。给短行补齐空位，再用掩码标出可以计分的下一词。
 
-在完整快照根目录使用 [Node 24](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 和 [031](lessons/031/README.md) 准备 CPU 模型或导入资源。工作台依赖、手动试用与浏览器复验见本课。
+先使用 [Windows x64、Python 3.11 与 CPU 包](training/README.md) 建立独立环境。两行张量预期是 2 × 15，有效长度 7 和 15。测试会故意让掩码少一列并验证拒绝。若行列相反，检查 batch_first。 以下命令从完整快照根目录运行。
 
-先跑十条，缺少九十条时汇总应被拒绝。续跑后复算 95% 准确率与零召回。已有断点请用 `--resume`。 需要 18081 端口时，先退出自己启动的工作台。
+```powershell
+$env:PYTHONUTF8 = '1'
+$env:PYTHONDONTWRITEBYTECODE = '1'
+$py = (Resolve-Path .local/learn/Scripts/python.exe).Path
+node lessons/088/array.ts
+& $py -m training.batch
+& $py -m unittest discover -s lessons/088 -v
+```
+
+结束 Python 实验后再启动工作台。在完整快照根目录使用 [Node 24](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 和 [031](lessons/031/README.md) 准备 CPU 模型或导入资源。工作台依赖、手动试用与浏览器复验见本课。
 
 ```sh
 npm ci
@@ -16,10 +25,6 @@ npm run models:prepare
 npm run encoder:prepare
 node lessons/000/check.mjs
 npm test
-node lessons/087/score.ts
-node qa/baseline.mjs --batch
-node qa/baseline.mjs --resume
-node lessons/087/score.ts .local/baseline.json
 npm run demo -- --model mock
 npm run pay -- --ticket PAY-103
 npm run brief -- --list
@@ -29,10 +34,11 @@ node --test workbench/telemetry.test.mjs workbench/publication-ports.test.mjs wo
 npm run workspace
 ```
 
-在本机交互终端查看两家虚构企业的地址和临时口令。每次重启轮换口令，旧会话失效。不要转发终端输出。用 Ctrl+C 停止本次启动的服务。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/gateway.mjs`、`node qa/tracing.mjs`、`node qa/access.mjs` 和 `node qa/product.mjs`。
+在本机交互终端查看两家虚构企业的地址和临时口令。每次重启轮换口令，旧会话失效。不要转发终端输出。用 Ctrl+C 停止本次启动的服务。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/access.mjs` 和 `node qa/product.mjs`。
 
 ## 选课与下载
 
+- [088 从 TypeScript 数组到 Python 张量](lessons/088/README.md)
 - [087 为风险分类建立微调前基线](lessons/087/README.md)
 - [086 用单变量实验定位系统瓶颈](lessons/086/README.md)
 - [085 提示词工程进阶与版本回归](lessons/085/README.md)

@@ -17,3 +17,9 @@ coverage/
 *.pem
 *.key
 .DS_Store
+__pycache__/
+*.py[cod]
+*.whl
+.venv/
+*.pth
+*.ckpt
