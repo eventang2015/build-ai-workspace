@@ -3,7 +3,7 @@ import { readablePages, type Page, type Scope } from './library.ts'
 
 export type Segment = {start:number,end:number,path:string,text:string}
 export type Chunk = Segment & {key:string,id:string,version:number,page:number}
-export type Strategy = 'fixed'|'overlap'|'heading'
+export type Strategy = 'fixed'|'overlap'|'heading'|'line'
 
 export function windows(body:string,width:number,overlap:number):Segment[] {
   if (!Number.isSafeInteger(width) || !Number.isSafeInteger(overlap) ||
@@ -45,9 +45,15 @@ function reference(id:string,version:number,page:number,strategy:Strategy,part:S
   return [encodeURIComponent(id),version,page,strategy,part.start,part.end].join(':')
 }
 
+export function lines(body:string):Segment[] {
+  return Array.from(body.matchAll(/[^\r\n]+/g),match => ({
+    start:match.index,end:match.index+match[0].length,path:'',text:match[0]
+  })).filter(p => p.text.trim())
+}
+
 export function cut(page:Page,strategy:Strategy):Chunk[] {
   const {id,version,body} = page
-  const parts = strategy === 'heading' ? sections(body) : windows(body,35,strategy === 'overlap' ? 22 : 0)
+  const parts = strategy === 'line' ? lines(body) : strategy === 'heading' ? sections(body) : windows(body,35,strategy === 'overlap' ? 22 : 0)
   return parts.map(part => ({
     ...part,id,version,page:page.page,
     key:reference(id,version,page.page,strategy,part)

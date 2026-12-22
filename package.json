@@ -26,7 +26,8 @@
     "pay": "node src/desk.ts",
     "handoff": "node lessons/027/run.ts",
     "library": "node lessons/028/load.ts",
-    "chunks": "node lessons/029/run.ts"
+    "chunks": "node lessons/029/run.ts",
+    "bm25": "node lessons/030/run.ts"
   },
   "devDependencies": {
     "@types/node": "24.10.1",

@@ -35,6 +35,13 @@
 | [lesson-026](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-026.zip) | `e6cac33f0375dd19b77e4517d04b750b2d319d66` | 通过 | 一致 | 98 测试、真实命令行与 Edge 双样本、五档宽度和断连清空通过 |
 | [lesson-027](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-027.zip) | `d6eb1d04ec7cd8130600dcf500609b92c4497555` | 通过 | 一致 | 102 测试、真实 Qwen 三组依据对照、手选 CLI 与无依据回归通过 |
 | [lesson-028](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-028.zip) | `9923f27be63a894aaa897ef8150d0e098ea9d8b8` | 通过 | 一致 | 104 测试、PDF 导入、重启分组回查、OCR 错字隔离与工具回归通过 |
+| [lesson-029](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-029.zip) | `e70702c01954543d7daeb2dda01e80bbd3171883` | 通过 | 一致 | 106 测试、三种切法、同名跨页回读、档案与工单回归通过 |
+
+## [030 用 BM25 替代手工挑选证据](../lessons/030/README.md) · lesson-030
+
+- 前置 027、029。原理复算词频和长度归一化。技术手写倒排索引和 BM25。工程先过滤、再排名，提交前复查片段。产品 `npm run bm25` 通过原周报 Skill 与 supplement 自动挑选纪要，手选仍可对照。个人项目测试客服编号和同义漏检。
+- Windows x64 / Node 24.21.0，109 测试通过。本机 006 同配置 Qwen 1.5B 启动 2182 ms。编号查询时约定第二，完整问题第一。原答漏“前”和出处，程序修正。内存库删除纪要后 30 段减至 5，实际消息无旧引文，周报仍 2 项完成、PAY-103 阻塞。SQLite 3.53.4 FTS5 实测预分词前后约定第三和第一。
+- 无付费调用，应用层离线，整机断网、8 GB、真人与生产待验。下一课用 BGE 和 sqlite-vec 测不同措辞。
 
 ## [029 段落切在哪里会改变引用质量](../lessons/029/README.md) · lesson-029
 

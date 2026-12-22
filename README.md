@@ -1,26 +1,25 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [029 段落切在哪里会改变引用质量](lessons/029/README.md)**
+**当前快照 · [030 用 BM25 替代手工挑选证据](lessons/030/README.md)**
 
-从同一份交接单找出责任和日期，比较定长、重叠和按标题切分。
+用同一份周报对照保留纪要和移除纪要，追踪每条证据从关键词到引用的过程。
 
-解压完整 ZIP，在含 package.json 的目录使用 [Node.js 24 与 npm](lessons/001/README.md#install)。首次联网安装或按链接准备离线缓存。使用内置 SQLite，无需旧库或模型。
+在完整 ZIP 的项目根目录使用 [Node.js 24 和 npm](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 准备本机 CPU 运行器与 Qwen。预置后保留回环，端口 18081 需空闲。
 
 ```sh
 npm ci
+npm run models:prepare
 npm test
 node lessons/000/check.mjs
 npm run demo -- --model mock
-npm run chunks
-npm run chunks -- BRIEF:1:1:heading:7:48
-npm run chunks -- BRIEF:1:2:heading:7:46
-node --test test/chunks.test.ts
+npm run bm25
 ```
 
-周报回归应交付 2 项、阻塞 PAY-103。定长切断约定，重叠重复 88 个码元，按标题分别读到测试组和财务组。提示 no such table 时先不带编号建库。 若找不到 tsc，请在根目录安装开发依赖。`npm start` 仍默认请求[本机 Qwen](lessons/001/README.md#local)。
+模拟回归应交付 2 和 PAY-103。纪要在时给出测试组、12月22日前及 MIN 第 2 页，移除后两项未核实。`node --test test/bm25.test.ts` 可单独核对排序与撤权。 若服务无法启动，用 `npm run doctor` 核对文件和端口。
 
 ## 选课与下载
 
+- [030 用 BM25 替代手工挑选证据](lessons/030/README.md)
 - [029 段落切在哪里会改变引用质量](lessons/029/README.md)
 - [028 让需求文档与会议纪要带着出处入库](lessons/028/README.md)
 - [027 先用一段纪要回答谁负责交样](lessons/027/README.md)
