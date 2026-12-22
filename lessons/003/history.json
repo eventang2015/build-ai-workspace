@@ -1,0 +1,12 @@
+[
+  {"id":"H-1","observed":"2026-11-01","waiting":0,"late":false,"finished":"2026-11-02"},
+  {"id":"H-2","observed":"2026-11-02","waiting":1,"late":false,"finished":"2026-11-03"},
+  {"id":"H-3","observed":"2026-11-03","waiting":2,"late":false,"finished":"2026-11-04"},
+  {"id":"H-4","observed":"2026-11-04","waiting":3,"late":true,"finished":"2026-11-07"},
+  {"id":"H-5","observed":"2026-11-05","waiting":4,"late":true,"finished":"2026-11-08"},
+  {"id":"H-6","observed":"2026-11-06","waiting":5,"late":true,"finished":"2026-11-09"},
+  {"id":"H-7","observed":"2026-11-12","waiting":1,"late":false,"finished":"2026-11-13"},
+  {"id":"H-8","observed":"2026-11-13","waiting":2,"late":true,"finished":"2026-11-16"},
+  {"id":"H-9","observed":"2026-11-14","waiting":3,"late":false,"finished":"2026-11-15"},
+  {"id":"H-10","observed":"2026-11-15","waiting":5,"late":true,"finished":"2026-11-18"}
+]

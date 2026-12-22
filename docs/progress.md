@@ -8,6 +8,13 @@
 |---|---|---|---|---|
 | [lesson-000](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-000.zip) | `f3a8587d61e3327f7d28503b15789f834e4bfbd9` | 通过 | 一致 | 自测通过，9 个文件一致 |
 | [lesson-001](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-001.zip) | `fe99b300556ab00f6754d0468f418883d3effe29` | 通过 | 一致 | 8 测试、模拟正反例、换单、停机及客服迁移通过 |
+| [lesson-002](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-002.zip) | `1da74cc26f4474da423eeeaa9a7e849335e959c6` | 通过 | 一致 | 11 测试、三张卡、错误说明及周报回归通过 |
+
+## [003 从历史工单学一个风险分类器](../lessons/003/README.md) · lesson-003
+
+- 前置 002。五条主线为监督分类、候选阈值搜索、按时间切分与防泄漏、保留原周报、客服成本表。个人练习先确定两类错误代价。
+- Windows x64 / Node 24.21.0，`node lessons/003/risk.ts` 运行 history v1，单次 4.89 ms。分界 2026-11-10，阈值 3。验证误报 H-9、漏报 H-8，全判正常漏报两张。`--strip` 删除未来完成日期得到相同文件。类型检查和 15 测试通过。`npm run demo -- --model mock` 仍交付原事实。
+- 小样本未胜过基线总错误数，PAY 也缺等待字段，暂不接入。无提示、生成、回放和外部调用，API 费用 0。低配、真人和生产待验。下一课手算参数更新。
 
 ## [002 规则、机器学习和生成模型各能做什么](../lessons/002/README.md) · lesson-002
 
