@@ -2,6 +2,8 @@ import { createInterface } from 'node:readline/promises'
 import { writeFileSync } from 'node:fs'
 import { count, readTickets } from './report.ts'
 import { chat, type Message } from './model.ts'
+import { pack, type Counter, type Turn } from './budget.ts'
+import { properties } from './tokenizer.ts'
 import { selectModel, build } from '../scripts/local.ts'
 import { withModel } from '../scripts/session.ts'
 
@@ -22,7 +24,8 @@ export class Conversations {
     this.dialogs.delete(key(s))
   }
 
-  async ask(session: Session, intent: 'blocked' | 'owner', send = chat) {
+  async ask(session: Session, intent: 'blocked' | 'owner', send = chat,
+    budget?: { window: number, measure?: Counter }) {
     const k = key(session)
     const previous: Dialog = this.dialogs.get(k) ?? { history: [] }
     this.dialogs.set(k, previous)
@@ -30,7 +33,20 @@ export class Conversations {
       ? '哪张工单阻塞？已核数据：' + JSON.stringify(facts)
       : '谁负责交样？'
     const user: Message = { role: 'user', content: question }
-    const messages = [system, ...previous.history, user]
+    let messages = [system, ...previous.history, user]
+    let dropped = 0
+    if (budget) {
+      if (intent === 'owner' && previous.focus) user.content += '（当前工单 ' + previous.focus + '）'
+      const history: Turn['history'] = []
+      for (let i = 0; i < previous.history.length; i += 2) {
+        history.push([previous.history[i], previous.history[i+1]])
+      }
+      const plan = await pack({system, history, question:user},budget.window,128,budget.measure)
+      if (!plan.messages) throw Error(plan.error)
+      if (previous !== this.dialogs.get(k)) throw Error('会话已变化，丢弃旧请求')
+      messages = plan.messages
+      dropped = plan.dropped
+    }
     const start = performance.now()
     const raw = await send(messages)
     if (previous !== this.dialogs.get(k)) throw Error('会话已变化，丢弃旧回答')
@@ -42,7 +58,7 @@ export class Conversations {
     const assistant: Message = { role: 'assistant', content: delivery }
     const history = messages.slice(1).concat(assistant)
     this.dialogs.set(k, { focus, history })
-    return { session, messages, raw, delivery, elapsedMs: Math.round(performance.now() - start) }
+    return { session, messages, dropped, raw, delivery, elapsedMs: Math.round(performance.now() - start) }
   }
 }
 
@@ -50,6 +66,7 @@ async function run() {
   const card = selectModel()
   await withModel(card, async readyMs => {
     const dialogs = new Conversations()
+    const { window } = await properties()
     const rows = []
     let session = { user: 'A', topic: '1' }
     const terminal = process.argv.includes('--interactive')
@@ -66,7 +83,7 @@ async function run() {
           dialogs.clear(session)
           console.log('当前对话已清空', session)
         } else if (action === 'blocked' || action === 'owner') {
-          const row = await dialogs.ask(session, action)
+          const row = await dialogs.ask(session, action, chat, { window })
           console.log(JSON.stringify(row, null, 2))
           if (!terminal) rows.push(row)
         } else console.log('请使用菜单中的命令')
@@ -75,7 +92,7 @@ async function run() {
       terminal?.close()
     }
     if (!terminal) writeFileSync('.local/chat.json',
-      JSON.stringify({ card, build, readyMs, version: 'chat-v1', demo: 'A1 → A2 → B1 → 清空 A1', rows }, null, 2))
+      JSON.stringify({ card, build, readyMs, window, version: 'chat-v2', demo: 'A1 → A2 → B1 → 清空 A1', rows }, null, 2))
   })
 }
 

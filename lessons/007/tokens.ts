@@ -3,27 +3,12 @@ import { createHash } from 'node:crypto'
 import { writeFileSync } from 'node:fs'
 import { build, selectModel } from '../../scripts/local.ts'
 import { withModel } from '../../scripts/session.ts'
-import { endpoint } from '../../src/model.ts'
+import { request, encode } from '../../src/tokenizer.ts'
 import { prompt, readTickets } from '../../src/report.ts'
 
 export const samples = ['阻塞', 'PAY-103', ' PAY-103', '{"id":"PAY-103","status":"阻塞"}']
 export function sizes(text: string) {
   return { bytes: Buffer.byteLength(text, 'utf8'), codePoints: [...text].length }
-}
-
-async function request(path: string, body?: object) {
-  const response = await fetch(new URL(path, endpoint), {
-    method: body ? 'POST' : 'GET', redirect: 'error', signal: AbortSignal.timeout(60000),
-    headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body)
-  })
-  if (!response.ok) throw Error(path + ' HTTP ' + response.status)
-  return response.json()
-}
-
-async function encode(content: string, parseSpecial: boolean): Promise<number[]> {
-  const { tokens } = await request('/tokenize', { content, add_special: false, parse_special: parseSpecial })
-  assert.ok(Array.isArray(tokens) && tokens.every(Number.isInteger))
-  return tokens
 }
 
 async function measure(content: string) {

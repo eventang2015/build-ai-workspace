@@ -22,6 +22,13 @@
 | [lesson-013](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-013.zip) | `3183dd9738e878a5e56017e7d9ff139ebc7eb47c` | 通过 | 一致 | 49 测试、真实消息隔离和 012 证据回归通过 |
 | [lesson-014](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-014.zip) | `a01951172412900825e98219b7fc413f744d7f6d` | 通过 | 一致 | 53 测试、双模板四次真实请求及误引反例通过 |
 | [lesson-015](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-015.zip) | `8730f5860a6294414f291f0b075cd8233716e4a9` | 通过 | 一致 | 57 测试、五次重新生成、污染检测及记录复算通过 |
+| [lesson-016](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-016.zip) | `c8aeceda332bba25294eda3d5e48d2b15f3bdd85` | 通过 | 一致 | 62 测试、两组真实生成、错数与漏单拦截、合法私稿通过 |
+
+## [017 一轮对话能放多少资料、花多少钱](../lessons/017/README.md) · lesson-017
+
+- 007、013、016 → 提取模板分词计数，按整轮取舍历史。聊天保留当前编号。客服练习对照三个边界。
+- Windows x64 / Node 24.21.0，006 的 CPU 和本机 Qwen。`npm run budget` 实测 1920 加 128 刚好装下，1921 裁到 70，必需 2109 时零生成。[记录](../lessons/017/observed.json)含用量与时延。没有接口费用，峰值、能耗与首令牌未测。
+- 66 测试通过。重跑 007 分词、013 五轮会话与首课模拟回归。8 GB、整机断网及真人待验。018 加入案例编号、评分复算与个人立项。
 
 ## [016 让模型输出可执行校验的周报草稿](../lessons/016/README.md) · lesson-016
 

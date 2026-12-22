@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [016 让模型输出可执行校验的周报草稿](lessons/016/README.md)**
+**当前快照 · [017 一轮对话能放多少资料、花多少钱](lessons/017/README.md)**
 
-核对工单、状态与出处，写出只供复核的 Markdown。用同一批工单比较普通输出和 JSON 约束。
+用本机分词器给当前问题和输出留位置，实测窗口边界。
 
 在完整 ZIP 的项目根目录使用 [Node.js 24 和 npm](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 准备本机 CPU 运行器与 Qwen。预置后保留回环，端口 18081 需空闲。
 
@@ -12,13 +12,14 @@ npm run models:prepare
 npm test
 node lessons/000/check.mjs
 npm run demo -- --model mock
-npm run draft
+npm run budget
 ```
 
-模拟回归应交付 2 和 PAY-103。两次不合格会停止。用 `node lessons/016/render.ts` 查看合法样本，再用 `node --test test/draft.test.ts` 检查漏单和错数。 若服务无法启动，用 `npm run doctor` 核对文件和端口。
+模拟回归应交付 2 和 PAY-103。应看到 exact、one-over 和必需项超限零生成。运行 `npm run chat` 复查会话，再用 `node --test test/budget.test.ts` 查预算分支。 若服务无法启动，用 `npm run doctor` 核对文件和端口。
 
 ## 选课与下载
 
+- [017 一轮对话能放多少资料、花多少钱](lessons/017/README.md)
 - [016 让模型输出可执行校验的周报草稿](lessons/016/README.md)
 - [015 用示例教会格式，也要防止照抄](lessons/015/README.md)
 - [014 把业务需求写成可测试的提示](lessons/014/README.md)
