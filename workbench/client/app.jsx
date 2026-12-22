@@ -1,3 +1,4 @@
+import {Flow} from './flow.jsx'
 import {useState,useEffect,useRef} from 'react'
 import {Review} from './review.jsx'
 import {Inbox} from './inbox.jsx'
@@ -12,7 +13,7 @@ async function request(session,path,body,key) {
     body:body?JSON.stringify(body):undefined
   })
   const result=await response.json()
-  if(!response.ok) throw Error(result.message??'请求失败')
+  if(!response.ok) throw Object.assign(Error(result.message??'请求失败'),{status:response.status})
   return result
 }
 
@@ -56,11 +57,14 @@ function App() {
   return <>
     <header><div className="shell bar">{brand}
       <div className="access"><span className="local">本机运行</span>
+        {session.user==='林'&&<a href="#flows">审核待办</a>}
         {session.user==='陈'&&<a href="#reviews">待办</a>}
         {session.user==='陈'&&!link.startsWith('#receive/')&&<a href="#receive/">收件箱</a>}
         <b>{session.user}</b><button className="link" disabled={busy} onClick={()=>change()}>退出</button>
       </div></div></header>
-    {/^#(reviews$|comment\/|thread\/)/.test(link)?
+    {/^#(flows$|flow\/)/.test(link)?
+      <Flow key={session.user+link} {...{link,request,session}}/>:
+      /^#(reviews$|comment\/|thread\/)/.test(link)?
       <Review key={session.user+link} {...{link,request,session}}/>:
       link.startsWith('#receive/')||!['陈','林','访客'].includes(session.user)?
       <Inbox key={session.user+link} id={link.slice(9)} session={session} request={request}/>:

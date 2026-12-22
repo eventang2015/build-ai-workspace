@@ -1,11 +1,9 @@
+import { localSite } from './local-site.mjs'
 import { confirmReview } from './pair.mjs'
 import assert from 'node:assert/strict'
-import { createServer } from 'node:http'
-import { fork } from 'node:child_process'
-import { once } from 'node:events'
 import { createHash } from 'node:crypto'
 import { join } from 'node:path'
-import { mkdirSync, mkdtempSync, readFileSync,writeFileSync } from 'node:fs'
+import { readFileSync,writeFileSync } from 'node:fs'
 import { chromium } from 'playwright-core'
 import { withModel } from '../scripts/session.ts'
 import { selectModel,build } from '../scripts/local.ts'
@@ -14,64 +12,7 @@ import { properties } from '../src/tokenizer.ts'
 import { readParagraphs } from '../workbench/word.mjs'
 import { recipients } from '../src/sharing.ts'
 
-mkdirSync('.local',{recursive:true})
-const dir=mkdtempSync('.local/accept-')
-const database=join(dir,'product.sqlite')
-const read=path=>JSON.parse(readFileSync(path,'utf8'))
-const errors=[],blocked=[]
-const guard=createServer((_req,res)=>{blocked.push('http');res.writeHead(403);res.end()})
-guard.on('connect',(req,socket)=>{
-  blocked.push(req.url==='offline.invalid:443'?'probe':'https')
-  socket.end('HTTP/1.1 403 Forbidden\r\nConnection: close\r\n\r\n')
-})
-guard.listen(0,'127.0.0.1')
-await once(guard,'listening')
-const proxy='http://127.0.0.1:'+guard.address().port
-const env={...process.env,HTTP_PROXY:proxy,HTTPS_PROXY:proxy,ALL_PROXY:proxy,
-  NO_PROXY:'localhost,127.0.0.1',NODE_USE_ENV_PROXY:'1'}
-
-async function instance(phase,work) {
-  const file=join(dir,phase+'.json')
-  const child=fork(new URL('./instance.mjs',import.meta.url),[database,file],{
-    env,execArgv:['--use-env-proxy'],windowsHide:true
-  })
-  const exit=once(child,'exit')
-  try {
-    const [{origin}]=await Promise.race([once(child,'message'),exit.then(()=>{throw Error('工作台启动失败')})])
-    const health=await fetch(origin+'/api/health')
-    assert.deepEqual(await health.json(),{status:'ok',storage:'sqlite'})
-    await work(origin)
-  } finally {
-    if(child.connected) child.send('close')
-    const [code]=await exit
-    assert.equal(code,0)
-  }
-  return read(file)
-}
-
-async function client(browser,origin,user,href='') {
-  const page=await browser.newPage({viewport:{width:1310,height:940}})
-  page.setDefaultTimeout(120000)
-  page.on('pageerror',e=>errors.push(e.message))
-  await page.route('**/*',route=>{
-    if(route.request().url().startsWith(origin+'/')) return route.continue()
-    errors.push('出现非工作台请求')
-    return route.abort()
-  })
-  await page.goto(origin+'/'+href)
-  const button=name=>page.getByRole('button',{name,exact:typeof name==='string'})
-  if(!['林','陈','访客'].includes(user)) await page.locator('summary').click()
-  const response=page.waitForResponse(r=>r.url().endsWith('/api/login'))
-  await button(new RegExp('^'+user)).click()
-  const {token}=await (await response).json()
-  const api=async(path,status=200)=>{
-    const result=await fetch(origin+'/api/'+path,{headers:{Authorization:'Bearer '+token}})
-    assert.equal(result.status,status)
-    return result.json()
-  }
-  return {page,button,api}
-}
-
+const {dir,errors,blocked,guard,instance,client}=await localSite('accept')
 const card=selectModel()
 try {
   await withModel(card,async(readyMs,pid)=>{

@@ -19,6 +19,10 @@ import { initSharing, teamUpload, inspect, rebuild, deliver, receive } from '../
 import { initChanges, propose, accept, latest, VersionConflict } from '../src/wording.ts'
 import { approve,recipients } from '../src/approval.ts'
 import { thread,anchor,comment,assign,todos,edit,EditConflict } from '../src/review.ts'
+import { queue,detail,decide } from '../src/desk-flow.ts'
+import { status } from '../src/workflow.ts'
+import { readForReview } from '../src/review.ts'
+import { transaction } from '../src/snapshot.ts'
 import { stream } from './stream.mjs'
 import { cancel } from '../src/progress.ts'
 const service=Symbol('team')
@@ -92,6 +96,24 @@ class TeamController {
       res.send(bytes)
     })
   }
+  flows(req) {
+    return respond(()=>queue(this.workspace(),bearer(req)))
+  }
+  flow(req) {
+    return respond(()=>detail(this.workspace(),bearer(req),req.params.id))
+  }
+  decide(req) {
+    return respond(()=>decide(this.workspace(),bearer(req),req.params.id,req.body))
+  }
+  standalone(req,getTask,action) {
+    return respond(()=>{
+      const db=this.workspace(),token=bearer(req)
+      return transaction(db,()=>{
+        if(status(db,getTask(db,token))) throw new InvalidRequest('请从审核流程处理这份任务')
+        return action(db,token)
+      })
+    })
+  }
   thread(req) {
     return respond(()=>thread(this.workspace(),bearer(req),req.params.id,Number(req.params.version)))
   }
@@ -99,10 +121,13 @@ class TeamController {
     return respond(()=>comment(this.workspace(),bearer(req),req.params.id,Number(req.params.version),req.body))
   }
   edit(req) {
-    return respond(()=>edit(this.workspace(),bearer(req),req.params.id,Number(req.params.version),req.body))
+    const {id,version}=req.params
+    return this.standalone(req,(db,t)=>readForReview(db,t,id,Number(version)).item.task,
+      (db,t)=>edit(db,t,id,Number(version),req.body))
   }
   approve(req) {
-    return respond(()=>approve(this.workspace(),bearer(req),req.params.id,req.body))
+    return this.standalone(req,(db,t)=>anchor(db,t,req.params.id).task,
+      (db,t)=>approve(db,t,req.params.id,req.body))
   }
   anchor(req) {
     return respond(()=>({...anchor(this.workspace(),bearer(req),req.params.id),recipients}))
@@ -117,7 +142,8 @@ class TeamController {
     return respond(()=>propose(this.workspace(),bearer(req),req.params.id,req.body,this.team.engine))
   }
   accept(req) {
-    return respond(()=>accept(this.workspace(),bearer(req),req.params.id,req.body))
+    return this.standalone(req,(db,t)=>latest(db,t,req.params.id).item.task,
+      (db,t)=>accept(db,t,req.params.id,req.body))
   }
   latest(req) {
     return respond(()=>latest(this.workspace(),bearer(req),req.params.id))
@@ -193,6 +219,7 @@ const proto=TeamController.prototype
 Res()(proto,'events',1)
 Res()(proto,'word',1)
 for(const [name,route] of [['login',Post('login')],['logout',Post('logout')],
+  ['flows',Get('flows')],['flow',Get('flows/:id')],['decide',Post('flows/:id')],
   ['thread',Get('threads/:id/:version')],['comment',Post('threads/:id/:version/comments')],
   ['edit',Post('threads/:id/:version/edit')],['anchor',Get('comments/:id')],
   ['approve',Post('comments/:id/approve')],['assign',Post('comments/:id/assign')],['todos',Get('reviews')],

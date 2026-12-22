@@ -31,6 +31,7 @@ export function Edition({draft,busy,run,api,session,replaceDraft}) {
   return <>
     <Contents view={view} digest={digest} label="冻结版本">
       <div className="actions">
+        {session.user==='林'&&<a href={'#flow/'+draft.taskId}>审核流程</a>}
         <a href={'#thread/'+draft.taskId+'/4'}>评论与转交 v4</a>
         {allowed?<button className="primary" onClick={download} disabled={!!busy}>导出 Word</button>:
         <small>当前身份可预览，无导出权限</small>}</div>

@@ -6,6 +6,7 @@ import { join } from 'node:path'
 import { MemorySaver } from '@langchain/langgraph'
 import { openTeam,login } from '../src/team.ts'
 import { InvalidRequest,ReportDenied } from '../src/errors.ts'
+import { VersionConflict } from '../src/wording.ts'
 import { status } from '../src/workflow.ts'
 import { identify,key,waiting } from './wait.ts'
 import { SQLiteSaver } from './sqlite.ts'
@@ -41,6 +42,10 @@ try {
     if(durable) {
       approved=await gates[0].resume(true)
       assert.ok(approved)
+      // 已提交，迟到的恢复请求不能再次进入节点。
+      await assert.rejects(gates[0].resume(true),VersionConflict)
+      await assert.rejects(gates[0].resume(true),VersionConflict)
+      assert.equal(db.prepare('SELECT count(*) n FROM approvals WHERE task=?').get(tasks[0])?.n,1)
       assert.equal(await gates[1].pending(),true)
     } else {
       await assert.rejects(gates[0].resume(true),InvalidRequest)

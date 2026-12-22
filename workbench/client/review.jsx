@@ -66,13 +66,14 @@ export function Review({request,session,link}) {
   return <main className="shell inbox">
     <div className="intro"><h1>{list?'我的待办':'评论与修订'}</h1><a href="#">返回工作台</a></div>
     {result&&(list?<section>
-      <h2>需要复核</h2>
+      <h2>需要复核</h2><p><a href="#flows">审核待办</a></p>
       {!result.length?<p>暂无待办</p>:result.map(r=>
         <p key={r.id}><a href={'#comment/'+r.comment}>PAY 周报 v{r.version} · {names[r.block]} · {r.comment.slice(0,8)}</a></p>)}
     </section>:<>
       <Contents {...result} label="讨论原版"/>
       <section className="discussion">
         <h2>v{result.version} 的评论</h2>
+        <p>已转入流程的任务请前往 <a href={'#flow/'+result.task}>审核流程</a> 处理。</p>
         <label>评论区块<select value={block} onChange={e=>choose(e.target.value)}>
           {Object.entries(names).map(([id,name])=><option key={id} value={id}>{name}</option>)}
         </select></label>
