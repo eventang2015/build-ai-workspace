@@ -1,0 +1,11 @@
+{
+  "name": "pay-encoder",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "4.3.2"
+  }
+}

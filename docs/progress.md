@@ -36,6 +36,13 @@
 | [lesson-027](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-027.zip) | `d6eb1d04ec7cd8130600dcf500609b92c4497555` | 通过 | 一致 | 102 测试、真实 Qwen 三组依据对照、手选 CLI 与无依据回归通过 |
 | [lesson-028](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-028.zip) | `9923f27be63a894aaa897ef8150d0e098ea9d8b8` | 通过 | 一致 | 104 测试、PDF 导入、重启分组回查、OCR 错字隔离与工具回归通过 |
 | [lesson-029](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-029.zip) | `e70702c01954543d7daeb2dda01e80bbd3171883` | 通过 | 一致 | 106 测试、三种切法、同名跨页回读、档案与工单回归通过 |
+| [lesson-030](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-030.zip) | `53cc62ae1be396fc3fb8f3fac905d9fbeb9cb256` | 通过 | 一致 | 109 测试、BM25 与 FTS5 排序、真实 Qwen 删除前后及跨页回读通过 |
+
+## [031 用 BGE 与 sqlite-vec 找回不同措辞的资料](../lessons/031/README.md) · lesson-031
+
+- 前置 008、029、030。原理从词向量过渡到 CLS 句向量。技术用 Transformers.js 4.3.2 与 sqlite-vec 0.1.9。工程检查摘要、模型、维度、停用、建库中失权和重启。产品 `npm run vector -- build` 建库，`npm run vector -- search` 独立返回候选，未直接改写周报。个人项目对照同义问法与相邻编号。
+- Windows x64 / 32 GB / i5-10400 / Node 24.21.0，112 测试通过。真实 BGE q8 CPU 编码 38 条并存库，建库进程峰值 184272 KiB。重启后“退钱”找到退款规定，默认交样题约定仅第 13，精确编号第一名错单。撤回后 PAY 32 → 7，无跨项目结果。复跑 030 本机 Qwen 与工具、模拟回归。
+- npm 离线缓存、进程代理限制与模型本地加载，无付费请求。整机断网、8 GB、其他平台、真人与生产待验。已复核 000–030 标签链和归档目录。下一课融合两路排名。
 
 ## [030 用 BM25 替代手工挑选证据](../lessons/030/README.md) · lesson-030
 

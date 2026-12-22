@@ -1,24 +1,30 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [030 用 BM25 替代手工挑选证据](lessons/030/README.md)**
+**当前快照 · [031 用 BGE 与 sqlite-vec 找回不同措辞的资料](lessons/031/README.md)**
 
-用同一份周报对照保留纪要和移除纪要，追踪每条证据从关键词到引用的过程。
+本机 CPU 给新问题编码，在获准候选里按余弦距离找到原文，检查相邻工单号干扰。
 
-在完整 ZIP 的项目根目录使用 [Node.js 24 和 npm](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 准备本机 CPU 运行器与 Qwen。预置后保留回环，端口 18081 需空闲。
+在完整 ZIP 根目录使用 [Node.js 24 和 npm](lessons/001/README.md#install)。首次联网安装，按 [031](lessons/031/README.md) 准备和校验 BGE 或导入离线资源。无需旧库、独显或密钥。
 
 ```sh
 npm ci
-npm run models:prepare
+npm ci --prefix encoder --ignore-scripts
+npm run encoder:prepare
 npm test
 node lessons/000/check.mjs
 npm run demo -- --model mock
-npm run bm25
+npm run vector -- doctor
+npm run vector -- build
+npm run vector -- search "办理退钱时得记下哪些信息？"
+npm run vector -- check "联调用的示例数据该找哪个小组要？"
+node lessons/031/probe.ts
 ```
 
-模拟回归应交付 2 和 PAY-103。纪要在时给出测试组、12月22日前及 MIN 第 2 页，移除后两项未核实。`node --test test/bm25.test.ts` 可单独核对排序与撤权。 若服务无法启动，用 `npm run doctor` 核对文件和端口。
+模拟周报仍完成 2 项、阻塞 PAY-103。向量建库应为 PAY 32 条、OPS 6 条。撤回纪要后 PAY 只余 7 条。单搜 PAY-103 曾把 PAY-102 排第一。若报扩展缺失，请保留平台可选依赖并核对架构。
 
 ## 选课与下载
 
+- [031 用 BGE 与 sqlite-vec 找回不同措辞的资料](lessons/031/README.md)
 - [030 用 BM25 替代手工挑选证据](lessons/030/README.md)
 - [029 段落切在哪里会改变引用质量](lessons/029/README.md)
 - [028 让需求文档与会议纪要带着出处入库](lessons/028/README.md)

@@ -9,7 +9,10 @@ export type Page = Source & {page:number,body:string,hash:string}
 export const team = {project:'PAY',audience:'team'}
 
 export function openLibrary(path:string) {
-  const db = new DatabaseSync(path)
+  return initLibrary(new DatabaseSync(path))
+}
+
+export function initLibrary(db:DatabaseSync) {
   db.exec(`PRAGMA foreign_keys = ON;
     CREATE TABLE IF NOT EXISTS sources (
       id TEXT PRIMARY KEY, project TEXT NOT NULL, audience TEXT NOT NULL,

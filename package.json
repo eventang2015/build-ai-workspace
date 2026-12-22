@@ -27,13 +27,16 @@
     "handoff": "node lessons/027/run.ts",
     "library": "node lessons/028/load.ts",
     "chunks": "node lessons/029/run.ts",
-    "bm25": "node lessons/030/run.ts"
+    "bm25": "node lessons/030/run.ts",
+    "encoder:prepare": "node encoder/resources.mjs",
+    "vector": "node lessons/031/run.ts"
   },
   "devDependencies": {
     "@types/node": "24.10.1",
     "typescript": "5.9.3"
   },
   "dependencies": {
+    "sqlite-vec": "0.1.9",
     "unpdf": "3.1.0"
   }
 }

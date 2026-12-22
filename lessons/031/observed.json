@@ -1,0 +1,445 @@
+{
+  "setup": {
+    "platform": "win32",
+    "arch": "x64",
+    "node": "v24.21.0",
+    "sqlite": "3.53.4",
+    "extension": "v0.1.9",
+    "bytes": 24451050,
+    "settings": {
+      "card": {
+        "repo": "Xenova/bge-small-zh-v1.5",
+        "revision": "75c43b069aac4d136ba6bc1122f995fedcfd2781",
+        "files": {
+          "config.json": "d4193ead3a810fd694fa8a31d7fc72fbaebc0668b603e398734bf2f6538ff42f",
+          "tokenizer_config.json": "e6f3b96db926a37d4039995fbf5ad17de158dfb8f6343d607e4dbaad18d75f5a",
+          "tokenizer.json": "48cea5d44424912a6fd1ea647bf4fe50b55ab8b1e5879c3275f80e339e8fae26",
+          "onnx/model_quantized.onnx": "15b717c382bcb518ba457b93ea6850ede7f4f1cd8937454aa06972366cd19bcc"
+        }
+      },
+      "transformers": "4.3.2",
+      "dtype": "q8",
+      "pooling": "cls",
+      "normalize": true,
+      "dimensions": 512,
+      "metric": "cosine",
+      "strategy": "line",
+      "prefix": ""
+    },
+    "fingerprint": "59218c4b6be2d105f4fbbd508ad7a8a5c64e49028141b6af1ab8db6cb169d76b",
+    "intraOp": 4,
+    "interOp": 1
+  },
+  "runs": [
+    {
+      "loadMs": 465.5,
+      "peakKiB": 172016,
+      "details": {
+        "norm": 1.000000079834675,
+        "length": 512,
+        "first": [
+          -0.015746813267469406,
+          -0.02880457043647766,
+          -0.01429777406156063,
+          -0.027695490047335625
+        ]
+      }
+    },
+    {
+      "loadMs": 331.1,
+      "peakKiB": 184272,
+      "details": {
+        "pay": 32,
+        "ops": 6,
+        "buildMs": 141.1
+      }
+    },
+    {
+      "loadMs": 331,
+      "peakKiB": 169356,
+      "details": {
+        "query": "回调样本由谁负责，什么时候交？",
+        "encodeMs": 10,
+        "searchMs": 1.8,
+        "hits": [
+          {
+            "chunk": {
+              "key": "MIN:1:2:line:91:126",
+              "id": "MIN",
+              "version": 1,
+              "page": 2,
+              "start": 91,
+              "end": 126,
+              "path": "",
+              "text": "样本应包含成功和失败两种返回。交接时附上对应工单号，便于联调人员核对字"
+            },
+            "distance": 0.32762476801872253
+          },
+          {
+            "chunk": {
+              "key": "MIN:1:1:line:25:32",
+              "id": "MIN",
+              "version": 1,
+              "page": 1,
+              "start": 25,
+              "end": 32,
+              "path": "",
+              "text": "回调联调与交样"
+            },
+            "distance": 0.364119291305542
+          },
+          {
+            "chunk": {
+              "key": "MIN:1:1:line:186:193",
+              "id": "MIN",
+              "version": 1,
+              "page": 1,
+              "start": 186,
+              "end": 193,
+              "path": "",
+              "text": "调样本已延期。"
+            },
+            "distance": 0.3825940191745758
+          },
+          {
+            "chunk": {
+              "key": "MIN:1:2:line:30:53",
+              "id": "MIN",
+              "version": 1,
+              "page": 2,
+              "start": 30,
+              "end": 53,
+              "path": "",
+              "text": "本页记录脱敏回调样本的责任方、期限与验收方式。"
+            },
+            "distance": 0.402554452419281
+          },
+          {
+            "chunk": {
+              "key": "REQ:1:1:line:0:8",
+              "id": "REQ",
+              "version": 1,
+              "page": 1,
+              "start": 0,
+              "end": 8,
+              "path": "",
+              "text": "# 回调验收要求"
+            },
+            "distance": 0.416941374540329
+          }
+        ],
+        "manual": 0.32762509533763506
+      }
+    },
+    {
+      "loadMs": 332.2,
+      "peakKiB": 173628,
+      "details": {
+        "query": "PAY-103",
+        "encodeMs": 6.9,
+        "searchMs": 1.7,
+        "hits": [
+          {
+            "chunk": {
+              "key": "NEAR:1:1:line:30:52",
+              "id": "NEAR",
+              "version": 1,
+              "page": 1,
+              "start": 30,
+              "end": 52,
+              "path": "",
+              "text": "PAY-102。产品组负责补齐退款验收截图。"
+            },
+            "distance": 0.39374175667762756
+          },
+          {
+            "chunk": {
+              "key": "MIN:1:1:line:60:87",
+              "id": "MIN",
+              "version": 1,
+              "page": 1,
+              "start": 60,
+              "end": 87,
+              "path": "",
+              "text": "PAY-103。12月22日参会名单：测试组、产品组。"
+            },
+            "distance": 0.3997207283973694
+          },
+          {
+            "chunk": {
+              "key": "MIN:1:2:line:61:90",
+              "id": "MIN",
+              "version": 1,
+              "page": 2,
+              "start": 61,
+              "end": 90,
+              "path": "",
+              "text": "PAY-103。测试组须在12月22日前提供脱敏回调样本。"
+            },
+            "distance": 0.40561211109161377
+          },
+          {
+            "chunk": {
+              "key": "MIN:1:1:line:139:185",
+              "id": "MIN",
+              "version": 1,
+              "page": 1,
+              "start": 139,
+              "end": 185,
+              "path": "",
+              "text": "PAY-101、PAY-102 已完成。PAY-103 仍处于阻塞状态。交样登记显示，脱敏回"
+            },
+            "distance": 0.4138619303703308
+          },
+          {
+            "chunk": {
+              "key": "NEAR:1:1:line:0:29",
+              "id": "NEAR",
+              "version": 1,
+              "page": 1,
+              "start": 0,
+              "end": 29,
+              "path": "",
+              "text": "PAY-104。联调组须在12月23日前提供脱敏回调样本。"
+            },
+            "distance": 0.41817721724510193
+          }
+        ],
+        "manual": 0.3937416709774747
+      }
+    },
+    {
+      "loadMs": 320.3,
+      "peakKiB": 172068,
+      "details": {
+        "query": "联调用的示例数据该找哪个小组要？",
+        "encodeMs": 10.1,
+        "searchMs": 1.7,
+        "hits": [
+          {
+            "chunk": {
+              "key": "MIN:1:2:line:91:126",
+              "id": "MIN",
+              "version": 1,
+              "page": 2,
+              "start": 91,
+              "end": 126,
+              "path": "",
+              "text": "样本应包含成功和失败两种返回。交接时附上对应工单号，便于联调人员核对字"
+            },
+            "distance": 0.37972474098205566
+          },
+          {
+            "chunk": {
+              "key": "MIN:1:1:line:25:32",
+              "id": "MIN",
+              "version": 1,
+              "page": 1,
+              "start": 25,
+              "end": 32,
+              "path": "",
+              "text": "回调联调与交样"
+            },
+            "distance": 0.40192630887031555
+          },
+          {
+            "chunk": {
+              "key": "NEAR:1:1:line:0:29",
+              "id": "NEAR",
+              "version": 1,
+              "page": 1,
+              "start": 0,
+              "end": 29,
+              "path": "",
+              "text": "PAY-104。联调组须在12月23日前提供脱敏回调样本。"
+            },
+            "distance": 0.41391462087631226
+          },
+          {
+            "chunk": {
+              "key": "REQ:1:1:line:17:50",
+              "id": "REQ",
+              "version": 1,
+              "page": 1,
+              "start": 17,
+              "end": 50,
+              "path": "",
+              "text": "交付给联调人员的测试样本必须移除账户和联系方式，保留响应码和时序。"
+            },
+            "distance": 0.42603862285614014
+          },
+          {
+            "chunk": {
+              "key": "MIN:1:1:line:60:87",
+              "id": "MIN",
+              "version": 1,
+              "page": 1,
+              "start": 60,
+              "end": 87,
+              "path": "",
+              "text": "PAY-103。12月22日参会名单：测试组、产品组。"
+            },
+            "distance": 0.46007174253463745
+          }
+        ],
+        "manual": 0.3797248035061297,
+        "other": [
+          "COPY:1:1:line:17:50",
+          "OTHER:1:1:line:0:37",
+          "COPY:1:1:line:0:8",
+          "COPY:1:1:line:59:91",
+          "COPY:1:1:line:52:57",
+          "COPY:1:1:line:10:15"
+        ],
+        "before": 32,
+        "after": [
+          "NEAR:1:1:line:0:29",
+          "REQ:1:1:line:17:50",
+          "REQ:1:1:line:0:8",
+          "NEAR:1:1:line:30:52",
+          "REQ:1:1:line:59:91",
+          "REQ:1:1:line:52:57",
+          "REQ:1:1:line:10:15"
+        ]
+      }
+    },
+    {
+      "loadMs": 336.6,
+      "peakKiB": 174800,
+      "details": {
+        "query": "联调同事在等哪方交例子，最迟几号？",
+        "encodeMs": 12.9,
+        "searchMs": 2,
+        "hits": [
+          {
+            "chunk": {
+              "key": "MIN:1:1:line:25:32",
+              "id": "MIN",
+              "version": 1,
+              "page": 1,
+              "start": 25,
+              "end": 32,
+              "path": "",
+              "text": "回调联调与交样"
+            },
+            "distance": 0.38551172614097595
+          },
+          {
+            "chunk": {
+              "key": "MIN:1:2:line:91:126",
+              "id": "MIN",
+              "version": 1,
+              "page": 2,
+              "start": 91,
+              "end": 126,
+              "path": "",
+              "text": "样本应包含成功和失败两种返回。交接时附上对应工单号，便于联调人员核对字"
+            },
+            "distance": 0.389461874961853
+          },
+          {
+            "chunk": {
+              "key": "REQ:1:1:line:17:50",
+              "id": "REQ",
+              "version": 1,
+              "page": 1,
+              "start": 17,
+              "end": 50,
+              "path": "",
+              "text": "交付给联调人员的测试样本必须移除账户和联系方式，保留响应码和时序。"
+            },
+            "distance": 0.4261190891265869
+          },
+          {
+            "chunk": {
+              "key": "MIN:1:1:line:186:193",
+              "id": "MIN",
+              "version": 1,
+              "page": 1,
+              "start": 186,
+              "end": 193,
+              "path": "",
+              "text": "调样本已延期。"
+            },
+            "distance": 0.4370988607406616
+          },
+          {
+            "chunk": {
+              "key": "MIN:1:1:line:33:54",
+              "id": "MIN",
+              "version": 1,
+              "page": 1,
+              "start": 33,
+              "end": 54,
+              "path": "",
+              "text": "核对本周工单状态，区分参会记录和交付约定。"
+            },
+            "distance": 0.4396915137767792
+          }
+        ],
+        "manual": 0.3855115685859579
+      }
+    }
+  ],
+  "probe": {
+    "fingerprint": "59218c4b6be2d105f4fbbd508ad7a8a5c64e49028141b6af1ab8db6cb169d76b",
+    "rows": [
+      {
+        "query": "回调样本由谁负责，什么时候交？",
+        "key": "MIN:1:2:line:61:90",
+        "first": "MIN:1:2:line:91:126",
+        "distance": 0.4839882552623749,
+        "rank": 13,
+        "bm25": 6
+      },
+      {
+        "query": "PAY-103",
+        "key": "MIN:1:2:line:61:90",
+        "first": "NEAR:1:1:line:30:52",
+        "distance": 0.40561211109161377,
+        "rank": 3,
+        "bm25": 2
+      },
+      {
+        "query": "联调用的示例数据该找哪个小组要？",
+        "key": "MIN:1:2:line:61:90",
+        "first": "MIN:1:2:line:91:126",
+        "distance": 0.4818105101585388,
+        "rank": 8,
+        "bm25": null
+      },
+      {
+        "query": "联调同事在等哪方交例子，最迟几号？",
+        "key": "MIN:1:2:line:61:90",
+        "first": "MIN:1:1:line:25:32",
+        "distance": 0.534412682056427,
+        "rank": 10,
+        "bm25": 7
+      },
+      {
+        "query": "PAY-103 的脱敏回调样本最迟哪天由哪个部门提交？",
+        "key": "MIN:1:2:line:61:90",
+        "first": "NEAR:1:1:line:0:29",
+        "distance": 0.21167190372943878,
+        "rank": 2,
+        "bm25": 1
+      },
+      {
+        "query": "办理退钱时得记下哪些信息？",
+        "key": "REQ:1:1:line:59:91",
+        "first": "REQ:1:1:line:59:91",
+        "distance": 0.3134410083293915,
+        "rank": 1,
+        "bm25": 10
+      },
+      {
+        "query": "怎样去掉个人信息再交测试数据？",
+        "key": "REQ:1:1:line:17:50",
+        "first": "REQ:1:1:line:17:50",
+        "distance": 0.4195702373981476,
+        "rank": 1,
+        "bm25": 2
+      }
+    ]
+  }
+}
