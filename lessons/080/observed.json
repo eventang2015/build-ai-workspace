@@ -1,0 +1,81 @@
+{
+  "original": {
+    "operation": "26a58d22-c714-4589-8970-4f39ec53d78b",
+    "task": "c74dc033-ee98-4c32-982e-a54be54309a3",
+    "version": 4,
+    "digest": "190c915eb99138e570249ad1dcd2d4804e338e4592ebb0c715c46ce14705f1f1",
+    "approval": "22e3f7a8-1379-40eb-a0f9-d45c7c431fc5",
+    "target": "PAY",
+    "title": "跟进 PAY-103 脱敏回调样本",
+    "approver": "陈",
+    "state": "approved",
+    "ticket": null,
+    "receipt": null
+  },
+  "conflict": 409,
+  "changed": {
+    "operation": "463b220d-a4a4-4553-b3ee-3985ad13df09",
+    "task": "c74dc033-ee98-4c32-982e-a54be54309a3",
+    "version": 4,
+    "digest": "190c915eb99138e570249ad1dcd2d4804e338e4592ebb0c715c46ce14705f1f1",
+    "approval": "22e3f7a8-1379-40eb-a0f9-d45c7c431fc5",
+    "target": "PAY-QA",
+    "title": "跟进 PAY-103 脱敏回调样本",
+    "approver": null,
+    "state": "proposed",
+    "ticket": null,
+    "receipt": null
+  },
+  "pending": {
+    "operation": "463b220d-a4a4-4553-b3ee-3985ad13df09",
+    "task": "c74dc033-ee98-4c32-982e-a54be54309a3",
+    "version": 4,
+    "digest": "190c915eb99138e570249ad1dcd2d4804e338e4592ebb0c715c46ce14705f1f1",
+    "approval": "22e3f7a8-1379-40eb-a0f9-d45c7c431fc5",
+    "target": "PAY-QA",
+    "title": "跟进 PAY-103 脱敏回调样本",
+    "approver": "陈",
+    "state": "manual",
+    "ticket": null,
+    "receipt": null
+  },
+  "repeated": "manual",
+  "done": {
+    "operation": "463b220d-a4a4-4553-b3ee-3985ad13df09",
+    "task": "c74dc033-ee98-4c32-982e-a54be54309a3",
+    "version": 4,
+    "digest": "190c915eb99138e570249ad1dcd2d4804e338e4592ebb0c715c46ce14705f1f1",
+    "approval": "22e3f7a8-1379-40eb-a0f9-d45c7c431fc5",
+    "target": "PAY-QA",
+    "title": "跟进 PAY-103 脱敏回调样本",
+    "approver": "陈",
+    "state": "done",
+    "ticket": "PAY-QA-F1",
+    "receipt": "3ed7d22d-31e9-4c07-b38f-80e900075ea1"
+  },
+  "ticketCalls": [
+    {
+      "operation": "463b220d-a4a4-4553-b3ee-3985ad13df09",
+      "method": "POST",
+      "status": "committed-without-response"
+    },
+    {
+      "operation": "463b220d-a4a4-4553-b3ee-3985ad13df09",
+      "method": "GET",
+      "status": 503
+    },
+    {
+      "operation": "463b220d-a4a4-4553-b3ee-3985ad13df09",
+      "method": "GET",
+      "status": 200
+    }
+  ],
+  "receiver": {
+    "operation": "463b220d-a4a4-4553-b3ee-3985ad13df09",
+    "target": "PAY-QA",
+    "title": "跟进 PAY-103 脱敏回调样本",
+    "ticket": "PAY-QA-F1",
+    "receipt": "3ed7d22d-31e9-4c07-b38f-80e900075ea1"
+  },
+  "total": 1
+}

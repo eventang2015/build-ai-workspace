@@ -127,3 +127,9 @@ a:focus-visible,summary:focus-visible {outline-offset:2px}
 .friday-job {margin-top:14px;padding:14px;border-radius:12px;background:#f5f6fb;overflow-wrap:anywhere}
 .friday-job button {max-width:100%;white-space:normal;overflow-wrap:anywhere;text-align:left}
 .friday-job p {margin:8px 0}
+
+.followup {overflow-wrap:anywhere}
+.followup b {color:var(--accent)}
+.followup select {margin:8px}
+.followup [aria-live] {background:#f5f6fb;padding:16px;border-radius:12px}
+.followup [aria-live] p {margin:8px 0 0}

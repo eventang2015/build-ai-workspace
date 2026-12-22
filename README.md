@@ -1,12 +1,12 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [079 让项目助手按订阅生成周五草稿](lessons/079/README.md)**
+**当前快照 · [080 审批后只创建一张跟进工单](lessons/080/README.md)**
 
-让两个成员按各自的时区和触发条件订阅周五私稿。重复投递同一事件，再让一人在排队时退订，核对私稿和个人提醒的归属。
+在工作台为 PAY-103 申请一张跟进工单。改目标后重新审批，模拟测试端提交后丢响应，再按原操作号查回唯一一张工单。
 
 在完整快照根目录使用 [Node 24](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 和 [031](lessons/031/README.md) 准备 CPU 模型或导入资源。工作台依赖、手动试用与浏览器复验见本课。
 
-运行 `node qa/subscription.mjs`，应当能读到周五草稿，另一账号查不到它，退订后没有新提醒。重复生成时先核对时区和周期键。 需要 18081 端口时，先退出自己启动的工作台。
+运行 `node qa/followup.mjs`，首次提交后丢失响应，查询恢复应只看到一张工单。若仍待人工处理，先用原业务键查证。 需要 18081 端口时，先退出自己启动的工作台。
 
 ```sh
 npm ci
@@ -21,14 +21,15 @@ npm run pay -- --ticket PAY-103
 npm run brief -- --list
 npm run reports:check -- --fixed
 npm run team:check -- --fixed
-node --test workbench/identity.test.mjs
+node --test workbench/identity.test.mjs workbench/ticket-receiver.test.mjs
 npm run workspace
 ```
 
-在本机交互终端查看两家虚构企业的地址和临时口令。每次重启轮换口令，旧会话失效。不要转发终端输出。用 Ctrl+C 停止本次启动的服务。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/subscription.mjs`、`node qa/access.mjs` 和 `node qa/product.mjs`。
+在本机交互终端查看两家虚构企业的地址和临时口令。每次重启轮换口令，旧会话失效。不要转发终端输出。用 Ctrl+C 停止本次启动的服务。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/followup.mjs`、`node qa/access.mjs` 和 `node qa/product.mjs`。
 
 ## 选课与下载
 
+- [080 审批后只创建一张跟进工单](lessons/080/README.md)
 - [079 让项目助手按订阅生成周五草稿](lessons/079/README.md)
 - [078 把本地查工单工具接到分页服务](lessons/078/README.md)
 - [077 为同一审批任务选择恢复机制](lessons/077/README.md)

@@ -85,6 +85,13 @@
 | [lesson-076](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-076.zip) | `c45ad56ccb7a8024d26824b7b30cb2c463a03b73` | 通过 | 一致 | 248 根测试。消费后漏记回执再投只写一次，撤回先到时旧发布记为 stale，原链接被拒。工作台六人收件与重启通过 |
 | [lesson-077](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-077.zip) | `7f01005a6689bbfe95836e9d2c231be83e021e99` | 通过 | 一致 | 250 根测试及五项图测试。同稿直接路径尝试 2 次、队列 3 次，各一张交付回执，撤回后 403。终止接管、故障恢复和通知补投通过 |
 | [lesson-078](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-078.zip) | `ecd419df24fa24bd8d3b754777f4d73d7e98cc34` | 通过 | 一致 | 254 根测试。分页十次六次拦截，追加后再查为 3。MCP 详情与原数据一致，跨项目被拒，权限和工作台回归通过 |
+| [lesson-079](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-079.zip) | `a146ed17a7ce374c1618bcf953f6cabae8286de9` | 通过 | 一致 | 258 根测试。两人重复投递，退订后只剩一份私稿、一条提醒。跨人读取 404，长期偏好未变，无自动发布 |
+
+## [080 审批后只创建一张跟进工单](../lessons/080/README.md) · lesson-080
+
+- 前置 056、076、078。原理区分请求失败与业务未提交，技术使用独立回环写入与回执查询。工程将批准绑定到操作号和参数，未知结果挂起。产品从审核页发起和核实。个人项目演练维修申请改目标与丢响应。
+- [实测](../lessons/080/observed.json)周报 v4 的原答本批完成 2、阻塞 PAY-103、周首次完成 12。改目标返回 409，重新批准后一次 POST 丢响应，GET 503 转人工，再查 200。接收库只有 PAY-QA-F1，未发给团队。
+- 根测试 262 项、分块测试两项、本地身份测试两项、接收端测试两项通过。Edge 145.0.3800.82 在隔离教学库的工作台回归完成两份文档的权限隔离、偏好与遗忘、Word 读回（11,338 字节）。重启后原回执仍只有一张，六位接收人读到同版，访客被拒，恢复未再请求模型。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。下一课比较同一发布任务的三种协调机制。
 
 ## [079 让项目助手按订阅生成周五草稿](../lessons/079/README.md) · lesson-079
 

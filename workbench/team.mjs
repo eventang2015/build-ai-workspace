@@ -1,3 +1,5 @@
+import { initFollowups,followup,act } from '../src/followup.ts'
+import { tickets } from './ticket-receiver.mjs'
 import { changeRule,initSubscriptions,subscription } from '../src/subscriptions.ts'
 import { replay } from './friday.mjs'
 import { cancelMine } from '../src/reading-failure.ts'
@@ -10,7 +12,7 @@ import { localIdentity,configured } from './identity.mjs'
 import { initRiskReports,report,reportView } from '../src/risk-report.ts'
 import { initStudies,inquiry,plan,execute } from '../src/investigation.ts'
 import 'reflect-metadata'
-import { Controller, Get, Post, Inject, Req, Res, HttpException } from '@nestjs/common'
+import { Controller, All, Get, Post, Inject, Req, Res, HttpException } from '@nestjs/common'
 import { listen } from './http.mjs'
 import { openTeam, login, logout, LoginRequired, MissingTask, KeyConflict } from '../src/team.ts'
 import { readTask, taskService } from '../src/tasks.ts'
@@ -231,6 +233,15 @@ class TeamController {
   receive(req) {
     return respond(()=>receive(this.workspace(),bearer(req),req.params.id))
   }
+  followup(req) {
+    return respond(()=>{
+      if(!this.team.tickets) throw new ReportDenied()
+      const db=this.workspace(),token=bearer(req),task=req.params.id
+      if(req.method==='GET') return followup(db,token,task)
+      if(req.method!=='POST') throw new InvalidRequest('只接受 GET 或 POST')
+      return act(db,token,task,req.body,this.team.tickets.request)
+    })
+  }
   subscription(req) {
     return respond(()=>{
       if(!this.team.signIn) throw new ReportDenied()
@@ -317,6 +328,7 @@ for(const [name,route] of [['login',Post('login')],['logout',Post('logout')],
   ['freeze',Post('tasks/:id/v4')],['edition',Get('tasks/:id/v4')],['word',Get('tasks/:id/v4/word')],
   ['start',Post('jobs')],['events',Get('jobs/:id/events')],['cancel',Post('jobs/:id/cancel')],
   ['create',Post('tasks')],['read',Get('tasks/:id')],
+  ['followup',All('flows/:id/followup')],
   ['subscription',Get('subscription')],['subscribe',Post('subscription')],['friday',Post('subscription/replay')],
   ['home',Get('projects/:project')],['file',Get('projects/:project/files/:id')],
   ['health',Get('health')],['group',Post('files/team')],
@@ -328,6 +340,7 @@ Controller('api')(TeamController)
 
 export async function startTeam(path,engine,options={}) {
   const {encode,assets,tenant}=options
+  let receiver
   const db=openTeam(path,encode?openVectors:undefined)
   try {
     if(configured(db)&&!tenant) throw Error('本库只允许本地账号登录')
@@ -345,6 +358,7 @@ export async function startTeam(path,engine,options={}) {
       initLineage(db)
       initQueue(db)
       initSubscriptions(db)
+      initFollowups(db)
     }
     const policy=tenant?downloads(db):null
     const identity=tenant?await localIdentity(db,tenant):null
@@ -355,13 +369,17 @@ export async function startTeam(path,engine,options={}) {
       pending.add(work)
       work.catch(error=>console.error('异步任务停止',error.message)).finally(()=>pending.delete(work))
     }
-    const site=await listen([TeamController],[{provide:service,useValue:{signIn:identity?.signIn,policy,afterQueued:options.afterQueued,beforeSend:options.beforeSend,db,submit,encode,connections,track,engine}}],assets)
-    return {origin:site.origin,db,pending,policy,codes:identity?.codes,close:async()=>{
+    if(tenant) receiver=await tickets(path===':memory:'?path:path+'.tickets.sqlite',options.ticketFaults)
+    const site=await listen([TeamController],[{provide:service,useValue:{tickets:receiver,signIn:identity?.signIn,policy,afterQueued:options.afterQueued,beforeSend:options.beforeSend,db,submit,encode,connections,track,engine}}],assets)
+    return {origin:site.origin,db,pending,policy,ticketCalls:receiver?.calls,codes:identity?.codes,close:async()=>{
       for(const close of connections) close()
       try { await site.close(); await Promise.allSettled(pending) }
-      finally { db.close() }
+      finally { try {await receiver?.close()} finally {db.close()} }
     }}
-  } catch(error) {db.close();throw error}
+  } catch(error) {
+    try {await receiver?.close()} finally {db.close()}
+    throw error
+  }
 }
 
 async function run(engine) {

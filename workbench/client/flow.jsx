@@ -1,3 +1,4 @@
+import {Followup} from './followup.jsx'
 import {Investigation} from './investigation.jsx'
 import {useEffect,useRef,useState} from 'react'
 import {Contents} from './edition.jsx'
@@ -57,6 +58,8 @@ export function Flow({request,session,link}) {
         {record.approval&&<p>复核回执　{record.approval}</p>}
         {record.comment&&<p><a href={'#comment/'+record.comment}>查看本次批注</a></p>}
       </section>
+      {document.documentElement.dataset.tenant&&record.stage==='approved'&&
+        <Followup key={record.approval} {...{path,session,request,record}}/>}
       {record.receipt&&<section aria-label="调查核对回执">
         <h2>单 Agent 核对 · v{record.version}</h2>
         <p>首次完成 {record.receipt.draft.count} 项 · 交样方 {record.receipt.draft.owner} · 延期原因{record.receipt.draft.reason}</p>
