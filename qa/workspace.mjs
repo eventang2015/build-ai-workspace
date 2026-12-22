@@ -43,7 +43,10 @@ await withModel(card,async(readyMs,pid)=>{
       }
       try {
         await page.goto(site.origin)
+        const author=page.getByRole('button',{name:/作者/})
+        await author.waitFor()
         await page.keyboard.press('Tab')
+        assert.ok(await author.evaluate(button=>document.activeElement===button))
         await page.keyboard.press('Enter')
         await box('minutes.pdf').waitFor()
         await shot('home')

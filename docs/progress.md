@@ -54,6 +54,13 @@
 | [lesson-045](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-045.zip) | `22b7c2c018898183a3997f9555073d2fbf3a875c` | 通过 | 一致 | 170 测试、本机生成 12 项、3/5 覆盖及两种缺失、交样原答两字段拦截和撤权回归通过 |
 | [lesson-046](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-046.zip) | `fbf81dd1e591fcee27485d11fafc2e34da657460` | 通过 | 一致 | 173 测试、两端固定响应与六次真实生成、偏好恢复、非法项目零生成及覆盖回归通过 |
 | [lesson-047](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-047.zip) | `baf092cee12cab9bada1d3411377c9e7a6b8591d` | 通过 | 一致 | 177 测试、真实 CPU Qwen 与固定响应各八次并发，一任务一私稿，重启复查及越权阻断通过 |
+| [lesson-048](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-048.zip) | `3b1965e1fa3903b50c1964332e46020d7f88d52e` | 通过 | 一致 | 181 测试通过。首次键盘登录超时，同一下载副本原样复测通过，真实 BGE、CPU Qwen、Edge 选材和刷新换人均通过 |
+
+## [049 用 SSE 观察周报生成并处理断线取消](../lessons/049/README.md) · lesson-049
+
+- 前置 021、047、048。原理区分连接与任务，技术使用 SSE 和 SQLite，工程验证断点、会话隔离与终态，产品可见进度、可取消。个人项目做门店关页和取消对照。
+- Windows x64 / Node 24.21.0，183 测试与 2 项分块实验通过。本机 Edge、BGE、CPU Qwen 真实三轮六请求，游标 2 重连完整显示 1 至 6 各一次，关页仍保存，取消后迟到的原答 12 未写入，总计两份私稿。另一会话两项操作均 404。已保存稿 12 项，旧工作台、接口、覆盖和工单均通过。
+- 进程级外连限制，付费 API 费用 0。物理断网、低配、真人、异常退出接管与生产待验。下一课冻结五段私稿并导出 Word。
 
 ## [048 从只读页面到可以选资料的 React 工作台](../lessons/048/README.md) · lesson-048
 

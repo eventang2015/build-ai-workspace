@@ -1,4 +1,5 @@
 import {useState,useEffect,useRef} from 'react'
+import {subscribe} from './stream.mjs'
 import {createRoot} from 'react-dom/client'
 
 async function request(session,path,body,key) {
@@ -53,7 +54,13 @@ function Project({project,session,setProject}) {
   const [view,save]=useState()
   const [picks,choose]=useState([])
   const [draft,show]=useState()
-  const [busy,wait]=useState('')
+  const [pending,wait]=useState('')
+  const [active,start]=useState('')
+  const [steps,update]=useState([])
+  const [paused,pause]=useState(false)
+  const connection=useRef(null)
+  const busy=pending||active
+  useEffect(()=>()=>connection.current?.abort(),[])
   const [notice,note]=useState('')
   const [error,fail]=useState('')
   const [source,open]=useState()
@@ -87,20 +94,50 @@ function Project({project,session,setProject}) {
     })
   }
   function toggle(id) {
+    update([])
     choose(picks.includes(id)?picks.filter(v=>v!==id):[...picks,id])
     show(null)
     note('')
   }
+  async function watch(id,after) {
+    const controller=new AbortController()
+    connection.current=controller
+    pause(false)
+    fail('')
+    try {
+      const state=await subscribe(session,id,after,controller.signal,event=>update(list=>
+        list.some(r=>r.seq===event.seq)?list:[...list,event]))
+      start('')
+      if(state==='ready') {
+        await run('读取私稿',async()=>{
+          show((await api('tasks/'+id)).draft)
+          await refresh()
+          note('私稿已保存')
+        })
+      } else if(state==='cancelled') note('已取消，未保存私稿')
+      else fail('生成失败，请检查资料和本机服务')
+    } catch(e) {
+      pause(true)
+      if(!controller.signal.aborted) fail(e.message)
+    }
+  }
   async function generate() {
     show(null)
-    await run('正在核对工单与所选资料',async()=>{
-      const item=await api('tasks',{project,documents:picks},crypto.randomUUID())
-      if(item.state!=='ready') throw Error('生成尚未完成，请稍后刷新私稿列表')
-      show(item.draft)
-      await refresh()
-      note('私稿已保存')
+    update([])
+    await run('正在登记任务',async()=>{
+      const item=await api('jobs',{project,documents:picks},crypto.randomUUID())
+      start(item.id)
+      void watch(item.id,0)
     })
   }
+  function cancelJob() {
+    return run('正在取消',async()=>{
+      await api('jobs/'+active+'/cancel',{})
+      if(paused) void watch(active,steps.at(-1)?.seq??0)
+    })
+  }
+  const labels={registered:'已登记',tickets:'核对工单',retrieval:'检索资料',writing:'写稿',
+    verify:'核验',ready:'已保存',failed:'失败',cancelled:'已取消'}
   const read=id=>run('读取原文',async()=>open(await api(path+'/files/'+id)))
   const confirm=()=>run('更新偏好',async()=>{
     const pending=choice
@@ -110,6 +147,7 @@ function Project({project,session,setProject}) {
   })
   const reopen=id=>run('打开私稿',async()=>{
     show(null)
+    update([])
     const task=await api('tasks/'+id)
     show(task.draft)
     choose([])
@@ -120,7 +158,7 @@ function Project({project,session,setProject}) {
     <div className="intro"><div><h1>周报工作台</h1><p>2026 年 12 月 14 日 — 12 月 20 日　·　上海时间</p></div>
       <label>当前项目 <select aria-label="当前项目" value={project} onChange={e=>setProject(e.target.value)}>
         {session.projects.map(p=><option key={p}>{p}</option>)}</select></label></div>
-    <div className="feedback" role="status">{busy||notice}</div>
+    <div className="feedback" role="status">{pending||notice}</div>
     {error&&<p role="alert">{error}</p>}
     {view&&project==='OPS'&&<section><h2>OPS 项目</h2><p>此项目暂无资料，周报仅在 PAY 开放。</p></section>}
     {view&&project==='PAY'&&<div className="columns">
@@ -147,13 +185,24 @@ function Project({project,session,setProject}) {
       </div>
       <div className="stack">
         <section className="paper"><div className="row"><h2 ref={preview} tabIndex={-1}>周报预览</h2><small>仅本人可见</small></div>
+          {(active||steps.length>0)&&<div className="progress">
+            <ol aria-label="生成进度" aria-live="polite">{steps.map(e=>
+              <li key={e.seq} data-seq={e.seq}>{e.seq} {labels[e.step]}</li>)}</ol>
+            {active&&<>
+              <p>任务 {active.slice(0,8)} · {paused?'进度已断开，任务仍可能运行':'正在接收进度'}</p>
+              <div className="actions">
+                {paused?<button onClick={()=>watch(active,steps.at(-1)?.seq??0)}>重新连接</button>:
+                  <button onClick={()=>connection.current?.abort()}>断开进度</button>}
+                <button disabled={!!pending} onClick={cancelJob}>取消任务</button>
+              </div></>}
+          </div>}
           {draft?<article>
             <p className="kicker">私稿 {draft.draftId.slice(0,8)} · {draft.snapshot} · {draft.sources.length} 个来源</p>
             <div className="metric">首次完成 <strong>{draft.count}</strong> 项</div>
             <pre>{draft.markdown.split('\n').slice(1).join('\n')}</pre>
             <h3>核对资料</h3><div className="actions">{draft.citations?.map(c=>
               <button key={c.key} disabled={!!busy} onClick={()=>read(c.id)}>{c.file} · 第 {c.page} 页</button>)}</div>
-          </article>:<div className="empty">
+          </article>:active?null:<div className="empty">
             <svg width="108" height="98" viewBox="0 0 108 98" aria-hidden="true">
               <rect x="14" y="13" width="60" height="72" rx="7" transform="rotate(-10 44 49)" fill="#dbd6fb"/>
               <rect x="31" y="6" width="60" height="78" rx="7" fill="white" stroke="#6757d5" strokeWidth="2"/>

@@ -35,6 +35,19 @@ export function openTeam(path:string,connect=(file:string)=>new DatabaseSync(fil
         body TEXT NOT NULL CHECK(json_valid(body)),bindings TEXT NOT NULL CHECK(json_valid(bindings))
       ) STRICT`)
     transaction(db,()=>{
+      const columns=db.prepare("PRAGMA table_info('tasks_weekly')").all().map(r=>r.name)
+      if(!columns.includes('control_digest')) db.exec('ALTER TABLE tasks_weekly ADD COLUMN control_digest TEXT')
+      if(!columns.includes('stop_reason')) db.exec(`ALTER TABLE tasks_weekly ADD COLUMN stop_reason TEXT
+        CHECK(stop_reason IS NULL OR (state='failed' AND stop_reason='cancelled'))`)
+      db.exec(`CREATE TABLE IF NOT EXISTS task_events(
+        task TEXT REFERENCES tasks_weekly(id),seq INTEGER CHECK(seq>0),step TEXT NOT NULL,
+        PRIMARY KEY(task,seq)
+      ) STRICT;
+      CREATE TRIGGER IF NOT EXISTS final_weekly BEFORE UPDATE OF state,stop_reason ON tasks_weekly
+        WHEN old.state<>'running' BEGIN SELECT RAISE(ABORT,'任务已结束'); END;
+      CREATE TRIGGER IF NOT EXISTS final_progress BEFORE INSERT ON task_events
+        WHEN EXISTS(SELECT 1 FROM task_events WHERE task=new.task AND step IN ('ready','failed','cancelled'))
+        BEGIN SELECT RAISE(ABORT,'进度已结束'); END;`)
       if(db.prepare('SELECT 1 FROM accounts LIMIT 1').get()) return
       db.exec(`INSERT INTO accounts VALUES('author','林'),('member','陈'),('guest','访客');
         INSERT INTO memberships VALUES('林','PAY'),('陈','PAY'),('林','OPS')`)
@@ -50,7 +63,7 @@ export function openTeam(path:string,connect=(file:string)=>new DatabaseSync(fil
   } catch(error) { db.close();throw error }
 }
 
-function digest(token:string) {
+export function sessionDigest(token:string) {
   return createHash('sha256').update(token).digest('hex')
 }
 
@@ -62,18 +75,18 @@ export function login(db:DatabaseSync,input:unknown) {
   if(!account) throw new LoginRequired()
   const token=randomBytes(32).toString('hex')
   const user=String(account.user)
-  db.prepare('INSERT INTO sessions VALUES(?,?,?)').run(digest(token),user,Date.now()+3600000)
+  db.prepare('INSERT INTO sessions VALUES(?,?,?)').run(sessionDigest(token),user,Date.now()+3600000)
   const projects=db.prepare('SELECT project FROM memberships WHERE user=? ORDER BY project DESC')
     .all(user).map(r=>String(r.project))
   return {token,user,projects}
 }
 
 export function logout(db:DatabaseSync,token:string) {
-  db.prepare('DELETE FROM sessions WHERE digest=?').run(digest(token))
+  db.prepare('DELETE FROM sessions WHERE digest=?').run(sessionDigest(token))
 }
 
 export function sessionUser(db:DatabaseSync,token:string) {
-  const row=db.prepare('SELECT user FROM sessions WHERE digest=? AND expires>?').get(digest(token),Date.now())
+  const row=db.prepare('SELECT user FROM sessions WHERE digest=? AND expires>?').get(sessionDigest(token),Date.now())
   if(!row) throw new LoginRequired()
   return String(row.user)
 }

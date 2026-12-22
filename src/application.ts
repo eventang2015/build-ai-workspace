@@ -36,7 +36,8 @@ export function identifiers() {
 export type Engine={mode:'qwen'|'fixed',invoke:typeof complete}
 export const local:Engine={mode:'qwen',invoke:complete}
 
-export function createReports(db:DatabaseSync,engine:Engine=local,encode?:Encode) {
+export function createReports(db:DatabaseSync,engine:Engine=local,encode?:Encode,
+  progress?:(stage:'tickets'|'retrieval'|'writing'|'verify')=>void) {
   return async function generate(scope:Subject,input:unknown,ids=identifiers()) {
     const {project,first,documents:picks}=parseReport(input,!!encode)
     if(scope.project!==project) throw new ReportDenied('无权生成')
@@ -53,6 +54,7 @@ export function createReports(db:DatabaseSync,engine:Engine=local,encode?:Encode
     }
 
     // 旧 Skill 只提供阻塞事实。新指标来自独立事件表。
+    progress?.('tickets')
     const status=await runTask({kind:'draft',sample:'pay'},async(messages,schema,signal)=>{
       check()
       return (await engine.invoke(messages,{schema,signal})).content
@@ -64,6 +66,7 @@ export function createReports(db:DatabaseSync,engine:Engine=local,encode?:Encode
        issue!=='- PAY-103 · 脱敏回调样本已延期。 [D v'+detail.version+']') throw Error('阻塞记录与快照不一致')
 
     if(picks && encode) {
+      progress?.('retrieval')
       const citations=await retrieveSelected(db,scope,picks,encode)
       check()
       const messages=weekMessages(snap.current)
@@ -72,8 +75,10 @@ export function createReports(db:DatabaseSync,engine:Engine=local,encode?:Encode
         ...(pref.from==='已保存'?{顺序偏好:pref.first}:{})})
       if(engine.mode==='qwen' && await measureChat(messages)+64>2048) throw new InvalidRequest('请缩短文档或减少选择')
       check()
+      progress?.('writing')
       const response=await engine.invoke(messages,{maxTokens:64})
       check()
+      progress?.('verify')
       const delivered=deliverWeek(snap.current,response.content)
       const risk='[D v'+detail.version+'] '+detail.body+'\n[T17-E1] '+snap.sources[2].body+'延期原因未核实。'
       const sections=pref.first==='risk'?[risk,delivered.report]:[delivered.report,risk]

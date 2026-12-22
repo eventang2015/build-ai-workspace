@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [048 从只读页面到可以选资料的 React 工作台](lessons/048/README.md)**
+**当前快照 · [049 用 SSE 观察周报生成并处理断线取消](lessons/049/README.md)**
 
-选择教学成员林，上传 [release.md](lessons/048/release.md)，只勾选这一份，生成周报并重开私稿。只用虚构资料。
+选择林和 retention.md，在生成过程中断开进度再连接，另做一次关页与一次取消，核对私稿数。
 
 在完整快照根目录使用 [Node 24](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 和 [031](lessons/031/README.md) 准备 CPU 模型或导入资源。工作台依赖、手动试用与浏览器复验见本课。
 
@@ -22,10 +22,11 @@ npm run team:check -- --fixed
 npm run workspace
 ```
 
-打开终端打印的地址。选材后核对本期 12 项、延期原因未核实和新资料编号 JH82。Ctrl+C 停止本次服务。已有 Edge 可另运行 `npm ci --prefix qa --ignore-scripts` 和 `node qa/workspace.mjs`。
+打开终端打印的地址。用 Ctrl+C 停止自己启动的服务。有本机 Edge 时运行 `npm ci --prefix qa --ignore-scripts`，再依次执行 `node qa/progress.mjs`、`node --test qa/frames.test.mjs` 和 `node qa/workspace.mjs`。
 
 ## 选课与下载
 
+- [049 用 SSE 观察周报生成并处理断线取消](lessons/049/README.md)
 - [048 从只读页面到可以选资料的 React 工作台](lessons/048/README.md)
 - [047 在 SQLite 中保存会话、任务和幂等请求](lessons/047/README.md)
 - [046 把命令行周报提炼成可复用的应用服务](lessons/046/README.md)

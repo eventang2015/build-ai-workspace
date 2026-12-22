@@ -1,5 +1,5 @@
 import 'reflect-metadata'
-import { Controller, Get, Post, Inject, Req, HttpException } from '@nestjs/common'
+import { Controller, Get, Post, Inject, Req, Res, HttpException } from '@nestjs/common'
 import { listen } from './http.mjs'
 import { openTeam, login, logout, LoginRequired, MissingTask, KeyConflict } from '../src/team.ts'
 import { readTask, taskService } from '../src/tasks.ts'
@@ -13,6 +13,8 @@ import { fixed } from '../lessons/046/sample.mjs'
 import { withModel } from '../scripts/session.ts'
 import { selectModel } from '../scripts/local.ts'
 
+import { stream } from './stream.mjs'
+import { cancel } from '../src/progress.ts'
 const service=Symbol('team')
 
 function bearer(req) {
@@ -53,6 +55,18 @@ class TeamController {
       return this.team.submit(bearer(req),req.headers['idempotency-key'],req.body)
     })
   }
+  start(req) {
+    return respond(()=>{
+      this.workspace()
+      return this.team.submit(bearer(req),req.headers['idempotency-key'],req.body,this.team.track)
+    })
+  }
+  events(req,res) {
+    return respond(()=>stream(this.workspace(),bearer(req),req,res,this.team.connections))
+  }
+  cancel(req) {
+    return respond(()=>cancel(this.workspace(),bearer(req),req.params.id))
+  }
   home(req) {
     return respond(()=>projectView(this.workspace(),bearer(req),req.params.project))
   }
@@ -84,7 +98,9 @@ class TeamController {
 
 Inject(service)(TeamController,undefined,0)
 const proto=TeamController.prototype
+Res()(proto,'events',1)
 for(const [name,route] of [['login',Post('login')],['logout',Post('logout')],
+  ['start',Post('jobs')],['events',Get('jobs/:id/events')],['cancel',Post('jobs/:id/cancel')],
   ['create',Post('tasks')],['read',Get('tasks/:id')],
   ['home',Get('projects/:project')],['file',Get('projects/:project/files/:id')],
   ['upload',Post('files')],['preference',Post('projects/:project/preference')]]) {
@@ -99,8 +115,18 @@ export async function startTeam(path,engine,options={}) {
   try {
     if(encode) await prepareFiles(db,encode)
     const submit=taskService(db,engine,encode)
-    const site=await listen([TeamController],[{provide:service,useValue:{db,submit,encode}}],assets)
-    return {origin:site.origin,db,close:async()=>{try {await site.close()} finally {db.close()}}}
+    const connections=new Set()
+    const pending=new Set()
+    function track(work) {
+      pending.add(work)
+      work.catch(error=>console.error('异步任务停止',error.message)).finally(()=>pending.delete(work))
+    }
+    const site=await listen([TeamController],[{provide:service,useValue:{db,submit,encode,connections,track}}],assets)
+    return {origin:site.origin,db,pending,close:async()=>{
+      for(const close of connections) close()
+      try { await site.close(); await Promise.allSettled(pending) }
+      finally { db.close() }
+    }}
   } catch(error) {db.close();throw error}
 }
 
