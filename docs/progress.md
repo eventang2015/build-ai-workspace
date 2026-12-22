@@ -94,6 +94,13 @@
 | [lesson-085](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-085.zip) | `106ca879651619244213d130d10db65c6fd7736e` | 通过 | 一致 | 270 根测试。三版提示逐题评分，回退六题判定恢复。权限与工作台回归通过 |
 | [lesson-086](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-086.zip) | `bc4798734499b55898acf7b4dafee0d44400f1d2` | 通过 | 一致 | 272 根测试。四组三次对照均未答对，检索遗漏与输入丢失按记录区分。权限和工作台通过 |
 | [lesson-087](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-087.zip) | `02c4f9482bc788dfdd8806e7dc0a7ee96bbb8816` | 通过 | 一致 | 275 根测试。首十条后恢复九十条，开发目录与两份独立 ZIP 的百项判定逐条一致。配置追踪、权限与工作台通过 |
+| [lesson-088](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-088.zip) | `2017a86fdd7d0eadc38878c68437c6f6404491dd` | 通过 | 一致 | 275 根测试，四项 Python 测试。独立 CPU 环境安装、两种语言编号、掩码拒绝与工作台通过 |
+
+## [089 用一个小分类器跑通训练循环](../lessons/089/README.md) · lesson-089
+
+- 前置 004、009、088。原理推导首步梯度，技术共用分类与下一词损失，工程用零学习率和独立样本对照。产品保持原配置，个人项目识别缺失的改约信息。
+- [实测](../lessons/089/observed.json)首步权重由 0 变为约 0.05，零学习率组保持 0。第 32 轮训练错误为 0 和 3，检查集分别误报 H 和漏掉 G。两对下一词命中，三项 Python 测试通过。
+- 根测试 275 项、分块测试两项、本地身份测试两项、接收端测试两项、发布资源测试两项、追踪测试两项通过。Edge 145.0.3800.82 在隔离教学库的工作台回归完成两份文档的权限隔离、偏好与遗忘、Word 读回（11,339 字节）。重启后原回执仍只有一张，六位接收人读到同版，访客被拒，恢复未再请求模型。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。下一课按事件切分并冻结词表。
 
 ## [088 从 TypeScript 数组到 Python 张量](../lessons/088/README.md) · lesson-088
 

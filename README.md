@@ -1,18 +1,17 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [088 从 TypeScript 数组到 Python 张量](lessons/088/README.md)**
+**当前快照 · [089 用一个小分类器跑通训练循环](lessons/089/README.md)**
 
-从两张长短不同的交接单开始，在 TypeScript 与 Python 中逐字对号。给短行补齐空位，再用掩码标出可以计分的下一词。
+手算一个权重的梯度，对照两种学习率，再把同一套损失用于预测下一个词。用未参与更新的四张交接单检查误报和漏报。
 
-先使用 [Windows x64、Python 3.11 与 CPU 包](training/README.md) 建立独立环境。两行张量预期是 2 × 15，有效长度 7 和 15。测试会故意让掩码少一列并验证拒绝。若行列相反，检查 batch_first。 以下命令从完整快照根目录运行。
+先使用 [Windows x64、Python 3.11 与 CPU 包](training/README.md) 建立独立环境。学习率 0.3 时首步高风险权重应为 0.05，学习率为零时仍是 0。若分数不变，按顺序查梯度、学习率、更新调用。 以下命令从完整快照根目录运行。
 
 ```powershell
 $env:PYTHONUTF8 = '1'
 $env:PYTHONDONTWRITEBYTECODE = '1'
 $py = (Resolve-Path .local/learn/Scripts/python.exe).Path
-node lessons/088/array.ts
-& $py -m training.batch
-& $py -m unittest discover -s lessons/088 -v
+& $py -m training.step
+& $py -m unittest discover -s lessons/089 -v
 ```
 
 结束 Python 实验后再启动工作台。在完整快照根目录使用 [Node 24](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 和 [031](lessons/031/README.md) 准备 CPU 模型或导入资源。工作台依赖、手动试用与浏览器复验见本课。
@@ -38,6 +37,7 @@ npm run workspace
 
 ## 选课与下载
 
+- [089 用一个小分类器跑通训练循环](lessons/089/README.md)
 - [088 从 TypeScript 数组到 Python 张量](lessons/088/README.md)
 - [087 为风险分类建立微调前基线](lessons/087/README.md)
 - [086 用单变量实验定位系统瓶颈](lessons/086/README.md)
