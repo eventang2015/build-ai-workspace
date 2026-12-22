@@ -1,0 +1,221 @@
+{
+  "source": "synthetic",
+  "pairs": [
+    {
+      "id": "S01",
+      "person": "甲",
+      "cycle": 1,
+      "kind": "周报",
+      "first": "manual",
+      "expected": 12,
+      "manual": {
+        "prepare": 180,
+        "draft": 1320,
+        "wait": 0,
+        "check": 240,
+        "rework": 60,
+        "takeover": 0,
+        "delivered": 12
+      },
+      "ai": {
+        "prepare": 190,
+        "draft": 150,
+        "wait": 80,
+        "check": 320,
+        "rework": 160,
+        "takeover": 0,
+        "delivered": 12,
+        "raw": 12
+      }
+    },
+    {
+      "id": "S02",
+      "person": "甲",
+      "cycle": 2,
+      "kind": "周报",
+      "first": "ai",
+      "expected": 15,
+      "manual": {
+        "prepare": 180,
+        "draft": 1380,
+        "wait": 0,
+        "check": 300,
+        "rework": 140,
+        "takeover": 0,
+        "delivered": 15
+      },
+      "ai": {
+        "prepare": 150,
+        "draft": 100,
+        "wait": 70,
+        "check": 220,
+        "rework": 160,
+        "takeover": 0,
+        "delivered": 15,
+        "raw": 15
+      }
+    },
+    {
+      "id": "S03",
+      "person": "乙",
+      "cycle": 1,
+      "kind": "周报",
+      "first": "ai",
+      "expected": 12,
+      "manual": {
+        "prepare": 100,
+        "draft": 360,
+        "wait": 0,
+        "check": 110,
+        "rework": 30,
+        "takeover": 0,
+        "delivered": 12
+      },
+      "ai": {
+        "prepare": 100,
+        "draft": 80,
+        "wait": 40,
+        "check": 170,
+        "rework": 150,
+        "takeover": 0,
+        "delivered": 12,
+        "raw": 12
+      }
+    },
+    {
+      "id": "S04",
+      "person": "乙",
+      "cycle": 2,
+      "kind": "周报",
+      "first": "manual",
+      "expected": 15,
+      "manual": {
+        "prepare": 110,
+        "draft": 410,
+        "wait": 0,
+        "check": 130,
+        "rework": 50,
+        "takeover": 0,
+        "delivered": 15
+      },
+      "ai": {
+        "prepare": 100,
+        "draft": 55,
+        "wait": 45,
+        "check": 170,
+        "rework": 190,
+        "takeover": 0,
+        "delivered": 15,
+        "raw": 15
+      }
+    },
+    {
+      "id": "S05",
+      "person": "丙",
+      "cycle": 1,
+      "kind": "周报",
+      "first": "manual",
+      "expected": 12,
+      "manual": {
+        "prepare": 60,
+        "draft": 240,
+        "wait": 0,
+        "check": 90,
+        "rework": 10,
+        "takeover": 0,
+        "delivered": 12
+      },
+      "ai": {
+        "prepare": 80,
+        "draft": 50,
+        "wait": 40,
+        "check": 170,
+        "rework": 140,
+        "takeover": 0,
+        "delivered": 12,
+        "raw": 12
+      }
+    },
+    {
+      "id": "S06",
+      "person": "丙",
+      "cycle": 2,
+      "kind": "周报",
+      "first": "ai",
+      "expected": 15,
+      "manual": {
+        "prepare": 80,
+        "draft": 260,
+        "wait": 0,
+        "check": 90,
+        "rework": 20,
+        "takeover": 0,
+        "delivered": 15
+      },
+      "ai": {
+        "prepare": 80,
+        "draft": 50,
+        "wait": 50,
+        "check": 140,
+        "rework": 120,
+        "takeover": 280,
+        "delivered": 15,
+        "raw": 12
+      }
+    },
+    {
+      "id": "S07",
+      "person": "丁",
+      "cycle": 1,
+      "kind": "周报",
+      "first": "ai",
+      "expected": 12,
+      "manual": {
+        "prepare": 60,
+        "draft": 240,
+        "wait": 0,
+        "check": 90,
+        "rework": 10,
+        "takeover": 0,
+        "delivered": 12
+      },
+      "ai": {
+        "prepare": 60,
+        "draft": 35,
+        "wait": 35,
+        "check": 50,
+        "rework": 20,
+        "takeover": 0,
+        "delivered": 11,
+        "raw": 11
+      }
+    },
+    {
+      "id": "S08",
+      "person": "丁",
+      "cycle": 2,
+      "kind": "周报",
+      "first": "manual",
+      "expected": 15,
+      "manual": {
+        "prepare": 50,
+        "draft": 200,
+        "wait": 0,
+        "check": 80,
+        "rework": 20,
+        "takeover": 0,
+        "delivered": 15
+      },
+      "ai": {
+        "prepare": 70,
+        "draft": 50,
+        "wait": 40,
+        "check": 135,
+        "rework": 90,
+        "takeover": 0,
+        "delivered": 15,
+        "raw": 15
+      }
+    }
+  ]
+}
