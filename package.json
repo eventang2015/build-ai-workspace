@@ -24,10 +24,14 @@
     "skills": "node lessons/023/run.ts",
     "desk": "node src/desk.ts --web",
     "pay": "node src/desk.ts",
-    "handoff": "node lessons/027/run.ts"
+    "handoff": "node lessons/027/run.ts",
+    "library": "node lessons/028/load.ts"
   },
   "devDependencies": {
     "@types/node": "24.10.1",
     "typescript": "5.9.3"
+  },
+  "dependencies": {
+    "unpdf": "3.1.0"
   }
 }

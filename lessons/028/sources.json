@@ -1,0 +1,6 @@
+[
+  {"id":"REQ","version":1,"file":"requirements.md","project":"PAY","audience":"team"},
+  {"id":"MIN","version":1,"file":"minutes.pdf","project":"PAY","audience":"team"},
+  {"id":"IMG","version":1,"file":"scan.pdf","project":"PAY","audience":"team"},
+  {"id":"COPY","version":1,"file":"requirements.md","project":"OPS","audience":"audit"}
+]

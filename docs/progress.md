@@ -33,6 +33,13 @@
 | [lesson-024](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-024.zip) | `9613a0978ec0975a04da111e5fecd3f2b655720f` | 通过 | 一致 | 94 主测试与 6 框架测试、未装框架时手写入口、双路径真实生成对照通过 |
 | [lesson-025](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-025.zip) | `85b51ea3a6968300c9206391871e9810095f6834` | 通过 | 一致 | 96 主测试与 7 框架测试、26 条流程配对重跑和评分复算通过 |
 | [lesson-026](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-026.zip) | `e6cac33f0375dd19b77e4517d04b750b2d319d66` | 通过 | 一致 | 98 测试、真实命令行与 Edge 双样本、五档宽度和断连清空通过 |
+| [lesson-027](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-027.zip) | `d6eb1d04ec7cd8130600dcf500609b92c4497555` | 通过 | 一致 | 102 测试、真实 Qwen 三组依据对照、手选 CLI 与无依据回归通过 |
+
+## [028 让需求文档与会议纪要带着出处入库](../lessons/028/README.md) · lesson-028
+
+- 前置 027。原理区分来源、版本和指纹。技术采用 unpdf 与 node:sqlite。工程验证事务回滚、重导、撤回和新版空白。产品新增 `npm run library` 与 `npm run library -- read`，手选入口暂保留。个人项目给同文副本画分组可见表。
+- Windows x64 / Node 24.21.0 / SQLite 3.53.4。104 测试通过。4 份档案 5 页，PAY 可读 3 页，OPS 可读 1 页，IMG 待识别。工具实查 PAY-103 来源 D。显式模拟回归 2 项完成。扩展 WinRT 本机中文 OCR 识别出页码对应的文字，工单号有误，未纳入正文。
+- 无模型调用、无外部费用。登录、复杂排版、真人与生产效果待验。下一课对比片段边界。
 
 ## [027 先用一段纪要回答谁负责交样](../lessons/027/README.md) · lesson-027
 
