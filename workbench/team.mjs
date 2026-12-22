@@ -1,3 +1,5 @@
+import { initAccess,requireAccess } from '../src/access.ts'
+import { showDocument } from '../src/review.ts'
 import { localIdentity,configured } from './identity.mjs'
 import { initRiskReports,report,reportView } from '../src/risk-report.ts'
 import { initStudies,inquiry,plan,execute } from '../src/investigation.ts'
@@ -93,6 +95,10 @@ class TeamController {
   }
   word(req,res) {
     return respond(async()=>{
+      if(this.team.signIn) {
+        const {user}=member(this.workspace(),bearer(req),'PAY')
+        requireAccess(this.workspace(),user,req.params.id,4,'export')
+      }
       const bytes=await exportWord(this.workspace(),bearer(req),req.params.id,4)
       res.setHeader('Content-Type','application/vnd.openxmlformats-officedocument.wordprocessingml.document')
       res.setHeader('Content-Disposition','attachment; filename="PAY-v4.docx"')
@@ -109,6 +115,12 @@ class TeamController {
     if(req.body?.report===true)
       return respond(()=>report(this.workspace(),bearer(req),req.params.id,req.body,this.team.engine))
     return respond(()=>execute(this.workspace(),bearer(req),req.params.id,req.body))
+  }
+  document(req) {
+    return respond(()=>{
+      if(!this.team.signIn) throw new ReportDenied()
+      return showDocument(this.workspace(),bearer(req),req.params.id,Number(req.params.version))
+    })
   }
   flows(req) {
     return respond(()=>queue(this.workspace(),bearer(req)))
@@ -235,6 +247,7 @@ Res()(proto,'word',1)
 for(const [name,route] of [['login',Post('login')],['logout',Post('logout')],
   ['investigation',Get('flows/:id/study')],['proposeQuery',Post('flows/:id/plan')],
   ['executeQuery',Post('flows/:id/query')],
+  ['document',Get('documents/:id/:version')],
   ['flows',Get('flows')],['flow',Get('flows/:id')],['decide',Post('flows/:id')],
   ['thread',Get('threads/:id/:version')],['comment',Post('threads/:id/:version/comments')],
   ['edit',Post('threads/:id/:version/edit')],['anchor',Get('comments/:id')],
@@ -267,6 +280,7 @@ export async function startTeam(path,engine,options={}) {
       initStudies(db)
       initRiskReports(db)
     }
+    if(tenant) initAccess(db)
     const identity=tenant?await localIdentity(db,tenant):null
     const submit=taskService(db,engine,encode)
     const connections=new Set()

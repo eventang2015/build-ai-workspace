@@ -1,0 +1,129 @@
+[
+  {
+    "phase": "baseline",
+    "account": "author",
+    "act": "read",
+    "status": 200,
+    "reason": "策略通过"
+  },
+  {
+    "phase": "baseline",
+    "account": "author",
+    "act": "review",
+    "status": 403,
+    "reason": "角色不允许"
+  },
+  {
+    "phase": "baseline",
+    "account": "author",
+    "act": "export",
+    "status": 200,
+    "bytes": 11328,
+    "reason": "策略通过"
+  },
+  {
+    "phase": "baseline",
+    "account": "member",
+    "act": "read",
+    "status": 200,
+    "reason": "策略通过"
+  },
+  {
+    "phase": "baseline",
+    "account": "member",
+    "act": "review",
+    "status": 201,
+    "reason": "策略通过"
+  },
+  {
+    "phase": "baseline",
+    "account": "member",
+    "act": "export",
+    "status": 403,
+    "reason": "角色不允许"
+  },
+  {
+    "phase": "baseline",
+    "account": "reader1",
+    "act": "read",
+    "status": 200,
+    "reason": "策略通过"
+  },
+  {
+    "phase": "baseline",
+    "account": "reader1",
+    "act": "review",
+    "status": 403,
+    "reason": "角色不允许"
+  },
+  {
+    "phase": "baseline",
+    "account": "reader1",
+    "act": "export",
+    "status": 403,
+    "reason": "角色不允许"
+  },
+  {
+    "phase": "department",
+    "account": "reader1",
+    "act": "read",
+    "status": 403,
+    "reason": "明确拒绝"
+  },
+  {
+    "phase": "department",
+    "account": "reader1",
+    "act": "review",
+    "status": 403,
+    "reason": "明确拒绝"
+  },
+  {
+    "phase": "department",
+    "account": "reader1",
+    "act": "export",
+    "status": 403,
+    "reason": "明确拒绝"
+  },
+  {
+    "phase": "clearance",
+    "account": "member",
+    "act": "read",
+    "status": 403,
+    "reason": "密级不足"
+  },
+  {
+    "phase": "clearance",
+    "account": "member",
+    "act": "review",
+    "status": 403,
+    "reason": "密级不足"
+  },
+  {
+    "phase": "clearance",
+    "account": "member",
+    "act": "export",
+    "status": 403,
+    "reason": "角色不允许"
+  },
+  {
+    "phase": "restored",
+    "account": "member",
+    "act": "read",
+    "status": 200,
+    "reason": "策略通过"
+  },
+  {
+    "phase": "restored",
+    "account": "member",
+    "act": "review",
+    "status": 201,
+    "reason": "策略通过"
+  },
+  {
+    "phase": "restored",
+    "account": "member",
+    "act": "export",
+    "status": 403,
+    "reason": "角色不允许"
+  }
+]

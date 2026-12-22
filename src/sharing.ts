@@ -1,3 +1,4 @@
+import { requireAccess,permits } from './access.ts'
 import type { Encode } from './revisions.ts'
 import { consistent } from './correction.ts'
 import { upload,selected } from './selection.ts'
@@ -73,6 +74,7 @@ function plan(db:DatabaseSync,token:string,task:string,version=4) {
   const replacement=db.prepare("SELECT 1 FROM evidence_snapshot WHERE project=? AND owner=? AND id='C51-R1'")
     .get(frozen.item.project,frozen.item.author)
   const policy=classify(db,frozen.item)
+  if(!recipients.every(user=>permits(db,user,task,version,'read'))) policy.action='stop'
   if(!consistent(db,frozen.item) || (replacement && frozen.item.snapshot==='C51')) policy.action='stop'
   if(version!==currentVersion(db,task) || (version!==4 && policy.action==='rebuild')) policy.action='stop'
   const approval=policy.action==='confirm'?effective(db,frozen.item,frozen.digest):null
@@ -141,6 +143,7 @@ export function receive(db:DatabaseSync,token:string,id:string) {
     const item=JSON.parse(payload) as Edition
     if(item.project!==project || item.task!==row.task || item.version!==row.version || row.digest!==row.expected ||
       createHash('sha256').update(payload).digest('hex')!==row.digest) throw Error('版本校验失败')
+    requireAccess(db,user,item.task,item.version,'read')
     if(!refs(item).every(ref=>accessible(db,user,project,ref))) throw new ReportDenied()
     return {id,digest:row.digest,view:preview(item)}
   })

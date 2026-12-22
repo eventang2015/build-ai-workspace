@@ -1,0 +1,8 @@
+[
+  {"phase":"baseline","account":"author","read":200,"review":403,"export":200,"reasons":["策略通过","角色不允许","策略通过"]},
+  {"phase":"baseline","account":"member","read":200,"review":201,"export":403,"reasons":["策略通过","策略通过","角色不允许"]},
+  {"phase":"baseline","account":"reader1","read":200,"review":403,"export":403,"reasons":["策略通过","角色不允许","角色不允许"]},
+  {"phase":"department","account":"reader1","read":403,"review":403,"export":403,"reasons":["明确拒绝","明确拒绝","明确拒绝"]},
+  {"phase":"clearance","account":"member","read":403,"review":403,"export":403,"reasons":["密级不足","密级不足","角色不允许"]},
+  {"phase":"restored","account":"member","read":200,"review":201,"export":403,"reasons":["策略通过","策略通过","角色不允许"]}
+]

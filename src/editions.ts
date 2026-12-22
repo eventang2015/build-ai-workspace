@@ -1,3 +1,4 @@
+import { requireAccess } from './access.ts'
 import { createHash } from 'node:crypto'
 import type { Tally } from './weekly.ts'
 import type { DatabaseSync } from 'node:sqlite'
@@ -135,6 +136,7 @@ export function openEdition(db:DatabaseSync,token:string,task:string,version:num
     if(download && !allowed) throw new ReportDenied('没有导出权限')
     const row=db.prepare('SELECT payload,digest FROM editions WHERE task=? AND version=?').get(task,version)
     if(!row || !draft) throw new MissingTask()
+    requireAccess(db,user,task,version,download?'export':'read')
     const payload=String(row.payload)
     const digest=digestOf(payload)
     if(digest!==row.digest) throw Error('冻结内容损坏')

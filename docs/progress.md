@@ -71,6 +71,13 @@
 | [lesson-062](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-062.zip) | `59f737cc81ffbbcfdf8d7c7b57344af40e9d67c4` | 通过 | 一致 | 215 根测试。CPU 提议 ticket、minutes，两次单独批准后各读取一次，v5 获一次确认。重启与六人收件回归通过 |
 | [lesson-063](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-063.zip) | `de014f5729d94dc21642340eb03668fee570d897` | 通过 | 一致 | 218 根测试、四题与两份额外错稿，冲突和缺证均停止，程序拒绝两份错稿。重启和六人收件通过 |
 | [lesson-064](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-064.zip) | `18447d7075d58a9994e86824436b6dcd672b8987` | 通过 | 一致 | 222 根测试。九组同输入复跑，单 Agent 三题通过。另两条路线不可加载时工作台仍完成核数复审，旧批准拒绝，六人收件通过 |
+| [lesson-065](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-065.zip) | `c75a7b2529998a790683f71c153bb3be0f741ae4` | 通过 | 一致 | 222 根测试、两项本地身份测试。双企业同名作者各有私稿，十四次接口状态符合预期。旧入口失效，重新登录可读，原工作台六人收件通过 |
+
+## [066 计算谁能读、审或导出周报](../lessons/066/README.md) · lesson-066
+
+- 前置 065。原理区分职责、属性、资源许可和业务关系，技术组合 RBAC、ABAC 与 ACL。工程以独立矩阵对照三类请求。产品增加[只读预览](../lessons/066/read-only.png)与重新核对。个人项目为交接单提交冲突案例和命中解释。
+- [十八项请求](../lessons/066/observed.json)七项成功、十一项拒绝。观察员即使有个人许可也不能导出，部门拒绝后不能再读。审核人降级后读审均被拒，恢复后重复确认仍只有一条批准。原稿两次模型请求，原答本批完成两项、PAY-103 阻塞和本周首次完成 12 项。额外三项拒绝对照和十四项登录检查通过。未做网页管理端。
+- 根测试 224 项、分块测试两项、本地身份测试两项通过。Edge 145.0.3800.82 在隔离教学库的工作台回归完成两份文档的权限隔离、偏好与遗忘、Word 读回（11,338 字节）。重启后原回执仍只有一张，六位接收人读到同版，访客被拒，恢复未再请求模型。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。下一课检查外部材料中的伪指令有没有触发未经允许的工具调用。
 
 ## [065 把模拟用户换成可验证的登录身份](../lessons/065/README.md) · lesson-065
 

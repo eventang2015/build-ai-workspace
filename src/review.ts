@@ -1,3 +1,4 @@
+import { evaluateAccess,requireAccess } from './access.ts'
 import { createHash,randomUUID } from 'node:crypto'
 import type { DatabaseSync } from 'node:sqlite'
 import { transaction } from './snapshot.ts'
@@ -75,6 +76,7 @@ export function readForReview(db:DatabaseSync,token:string,task:string,version:n
   const assigned=db.prepare(`SELECT 1 FROM assignments a JOIN comments c ON a.comment=c.id
     WHERE c.task=? AND c.version=? AND a.assignee=? AND a.revision=?`).get(task,version,user,revision)
   if(!assigned) throw new ReportDenied()
+  requireAccess(db,user,task,version,'read')
   const result=raw(db,task,version)
   checkRefs(db,user,result.item)
   return {...result,view:preview(result.item)}
@@ -157,5 +159,21 @@ export function edit(db:DatabaseSync,token:string,task:string,version:number,inp
     insertEdition(db,updated)
     db.prepare('INSERT INTO manual_edits VALUES(?,?,?)').run(task,updated.version,user)
     return {version:updated.version}
+  })
+}
+
+// 显式列入阅读名单只开放只读预览，不会产生复核资格。
+export function showDocument(db:DatabaseSync,token:string,task:string,version:number) {
+  return transaction(db,()=>{
+    const {user}=member(db,token,'PAY')
+    const decision=evaluateAccess(db,user,task,version,'read')
+    if(!decision.allowed) throw new ReportDenied()
+    if(!decision.listed) {
+      const {view,digest}=readForReview(db,token,task,version)
+      return {view,digest}
+    }
+    const {item,digest}=raw(db,task,version)
+    checkRefs(db,user,item)
+    return {view:preview(item),digest}
   })
 }

@@ -1,3 +1,4 @@
+import {Document} from './document.jsx'
 import {Flow} from './flow.jsx'
 import {useState,useEffect,useRef} from 'react'
 import {Review} from './review.jsx'
@@ -95,7 +96,8 @@ function App() {
         {session.user==='陈'&&!link.startsWith('#receive/')&&<a href="#receive/">收件箱</a>}
         <b>{session.user}</b><button className="link" disabled={busy} onClick={()=>change()}>退出</button>
       </div></div></header>
-    {/^#(flows$|flow\/)/.test(link)?
+    {tenant&&link.startsWith('#document/')?<Document key={link} {...{link,session,request}}/>:
+      /^#(flows$|flow\/)/.test(link)?
       <Flow key={session.user+link} {...{link,request,session}}/>:
       /^#(reviews$|comment\/|thread\/)/.test(link)?
       <Review key={session.user+link} {...{link,request,session}}/>:

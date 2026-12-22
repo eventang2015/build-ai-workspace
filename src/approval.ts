@@ -1,3 +1,4 @@
+import { requireAccess,permits } from './access.ts'
 import { initWorkflow,flowAllows } from './workflow-state.ts'
 import { randomUUID } from 'node:crypto'
 import type { DatabaseSync } from 'node:sqlite'
@@ -51,6 +52,7 @@ export function approve(db:DatabaseSync,token:string,id:string,input:unknown) {
   return transaction(db,()=>{
     const {user}=member(db,token,'PAY')
     const {task,version,revision,assignment}=ticket(db,user,id)
+    requireAccess(db,user,task,version,'review')
     const {item,digest}=readForReview(db,token,task,version)
     if(!independent(db,item,user)) throw new ReportDenied()
     if(!input || typeof input!=='object' || Object.keys(input).sort().join()!=='assignment,confirm,digest,recipients' ||
@@ -77,6 +79,7 @@ export function effective(db:DatabaseSync,item:Edition,digest:string) {
     JOIN memberships m ON m.project=r.project AND m.user=r.user
     WHERE p.task=? AND p.version=? AND p.digest=? AND p.audience=? ORDER BY p.rowid DESC`)
     .all(item.project,item.task,item.version,digest,JSON.stringify(recipients))
-  const active=rows.find(row=>independent(db,item,String(row.actor)) && flowAllows(db,item.task,item.version,String(row.id)))
+  const active=rows.find(row=>independent(db,item,String(row.actor)) &&
+    permits(db,String(row.actor),item.task,item.version,'review') && flowAllows(db,item.task,item.version,String(row.id)))
   return active?String(active.id):null
 }
