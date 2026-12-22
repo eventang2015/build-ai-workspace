@@ -1,0 +1,4 @@
+{
+  "title":"工单风险核对",
+  "instruction":"只查指定工单的详情，核对风险。调用 getTicket，参数 project 和 id。不要编造原因。"
+}

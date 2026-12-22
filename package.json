@@ -20,7 +20,8 @@
     "tools": "node lessons/019/compare.ts",
     "loop": "node lessons/020/compare.ts",
     "harness": "node lessons/021/run.ts",
-    "mcp": "node lessons/022/run.ts"
+    "mcp": "node lessons/022/run.ts",
+    "skills": "node lessons/023/run.ts"
   },
   "devDependencies": {
     "@types/node": "24.10.1",

@@ -28,6 +28,13 @@
 | [lesson-019](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-019.zip) | `e38d7fca564fda89d83542a2692dabead1d2e9c0` | 通过 | 一致 | 75 测试、两种协议真实请求与回传、查单及空结果通过 |
 | [lesson-020](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-020.zip) | `c9f639dc98147d081dfe76d3c0977050f5ef6c57` | 通过 | 一致 | 80 测试、四条真实轨迹及私稿复核、早停和多余查询回放通过 |
 | [lesson-021](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-021.zip) | `d2d8ad02764181f493cad9094b1bde7c85157a03` | 通过 | 一致 | 85 测试、真实取消、正常生成、七种故障与四条周报轨迹通过 |
+| [lesson-022](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-022.zip) | `7a10c31a1980672c1cc365cbd528d16cae193c15` | 通过 | 一致 | 89 测试、MCP 真实发现与回传、两种断连与跨项目拒绝通过 |
+
+## [023 把周报工作方法提炼成 Skill](../lessons/023/README.md) · lesson-023
+
+- 015、022 → 任务匹配后只读一份正文，程序、发现、技能、会话共同限制工具。个人练习核对模糊输入与回退条件。
+- 006 的本机配置 / Windows x64 / Node 24.21.0。`npm run skills` [真实结果](../lessons/023/observed.json)周报 2 五轮触顶，默认回到 1，周报 1 与风险核对成功，模糊题零查询。无接口费用，未测峰值和首令牌。
+- 93 测试通过，模拟回归 2 和 PAY-103。真人、8 GB 及整机断网待验。024 以独立目录接入 LangChain JS。
 
 ## [022 让 Agent 通过 MCP 发现工具](../lessons/022/README.md) · lesson-022
 

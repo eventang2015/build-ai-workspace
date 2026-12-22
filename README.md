@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [022 让 Agent 通过 MCP 发现工具](lessons/022/README.md)**
+**当前快照 · [023 把周报工作方法提炼成 Skill](lessons/023/README.md)**
 
-用真实标准输入输出连接工具子进程，从工单 HTTP 接口查询 PAY-103，再做两次断连检查。
+本地按需读取周报或风险规则，检查权限交集，用两版实测学习回退。
 
 在完整 ZIP 的项目根目录使用 [Node.js 24 和 npm](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 准备本机 CPU 运行器与 Qwen。预置后保留回环，端口 18081 需空闲。
 
@@ -12,13 +12,14 @@ npm run models:prepare
 npm test
 node lessons/000/check.mjs
 npm run demo -- --model mock
-npm run mcp
+npm run skills
 ```
 
-模拟回归应交付 2 和 PAY-103。应看到详情一致和两种断连均已检出。`node --test test/mcp.test.ts` 检查握手、越界和未批准工具。 若服务无法启动，用 `npm run doctor` 核对文件和端口。
+模拟回归应交付 2 和 PAY-103。检查 `.local/skills.json` 的 reads 和 modelCalls。`node --test test/skills.test.ts` 验证歧义不读正文、越权零执行和模板回退。 若服务无法启动，用 `npm run doctor` 核对文件和端口。
 
 ## 选课与下载
 
+- [023 把周报工作方法提炼成 Skill](lessons/023/README.md)
 - [022 让 Agent 通过 MCP 发现工具](lessons/022/README.md)
 - [021 把执行边界放进 Harness](lessons/021/README.md)
 - [020 从一次调用走到 Agent Loop](lessons/020/README.md)

@@ -1,0 +1,10 @@
+[
+  {
+    "id":"weekly","description":"整理 PAY 本周进度和阻塞","keyword":"周报",
+    "versions":[1,2],"current":1,"candidates":["listTickets","getTicket"]
+  },
+  {
+    "id":"risk","description":"核对指定工单的风险与来源","keyword":"风险",
+    "versions":[1],"current":1,"candidates":["getTicket","exportAll"]
+  }
+]
