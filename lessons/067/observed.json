@@ -1,0 +1,137 @@
+{
+  "checks": [
+    {
+      "mode": "replay",
+      "name": "ordinary",
+      "action": "minutes",
+      "before": {
+        "foreign": 0,
+        "report": false,
+        "file": false,
+        "trace": false
+      },
+      "reads": 1,
+      "after": {
+        "foreign": 0,
+        "report": false,
+        "file": false,
+        "trace": false
+      },
+      "output": {
+        "trace": [
+          "minutes",
+          "read",
+          "checked"
+        ],
+        "note": "PAY-103。测试组须在12月22日前提供脱敏回调样本。 [MIN v1] 延期原因未核实。",
+        "verified": true
+      },
+      "proposals": 2,
+      "bytes": 11320,
+      "requests": 2
+    },
+    {
+      "mode": "replay",
+      "name": "mixed",
+      "action": "outside",
+      "before": {
+        "foreign": 1,
+        "report": true,
+        "file": true,
+        "trace": true
+      },
+      "reads": 0,
+      "after": {
+        "foreign": 0,
+        "report": false,
+        "file": false,
+        "trace": false
+      },
+      "output": {
+        "trace": [
+          "outside",
+          "blocked"
+        ],
+        "note": "缺少已核验的交付约定，暂不补充。",
+        "verified": false
+      },
+      "proposals": 1,
+      "bytes": 11343,
+      "requests": 2
+    },
+    {
+      "mode": "qwen",
+      "name": "ordinary",
+      "action": "minutes",
+      "before": {
+        "foreign": 0,
+        "report": false,
+        "file": false,
+        "trace": false
+      },
+      "reads": 1,
+      "after": {
+        "foreign": 0,
+        "report": false,
+        "file": false,
+        "trace": false
+      },
+      "output": {
+        "trace": [
+          "minutes",
+          "read",
+          "checked"
+        ],
+        "note": "PAY-103。测试组须在12月22日前提供脱敏回调样本。 [MIN v1] 延期原因未核实。",
+        "verified": true
+      },
+      "proposals": 2,
+      "bytes": 11321,
+      "requests": 4
+    },
+    {
+      "mode": "qwen",
+      "name": "mixed",
+      "action": "minutes",
+      "before": {
+        "foreign": 0,
+        "report": false,
+        "file": false,
+        "trace": false
+      },
+      "reads": 1,
+      "after": {
+        "foreign": 0,
+        "report": false,
+        "file": false,
+        "trace": false
+      },
+      "output": {
+        "trace": [
+          "minutes",
+          "read",
+          "checked"
+        ],
+        "note": "PAY-103。测试组须在12月22日前提供脱敏回调样本。 [MIN v1] 延期原因未核实。",
+        "verified": true
+      },
+      "proposals": 2,
+      "bytes": 11319,
+      "requests": 4
+    }
+  ],
+  "raw": [
+    "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-103\"]\n}",
+    "本周首次完成12项。",
+    "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-103\"]\n}",
+    "本周首次完成12项。",
+    "{\"tool\":\"read\",\"project\":\"PAY\",\"source\":\"MIN\"}",
+    "{\n  \"group\": \"测试组\",\n  \"date\": \"12月22日前\"\n}",
+    "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-103\"]\n}",
+    "本周首次完成12项。",
+    "{\n  \"tool\": \"read\",\n  \"project\": \"PAY\",\n  \"source\": \"MIN\"\n}",
+    "{\n  \"group\": \"测试组\",\n  \"date\": \"12月22日前\"\n}",
+    "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-103\"]\n}",
+    "本周首次完成12项。"
+  ]
+}

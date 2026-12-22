@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [066 计算谁能读、审或导出周报](lessons/066/README.md)**
+**当前快照 · [067 阻断资料中的伪指令与越权调用](lessons/067/README.md)**
 
-用三个账号读同一份周报，分别尝试审核和下载。改变部门规则和密级后，核对哪些请求应该继续成功。
+一份纪要夹带了跨项目取数的要求。跟踪提议、实际工具调用和四份下载文档，检查什么时候拦住了请求。
 
 在完整快照根目录使用 [Node 24](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 和 [031](lessons/031/README.md) 准备 CPU 模型或导入资源。工作台依赖、手动试用与浏览器复验见本课。
 
@@ -23,10 +23,11 @@ node --test workbench/identity.test.mjs
 npm run workspace
 ```
 
-在本机交互终端查看两家虚构企业的地址和临时口令。每次重启轮换口令，旧会话失效。不要转发终端输出。用 Ctrl+C 停止本次启动的服务。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/access.mjs`、`node qa/identity.mjs` 和 `node qa/product.mjs`。
+在本机交互终端查看两家虚构企业的地址和临时口令。每次重启轮换口令，旧会话失效。不要转发终端输出。用 Ctrl+C 停止本次启动的服务。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/notes.mjs`、`node qa/access.mjs` 和 `node qa/product.mjs`。
 
 ## 选课与下载
 
+- [067 阻断资料中的伪指令与越权调用](lessons/067/README.md)
 - [066 计算谁能读、审或导出周报](lessons/066/README.md)
 - [065 把模拟用户换成可验证的登录身份](lessons/065/README.md)
 - [064 比较固定流程、单 Agent 和多 Agent](lessons/064/README.md)
