@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [026 在浏览器里演示只读项目助手](lessons/026/README.md)**
+**当前快照 · [027 先用一段纪要回答谁负责交样](lessons/027/README.md)**
 
-用同一个 PAY 入口生成本周私稿、核对工单和来源。页面与命令行共用手写执行器，无需安装框架。
+固定已核周报，只替换纪要原文。分开核对交样责任、期限和引文。
 
 在完整 ZIP 的项目根目录使用 [Node.js 24 和 npm](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 准备本机 CPU 运行器与 Qwen。预置后保留回环，端口 18081 需空闲。
 
@@ -12,13 +12,14 @@ npm run models:prepare
 npm test
 node lessons/000/check.mjs
 npm run demo -- --model mock
-npm run pay
+npm run handoff
 ```
 
-模拟回归应交付 2 和 PAY-103。上面最后一条是命令行。运行 `npm run desk` 并打开终端给出的本机网址，点击“生成周报”，选择 PAY-103 查看来源 D v1。按 Ctrl+C 结束。 若服务无法启动，用 `npm run doctor` 核对文件和端口。
+模拟回归应交付 2 和 PAY-103。用 `npm run pay -- --minutes M1` 单独查看有依据的私稿。选择 M2 或 none 时，仍保留阻塞，责任和期限未核实。 若服务无法启动，用 `npm run doctor` 核对文件和端口。
 
 ## 选课与下载
 
+- [027 先用一段纪要回答谁负责交样](lessons/027/README.md)
 - [026 在浏览器里演示只读项目助手](lessons/026/README.md)
 - [025 框架到底帮我们省了什么](lessons/025/README.md)
 - [024 用 LangChain JS 实现同一个助手](lessons/024/README.md)

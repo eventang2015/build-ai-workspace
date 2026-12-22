@@ -23,7 +23,8 @@
     "mcp": "node lessons/022/run.ts",
     "skills": "node lessons/023/run.ts",
     "desk": "node src/desk.ts --web",
-    "pay": "node src/desk.ts"
+    "pay": "node src/desk.ts",
+    "handoff": "node lessons/027/run.ts"
   },
   "devDependencies": {
     "@types/node": "24.10.1",

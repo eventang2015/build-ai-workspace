@@ -32,6 +32,13 @@
 | [lesson-023](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-023.zip) | `0b4ee5b5e647997cacecca4027374c11abe542ba` | 通过 | 一致 | 93 测试、两版周报、风险查询、澄清及权限检查通过 |
 | [lesson-024](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-024.zip) | `9613a0978ec0975a04da111e5fecd3f2b655720f` | 通过 | 一致 | 94 主测试与 6 框架测试、未装框架时手写入口、双路径真实生成对照通过 |
 | [lesson-025](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-025.zip) | `85b51ea3a6968300c9206391871e9810095f6834` | 通过 | 一致 | 96 主测试与 7 框架测试、26 条流程配对重跑和评分复算通过 |
+| [lesson-026](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-026.zip) | `e6cac33f0375dd19b77e4517d04b750b2d319d66` | 通过 | 一致 | 98 测试、真实命令行与 Edge 双样本、五档宽度和断连清空通过 |
+
+## [027 先用一段纪要回答谁负责交样](../lessons/027/README.md) · lesson-027
+
+- 014、016、022 → 先手选资料，分别记录原答和程序核对。CLI 复用 026 查询补充交样依据，个人题标记正例、干扰和无答案。
+- 006 的 CPU / Windows x64 / Node 24.21.0，`npm run handoff` [三次实测](../lessons/027/observed.json)原答全对 2/3，正确纪要下漏“前”和 M1，程序按限定句式核实。无接口费用，未测峰值和首令牌。
+- 102 测试通过，撤走依据仍保留 PAY-103。不限措辞、真人、8 GB、整机断网待验。028 让来源和授权随文档入库。
 
 ## [026 在浏览器里演示只读项目助手](../lessons/026/README.md) · lesson-026
 

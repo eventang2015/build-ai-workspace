@@ -3,14 +3,29 @@ import { selectModel } from '../scripts/local.ts'
 import { withModel } from '../scripts/session.ts'
 import { parseTask, runTask } from './workspace.ts'
 import { serveDesk } from './web.ts'
+import { supplement } from './handoff.ts'
+import passages from '../lessons/027/passages.json' with {type:'json'}
 
 async function main() {
   const {values} = parseArgs({options:{
     web:{type:'boolean'}, sample:{type:'string',default:'pay'},
-    ticket:{type:'string'}, disconnect:{type:'boolean'}
+    ticket:{type:'string'}, disconnect:{type:'boolean'}, minutes:{type:'string'}
   }})
   const task = parseTask({kind:values.ticket === undefined ? 'draft' : 'detail',
     sample:values.sample,id:values.ticket,disconnect:values.disconnect})
+  if (values.minutes !== undefined) {
+    const passage = passages.find(p => p.id === values.minutes)
+    if (task.kind !== 'draft' || task.sample !== 'pay' || values.web || task.disconnect ||
+        (!passage && values.minutes !== 'none')) throw Error('仅默认周报可选择 M1、M2 或 none')
+    await withModel(selectModel(),async () => {
+      const {markdown} = await runTask(task)
+      if (!markdown) throw Error('未生成周报')
+      const report = await supplement(markdown,passage)
+      console.log('原答',report.raw,'不符字段',report.errors)
+      console.log(report.markdown)
+    })
+    return
+  }
   if (values.web) {
     await withModel(selectModel(),async () => {
       const site = await serveDesk()
