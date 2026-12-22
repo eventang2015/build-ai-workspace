@@ -1,0 +1,13 @@
+{
+  "kind": "手写的事件节选，仅用于阅读，省略工作流任务等中间事件，不能作为服务导出的重放文件",
+  "events": [
+    {"type":"WorkflowExecutionStarted","task":"A","version":5},
+    {"type":"WorkflowExecutionSignaled","task":"A","operation":"old","version":4},
+    {"type":"WorkflowExecutionSignaled","task":"A","operation":"current","version":5},
+    {"type":"ActivityTaskScheduled","operation":"current","name":"recordApproval"},
+    {"type":"ActivityTaskStarted","operation":"current"},
+    {"type":"ActivityTaskCompleted","operation":"current","receipt":"approval-1"},
+    {"type":"WorkflowExecutionSignaled","task":"A","operation":"current","version":5},
+    {"type":"WorkflowExecutionCompleted","receipt":"approval-1"}
+  ]
+}

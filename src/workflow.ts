@@ -61,7 +61,7 @@ function validate(input:Event) {
     throw new InvalidRequest('请明确确认接收人')
 }
 
-export function advance(db:DatabaseSync,token:string,task:string,input:Event) {
+export function advance(db:DatabaseSync,token:string,task:string,input:Event,clock=Date.now) {
   return transaction(db,()=>{
     validate(input)
     const {user}=member(db,token,'PAY')
@@ -111,6 +111,16 @@ export function advance(db:DatabaseSync,token:string,task:string,input:Event) {
       ON CONFLICT(task) DO UPDATE SET version=excluded.version,digest=excluded.digest,
       stage=excluded.stage,comment=excluded.comment,assignment=excluded.assignment,reason=excluded.reason,approval=excluded.approval`)
       .run(task,version,digest,stage,anchor,assignment,reason,approval)
+    const now=clock()
+    if(stage==='pending'||stage==='resubmitted') {
+      db.prepare('INSERT INTO approval_waits(task,version,digest,assignment,reason,since) VALUES(?,?,?,?,?,?)')
+        .run(task,version,digest,assignment,stage,now)
+    } else if(prior?.stage==='pending'||prior?.stage==='resubmitted') {
+      const closed=db.prepare(`UPDATE approval_waits SET resolved=?,outcome=?
+        WHERE task=? AND version=? AND digest=? AND assignment=? AND reason=? AND resolved IS NULL`)
+        .run(now,stage,task,version,digest,assignment,prior.stage)
+      if(!closed.changes) throw new VersionConflict()
+    }
     db.prepare('INSERT INTO review_event VALUES(?,?,?,?,?,?)')
       .run(task,input.id,user,request,from,JSON.stringify(result))
     return result

@@ -49,7 +49,7 @@ export function queue(db:DatabaseSync,token:string) {
   })
 }
 
-export function decide(db:DatabaseSync,token:string,task:string,input:unknown) {
+export function decide(db:DatabaseSync,token:string,task:string,input:unknown,clock=Date.now) {
   if(!input || typeof input!=='object' || !('action' in input) || typeof input.action!=='string')
     throw new InvalidRequest('缺少审核事件')
   const extra=input.action==='return'?['reason']:input.action==='supply'?['document']:
@@ -57,8 +57,24 @@ export function decide(db:DatabaseSync,token:string,task:string,input:unknown) {
   if(Object.keys(input).sort().join()!==['id','action','digest','version',...extra].sort().join())
     throw new InvalidRequest('事件参数错误')
   return transaction(db,()=>{
-    const result=advance(db,token,task,input as Event)
+    const result=advance(db,token,task,input as Event,clock)
     // 操作回执指向当时的决定。界面使用独立读取的当前状态。
     return {result,current:view(db,token,task)}
+  })
+}
+
+// 工作台恢复待审项时再次通过原业务权限，不能把整张等待表直接返回客户端。
+export function waitingForReview(db:DatabaseSync,token:string,clock=Date.now) {
+  return transaction(db,()=>{
+    const now=clock()
+    return queue(db,token).flatMap(({task,stage,version})=>{
+      if(stage!=='pending'&&stage!=='resubmitted') return []
+      const flow=status(db,task)!
+      const row=db.prepare(`SELECT since FROM approval_waits
+        WHERE task=? AND version=? AND digest=? AND assignment=? AND reason=? AND outcome IS NULL`)
+        .get(task,version,flow.digest,flow.assignment,stage)
+      if(!row||typeof row.since==='number'&&row.since>now) throw new VersionConflict()
+      return [{task,version,stage,since:row.since,elapsed:row.since===null?null:now-Number(row.since)}]
+    })
   })
 }

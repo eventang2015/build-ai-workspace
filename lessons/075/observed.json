@@ -1,0 +1,138 @@
+{
+  "first": {
+    "phase": "open",
+    "pid": 29244,
+    "cursor": 1798012800000,
+    "evidence": {
+      "id": "fb050a55-f692-4e7f-855e-7b1fb8a5cab4",
+      "base": {
+        "version": 4,
+        "digest": "0a74744b3ffca62af277b1bfca424c39218691841393133bf5a333a56a86ebeb"
+      },
+      "revision": {
+        "version": 5,
+        "digest": "829fd75423e32cd2b1a4f29db1dbebdeb4dfd7799e6f1a0ebe0e58e4bf04ef73"
+      },
+      "spare": {
+        "id": "ac1ca3ed-2be0-4142-9999-a7c1f9b7ffcd",
+        "base": {
+          "version": 4,
+          "digest": "33be5ced8ae98004d5dbfd1224443d6be231304a6354a7ede405c5566a77692b"
+        }
+      },
+      "list": [
+        {
+          "task": "ac1ca3ed-2be0-4142-9999-a7c1f9b7ffcd",
+          "version": 4,
+          "stage": "pending",
+          "since": 1798012800000,
+          "elapsed": 0
+        },
+        {
+          "task": "fb050a55-f692-4e7f-855e-7b1fb8a5cab4",
+          "version": 5,
+          "stage": "resubmitted",
+          "since": 1798012800000,
+          "elapsed": 0
+        }
+      ]
+    },
+    "approvals": [],
+    "sent": [],
+    "waits": [
+      {
+        "task": "fb050a55-f692-4e7f-855e-7b1fb8a5cab4",
+        "version": 4,
+        "reason": "pending",
+        "since": 1798012800000,
+        "resolved": 1798012800000,
+        "outcome": "returned"
+      },
+      {
+        "task": "fb050a55-f692-4e7f-855e-7b1fb8a5cab4",
+        "version": 5,
+        "reason": "resubmitted",
+        "since": 1798012800000,
+        "resolved": null,
+        "outcome": null
+      },
+      {
+        "task": "ac1ca3ed-2be0-4142-9999-a7c1f9b7ffcd",
+        "version": 4,
+        "reason": "pending",
+        "since": 1798012800000,
+        "resolved": null,
+        "outcome": null
+      }
+    ]
+  },
+  "next": {
+    "phase": "resume",
+    "pid": 16736,
+    "cursor": 1798074000000,
+    "calls": [],
+    "evidence": {
+      "list": [
+        {
+          "task": "ac1ca3ed-2be0-4142-9999-a7c1f9b7ffcd",
+          "version": 4,
+          "stage": "pending",
+          "since": 1798012800000,
+          "elapsed": 61200000
+        },
+        {
+          "task": "fb050a55-f692-4e7f-855e-7b1fb8a5cab4",
+          "version": 5,
+          "stage": "resubmitted",
+          "since": 1798012800000,
+          "elapsed": 61200000
+        }
+      ],
+      "old": "VersionConflict",
+      "approval": "d365111a-3d1b-4819-ab51-c5a5cb055161",
+      "repeat": "d365111a-3d1b-4819-ab51-c5a5cb055161",
+      "notApproved": 403,
+      "delivered": "2843d506-9fa6-4006-ae5c-80b44f29b2f3"
+    },
+    "approvals": [
+      {
+        "task": "fb050a55-f692-4e7f-855e-7b1fb8a5cab4",
+        "version": 5,
+        "id": "d365111a-3d1b-4819-ab51-c5a5cb055161"
+      }
+    ],
+    "sent": [
+      {
+        "task": "fb050a55-f692-4e7f-855e-7b1fb8a5cab4",
+        "version": 5,
+        "id": "2843d506-9fa6-4006-ae5c-80b44f29b2f3"
+      }
+    ],
+    "waits": [
+      {
+        "task": "fb050a55-f692-4e7f-855e-7b1fb8a5cab4",
+        "version": 4,
+        "reason": "pending",
+        "since": 1798012800000,
+        "resolved": 1798012800000,
+        "outcome": "returned"
+      },
+      {
+        "task": "fb050a55-f692-4e7f-855e-7b1fb8a5cab4",
+        "version": 5,
+        "reason": "resubmitted",
+        "since": 1798012800000,
+        "resolved": 1798074000000,
+        "outcome": "approved"
+      },
+      {
+        "task": "ac1ca3ed-2be0-4142-9999-a7c1f9b7ffcd",
+        "version": 4,
+        "reason": "pending",
+        "since": 1798012800000,
+        "resolved": null,
+        "outcome": null
+      }
+    ]
+  }
+}

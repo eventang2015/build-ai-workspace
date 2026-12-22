@@ -80,6 +80,13 @@
 | [lesson-071](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-071.zip) | `956e2f5cfc4d1db14dc9f798d2fbef511e078a03` | 通过 | 一致 | 237 根测试。两个进程一人领到，异常回滚后按原键生成一份、一张回执，两份向量导出各核对十二个近邻。重启与六人收件通过 |
 | [lesson-072](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-072.zip) | `584babedf3948cad6427b7b5683acaf6d11c7fae` | 通过 | 一致 | 239 根测试。两个进程执行三个任务，重复申请合并，执行重叠且并发上限为二。停队列后逐项读回，重启与六人收件通过 |
 | [lesson-073](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-073.zip) | `e58a04b9c34da531f2f9b0702f0372557c8d771b` | 通过 | 一致 | 241 根测试。GitHub ZIP 首轮在预定终止前续期失败，第二项零成果零回执。重新下载同一标签，暂停、终止、接管、旧提交拒绝及全套回归通过 |
+| [lesson-074](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-074.zip) | `4d4d755d45d18e028cb287e33b2d7ace7dcc10dd` | 通过 | 一致 | 244 根测试。五项任务九次工具调用，两次取消无交付，持续失败恢复后全库两张阅读版回执。重启与六人收件通过 |
+
+## [075 跨天审批恢复与 Temporal 的执行历史](../lessons/075/README.md) · lesson-075
+
+- 前置 061、071。原理是等待和决定分离，技术用 SQLite 保存每版等待，工程把等待与业务操作一同提交。产品恢复本人仍可访问的待办。个人项目核对旧版、复审和未确认三种情况。
+- [实测](../lessons/075/observed.json)两个业务进程先后运行，测试时钟推进 17 小时。Qwen 原答保留本批 2 项、PAY-103 阻塞和本周首次完成 12 项。恢复零请求，旧 v4 触发 VersionConflict，v5 重送后只有一张批准和一张交付回执。另一任务未批准，交付 403。Temporal 只读手写节选，服务与重放待验。
+- 根测试 246 项、分块测试两项、本地身份测试两项通过。Edge 145.0.3800.82 在隔离教学库的工作台回归完成两份文档的权限隔离、偏好与遗忘、Word 读回（11,340 字节）。重启后原回执仍只有一张，六位接收人读到同版，访客被拒，恢复未再请求模型。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。下一课在交付事务里登记待投递事件，检查丢失回执后的恢复。
 
 ## [074 区分可重试失败、取消和人工接管](../lessons/074/README.md) · lesson-074
 
