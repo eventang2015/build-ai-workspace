@@ -41,6 +41,13 @@
 | [lesson-032](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-032.zip) | `ca2d877e884e52021b1e9019d12bf45205e652fc` | 通过 | 一致 | 115 测试、双路真实检索、同分与空榜、回查失权和工具回归通过 |
 | [lesson-033](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-033.zip) | `71ed1d3732733f4c305916a936e6d9afb3eed8f1` | 通过 | 一致 | 118 测试、CPU 两批规则与重排分数复算、交叉编码器实测、撤回与工具回归通过 |
 | [lesson-034](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-034.zip) | `1e7a87df62458b22b35dcf6e2579c7d7bbacf621` | 通过 | 一致 | 122 测试、四路判分、BGE 与 16 次本机 Qwen 采集、记录复算和工具回归通过 |
+| [lesson-035](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-035.zip) | `2880f390254aa47f339edfce2d10c8d6cdf5b37b` | 通过 | 一致 | 127 测试、四路复算、真实增量编码及重启、Edge 五档宽度、Qwen 引文与撤权前后回归通过 |
+
+## [036 区分当前对话、长期偏好和项目事实](../lessons/036/README.md) · lesson-036
+
+- 前置 013、023、028，产品承接 035。原理区分任务指令、长期偏好和事实。技术 SQLite 双列主键。工程先查身份、显式确认和重开库校验。产品周报只重排已核内容。个人项目设计客服交接范围。
+- Windows x64 / Node 24.21.0，130 测试通过。CPU Qwen、BGE、MCP 在更正后生成五份 PAY 周报，均回引第二版，独立 OPS 一份不读 PAY。六份顺序通过。取消、错误字段、越界与模拟周报回归通过。撤权用录制原答检验。复核 000–035 共 72 个 ZIP 内 9672 条文件记录。
+- 应用层阻止外连，付费 API 费用 0。未测物理断网、峰值、低配、真人与生产。下一课做自然语言候选、确认与遗忘。
 
 ## [035 文档更正或撤权后旧索引还能用吗](../lessons/035/README.md) · lesson-035
 

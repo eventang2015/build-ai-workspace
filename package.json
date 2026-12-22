@@ -35,6 +35,7 @@
     "reranker:capture": "node lessons/033/capture.ts",
     "rerank": "node lessons/033/run.ts",
     "rag:run": "node lessons/034/run.ts",
+    "memory": "node lessons/036/run.ts",
     "revise": "node lessons/035/run.ts",
     "desk:library": "node src/desk.ts --web --indexed",
     "rag:score": "node lessons/034/score.ts"

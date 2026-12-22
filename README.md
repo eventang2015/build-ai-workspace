@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [035 文档更正或撤权后旧索引还能用吗](lessons/035/README.md)**
+**当前快照 · [036 区分当前对话、长期偏好和项目事实](lessons/036/README.md)**
 
-从空库导入资料，故意中断更正，再重启并发布。使用 [006](lessons/006/README.md) 的本机 Qwen 和 031 的 BGE，在周报查看交样原文。
+让林先看风险，陈先看统计。跨进程保留一次明确确认的顺序，再换用户与项目核对。
 
 在完整 ZIP 根目录使用 [Node.js 24 和 npm](lessons/001/README.md#install)。首次联网安装，按 [031](lessons/031/README.md) 准备和校验 BGE 或导入离线资源。无需旧库、独显或密钥。
 
@@ -15,20 +15,20 @@ node lessons/000/check.mjs
 npm run demo -- --model mock
 npm run vector -- doctor
 npm run models:prepare
-npm run rag:score
 npm run revise -- init
-npm run revise -- interrupt
-npm run revise -- status
-npm run revise -- resume
-npm run revise -- add lessons/035/retention.md
-npm run revise -- find "支付凭据要保存多久？"
-npm run desk:library
+npm run memory -- once
+npm run memory -- show 林 PAY
+npm run memory -- save 林 PAY risk 确认
+npm run memory -- compare
+npm run memory -- show 林 PAY
+node lessons/036/check.ts
 ```
 
-在终端给出的网址点“生成周报”，核对验证组、12 月 26 日前、amended.md 第 2 页。按 [035](lessons/035/README.md) 从另一个终端撤权后再生成，交样改为未核实，工单仍阻塞。每轮使用全新目录，按 Ctrl+C 结束页面服务。
+生成需 [006 的 Qwen](lessons/006/README.md)。看到 ORDER PASS 6 后，检查林和陈的 PAY 顺序不同、原文相同，OPS 不含 PAY 事实。请用新目录从空偏好表开始。
 
 ## 选课与下载
 
+- [036 区分当前对话、长期偏好和项目事实](lessons/036/README.md)
 - [035 文档更正或撤权后旧索引还能用吗](lessons/035/README.md)
 - [034 给检索和生成分别打分](lessons/034/README.md)
 - [033 用 Rerank 比较规则排序与模型评分](lessons/033/README.md)
