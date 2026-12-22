@@ -28,7 +28,10 @@ export function decode(action:Action,body:unknown) {
 }
 
 export async function serveTickets(store = ticketStore()) {
-  const read = localReader(store)
+  return serveReader(localReader(store))
+}
+
+export async function serveReader(read:ReadTool) {
   const paths:string[] = []
   const server = createServer(async (req,res) => {
     function reply(code:number,body:object) {

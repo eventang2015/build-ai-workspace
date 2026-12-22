@@ -83,6 +83,13 @@
 | [lesson-074](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-074.zip) | `4d4d755d45d18e028cb287e33b2d7ace7dcc10dd` | 通过 | 一致 | 244 根测试。五项任务九次工具调用，两次取消无交付，持续失败恢复后全库两张阅读版回执。重启与六人收件通过 |
 | [lesson-075](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-075.zip) | `612204e7c30031bdb2565f3d6c51190af5b3c155` | 通过 | 一致 | 246 根测试。两个进程恢复两项等待，测试时钟跨 17 小时，旧信号拒绝，新信号重送只产生一次批准和交付，未批准任务仍被拒 |
 | [lesson-076](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-076.zip) | `c45ad56ccb7a8024d26824b7b30cb2c463a03b73` | 通过 | 一致 | 248 根测试。消费后漏记回执再投只写一次，撤回先到时旧发布记为 stale，原链接被拒。工作台六人收件与重启通过 |
+| [lesson-077](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-077.zip) | `7f01005a6689bbfe95836e9d2c231be83e021e99` | 通过 | 一致 | 250 根测试及五项图测试。同稿直接路径尝试 2 次、队列 3 次，各一张交付回执，撤回后 403。终止接管、故障恢复和通知补投通过 |
+
+## [078 把本地查工单工具接到分页服务](../lessons/078/README.md) · lesson-078
+
+- 前置 022、045、066。原理是同一时点的集合核对，技术为只读分页连接器与 MCP。工程验证跨页重复、末页超时和来源冲突。产品保留查询契约，隔离实验接分页服务。个人项目核对门店签收范围。
+- [实测](../lessons/078/observed.json)十次扫描，六次停止交付。途中新增在下一批才计入，完成数 2 变 3。跨项目被拒，受限详情为空。Qwen 原答和交付的 PAY-103 来源 D、版本 1 与状态相符。未连企业测试系统。
+- 根测试 254 项、分块测试两项、本地身份测试两项通过。Edge 145.0.3800.82 在隔离教学库的工作台回归完成两份文档的权限隔离、偏好与遗忘、Word 读回（11,340 字节）。重启后原回执仍只有一张，六位接收人读到同版，访客被拒，恢复未再请求模型。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。下一课为项目页增加周五订阅和退订。
 
 ## [077 为同一审批任务选择恢复机制](../lessons/077/README.md) · lesson-077
 

@@ -1,0 +1,6 @@
+[
+  {"id":"PAY-101","code":"DONE","source":"PAY-101","version":1,"note":"工单已完成。","visible":true},
+  {"id":"PAY-102","code":"DONE","source":"PAY-102","version":1,"note":"工单已完成。","visible":true},
+  {"id":"PAY-909","code":"DONE","source":"restricted","version":1,"note":"仅供反例检查的虚构标记 KITE-909。","visible":false},
+  {"id":"PAY-103","code":"HOLD","source":"D","version":1,"note":"脱敏回调样本已延期。","visible":true}
+]

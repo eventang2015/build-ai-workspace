@@ -1,0 +1,394 @@
+{
+  "trials": [
+    {
+      "trial": "normal",
+      "log": {
+        "project": "PAY",
+        "watermark": 4,
+        "expected": [
+          "PAY-101",
+          "PAY-102",
+          "PAY-103"
+        ],
+        "pages": [
+          [
+            "PAY-101",
+            "PAY-102"
+          ],
+          [
+            "PAY-102",
+            "PAY-103"
+          ]
+        ],
+        "duplicates": 1,
+        "unique": 3,
+        "unknown": [],
+        "problem": null
+      },
+      "done": 2
+    },
+    {
+      "trial": "denied",
+      "log": {
+        "project": "PAY",
+        "watermark": null,
+        "expected": [],
+        "pages": [],
+        "duplicates": 0,
+        "unique": 0,
+        "unknown": [],
+        "problem": "HTTP 403"
+      },
+      "done": null
+    },
+    {
+      "trial": "append",
+      "log": {
+        "project": "PAY",
+        "watermark": 4,
+        "expected": [
+          "PAY-101",
+          "PAY-102",
+          "PAY-103"
+        ],
+        "pages": [
+          [
+            "PAY-101",
+            "PAY-102"
+          ],
+          [
+            "PAY-102",
+            "PAY-103"
+          ]
+        ],
+        "duplicates": 1,
+        "unique": 3,
+        "unknown": [],
+        "problem": null
+      },
+      "done": 2
+    },
+    {
+      "trial": "later",
+      "log": {
+        "project": "PAY",
+        "watermark": 5,
+        "expected": [
+          "PAY-101",
+          "PAY-102",
+          "PAY-103",
+          "PAY-104"
+        ],
+        "pages": [
+          [
+            "PAY-101",
+            "PAY-102"
+          ],
+          [
+            "PAY-102",
+            "PAY-103"
+          ],
+          [
+            "PAY-103",
+            "PAY-104"
+          ]
+        ],
+        "duplicates": 2,
+        "unique": 4,
+        "unknown": [],
+        "problem": null
+      },
+      "done": 3
+    },
+    {
+      "trial": "drift",
+      "log": {
+        "project": "PAY",
+        "watermark": 4,
+        "expected": [
+          "PAY-101",
+          "PAY-102",
+          "PAY-103"
+        ],
+        "pages": [
+          [
+            "PAY-101",
+            "PAY-102"
+          ]
+        ],
+        "duplicates": 0,
+        "unique": 2,
+        "unknown": [],
+        "problem": "水位变化"
+      },
+      "done": null
+    },
+    {
+      "trial": "gap",
+      "log": {
+        "project": "PAY",
+        "watermark": 4,
+        "expected": [
+          "PAY-101",
+          "PAY-102",
+          "PAY-103"
+        ],
+        "pages": [
+          [
+            "PAY-101",
+            "PAY-102"
+          ],
+          [
+            "PAY-102"
+          ]
+        ],
+        "duplicates": 1,
+        "unique": 2,
+        "unknown": [],
+        "problem": "缺少工单"
+      },
+      "done": null
+    },
+    {
+      "trial": "conflict",
+      "log": {
+        "project": "PAY",
+        "watermark": 4,
+        "expected": [
+          "PAY-101",
+          "PAY-102",
+          "PAY-103"
+        ],
+        "pages": [
+          [
+            "PAY-101",
+            "PAY-102"
+          ]
+        ],
+        "duplicates": 0,
+        "unique": 2,
+        "unknown": [],
+        "problem": "同号内容冲突"
+      },
+      "done": null
+    },
+    {
+      "trial": "unknown",
+      "log": {
+        "project": "PAY",
+        "watermark": 5,
+        "expected": [
+          "PAY-101",
+          "PAY-102",
+          "PAY-103",
+          "PAY-105"
+        ],
+        "pages": [
+          [
+            "PAY-101",
+            "PAY-102"
+          ],
+          [
+            "PAY-102",
+            "PAY-103"
+          ],
+          [
+            "PAY-103",
+            "PAY-105"
+          ]
+        ],
+        "duplicates": 2,
+        "unique": 4,
+        "unknown": [
+          "PAY-105"
+        ],
+        "problem": "状态未映射"
+      },
+      "done": null
+    },
+    {
+      "trial": "timeout",
+      "log": {
+        "project": "PAY",
+        "watermark": 4,
+        "expected": [
+          "PAY-101",
+          "PAY-102",
+          "PAY-103"
+        ],
+        "pages": [
+          [
+            "PAY-101",
+            "PAY-102"
+          ]
+        ],
+        "duplicates": 0,
+        "unique": 2,
+        "unknown": [],
+        "problem": "请求超时"
+      },
+      "done": null
+    },
+    {
+      "trial": "retry",
+      "log": {
+        "project": "PAY",
+        "watermark": 4,
+        "expected": [
+          "PAY-101",
+          "PAY-102",
+          "PAY-103"
+        ],
+        "pages": [
+          [
+            "PAY-101",
+            "PAY-102"
+          ],
+          [
+            "PAY-102",
+            "PAY-103"
+          ]
+        ],
+        "duplicates": 1,
+        "unique": 3,
+        "unknown": [],
+        "problem": null
+      },
+      "done": 2
+    }
+  ],
+  "other": "denied",
+  "hidden": "empty",
+  "log": [
+    {
+      "project": "PAY",
+      "watermark": 4,
+      "expected": [
+        "PAY-101",
+        "PAY-102",
+        "PAY-103"
+      ],
+      "pages": [
+        [
+          "PAY-101",
+          "PAY-102"
+        ],
+        [
+          "PAY-102",
+          "PAY-103"
+        ]
+      ],
+      "duplicates": 1,
+      "unique": 3,
+      "unknown": [],
+      "problem": null
+    },
+    {
+      "project": "PAY",
+      "watermark": 4,
+      "expected": [
+        "PAY-101",
+        "PAY-102",
+        "PAY-103"
+      ],
+      "pages": [
+        [
+          "PAY-101",
+          "PAY-102"
+        ],
+        [
+          "PAY-102",
+          "PAY-103"
+        ]
+      ],
+      "duplicates": 1,
+      "unique": 3,
+      "unknown": [],
+      "problem": null
+    },
+    {
+      "project": "PAY",
+      "watermark": 4,
+      "expected": [
+        "PAY-101",
+        "PAY-102",
+        "PAY-103"
+      ],
+      "pages": [
+        [
+          "PAY-101",
+          "PAY-102"
+        ],
+        [
+          "PAY-102",
+          "PAY-103"
+        ]
+      ],
+      "duplicates": 1,
+      "unique": 3,
+      "unknown": [],
+      "problem": null
+    },
+    {
+      "project": "PAY",
+      "watermark": 4,
+      "expected": [
+        "PAY-101",
+        "PAY-102",
+        "PAY-103"
+      ],
+      "pages": [
+        [
+          "PAY-101",
+          "PAY-102"
+        ],
+        [
+          "PAY-102",
+          "PAY-103"
+        ]
+      ],
+      "duplicates": 1,
+      "unique": 3,
+      "unknown": [],
+      "problem": null
+    },
+    {
+      "project": "PAY",
+      "watermark": 4,
+      "expected": [
+        "PAY-101",
+        "PAY-102",
+        "PAY-103"
+      ],
+      "pages": [
+        [
+          "PAY-101",
+          "PAY-102"
+        ],
+        [
+          "PAY-102",
+          "PAY-103"
+        ]
+      ],
+      "duplicates": 1,
+      "unique": 3,
+      "unknown": [],
+      "problem": null
+    }
+  ],
+  "proposal": {
+    "name": "getTicket",
+    "args": {
+      "project": "PAY",
+      "id": "PAY-103"
+    }
+  },
+  "original": "PAY-103 工单的详细信息如下：\n\n- 工单ID：PAY-103\n- 状态：阻塞\n- 备注：脱敏回调样本已延期。\n- 版本：1\n- 来源：D",
+  "delivered": {
+    "id": "PAY-103",
+    "status": "阻塞",
+    "note": "脱敏回调样本已延期。",
+    "version": 1,
+    "source": "D"
+  }
+}
