@@ -152,3 +152,17 @@ export function businessFacts(db:DatabaseSync,s:Subject) {
     return {id:'C51',sources,live,current:inspect(now,s.project)}
   })
 }
+
+// 只处理同一统计周期内补到的事件。凭证单独授权，不覆盖最初的 C51。
+export function supplement(db:DatabaseSync,s:Subject,batch:Batch) {
+  transaction(db,()=>{
+    const original=businessFacts(db,s)
+    const now=original.sources[0].body
+    if(typeof now==='string' || JSON.stringify(now.period)!==JSON.stringify(batch.period) ||
+      batch.rows.length<=now.rows.length ||
+      JSON.stringify(batch.rows.slice(0,now.rows.length))!==JSON.stringify(now.rows)) throw Error('只允许同一时点补录')
+    const grant=authorize(db,s,'NOW',2)
+    save(db,s,'C51-R1',original.id,[{id:'NOW',version:2,body:batch,grant},
+      ...original.sources.slice(1).map((r,i)=>({...r,grant:original.live[i+1]}))])
+  })
+}

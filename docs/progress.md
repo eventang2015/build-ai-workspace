@@ -59,6 +59,13 @@
 | [lesson-050](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-050.zip) | `94f3133c6b8af704050db3cbaa9c9f48e5a294e7` | 通过 | 一致 | 186 测试、Edge 实测 Qwen 与 BGE、DOCX 下载、XML 和渲染器 21 段一致，撤权无文件，旧接口回归通过 |
 | [lesson-051](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-051.zip) | `da331e117cf044a1968fb34a5d26347cab1ab677` | 通过 | 一致 | 190 测试、Edge 六人接收和访客拒绝、30 次 CPU Qwen 请求，十份原稿阻断，五份重建各一回执，五份必填缺失零交付。Word 回归通过 |
 | [lesson-052](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-052.zip) | `b2d02da7855a5a26e14309d12b5de4e87ff80d80` | 通过 | 一致 | 193 测试、Edge 进程重启、CPU Qwen、BGE、新文档与遗忘检查、Word 读回、六人同版一回执、访客拒绝，十份受限稿回归通过 |
+| [lesson-053](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-053.zip) | `d347c3875beb01d9fb3e7c3eae9f2d7774ba0129` | 通过 | 一致 | 195 测试、三次真实请求、Edge 两个独立会话、仅第五段变动、五条引文与两处人工意见保留，六人仍收 v4，旧确认 409，重启与 Word 回归通过 |
+
+## [054 一项事实从十二更正到十五会影响哪里](../lessons/054/README.md) · lesson-054
+
+- 前置 043、044、053。原理追踪共享事实的依赖，技术复算本期 19 条事件、绑定 NOW 第 2 版与 C51-R1，工程检查确认范围、事务中断和重开，产品避免两处数字不一致的稿件交付。个人项目迁移到漏记签收和重复投递。
+- CPU Qwen 七次请求。基础周报 12 项，五份更正均识别摘要与完成清单，两次写前、三次写后中断均恢复 12，确认后两处均 15，无上期数据。五份措辞对照均只改来源说明，引文不变。单独构造全员有权限的冲突稿，回执和收件均为零。独立实验未改工作台数据，未测断电。
+- 根测试 198 项与分块实验两项通过。另用工作台回归执行四次真实模型请求，完成两份新文档的隔离、偏好与遗忘、Word 读回（11,339 字节）、重启及六人同版一回执，访客被拒。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。下一课接入评论和复核待办。
 
 ## [053 只修改指定段落并保留人工修订](../lessons/053/README.md) · lesson-053
 

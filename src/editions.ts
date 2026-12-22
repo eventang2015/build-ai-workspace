@@ -1,4 +1,5 @@
 import { createHash } from 'node:crypto'
+import type { Tally } from './weekly.ts'
 import type { DatabaseSync } from 'node:sqlite'
 import { readTask } from './tasks.ts'
 import { member, MissingTask } from './team.ts'
@@ -67,6 +68,16 @@ function comment(value:unknown) {
   return value.trim()
 }
 
+export function weeklyFacts(current:Tally,now:{id:string,version:number}) {
+  const {start,end,asOf}=current.period
+  return {
+    summary:statement('本周首次完成'+current.count+'项。',now,
+      current.definition+' ['+start.slice(0,10)+', '+end.slice(0,10)+') 截至 '+asOf),
+    completed:statement('共'+current.count+'项，'+current.included.map(r=>r.task).join('、'),now,
+      current.included.map(r=>r.task+'/'+r.event).join('、'))
+  }
+}
+
 export function freezeReport(db:DatabaseSync,token:string,task:string,input:unknown) {
   return transaction(db,()=>{
     if(!input || typeof input!=='object' || Object.keys(input).some(k=>!['note','risk','plan'].includes(k)) ||
@@ -94,14 +105,12 @@ export function freezeReport(db:DatabaseSync,token:string,task:string,input:unkn
         throw new InvalidRequest('引文与原文不符')
       return statement('所选资料原文「'+c.text+'」',c,c.file+' · 第 '+c.page+' 页 · '+c.key)
     })
-    const {start,end,asOf}=current.period
+    const facts=weeklyFacts(current,now)
     const sections=[
-      {key:'summary',title:'摘要',facts:[statement('本周首次完成'+current.count+'项。',now,
-        current.definition+' ['+start.slice(0,10)+', '+end.slice(0,10)+') 截至 '+asOf)]},
+      {key:'summary',title:'摘要',facts:[facts.summary]},
       {key:'risk',title:'风险',...(risk?{comment:risk}:{}),facts:[statement(ticket.body,ticket,'工单记录'),
         statement(event.body+'延期原因未核实。',event,'联调记录')]},
-      {key:'completed',title:'已完成',facts:[statement(current.included.map(r=>r.task).join('、'),now,
-        current.included.map(r=>r.task+'/'+r.event).join('、'))]},
+      {key:'completed',title:'已完成',facts:[facts.completed]},
       {key:'plan',title:'下周计划',...(plan?{comment:plan}:{}),facts:[statement('建议跟进 PAY-103 的阻塞进展，具体排期待确认。',ticket,'工单记录'),...extracts]}
     ]
     const item:Edition={task,draft:draft.draftId,version:4,author:scope.user,project,snapshot:id,sections,note}
@@ -132,6 +141,10 @@ export function openEdition(db:DatabaseSync,token:string,task:string,version:num
     const item=JSON.parse(payload) as Edition
     if(item.author!==user || item.project!==project || item.task!==task ||
       item.version!==version || item.draft!==draft.draftId) throw Error('版本绑定错误')
+    const authorized=db.prepare(`SELECT 1 FROM evidence_access WHERE user=? AND project=?
+      AND source=? AND version=? AND allowed=1`)
+    for(const section of item.sections) for(const {ref} of section.facts)
+      if(!authorized.get(user,project,ref.id,ref.version)) throw new ReportDenied('版本引用已失权')
     return {item,digest,allowed,view:preview(item)}
   })
 }

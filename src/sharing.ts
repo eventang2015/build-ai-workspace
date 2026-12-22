@@ -1,4 +1,5 @@
 import type { Encode } from './revisions.ts'
+import { consistent } from './correction.ts'
 import { upload,selected } from './selection.ts'
 import type { DatabaseSync } from 'node:sqlite'
 import { createHash, randomUUID } from 'node:crypto'
@@ -65,7 +66,11 @@ function classify(db:DatabaseSync,item:Edition) {
 function plan(db:DatabaseSync,token:string,task:string) {
   const frozen=openEdition(db,token,task,4)
   if(frozen.item.author!=='林') throw new ReportDenied()
-  return {...classify(db,frozen.item),digest:frozen.digest}
+  const replacement=db.prepare("SELECT 1 FROM evidence_snapshot WHERE project=? AND owner=? AND id='C51-R1'")
+    .get(frozen.item.project,frozen.item.author)
+  const policy=classify(db,frozen.item)
+  if(!consistent(db,frozen.item) || (replacement && frozen.item.snapshot==='C51')) policy.action='stop'
+  return {...policy,digest:frozen.digest}
 }
 
 export function inspect(db:DatabaseSync,token:string,task:string) {
