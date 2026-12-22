@@ -1,3 +1,4 @@
+import { traceBook } from './telemetry.mjs'
 import { publisher } from './publication.mjs'
 import { initFollowups,followup,act } from '../src/followup.ts'
 import { tickets } from './ticket-receiver.mjs'
@@ -167,8 +168,24 @@ class TeamController {
   flow(req) {
     return respond(()=>reportView(this.workspace(),bearer(req),req.params.id))
   }
+  timeline(req) {
+    return respond(async()=>{
+      if(!this.team.book) throw new ReportDenied()
+      const token=bearer(req),task=req.params.id,db=this.workspace()
+      readTask(db,token,task)
+      const timeline=await this.team.book.read(task)
+      readTask(db,token,task)
+      return timeline
+    })
+  }
   decide(req) {
-    return respond(()=>decide(this.workspace(),bearer(req),req.params.id,req.body))
+    return respond(()=>{
+      const token=bearer(req),task=req.params.id,db=this.workspace()
+      const apply=()=>decide(db,token,task,req.body)
+      if(!this.team.book||req.body?.action!=='approve') return apply()
+      reportView(db,token,task)
+      return this.team.book.related(task,'approve',apply)
+    })
   }
   standalone(req,getTask,action) {
     return respond(()=>{
@@ -191,8 +208,15 @@ class TeamController {
       (db,t)=>edit(db,t,id,Number(version),req.body))
   }
   approve(req) {
-    return this.standalone(req,(db,t)=>anchor(db,t,req.params.id).task,
-      (db,t)=>approve(db,t,req.params.id,req.body))
+    return respond(()=>{
+      const db=this.workspace(),token=bearer(req)
+      const task=anchor(db,token,req.params.id).task
+      const apply=()=>transaction(db,()=>{
+        if(status(db,task)) throw new InvalidRequest('请从审核流程处理这份任务')
+        return approve(db,token,req.params.id,req.body)
+      })
+      return this.team.book?this.team.book.related(task,'approve',apply):apply()
+    })
   }
   anchor(req) {
     return respond(()=>({...anchor(this.workspace(),bearer(req),req.params.id),recipients}))
@@ -351,6 +375,7 @@ for(const [name,route] of [['login',Post('login')],['logout',Post('logout')],
   ['freeze',Post('tasks/:id/v4')],['edition',Get('tasks/:id/v4')],['word',Get('tasks/:id/v4/word')],
   ['start',Post('jobs')],['events',Get('jobs/:id/events')],['cancel',Post('jobs/:id/cancel')],
   ['create',Post('tasks')],['read',Get('tasks/:id')],
+  ['timeline',Get('tasks/:id/trace')],
   ['publication',Get('deliveries/:id/publication')],['publish',Post('deliveries/:id/publication')],
   ['copy',Get('copies/:id')],['copyWord',Get('copies/:id/word')],
   ['followup',All('flows/:id/followup')],
@@ -365,7 +390,7 @@ Controller('api')(TeamController)
 
 export async function startTeam(path,engine,options={}) {
   const {encode,assets,tenant}=options
-  let receiver,publications
+  let receiver,publications,book
   const db=openTeam(path,encode?openVectors:undefined)
   try {
     if(configured(db)&&!tenant) throw Error('本库只允许本地账号登录')
@@ -387,7 +412,8 @@ export async function startTeam(path,engine,options={}) {
     }
     const policy=tenant?downloads(db):null
     const identity=tenant?await localIdentity(db,tenant):null
-    const submit=taskService(db,engine,encode)
+    if(tenant) book=traceBook(engine.mode)
+    const submit=taskService(db,engine,encode,book?.dispatch)
     const connections=new Set()
     const pending=new Set()
     function track(work) {
@@ -396,14 +422,14 @@ export async function startTeam(path,engine,options={}) {
     }
     if(tenant) receiver=await tickets(path===':memory:'?path:path+'.tickets.sqlite',options.ticketFaults)
     if(tenant) publications=await publisher(db,path,policy)
-    const site=await listen([TeamController],[{provide:service,useValue:{publications,tickets:receiver,signIn:identity?.signIn,policy,afterQueued:options.afterQueued,beforeSend:options.beforeSend,db,submit,encode,connections,track,engine}}],assets)
-    return {origin:site.origin,db,pending,policy,publications,ticketCalls:receiver?.calls,codes:identity?.codes,close:async()=>{
+    const site=await listen([TeamController],[{provide:service,useValue:{book,publications,tickets:receiver,signIn:identity?.signIn,policy,afterQueued:options.afterQueued,beforeSend:options.beforeSend,db,submit,encode,connections,track,engine}}],assets)
+    return {origin:site.origin,db,pending,policy,book,publications,ticketCalls:receiver?.calls,codes:identity?.codes,close:async()=>{
       for(const close of connections) close()
       try { await site.close(); await Promise.allSettled(pending) }
-      finally { try {await Promise.all([publications?.close(),receiver?.close()])} finally {db.close()} }
+      finally { try {await Promise.all([book?.close(),publications?.close(),receiver?.close()])} finally {db.close()} }
     }}
   } catch(error) {
-    try {await Promise.all([publications?.close(),receiver?.close()])} finally {db.close()}
+    try {await Promise.all([book?.close(),publications?.close(),receiver?.close()])} finally {db.close()}
     throw error
   }
 }

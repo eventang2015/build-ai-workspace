@@ -138,3 +138,9 @@ a:focus-visible,summary:focus-visible {outline-offset:2px}
 .publication button{margin:.25rem .6rem .25rem 0}
 .publication label{display:block;margin:.75rem 0}
 .publication input{width:auto;margin-right:.5rem}
+.timeline{overflow-wrap:anywhere}
+.timeline ol{list-style:none;margin:1rem 0;padding:0;font-variant-numeric:tabular-nums}
+.timeline li{display:grid;grid-template-columns:1.1fr 1.6fr 1fr 1fr;gap:.5rem;padding:.65rem .3rem;border-top:1px solid #dbe4ef;align-items:center}
+.timeline li small{color:#465470}
+.timeline li b{text-align:right;color:#174b54}
+@media(max-width:720px){.timeline li{grid-template-columns:1fr 1fr}.timeline li small{text-align:right}}

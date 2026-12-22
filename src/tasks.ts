@@ -1,3 +1,4 @@
+import { step,type Dispatch } from './steps.ts'
 import type { DatabaseSync } from 'node:sqlite'
 import { createReports, identifiers, InvalidRequest, parseReport, ReportDenied, type Engine } from './application.ts'
 import { transaction, openSnapshot, businessFacts } from './snapshot.ts'
@@ -37,7 +38,7 @@ export function readTask(db:DatabaseSync,token:string,id:string) {
   })
 }
 
-export function taskService(db:DatabaseSync,engine:Engine,encode?:Encode) {
+export function taskService(db:DatabaseSync,engine:Engine,encode?:Encode,dispatch?:Dispatch) {
   return async function submit(token:string,key:string,input:unknown,background?:(work:Promise<unknown>)=>void,check?:()=>void) {
     const request=parseReport(input,!!encode)
     if(typeof key!=='string' || !/^[a-zA-Z0-9_-]{1,96}$/.test(key)) throw new InvalidRequest('请提供请求键')
@@ -69,7 +70,7 @@ export function taskService(db:DatabaseSync,engine:Engine,encode?:Encode) {
           if(db.prepare("SELECT state FROM tasks_weekly WHERE id=?").get(ids.taskId)?.state!=='running')
             throw new AlreadyEnded()
           check?.()
-          return engine.invoke(...args)
+          return step('model',()=>engine.invoke(...args))
         }},encode,step=>record(db,ids.taskId,step))
         const draft=await generate(claim.scope,request,ids)
         transaction(db,()=>{
@@ -94,8 +95,9 @@ export function taskService(db:DatabaseSync,engine:Engine,encode?:Encode) {
       }
       return readTask(db,token,ids.taskId)
     }
-    if(!background) return execute()
-    background(execute())
+    const work=dispatch?dispatch(ids.taskId,execute):execute()
+    if(!background) return work
+    background(work)
     return readTask(db,token,ids.taskId)
   }
 }

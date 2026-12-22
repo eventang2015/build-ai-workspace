@@ -1,3 +1,4 @@
+import { step } from './steps.ts'
 import { readTickets } from './report.ts'
 import { dispatch, demoSession, ticketStore } from './tools.ts'
 import { serveTickets } from './business.ts'
@@ -26,7 +27,8 @@ export async function runTask(task:Task,ask?:Generate) {
     try {
       if (task.disconnect) await client.close()
       if (task.kind === 'draft') {
-        const result = await assist('本周周报',client.read,client.functions.map(f => f.function.name),
+        const result = await assist('本周周报',(action,signal)=>
+          step(action.name==='listTickets'?'list':'detail',()=>client.read(action,signal)),client.functions.map(f => f.function.name),
           {mode:'fixed',ask})
         if (result.markdown) return {markdown:result.markdown}
         if (result.stop !== 'fault') throw Error('未生成私稿，' + result.stop)

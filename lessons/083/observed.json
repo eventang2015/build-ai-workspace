@@ -1,0 +1,253 @@
+{
+  "timeline": {
+    "task": "daf4ed72-57ab-44ae-98b8-33710d99eac1",
+    "partial": false,
+    "rows": [
+      {
+        "traceId": "845c1492c384d8c4aa4acbdb5963ba61",
+        "spanId": "ac2188be6262712e",
+        "parent": "e884736c25c28885",
+        "name": "waiting",
+        "version": "local-1",
+        "start": 1797977643200,
+        "end": 1797977643200.225,
+        "ms": 0.225,
+        "failed": false,
+        "value": null
+      },
+      {
+        "traceId": "845c1492c384d8c4aa4acbdb5963ba61",
+        "spanId": "e884736c25c28885",
+        "parent": null,
+        "name": "draft",
+        "version": "pay-v4",
+        "start": 1797977643200,
+        "end": 1797977651507.773,
+        "ms": 8307.772,
+        "failed": false,
+        "value": null
+      },
+      {
+        "traceId": "845c1492c384d8c4aa4acbdb5963ba61",
+        "spanId": "5639c330b89cfd19",
+        "parent": "e884736c25c28885",
+        "name": "run",
+        "version": "task-1",
+        "start": 1797977643201,
+        "end": 1797977651507.097,
+        "ms": 8306.097,
+        "failed": false,
+        "value": null
+      },
+      {
+        "traceId": "845c1492c384d8c4aa4acbdb5963ba61",
+        "spanId": "79b8cb2ef276f666",
+        "parent": "5639c330b89cfd19",
+        "name": "list",
+        "version": "mcp-1",
+        "start": 1797977643578,
+        "end": 1797977643595.533,
+        "ms": 17.533,
+        "failed": false,
+        "value": null
+      },
+      {
+        "traceId": "845c1492c384d8c4aa4acbdb5963ba61",
+        "spanId": "90866036532ad063",
+        "parent": "5639c330b89cfd19",
+        "name": "detail",
+        "version": "mcp-1",
+        "start": 1797977643596,
+        "end": 1797977643598.16,
+        "ms": 2.16,
+        "failed": false,
+        "value": null
+      },
+      {
+        "traceId": "845c1492c384d8c4aa4acbdb5963ba61",
+        "spanId": "1baec1b0d42aaf39",
+        "parent": "5639c330b89cfd19",
+        "name": "model",
+        "version": "qwen-6a1a2eb6d156",
+        "start": 1797977643600,
+        "end": 1797977645416.313,
+        "ms": 1816.312,
+        "failed": false,
+        "value": null
+      },
+      {
+        "traceId": "845c1492c384d8c4aa4acbdb5963ba61",
+        "spanId": "0d1549856458317a",
+        "parent": "5639c330b89cfd19",
+        "name": "retrieve",
+        "version": "bge-q8-1",
+        "start": 1797977645928,
+        "end": 1797977645935.083,
+        "ms": 7.082,
+        "failed": false,
+        "value": 1
+      },
+      {
+        "traceId": "845c1492c384d8c4aa4acbdb5963ba61",
+        "spanId": "85d6a1d900eab3c2",
+        "parent": "5639c330b89cfd19",
+        "name": "model",
+        "version": "qwen-6a1a2eb6d156",
+        "start": 1797977646363,
+        "end": 1797977650642.078,
+        "ms": 4279.077,
+        "failed": false,
+        "value": null
+      },
+      {
+        "traceId": "845c1492c384d8c4aa4acbdb5963ba61",
+        "spanId": "497b9998ceaf070e",
+        "parent": "5639c330b89cfd19",
+        "name": "verify",
+        "version": "first-1",
+        "start": 1797977650918,
+        "end": 1797977650919.034,
+        "ms": 1.034,
+        "failed": false,
+        "value": 1
+      },
+      {
+        "traceId": "845c1492c384d8c4aa4acbdb5963ba61",
+        "spanId": "ffb4eef0f5f40589",
+        "parent": "e884736c25c28885",
+        "name": "approve",
+        "version": "review-1",
+        "start": 1797977652508,
+        "end": 1797977652798.998,
+        "ms": 290.998,
+        "failed": false,
+        "value": null
+      },
+      {
+        "traceId": "845c1492c384d8c4aa4acbdb5963ba61",
+        "spanId": "5f2030aa56149bf9",
+        "parent": "e884736c25c28885",
+        "name": "handoff",
+        "version": "supplement-1",
+        "start": 1797977656806,
+        "end": 1797977659429.835,
+        "ms": 2623.835,
+        "failed": false,
+        "value": null
+      },
+      {
+        "traceId": "845c1492c384d8c4aa4acbdb5963ba61",
+        "spanId": "7e6c6eee8d22db4a",
+        "parent": "5f2030aa56149bf9",
+        "name": "handoffSearch",
+        "version": "minutes-1",
+        "start": 1797977656808,
+        "end": 1797977656814.848,
+        "ms": 6.848,
+        "failed": false,
+        "value": 0
+      },
+      {
+        "traceId": "845c1492c384d8c4aa4acbdb5963ba61",
+        "spanId": "f4bc640f2dd330a8",
+        "parent": "5f2030aa56149bf9",
+        "name": "handoffModel",
+        "version": "qwen-6a1a2eb6d156",
+        "start": 1797977656816,
+        "end": 1797977659429.708,
+        "ms": 2613.708,
+        "failed": false,
+        "value": null
+      },
+      {
+        "traceId": "845c1492c384d8c4aa4acbdb5963ba61",
+        "spanId": "34c643db39cc8241",
+        "parent": "5f2030aa56149bf9",
+        "name": "handoffCheck",
+        "version": "binding-1",
+        "start": 1797977659430,
+        "end": 1797977659430.087,
+        "ms": 0.087,
+        "failed": false,
+        "value": 0
+      },
+      {
+        "traceId": "845c1492c384d8c4aa4acbdb5963ba61",
+        "spanId": "a545955017b5db16",
+        "parent": "e884736c25c28885",
+        "name": "handoff",
+        "version": "supplement-1",
+        "start": 1797977659430,
+        "end": 1797977661566.874,
+        "ms": 2136.874,
+        "failed": false,
+        "value": null
+      },
+      {
+        "traceId": "845c1492c384d8c4aa4acbdb5963ba61",
+        "spanId": "ebdd32b2a0017cb8",
+        "parent": "a545955017b5db16",
+        "name": "handoffSearch",
+        "version": "minutes-1",
+        "start": 1797977659431,
+        "end": 1797977659437.083,
+        "ms": 6.083,
+        "failed": false,
+        "value": 1
+      },
+      {
+        "traceId": "845c1492c384d8c4aa4acbdb5963ba61",
+        "spanId": "bc0079efbbe3a34f",
+        "parent": "a545955017b5db16",
+        "name": "handoffModel",
+        "version": "qwen-6a1a2eb6d156",
+        "start": 1797977659438,
+        "end": 1797977661566.548,
+        "ms": 2128.548,
+        "failed": false,
+        "value": null
+      },
+      {
+        "traceId": "845c1492c384d8c4aa4acbdb5963ba61",
+        "spanId": "6b98c8d847170f2e",
+        "parent": "a545955017b5db16",
+        "name": "handoffCheck",
+        "version": "binding-1",
+        "start": 1797977661566,
+        "end": 1797977661566.065,
+        "ms": 0.065,
+        "failed": false,
+        "value": 0
+      }
+    ]
+  },
+  "groups": [
+    "retrieval",
+    "generation"
+  ],
+  "failures": [
+    {
+      "fault": "omit",
+      "candidate": "交样责任：未核实 · 期限：未核实",
+      "rawErrors": [
+        "owner"
+      ],
+      "checked": [
+        "owner"
+      ]
+    },
+    {
+      "fault": "wrong",
+      "candidate": "交样责任：未核实 · 期限：未核实",
+      "rawErrors": [
+        "due",
+        "source"
+      ],
+      "checked": [
+        "owner",
+        "due",
+        "source"
+      ]
+    }
+  ]
+}

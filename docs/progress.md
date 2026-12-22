@@ -88,6 +88,13 @@
 | [lesson-079](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-079.zip) | `a146ed17a7ce374c1618bcf953f6cabae8286de9` | 通过 | 一致 | 258 根测试。两人重复投递，退订后只剩一份私稿、一条提醒。跨人读取 404，长期偏好未变，无自动发布 |
 | [lesson-080](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-080.zip) | `94247506aa2159fa483f37ec1365418ae3393cec` | 通过 | 一致 | 262 根测试。换目标 409，重审后 POST 已提交但丢响应，先查 503 再查 200，独立库只一张工单。权限和工作台通过 |
 | [lesson-081](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-081.zip) | `f8aa2552c3c3d168964a3c7933a2e8318f3a3428` | 通过 | 一致 | 262 根测试。九组对照只有 Saga 提前可读，撤回后新旧链接均为 403。订阅、跟进单、权限和工作台回归通过 |
+| [lesson-082](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-082.zip) | `ef047ad7ed31cd12842dee8838d929ce0352ff56` | 通过 | 一致 | 265 根测试。五份答卷的交接句单独评分，硬规则拦错数和错引，裁决拒绝错误责任方，准确改写与原稿通过。权限和工作台回归通过 |
+
+## [083 沿一次请求追查错误来源](../lessons/083/README.md) · lesson-083
+
+- 前置 021、072、082。原理从计时到追踪，技术采用本机 OpenTelemetry 导出，工程限制容量并核对脱敏。产品提供作者可查的处理记录，个人项目诊断同一症状的两个来源。
+- [实测](../lessons/083/observed.json)一个追踪号串起 18 段。两次“未核实”分别定位到检索遗漏和生成后核对。第二次原答的日期和段号有误，实验替换后的候选另有责任组错误。陈查林的追踪返回 404。
+- 根测试 265 项、分块测试两项、本地身份测试两项、接收端测试两项、发布资源测试两项、追踪测试两项通过。Edge 145.0.3800.82 在隔离教学库的工作台回归完成两份文档的权限隔离、偏好与遗忘、Word 读回（11,339 字节）。重启后原回执仍只有一张，六位接收人读到同版，访客被拒，恢复未再请求模型。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。下一课按配置、权限和额度路由模型请求。
 
 ## [082 评估模型答案与业务结果](../lessons/082/README.md) · lesson-082
 
