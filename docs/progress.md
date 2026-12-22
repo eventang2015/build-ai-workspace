@@ -24,6 +24,13 @@
 | [lesson-015](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-015.zip) | `8730f5860a6294414f291f0b075cd8233716e4a9` | 通过 | 一致 | 57 测试、五次重新生成、污染检测及记录复算通过 |
 | [lesson-016](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-016.zip) | `c8aeceda332bba25294eda3d5e48d2b15f3bdd85` | 通过 | 一致 | 62 测试、两组真实生成、错数与漏单拦截、合法私稿通过 |
 | [lesson-017](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-017.zip) | `e073ec0ed3db7f9bd5ce87a19d616362131e0deb` | 通过 | 一致 | 66 测试、三种窗口边界、零生成和五轮会话通过 |
+| [lesson-018](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-018.zip) | `ddfd23750d5abe6bb50d79e19a6928a7f2eaaec2` | 通过 | 一致 | 71 测试、16 次真实推理、空目录复算、错数及第二领域对照通过 |
+
+## [019 让模型申请调用第一个业务工具](../lessons/019/README.md) · lesson-019
+
+- 016、018 → 定义列表和详情契约，宿主校验教学会话、项目与参数。`node src/query.ts getTicket PAY PAY-103` 返回 D、版本 1。个人题要求自定权限与两个边界。
+- Windows x64 / Node 24.21.0，006 设备与 CPU 模型，`npm run tools` [原答](../lessons/019/observed.json)。应用层与原生各取对 2/2，第二次回答人工判读分别 0/2 和 2/2。无接口费用，峰值和首令牌未测。
+- 75 测试通过。越界和未知工具零调用，故障与空数据分开。首课模拟仍是 2 和 PAY-103。真人、真实组织认证、8 GB 和整机断网待验。020 增加有终止条件的循环。
 
 ## [018 建立会随课程长大的评测集](../lessons/018/README.md) · lesson-018
 
