@@ -9,7 +9,9 @@ import { InvalidRequest, ReportDenied } from './errors.ts'
 import { openEdition, freezeReport, preview, type Edition, type Reference } from './editions.ts'
 import type { taskService } from './tasks.ts'
 
-export const recipients=['陈','周','吴','许','何','赵']
+import { initReviews } from './review.ts'
+import { initApprovals,effective,currentVersion,recipients } from './approval.ts'
+export { recipients }
 const shared=['NOW','D','T17-E1','KEEP','REQ','MIN']
 const business=new Set(['NOW','D','T17-E1'])
 
@@ -35,6 +37,8 @@ export function initSharing(db:DatabaseSync) {
       for(const id of shared) permission(db,{user,project:'PAY'},id,1,true)
     }
   })
+  initReviews(db)
+  initApprovals(db)
 }
 
 function accessible(db:DatabaseSync,user:string,project:string,ref:Reference) {
@@ -63,21 +67,23 @@ function classify(db:DatabaseSync,item:Edition) {
   return {action,documents:[...usable].sort(),missing:[...denied].sort(),recipients}
 }
 
-function plan(db:DatabaseSync,token:string,task:string) {
-  const frozen=openEdition(db,token,task,4)
+function plan(db:DatabaseSync,token:string,task:string,version=4) {
+  const frozen=openEdition(db,token,task,version)
   if(frozen.item.author!=='林') throw new ReportDenied()
   const replacement=db.prepare("SELECT 1 FROM evidence_snapshot WHERE project=? AND owner=? AND id='C51-R1'")
     .get(frozen.item.project,frozen.item.author)
   const policy=classify(db,frozen.item)
   if(!consistent(db,frozen.item) || (replacement && frozen.item.snapshot==='C51')) policy.action='stop'
-  return {...policy,digest:frozen.digest}
+  if(version!==currentVersion(db,task) || (version!==4 && policy.action==='rebuild')) policy.action='stop'
+  const approval=policy.action==='confirm'?effective(db,frozen.item,frozen.digest):null
+  return {...policy,digest:frozen.digest,approval}
 }
 
-export function inspect(db:DatabaseSync,token:string,task:string) {
+export function inspect(db:DatabaseSync,token:string,task:string,version=4) {
   return transaction(db,()=>{
-    const decision=plan(db,token,task)
-    const receipt=db.prepare('SELECT id FROM deliveries WHERE task=? AND version=4 AND audience=?')
-      .get(task,JSON.stringify(recipients))
+    const decision=plan(db,token,task,version)
+    const receipt=db.prepare('SELECT id FROM deliveries WHERE task=? AND version=? AND audience=?')
+      .get(task,version,JSON.stringify(recipients))
     return {...decision,receipt:receipt?.id??null}
   })
 }
@@ -100,24 +106,26 @@ export async function rebuild(db:DatabaseSync,token:string,task:string,submit:Re
   })
 }
 
-export function deliver(db:DatabaseSync,token:string,task:string,input:unknown) {
+export function deliver(db:DatabaseSync,token:string,task:string,input:unknown,version=4) {
   return transaction(db,()=>{
-    const decision=plan(db,token,task)
-    if(decision.action!=='confirm') throw new ReportDenied('接收人无权读取部分依据')
+    const decision=plan(db,token,task,version)
+    if(decision.action!=='confirm') throw new ReportDenied('版本已变或缺少共同依据')
     if(!input || typeof input!=='object' || Object.keys(input).sort().join()!=='confirm,digest,recipients' ||
       !('confirm' in input) || input.confirm!==true || !('digest' in input) || input.digest!==decision.digest ||
       !('recipients' in input) || JSON.stringify(input.recipients)!==JSON.stringify(recipients))
       throw new InvalidRequest('请重新核对版本及六位接收人')
+    if(!decision.approval) throw new ReportDenied('本版缺少有效复核')
     const audience=JSON.stringify(recipients)
     const id=randomUUID()
-    const created=db.prepare(`INSERT INTO deliveries VALUES(?,?,4,?,?,?)
-      ON CONFLICT(task,version,audience) DO NOTHING`).run(id,task,decision.digest,audience,Date.now())
+    const created=db.prepare(`INSERT INTO deliveries VALUES(?,?,?,?,?,?)
+      ON CONFLICT(task,version,audience) DO NOTHING`).run(id,task,version,decision.digest,audience,Date.now())
     if(created.changes) {
+      db.prepare('INSERT INTO delivery_approval VALUES(?,?)').run(id,decision.approval)
       const add=db.prepare('INSERT INTO inbox VALUES(?,?)')
       for(const user of recipients) add.run(id,user)
     }
-    return db.prepare('SELECT id,task,version,digest,created FROM deliveries WHERE task=? AND version=4 AND audience=?')
-      .get(task,audience)!
+    return db.prepare('SELECT id,task,version,digest,created FROM deliveries WHERE task=? AND version=? AND audience=?')
+      .get(task,version,audience)!
   })
 }
 

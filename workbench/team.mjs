@@ -17,7 +17,8 @@ import { initEditions,freezeReport,openEdition } from '../src/editions.ts'
 import { exportWord } from './word.mjs'
 import { initSharing, teamUpload, inspect, rebuild, deliver, receive } from '../src/sharing.ts'
 import { initChanges, propose, accept, latest, VersionConflict } from '../src/wording.ts'
-import { initReviews,thread,anchor,comment,assign,todos,edit,EditConflict } from '../src/review.ts'
+import { approve,recipients } from '../src/approval.ts'
+import { thread,anchor,comment,assign,todos,edit,EditConflict } from '../src/review.ts'
 import { stream } from './stream.mjs'
 import { cancel } from '../src/progress.ts'
 const service=Symbol('team')
@@ -100,8 +101,11 @@ class TeamController {
   edit(req) {
     return respond(()=>edit(this.workspace(),bearer(req),req.params.id,Number(req.params.version),req.body))
   }
+  approve(req) {
+    return respond(()=>approve(this.workspace(),bearer(req),req.params.id,req.body))
+  }
   anchor(req) {
-    return respond(()=>anchor(this.workspace(),bearer(req),req.params.id))
+    return respond(()=>({...anchor(this.workspace(),bearer(req),req.params.id),recipients}))
   }
   assign(req) {
     return respond(()=>assign(this.workspace(),bearer(req),req.params.id,req.body?.user))
@@ -119,13 +123,13 @@ class TeamController {
     return respond(()=>latest(this.workspace(),bearer(req),req.params.id))
   }
   review(req) {
-    return respond(()=>inspect(this.workspace(),bearer(req),req.params.id))
+    return respond(()=>inspect(this.workspace(),bearer(req),req.params.id,Number(req.params.version??4)))
   }
   rebuild(req) {
     return respond(()=>rebuild(this.workspace(),bearer(req),req.params.id,this.team.submit))
   }
   deliver(req) {
-    return respond(()=>deliver(this.workspace(),bearer(req),req.params.id,req.body))
+    return respond(()=>deliver(this.workspace(),bearer(req),req.params.id,req.body,Number(req.params.version??4)))
   }
   inbox(req) {
     return respond(()=>{
@@ -191,11 +195,11 @@ Res()(proto,'word',1)
 for(const [name,route] of [['login',Post('login')],['logout',Post('logout')],
   ['thread',Get('threads/:id/:version')],['comment',Post('threads/:id/:version/comments')],
   ['edit',Post('threads/:id/:version/edit')],['anchor',Get('comments/:id')],
-  ['assign',Post('comments/:id/assign')],['todos',Get('reviews')],
+  ['approve',Post('comments/:id/approve')],['assign',Post('comments/:id/assign')],['todos',Get('reviews')],
   ['suggest',Post('tasks/:id/wording')],['accept',Post('tasks/:id/accept')],
   ['latest',Get('tasks/:id/latest')],
-  ['review',Get('tasks/:id/v4/audience')],['rebuild',Post('tasks/:id/v4/rebuild')],
-  ['deliver',Post('tasks/:id/v4/deliver')],['inbox',Get('deliveries')],['receive',Get('deliveries/:id')],
+  ['review',Get(['tasks/:id/v4/audience','threads/:id/:version/audience'])],['rebuild',Post('tasks/:id/v4/rebuild')],
+  ['deliver',Post(['tasks/:id/v4/deliver','threads/:id/:version/deliver'])],['inbox',Get('deliveries')],['receive',Get('deliveries/:id')],
   ['freeze',Post('tasks/:id/v4')],['edition',Get('tasks/:id/v4')],['word',Get('tasks/:id/v4/word')],
   ['start',Post('jobs')],['events',Get('jobs/:id/events')],['cancel',Post('jobs/:id/cancel')],
   ['create',Post('tasks')],['read',Get('tasks/:id')],
@@ -216,7 +220,6 @@ export async function startTeam(path,engine,options={}) {
       await prepareFiles(db,encode)
       initSharing(db)
       initChanges(db)
-      initReviews(db)
     }
     const submit=taskService(db,engine,encode)
     const connections=new Set()

@@ -61,6 +61,13 @@
 | [lesson-052](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-052.zip) | `b2d02da7855a5a26e14309d12b5de4e87ff80d80` | 通过 | 一致 | 193 测试、Edge 进程重启、CPU Qwen、BGE、新文档与遗忘检查、Word 读回、六人同版一回执、访客拒绝，十份受限稿回归通过 |
 | [lesson-053](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-053.zip) | `d347c3875beb01d9fb3e7c3eae9f2d7774ba0129` | 通过 | 一致 | 195 测试、三次真实请求、Edge 两个独立会话、仅第五段变动、五条引文与两处人工意见保留，六人仍收 v4，旧确认 409，重启与 Word 回归通过 |
 | [lesson-054](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-054.zip) | `99112fc82a5974cf639a29e3b6acfa5eab8cdae0` | 通过 | 一致 | 198 测试、七次 CPU Qwen 请求。五份更正中断重开均为 12，确认后两处均为 15，五份措辞对照只有第五段改变，冲突稿零回执。工作台重启、Word 与六人收件回归通过 |
+| [lesson-055](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-055.zip) | `c7873806484a1540ef7d7e6003288bdb6ca88809` | 通过 | 一致 | 200 测试、Edge 双窗口并发和访客拒绝、五条评论绑定 v4、v5 保存后冲突返回 409 且保留输入。CPU Qwen、BGE、工作台重启、Word 与六人收件回归通过 |
+
+## [056 让审核只对确认过的版本和受众生效](../lessons/056/README.md) · lesson-056
+
+- 前置 051、054、055。原理区分复核与交付，技术把审批绑定到转交、授权修订号、内容摘要和名单。工程在发送事务内复查并登记审批号，产品从陈的待办复核，林再交付。个人项目复现预览后撤权和试换受众。
+- [十份实测记录](../lessons/056/observed.json)来自二十次 CPU Qwen 请求。五次旧版复核不能批准新版，另行复核后各交付一次 v5。另五份在不同位置撤权后均零交付。作者自审、旧确认和变更名单被拒。恢复资格后仍须新转交和新确认。Edge 两轮复核共三次真实模型请求，六人分别收到 v4、v5，旧链接不漂移。
+- 根测试 204 项与分块实验两项通过。另用工作台回归执行四次真实模型请求，完成两份新文档的隔离、偏好与遗忘、Word 读回（11,338 字节）、重启及六人同版一回执，访客被拒。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。另验十份预算稿，五份重建复核后交付、五份停止。下一课按人复算完整任务耗时。
 
 ## [055 把评论和复核任务交给已有权限的同事](../lessons/055/README.md) · lesson-055
 

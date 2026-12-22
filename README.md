@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [055 把评论和复核任务交给已有权限的同事](lessons/055/README.md)**
+**当前快照 · [056 让审核只对确认过的版本和受众生效](lessons/056/README.md)**
 
-给五段周报批注，把复核交给有权限的同事。用两个独立登录验证保存冲突、输入保护与旧评论定位。
+复核人确认具体版本和接收人，作者再交付。用五次新版重审和五个撤权时点核对实际回执，检验旧页面能否误发。
 
 在完整快照根目录使用 [Node 24](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 和 [031](lessons/031/README.md) 准备 CPU 模型或导入资源。工作台依赖、手动试用与浏览器复验见本课。
 
@@ -22,10 +22,11 @@ npm run team:check -- --fixed
 npm run workspace
 ```
 
-用 Ctrl+C 停止本次启动的服务。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/review.mjs` 和 `node qa/product.mjs`。
+用 Ctrl+C 停止本次启动的服务。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/approval.mjs`、`node qa/wording.mjs`、`node qa/sharing.mjs` 和 `node qa/product.mjs`。
 
 ## 选课与下载
 
+- [056 让审核只对确认过的版本和受众生效](lessons/056/README.md)
 - [055 把评论和复核任务交给已有权限的同事](lessons/055/README.md)
 - [054 一项事实从十二更正到十五会影响哪里](lessons/054/README.md)
 - [053 只修改指定段落并保留人工修订](lessons/053/README.md)

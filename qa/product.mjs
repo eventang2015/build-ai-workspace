@@ -1,3 +1,4 @@
+import { confirmReview } from './pair.mjs'
 import assert from 'node:assert/strict'
 import { createServer } from 'node:http'
 import { fork } from 'node:child_process'
@@ -136,6 +137,8 @@ try {
         const bytes=readFileSync(doc)
         assert.deepEqual(await readParagraphs(bytes),paper)
         docSize=bytes.length
+        await page.getByText(/等待复核/).waitFor()
+        await confirmReview(browser,page,4)
         await button('确认向六人交付').click()
         link=await page.locator('.share a').getAttribute('href')
         assert.match(link,/^#receive\/[0-9a-f-]{36}$/)

@@ -46,13 +46,17 @@ export function Review({request,session,link}) {
   const thread=result&&!list?'threads/'+result.task+'/'+result.version:''
   const add=()=>run(async()=>{
     await api(thread+'/comments',{block,body})
-    set(await api(thread))
+    set(await api(path))
     write('')
     show('已添加评论')
   })
   const hand=id=>run(async()=>{
     await api('comments/'+id+'/assign',{user})
     show('已交给'+user+'复核')
+  })
+  const approve=()=>run(async()=>{
+    const receipt=await api(path+'/approve',{assignment:result.assignment,digest:result.digest,recipients:result.recipients,confirm:true})
+    show('已复核 v'+receipt.version+'，等待作者确认交付')
   })
   const save=()=>run(async()=>{
     const saved=await api(thread+'/edit',{base:result.digest,note})
@@ -84,6 +88,12 @@ export function Review({request,session,link}) {
           {mine&&<button disabled={busy} onClick={()=>hand(c.id)}>转交这条评论</button>}
         </div>)}
       </section>
+      {!mine&&focus&&result.assignment&&result.recipients&&<section className="discussion">
+        <h2>复核 v{result.version}</h2>
+        <p>请逐段核对事实、人工文字和引文，并确认可供以下六人阅读。</p>
+        <p>接收人　{result.recipients.join('、')}</p>
+        <button className="primary" disabled={busy} onClick={approve}>确认本版及六人名单</button>
+      </section>}
       <section className="discussion">
         <h2>基于 v{result.version} 另存</h2>
         <label>修改说明<textarea maxLength={100} value={note} onChange={e=>revise(e.target.value)}/></label>

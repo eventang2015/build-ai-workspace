@@ -88,6 +88,12 @@ export async function check(ui) {
         const child='tasks/'+next.item.task+'/v4'
         await api(token,child+'/deliver',stale,400)
         const approve={...stale,digest:next.digest}
+        await api(token,child+'/deliver',approve,403)
+        const note=await api(token,'threads/'+next.item.task+'/4/comments',{block:'risk',body:'请核对重建后的受众'})
+        await api(token,'comments/'+note.id+'/assign',{user:'陈'})
+        const review=await api(six[0],'comments/'+note.id)
+        assert.deepEqual(review.view,next.view)
+        await api(six[0],'comments/'+note.id+'/approve',{...approve,assignment:review.assignment})
         const clicked=i===0&&ui?await ui(origin,original.draft.draftId,next):null
         const receipt=await api(token,child+'/deliver',approve)
         if(clicked) assert.equal(clicked,receipt.id)

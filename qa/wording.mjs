@@ -1,3 +1,4 @@
+import { confirmReview } from './pair.mjs'
 import assert from 'node:assert/strict'
 import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
@@ -45,6 +46,8 @@ await withModel(card,async(readyMs,pid)=>{
       await button('冻结五段私稿').click()
       const before=await (await frozen).json()
       await button('核对接收人').click()
+      await page.getByText(/等待复核/).waitFor()
+      await confirmReview(browser,page,4)
       await button('确认向六人交付').click()
       const href=await page.locator('.share a').getAttribute('href')
       const reader=await browser.newPage()
@@ -89,8 +92,29 @@ await withModel(card,async(readyMs,pid)=>{
       await page.locator('.draft').first().click()
       await button('读取最新版本').click()
       await page.getByRole('region',{name:'修订后私稿'}).getByText(trial.suggested,{exact:true}).waitFor()
+      // 先核实 v5 没有继承 v4 的收件记录，再主动发起第二轮复核。
+      await button('核对接收人').click()
+      await page.getByText(/等待复核/).waitFor()
+      assert.equal(await button('确认向六人交付').count(),0)
+      await confirmReview(browser,page,5)
+      await button('确认向六人交付').click()
+      const second=await page.locator('.share a').getAttribute('href')
+      assert.notEqual(href,second)
+      const receipts=site.db.prepare(`SELECT d.version,d.digest,a.actor,a.id AS approval
+        FROM deliveries d JOIN delivery_approval r ON r.delivery=d.id
+        JOIN approvals a ON a.id=r.approval ORDER BY d.version`).all()
+      assert.deepEqual(receipts.map(r=>[r.version,r.digest,r.actor]),[
+        [4,before.digest,'陈'],[5,revised.digest,'陈']
+      ])
+      assert.notEqual(receipts[0].approval,receipts[1].approval)
+      assert.equal(site.db.prepare('SELECT count(*) n FROM inbox').get().n,12)
+      await reader.reload()
+      assert.equal(await received.innerText(),original)
+      await reader.goto(site.origin+'/'+second)
+      await received.getByText(trial.suggested,{exact:true}).waitFor()
+      console.log('REAPPROVAL PASS 4 5 12')
       const peak=process.platform==='win32'||process.platform==='linux'?peakBytes(pid):null
-      const measured={card,build,window,templateHash,readyMs,peak,edge:browser.version(),before,revised,calls,members}
+      const measured={card,build,window,templateHash,readyMs,peak,edge:browser.version(),before,revised,calls,members,receipts}
       writeFileSync('.local/wording.json',JSON.stringify(measured,null,2))
       console.log('WORDING PASS',before.item.version,revised.item.version,members.length,calls.length,retry.status)
     } finally {await browser.close()}

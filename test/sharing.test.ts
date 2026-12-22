@@ -10,6 +10,16 @@ import { ReportDenied, InvalidRequest } from '../src/errors.ts'
 import { recipients,initSharing,inspect,rebuild,deliver,receive } from '../src/sharing.ts'
 import { budget,secret,summary } from '../lessons/051/sample.ts'
 
+import { assign,comment } from '../src/review.ts'
+import { approve } from '../src/approval.ts'
+
+function review(db:ReturnType<typeof openTeam>,token:string,task:string,digest:string) {
+  const note=comment(db,token,task,4,{block:'risk',body:'核对重建版本'})
+  const assignment=assign(db,token,note.id,'陈').id
+  const other=login(db,{handle:'member'})
+  approve(db,other.token,note.id,{assignment,confirm:true,digest,recipients})
+}
+
 const encode=async()=>({model:fingerprint,values:Float32Array.from({length:512},(_,i)=>Number(i===0))})
 
 async function setup(t:{after:(stop:()=>void)=>void},required=false) {
@@ -42,6 +52,8 @@ test('051 不接受旧确认或被替换的受众，交付重放只有一份，�
   assert.throws(()=>deliver(db,token,child,confirm),InvalidRequest)
   const approved={...confirm,digest:result.digest}
   assert.throws(()=>deliver(db,token,child,{...approved,recipients:recipients.slice(1)}),InvalidRequest)
+  assert.throws(()=>deliver(db,token,child,approved),ReportDenied)
+  review(db,token,child,result.digest)
   const receipt=deliver(db,token,child,approved)
   assert.deepEqual(deliver(db,token,child,approved),receipt)
   assert.equal(db.prepare('SELECT count(*) n FROM inbox').get()?.n,6)
@@ -83,6 +95,7 @@ test('051 重建过程中撤销共同资料，第二次模型请求和派生私�
 test('051 第四人登记出错，回执和前三条收件记录一起回滚',async t=>{
   const {db,token,id,submit}=await setup(t)
   const {item,digest}=await rebuild(db,token,id,submit)
+  review(db,token,item.task,digest)
   db.exec(`CREATE TRIGGER break_inbox BEFORE INSERT ON inbox WHEN new.user='许'
     BEGIN SELECT RAISE(ABORT,'收件测试中断'); END;`)
   assert.throws(()=>deliver(db,token,item.task,{digest,recipients,confirm:true}),/收件测试中断/)

@@ -35,8 +35,7 @@ export function Edition({draft,busy,run,api,session,replaceDraft}) {
         {allowed?<button className="primary" onClick={download} disabled={!!busy}>导出 Word</button>:
         <small>当前身份可预览，无导出权限</small>}</div>
     </Contents>
-    <Wording {...{busy,run,api,record}}/>
-    {session.user==='林'&&<Share {...{busy,run,api,path,digest,replaceDraft}}/>}
+    <Wording {...{busy,run,api,record,session,replaceDraft}}/>
   </>
 }
 
@@ -53,7 +52,7 @@ export function Contents({view,digest,label,children}) {
   </section>
 }
 
-function Share({busy,run,api,path,digest,replaceDraft}) {
+function Share({busy,run,api,path,digest,replaceDraft,version}) {
   const [plan,review]=useState()
   const inspect=()=>run('核对权限',async()=>review(await api(path+'/audience')))
   const rebuild=()=>run('按共同权限重建',async()=>{
@@ -65,16 +64,18 @@ function Share({busy,run,api,path,digest,replaceDraft}) {
     review({...plan,receipt:r.id})
   })
   return <section className="share">
-    <h2>定向分享</h2>
+    <h2>定向分享 · v{version}</h2>
     <p>只在本机教学收件箱交付，不发邮件。先检查六位成员的权限。</p>
     <button onClick={inspect} disabled={!!busy}>核对接收人</button>
     {plan&&<>
       <p>接收人　{plan.recipients.join('、')}</p>
-      {plan.action==='stop'&&<p role="alert">缺少必需依据或没有共同资料，停止交付。</p>}
+      {plan.action==='stop'&&<p role="alert">缺少必需依据、没有共同资料或版本已过期，停止交付。</p>}
       {plan.action==='rebuild'&&<>
         <p>有 {plan.missing.length} 项依据未获全员授权。新稿不继承旧说明，请重新确认。</p>
         <button onClick={rebuild} disabled={!!busy}>用共同资料重建</button></>}
-      {plan.action==='confirm'&&!plan.receipt&&<>
+      {plan.action==='confirm'&&!plan.receipt&&!plan.approval&&<p role="status">
+        等待复核。请先从本版评论转交给陈，复核后再点“核对接收人”。</p>}
+      {plan.action==='confirm'&&!plan.receipt&&plan.approval&&<>
         <p>请核对五段内容和来源说明，确认不含额外的受限信息。</p>
         <button className="primary" onClick={confirm} disabled={!!busy}>确认向六人交付</button></>}
       {plan.receipt&&<p role="status">交付回执 · 链接仅限收件人打开　<a href={'#receive/'+plan.receipt}>{plan.receipt}</a></p>}
@@ -82,7 +83,7 @@ function Share({busy,run,api,path,digest,replaceDraft}) {
   </section>
 }
 
-function Wording({busy,run,api,record}) {
+function Wording({busy,run,api,record,session,replaceDraft}) {
   const [current,store]=useState(record)
   const [proposal,show]=useState()
   const path='tasks/'+current.item.task
@@ -101,7 +102,7 @@ function Wording({busy,run,api,record}) {
   return <>
     <section className="wording">
       <h2>局部修订 · 基于 v{current.item.version}</h2>
-      <p>只改来源说明。请核对是否保留原意，新版仅本人可见。下方分享仍对应 v4。</p>
+      <p>只改来源说明。请核对是否保留原意，新版本需要重新转交和复核。</p>
       <div className="actions">
         <button disabled={!!busy} onClick={latest}>读取最新版本</button>
         <button disabled={!!busy} onClick={suggest}>润色来源说明</button>
@@ -118,5 +119,8 @@ function Wording({busy,run,api,record}) {
     {current.item.version>4&&<Contents {...current} label="修订后私稿">
       <a href={'#thread/'+current.item.task+'/'+current.item.version}>评论与转交 v{current.item.version}</a>
     </Contents>}
+    {session.user==='林'&&<Share key={current.digest} {...{busy,run,api,replaceDraft}}
+      path={current.item.version===4?path+'/v4':'threads/'+current.item.task+'/'+current.item.version}
+      digest={current.digest} version={current.item.version}/>}
   </>
 }

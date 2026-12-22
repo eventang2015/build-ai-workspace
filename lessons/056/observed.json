@@ -1,0 +1,709 @@
+{
+  "card": {
+    "role": "default",
+    "repo": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+    "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+    "license": "Apache-2.0",
+    "parameters": 1540000000,
+    "context": 32768,
+    "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "bytes": 1117320736,
+    "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+  },
+  "build": "b13569",
+  "window": 2048,
+  "templateHash": "4e9918361c284a93880606d182d64da6a9fe97cdc1f5c5a78c1c8840444246fc",
+  "readyMs": 8389,
+  "peak": 1814769664,
+  "measurements": [
+    {
+      "task": 1,
+      "ms": 1845,
+      "input": 65,
+      "output": 25,
+      "content": "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-103\"]\n}"
+    },
+    {
+      "task": 1,
+      "ms": 4648,
+      "input": 523,
+      "output": 8,
+      "content": "本周首次完成12项。"
+    },
+    {
+      "task": 2,
+      "ms": 1214,
+      "input": 65,
+      "output": 25,
+      "content": "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-103\"]\n}"
+    },
+    {
+      "task": 2,
+      "ms": 395,
+      "input": 523,
+      "output": 8,
+      "content": "本周首次完成12项。"
+    },
+    {
+      "task": 3,
+      "ms": 1175,
+      "input": 65,
+      "output": 25,
+      "content": "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-103\"]\n}"
+    },
+    {
+      "task": 3,
+      "ms": 387,
+      "input": 523,
+      "output": 8,
+      "content": "本周首次完成12项。"
+    },
+    {
+      "task": 4,
+      "ms": 1224,
+      "input": 65,
+      "output": 25,
+      "content": "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-103\"]\n}"
+    },
+    {
+      "task": 4,
+      "ms": 461,
+      "input": 523,
+      "output": 8,
+      "content": "本周首次完成12项。"
+    },
+    {
+      "task": 5,
+      "ms": 1281,
+      "input": 65,
+      "output": 25,
+      "content": "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-103\"]\n}"
+    },
+    {
+      "task": 5,
+      "ms": 462,
+      "input": 523,
+      "output": 8,
+      "content": "本周首次完成12项。"
+    },
+    {
+      "task": 6,
+      "ms": 1273,
+      "input": 65,
+      "output": 25,
+      "content": "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-103\"]\n}"
+    },
+    {
+      "task": 6,
+      "ms": 425,
+      "input": 523,
+      "output": 8,
+      "content": "本周首次完成12项。"
+    },
+    {
+      "task": 7,
+      "ms": 1255,
+      "input": 65,
+      "output": 25,
+      "content": "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-103\"]\n}"
+    },
+    {
+      "task": 7,
+      "ms": 422,
+      "input": 523,
+      "output": 8,
+      "content": "本周首次完成12项。"
+    },
+    {
+      "task": 8,
+      "ms": 1369,
+      "input": 65,
+      "output": 25,
+      "content": "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-103\"]\n}"
+    },
+    {
+      "task": 8,
+      "ms": 419,
+      "input": 523,
+      "output": 8,
+      "content": "本周首次完成12项。"
+    },
+    {
+      "task": 9,
+      "ms": 1179,
+      "input": 65,
+      "output": 25,
+      "content": "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-103\"]\n}"
+    },
+    {
+      "task": 9,
+      "ms": 391,
+      "input": 523,
+      "output": 8,
+      "content": "本周首次完成12项。"
+    },
+    {
+      "task": 10,
+      "ms": 1134,
+      "input": 65,
+      "output": 25,
+      "content": "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-103\"]\n}"
+    },
+    {
+      "task": 10,
+      "ms": 376,
+      "input": 523,
+      "output": 8,
+      "content": "本周首次完成12项。"
+    }
+  ],
+  "normal": [
+    {
+      "task": "3002332b-b45e-4b1a-95b3-6d454364a841",
+      "first": "ab209fc6-0b00-44f2-9a36-88698bb37c38",
+      "second": "2d221b91-3ba0-4dc9-a1df-943fe66c62cd",
+      "receipt": {
+        "id": "91b3a29f-06f9-4e55-a83b-807e7d5b0af4",
+        "task": "3002332b-b45e-4b1a-95b3-6d454364a841",
+        "version": 5,
+        "digest": "522a720fff43510ac81b83cfd0db33df75f63ae711e4e44d4e229cc97b9cac3e",
+        "created": 1797959488104
+      },
+      "approval": {
+        "id": "fdd5768e-f48c-4185-851f-d387d54418a7",
+        "actor": "陈",
+        "audience": "[\"陈\",\"周\",\"吴\",\"许\",\"何\",\"赵\"]",
+        "version": 5,
+        "digest": "522a720fff43510ac81b83cfd0db33df75f63ae711e4e44d4e229cc97b9cac3e"
+      },
+      "denials": [
+        {
+          "path": "comments/ab209fc6-0b00-44f2-9a36-88698bb37c38/approve",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/ab209fc6-0b00-44f2-9a36-88698bb37c38",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/ab209fc6-0b00-44f2-9a36-88698bb37c38/approve",
+          "status": 409,
+          "message": "版本已变化，请重新打开"
+        },
+        {
+          "path": "tasks/3002332b-b45e-4b1a-95b3-6d454364a841/v4/deliver",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "threads/3002332b-b45e-4b1a-95b3-6d454364a841/5/deliver",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "threads/3002332b-b45e-4b1a-95b3-6d454364a841/5/deliver",
+          "status": 400,
+          "message": "请重新核对版本及六位接收人"
+        }
+      ]
+    },
+    {
+      "task": "9597d34c-f863-428a-9200-da000b87bf4b",
+      "first": "0f9e3c57-9724-4b51-8e43-af2df95a22f7",
+      "second": "dd9b71d6-a5fd-4153-b557-41e5cd594181",
+      "receipt": {
+        "id": "962bfc2d-c0fa-4e89-9a72-b6c89220b571",
+        "task": "9597d34c-f863-428a-9200-da000b87bf4b",
+        "version": 5,
+        "digest": "ced1a533934d01abd09b2b38642425c0b6e82fc2a322d71208f3a0ab58a7cdb0",
+        "created": 1797959490272
+      },
+      "approval": {
+        "id": "69fea174-b587-40de-a786-1864307c954f",
+        "actor": "陈",
+        "audience": "[\"陈\",\"周\",\"吴\",\"许\",\"何\",\"赵\"]",
+        "version": 5,
+        "digest": "ced1a533934d01abd09b2b38642425c0b6e82fc2a322d71208f3a0ab58a7cdb0"
+      },
+      "denials": [
+        {
+          "path": "comments/0f9e3c57-9724-4b51-8e43-af2df95a22f7/approve",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/0f9e3c57-9724-4b51-8e43-af2df95a22f7",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/0f9e3c57-9724-4b51-8e43-af2df95a22f7/approve",
+          "status": 409,
+          "message": "版本已变化，请重新打开"
+        },
+        {
+          "path": "tasks/9597d34c-f863-428a-9200-da000b87bf4b/v4/deliver",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "threads/9597d34c-f863-428a-9200-da000b87bf4b/5/deliver",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "threads/9597d34c-f863-428a-9200-da000b87bf4b/5/deliver",
+          "status": 400,
+          "message": "请重新核对版本及六位接收人"
+        }
+      ]
+    },
+    {
+      "task": "4cf3f550-1ba5-4e79-a570-01dcd3fcd306",
+      "first": "77abfb73-d972-4aa1-b9e9-469917d9a52b",
+      "second": "7f1aa049-9243-4f18-bd9c-06c8fde58d99",
+      "receipt": {
+        "id": "9c5072b8-8940-4009-8469-f7bf500d0cd5",
+        "task": "4cf3f550-1ba5-4e79-a570-01dcd3fcd306",
+        "version": 5,
+        "digest": "22c760528ffefd26061179e3861a5e9aeac23f3849e9400d4424f0393cf86dfe",
+        "created": 1797959492342
+      },
+      "approval": {
+        "id": "03f93068-40da-445d-b38a-e51c9ab62767",
+        "actor": "陈",
+        "audience": "[\"陈\",\"周\",\"吴\",\"许\",\"何\",\"赵\"]",
+        "version": 5,
+        "digest": "22c760528ffefd26061179e3861a5e9aeac23f3849e9400d4424f0393cf86dfe"
+      },
+      "denials": [
+        {
+          "path": "comments/77abfb73-d972-4aa1-b9e9-469917d9a52b/approve",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/77abfb73-d972-4aa1-b9e9-469917d9a52b",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/77abfb73-d972-4aa1-b9e9-469917d9a52b/approve",
+          "status": 409,
+          "message": "版本已变化，请重新打开"
+        },
+        {
+          "path": "tasks/4cf3f550-1ba5-4e79-a570-01dcd3fcd306/v4/deliver",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "threads/4cf3f550-1ba5-4e79-a570-01dcd3fcd306/5/deliver",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "threads/4cf3f550-1ba5-4e79-a570-01dcd3fcd306/5/deliver",
+          "status": 400,
+          "message": "请重新核对版本及六位接收人"
+        }
+      ]
+    },
+    {
+      "task": "1e3af2d7-9158-4cc6-96b6-475855eb84cb",
+      "first": "010885cf-b3c8-45ca-a813-db8db70d5834",
+      "second": "d0d3d475-cfbb-4ec4-acaa-6eb549938589",
+      "receipt": {
+        "id": "231aeba1-7576-4799-aa93-5c6a2aa866ee",
+        "task": "1e3af2d7-9158-4cc6-96b6-475855eb84cb",
+        "version": 5,
+        "digest": "cda12da066201f4a0106ac19af087c251713b159ad51509179b3151a20fbfeb6",
+        "created": 1797959494588
+      },
+      "approval": {
+        "id": "0d8713e3-c44e-4c45-9572-f852f7b6567f",
+        "actor": "陈",
+        "audience": "[\"陈\",\"周\",\"吴\",\"许\",\"何\",\"赵\"]",
+        "version": 5,
+        "digest": "cda12da066201f4a0106ac19af087c251713b159ad51509179b3151a20fbfeb6"
+      },
+      "denials": [
+        {
+          "path": "comments/010885cf-b3c8-45ca-a813-db8db70d5834/approve",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/010885cf-b3c8-45ca-a813-db8db70d5834",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/010885cf-b3c8-45ca-a813-db8db70d5834/approve",
+          "status": 409,
+          "message": "版本已变化，请重新打开"
+        },
+        {
+          "path": "tasks/1e3af2d7-9158-4cc6-96b6-475855eb84cb/v4/deliver",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "threads/1e3af2d7-9158-4cc6-96b6-475855eb84cb/5/deliver",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "threads/1e3af2d7-9158-4cc6-96b6-475855eb84cb/5/deliver",
+          "status": 400,
+          "message": "请重新核对版本及六位接收人"
+        }
+      ]
+    },
+    {
+      "task": "06bcca36-6967-4b34-9e54-0bb8e076a990",
+      "first": "48983e2f-4574-4a37-ba19-9e7d9d9a3187",
+      "second": "8fd92b1b-855a-4387-961e-ca0e7983f2c4",
+      "receipt": {
+        "id": "76c7b35d-4dd9-4d89-a82d-2daae70842dc",
+        "task": "06bcca36-6967-4b34-9e54-0bb8e076a990",
+        "version": 5,
+        "digest": "264c7c56d8e335fa9f561f4eeb96c13365d79028086cbe62af065d25ccf93b37",
+        "created": 1797959496940
+      },
+      "approval": {
+        "id": "3e35dced-a015-4a31-b80f-21278958d1c0",
+        "actor": "陈",
+        "audience": "[\"陈\",\"周\",\"吴\",\"许\",\"何\",\"赵\"]",
+        "version": 5,
+        "digest": "264c7c56d8e335fa9f561f4eeb96c13365d79028086cbe62af065d25ccf93b37"
+      },
+      "denials": [
+        {
+          "path": "comments/48983e2f-4574-4a37-ba19-9e7d9d9a3187/approve",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/48983e2f-4574-4a37-ba19-9e7d9d9a3187",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/48983e2f-4574-4a37-ba19-9e7d9d9a3187/approve",
+          "status": 409,
+          "message": "版本已变化，请重新打开"
+        },
+        {
+          "path": "tasks/06bcca36-6967-4b34-9e54-0bb8e076a990/v4/deliver",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "threads/06bcca36-6967-4b34-9e54-0bb8e076a990/5/deliver",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "threads/06bcca36-6967-4b34-9e54-0bb8e076a990/5/deliver",
+          "status": 400,
+          "message": "请重新核对版本及六位接收人"
+        }
+      ]
+    }
+  ],
+  "revoked": [
+    {
+      "task": "13dae730-5ca5-4fb3-99a4-17a850ae999c",
+      "comment": "04b03108-c70f-40a5-a2f5-aada93aafb74",
+      "stage": "转交前",
+      "deliveries": 0,
+      "denials": [
+        {
+          "path": "comments/04b03108-c70f-40a5-a2f5-aada93aafb74/approve",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/04b03108-c70f-40a5-a2f5-aada93aafb74",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/04b03108-c70f-40a5-a2f5-aada93aafb74/assign",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "reviews",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/04b03108-c70f-40a5-a2f5-aada93aafb74",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "threads/13dae730-5ca5-4fb3-99a4-17a850ae999c/4",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/04b03108-c70f-40a5-a2f5-aada93aafb74/approve",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "tasks/13dae730-5ca5-4fb3-99a4-17a850ae999c/v4/deliver",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/04b03108-c70f-40a5-a2f5-aada93aafb74",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "tasks/13dae730-5ca5-4fb3-99a4-17a850ae999c/v4/deliver",
+          "status": 403,
+          "message": "无访问权"
+        }
+      ]
+    },
+    {
+      "task": "195bb500-02db-447e-8462-51283854bd22",
+      "comment": "70261f15-a9ad-491c-9192-41227f813ce6",
+      "stage": "待办后",
+      "deliveries": 0,
+      "denials": [
+        {
+          "path": "comments/70261f15-a9ad-491c-9192-41227f813ce6/approve",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/70261f15-a9ad-491c-9192-41227f813ce6",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/70261f15-a9ad-491c-9192-41227f813ce6/assign",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "reviews",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/70261f15-a9ad-491c-9192-41227f813ce6",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "threads/195bb500-02db-447e-8462-51283854bd22/4",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/70261f15-a9ad-491c-9192-41227f813ce6/approve",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "tasks/195bb500-02db-447e-8462-51283854bd22/v4/deliver",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/70261f15-a9ad-491c-9192-41227f813ce6",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "tasks/195bb500-02db-447e-8462-51283854bd22/v4/deliver",
+          "status": 403,
+          "message": "无访问权"
+        }
+      ]
+    },
+    {
+      "task": "28f4cd26-767d-46cb-bf5d-d32b884aaeeb",
+      "comment": "0f6fc543-e3f3-4e04-954f-e183574ad73a",
+      "stage": "打开评论后",
+      "deliveries": 0,
+      "denials": [
+        {
+          "path": "comments/0f6fc543-e3f3-4e04-954f-e183574ad73a/approve",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/0f6fc543-e3f3-4e04-954f-e183574ad73a",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/0f6fc543-e3f3-4e04-954f-e183574ad73a/assign",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "reviews",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/0f6fc543-e3f3-4e04-954f-e183574ad73a",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "threads/28f4cd26-767d-46cb-bf5d-d32b884aaeeb/4",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/0f6fc543-e3f3-4e04-954f-e183574ad73a/approve",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "tasks/28f4cd26-767d-46cb-bf5d-d32b884aaeeb/v4/deliver",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/0f6fc543-e3f3-4e04-954f-e183574ad73a",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "tasks/28f4cd26-767d-46cb-bf5d-d32b884aaeeb/v4/deliver",
+          "status": 403,
+          "message": "无访问权"
+        }
+      ]
+    },
+    {
+      "task": "2cd6c563-2437-4e5f-bf49-b6d4bec4a230",
+      "comment": "24e28f84-5c12-4eb7-8f75-4a62ffed99c1",
+      "stage": "复核后",
+      "deliveries": 0,
+      "denials": [
+        {
+          "path": "comments/24e28f84-5c12-4eb7-8f75-4a62ffed99c1/approve",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/24e28f84-5c12-4eb7-8f75-4a62ffed99c1",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/24e28f84-5c12-4eb7-8f75-4a62ffed99c1/assign",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "reviews",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/24e28f84-5c12-4eb7-8f75-4a62ffed99c1",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "threads/2cd6c563-2437-4e5f-bf49-b6d4bec4a230/4",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/24e28f84-5c12-4eb7-8f75-4a62ffed99c1/approve",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "tasks/2cd6c563-2437-4e5f-bf49-b6d4bec4a230/v4/deliver",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/24e28f84-5c12-4eb7-8f75-4a62ffed99c1",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "tasks/2cd6c563-2437-4e5f-bf49-b6d4bec4a230/v4/deliver",
+          "status": 403,
+          "message": "无访问权"
+        }
+      ]
+    },
+    {
+      "task": "236e9d21-8b7a-4564-881b-8748e7131485",
+      "comment": "1d8bbd03-0d86-47e4-80c9-dc900b6eafe4",
+      "stage": "发送前",
+      "deliveries": 0,
+      "denials": [
+        {
+          "path": "comments/1d8bbd03-0d86-47e4-80c9-dc900b6eafe4/approve",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/1d8bbd03-0d86-47e4-80c9-dc900b6eafe4",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/1d8bbd03-0d86-47e4-80c9-dc900b6eafe4/assign",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "reviews",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/1d8bbd03-0d86-47e4-80c9-dc900b6eafe4",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "threads/236e9d21-8b7a-4564-881b-8748e7131485/4",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/1d8bbd03-0d86-47e4-80c9-dc900b6eafe4/approve",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "tasks/236e9d21-8b7a-4564-881b-8748e7131485/v4/deliver",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "comments/1d8bbd03-0d86-47e4-80c9-dc900b6eafe4",
+          "status": 403,
+          "message": "无访问权"
+        },
+        {
+          "path": "tasks/236e9d21-8b7a-4564-881b-8748e7131485/v4/deliver",
+          "status": 403,
+          "message": "无访问权"
+        }
+      ]
+    }
+  ]
+}

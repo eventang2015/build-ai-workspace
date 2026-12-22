@@ -40,7 +40,7 @@ export function initReviews(db:DatabaseSync) {
   })
 }
 
-function reviewer(db:DatabaseSync,user:string) {
+export function reviewer(db:DatabaseSync,user:string) {
   const grant=db.prepare(`SELECT r.revision FROM reviewers r JOIN memberships m USING(project,user)
     WHERE r.project='PAY' AND r.user=? AND r.active=1`).get(user)
   if(!grant) throw new ReportDenied()
@@ -66,7 +66,7 @@ function raw(db:DatabaseSync,task:string,version:number) {
   return {item,digest}
 }
 
-function read(db:DatabaseSync,token:string,task:string,version:number) {
+export function readForReview(db:DatabaseSync,token:string,task:string,version:number) {
   const {user}=member(db,token,'PAY')
   const meta=db.prepare('SELECT user FROM tasks_weekly WHERE project=? AND id=?').get('PAY',task)
   if(!meta) throw new MissingTask()
@@ -82,7 +82,7 @@ function read(db:DatabaseSync,token:string,task:string,version:number) {
 
 export function thread(db:DatabaseSync,token:string,task:string,version:number) {
   return transaction(db,()=>{
-    const {item,view,digest}=read(db,token,task,version)
+    const {item,view,digest}=readForReview(db,token,task,version)
     const comments=db.prepare(`SELECT id,actor,block,body FROM comments
       WHERE task=? AND version=? ORDER BY rowid`).all(task,version)
     return {task,version,owner:item.author,view,digest,comments,note:item.note}
@@ -92,12 +92,19 @@ export function thread(db:DatabaseSync,token:string,task:string,version:number) 
 export function anchor(db:DatabaseSync,token:string,id:string) {
   const comment=db.prepare('SELECT task,version FROM comments WHERE id=?').get(id)
   if(!comment) throw new MissingTask()
-  return thread(db,token,String(comment.task),Number(comment.version))
+  return transaction(db,()=>{
+    const data=thread(db,token,String(comment.task),Number(comment.version))
+    const {user}=member(db,token,'PAY')
+    const assignment=user===data.owner?null:db.prepare(
+      'SELECT id FROM assignments WHERE comment=? AND assignee=? AND revision=?'
+    ).get(id,user,reviewer(db,user))?.id??null
+    return {...data,assignment}
+  })
 }
 
 export function comment(db:DatabaseSync,token:string,task:string,version:number,input:unknown) {
   return transaction(db,()=>{
-    const {item}=read(db,token,task,version)
+    const {item}=readForReview(db,token,task,version)
     const {user}=member(db,token,item.project)
     if(!input || typeof input!=='object' || !('block' in input) || typeof input.block!=='string' ||
       !blocks(item).has(input.block) || !('body' in input) || typeof input.body!=='string' ||
@@ -131,14 +138,14 @@ export function todos(db:DatabaseSync,token:string) {
     JOIN comments c ON a.comment=c.id WHERE a.assignee=? AND a.revision=? ORDER BY a.rowid DESC`)
     .all(user,revision)
   return list.filter(r=>{
-    try { read(db,token,String(r.task),Number(r.version));return true }
+    try { readForReview(db,token,String(r.task),Number(r.version));return true }
     catch(error) { if(error instanceof ReportDenied) return false;throw error }
   })
 }
 
 export function edit(db:DatabaseSync,token:string,task:string,version:number,input:unknown) {
   return transaction(db,()=>{
-    const {item,digest}=read(db,token,task,version)
+    const {item,digest}=readForReview(db,token,task,version)
     if(!input || typeof input!=='object' || !('note' in input) || typeof input.note!=='string' ||
       !('base' in input) || Object.keys(input).sort().join()!=='base,note') throw new InvalidRequest('需要原版摘要与新说明')
     const head=Number(db.prepare('SELECT max(version) n FROM editions WHERE task=?').get(task)?.n)
