@@ -1,25 +1,25 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [007 一个工单编号会占多少 Token](lessons/007/README.md)**
+**当前快照 · [008 从编号查表到向量相似度](lessons/008/README.md)**
 
-用真实 Qwen 分词器给同一段正文量三次长度。看清传输字节、正文编号和完整请求用量的差别。
+同义词的编号应该相邻吗？用自己构造的三行二维向量做反例。
 
-准备 [Node.js 24 和 npm](lessons/001/README.md#install)，按 [006](lessons/006/README.md) 下载或离线导入 CPU 运行器与 1.5B 模型。解压完整项目，在根目录运行，端口 18081 需空闲。
+解压完整 ZIP，在含 package.json 的目录使用 [Node.js 24 与 npm](lessons/001/README.md#install)。首次联网安装或按链接准备离线缓存。无需模型和数据库。
 
 ```sh
 npm ci
-npm run models:prepare
-node lessons/007/tokens.ts
 npm test
 node lessons/000/check.mjs
 npm run demo -- --model mock
-npm run model:verify
+node lessons/008/vectors.ts
+node --test test/tokens.test.ts
 ```
 
-实验会自行开关本机服务。PAY-103 裸长度 5，套模板后 34，误把特殊标记当普通文字会数成 56。若与服务用量不符，查版本和特殊标记。模拟周报应显示 2 和 PAY-103。最后一条用真实 Qwen 验证错数拦截、超时和停机，详见 [运行记录](lessons/006/results.md)。
+周报回归应交付 2 项、阻塞 PAY-103。本课应显示四个余弦 0、1、1、−1，并检出零向量。查表越界时只用教学编号 0 至 2。末条仅复核上课记录。 若找不到 tsc，请在根目录安装开发依赖。`npm start` 仍默认请求[本机 Qwen](lessons/001/README.md#local)。
 
 ## 选课与下载
 
+- [008 从编号查表到向量相似度](lessons/008/README.md)
 - [007 一个工单编号会占多少 Token](lessons/007/README.md)
 - [006 让同一份脚本连接本地推理服务](lessons/006/README.md)
 - [005 为周报选择合适的模型](lessons/005/README.md)

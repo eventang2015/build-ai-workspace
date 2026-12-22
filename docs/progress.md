@@ -13,6 +13,13 @@
 | [lesson-004](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-004.zip) | `f904b407272a42ad8c03ee0e939d59bb27ea5f1a` | 通过 | 一致 | 18 测试、两条曲线、风险与周报回归通过 |
 | [lesson-005](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-005.zip) | `c7167df485c270b0ca6aed7c66b8ae490041d81c` | 通过 | 一致 | 20 测试、模型卡预算、004 推理与周报回归通过 |
 | [lesson-006](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-006.zip) | `bec35ced7eeb6c0b73375b63deb56541de99cd3e` | 通过 | 一致 | 24 测试、真实 Qwen 原题与换单、超时和停机通过（应用层离线） |
+| [lesson-007](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-007.zip) | `80227140729c84f2ab28efe27315bb3b9644d777` | 通过 | 一致 | 26 测试、六组真实分词比对及 006 推理回归通过 |
+
+## [008 从编号查表到向量相似度](../lessons/008/README.md) · lesson-008
+
+- 前置 007。五条主线为点积与方向、二维查表、零向量断言、不把玩具向量用于 PAY 检索、客服排序反转。个人练习写下对比依据。
+- Windows x64，Node 24.21.0。`node lessons/008/vectors.ts` 人工矩阵 v1 单次 1.63 ms。编号 0 和 1 余弦为 0，0 和 2 为 1。改长度与反向、越界和空方向均按预期。类型检查与 29 测试通过，模拟周报仍为 2 和 PAY-103。
+- 007 复核保存的分词记录。本课无推理、提示或外部服务，付费 API 费用 0。真实检索、真人和生产待验。下一课计算位置权重。
 
 ## [007 一个工单编号会占多少 Token](../lessons/007/README.md) · lesson-007
 
