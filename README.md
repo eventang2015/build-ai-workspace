@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [003 从历史工单学一个风险分类器](lessons/003/README.md)**
+**当前快照 · [004 一次参数更新里发生了什么](lessons/004/README.md)**
 
-给十张虚构工单按时间分组。先让程序找出提醒阈值，再用较晚的四张单检验它。
+手算每件工时，再比较两种学习率。训练越准，新批次也会越准吗？
 
 解压完整 ZIP，在含 package.json 的目录使用 [Node.js 24 与 npm](lessons/001/README.md#install)。首次联网安装或按链接准备离线缓存。无需模型和数据库。
 
@@ -11,15 +11,15 @@ npm ci
 npm test
 node lessons/000/check.mjs
 npm run demo -- --model mock
-node lessons/003/risk.ts
-node lessons/003/risk.ts --strip
-node --test --test-name-pattern=拒绝 test/risk.test.ts
+node lessons/004/hours.ts
+node --test --test-name-pattern=迁移 test/hours.test.ts
 ```
 
-周报回归应交付 2 项、阻塞 PAY-103。两次实验都应得到阈值 3、误报 H-9、漏报 H-8。最后一项验证未成熟标签会被拒绝。若找不到记录，检查根目录的 .local。 若找不到 tsc，请在根目录安装开发依赖。`npm start` 仍默认请求[本机 Qwen](lessons/001/README.md#local)。
+周报回归应交付 2 项、阻塞 PAY-103。应看到斜率 −5，第一轮训练损失分别为 0.625 和 5.625。后者演示步子过大。若手算差一倍，检查两点间距。 若找不到 tsc，请在根目录安装开发依赖。`npm start` 仍默认请求[本机 Qwen](lessons/001/README.md#local)。
 
 ## 选课与下载
 
+- [004 一次参数更新里发生了什么](lessons/004/README.md)
 - [003 从历史工单学一个风险分类器](lessons/003/README.md)
 - [002 规则、机器学习和生成模型各能做什么](lessons/002/README.md)
 - [001 三张工单与第一份 AI 周报](lessons/001/README.md)

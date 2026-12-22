@@ -9,6 +9,13 @@
 | [lesson-000](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-000.zip) | `f3a8587d61e3327f7d28503b15789f834e4bfbd9` | 通过 | 一致 | 自测通过，9 个文件一致 |
 | [lesson-001](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-001.zip) | `fe99b300556ab00f6754d0468f418883d3effe29` | 通过 | 一致 | 8 测试、模拟正反例、换单、停机及客服迁移通过 |
 | [lesson-002](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-002.zip) | `1da74cc26f4474da423eeeaa9a7e849335e959c6` | 通过 | 一致 | 11 测试、三张卡、错误说明及周报回归通过 |
+| [lesson-003](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-003.zip) | `c011c532983f2d91d2135323f2c5ebbfe3834c0a` | 通过 | 一致 | 15 测试、风险预测、去除完成日和周报回归通过 |
+
+## [004 一次参数更新里发生了什么](../lessons/004/README.md) · lesson-004
+
+- 前置 003。五条主线为局部斜率、中心差分、更新与推理隔离、拒用未经验证的排班预测、客服工时迁移。个人练习记录选择哪一轮和理由。
+- Windows x64 / Node 24.21.0，`node lessons/004/hours.ts` 独立工时样本 v1，单次 4.12 ms。初值 1，学习率 0.1 得 1.5，0.5 导致训练损失升至 5.625。迁移 0.2 训练损失为零，验证损失 2.25。类型检查和 18 测试通过，模拟周报仍为 2 与 PAY-103。
+- 单参数 CPU 实验，不调用语言模型，无提示或回放，付费 API 费用 0。低配、扩展、真人、生产待验。下一课比较模型用途与运行资源。
 
 ## [003 从历史工单学一个风险分类器](../lessons/003/README.md) · lesson-003
 
