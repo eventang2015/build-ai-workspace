@@ -12,6 +12,13 @@
 | [lesson-003](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-003.zip) | `c011c532983f2d91d2135323f2c5ebbfe3834c0a` | 通过 | 一致 | 15 测试、风险预测、去除完成日和周报回归通过 |
 | [lesson-004](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-004.zip) | `f904b407272a42ad8c03ee0e939d59bb27ea5f1a` | 通过 | 一致 | 18 测试、两条曲线、风险与周报回归通过 |
 | [lesson-005](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-005.zip) | `c7167df485c270b0ca6aed7c66b8ae490041d81c` | 通过 | 一致 | 20 测试、模型卡预算、004 推理与周报回归通过 |
+| [lesson-006](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-006.zip) | `bec35ced7eeb6c0b73375b63deb56541de99cd3e` | 通过 | 一致 | 24 测试、真实 Qwen 原题与换单、超时和停机通过（应用层离线） |
+
+## [007 一个工单编号会占多少 Token](../lessons/007/README.md) · lesson-007
+
+- 前置 006。五条主线为码点与子词、真实模板和分词器、往返及用量断言、复算 001 请求、客服预算反例。提取共用实例生命周期，保留周报逻辑。
+- Windows x64，Node 24.21.0，CPU 与模型沿用 006 默认配置。`node lessons/007/tokens.ts` 在服务就绪后用时 2081 ms。六次真实聊天请求各生成一个单元，付费 API 费用 0。[记录](../lessons/007/observed.json) 列出六组往返、模板摘要和用量。PAY-103 由 5 变 34，误算 56。pay-v1 核对为 148。
+- 模拟入口与 26 测试通过。记录复核和本机实测分开。整机断网、8 GB、真人、扩展与生产待验。下一课从整数查向量。
 
 ## [006 让同一份脚本连接本地推理服务](../lessons/006/README.md) · lesson-006
 

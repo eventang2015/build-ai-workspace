@@ -4,12 +4,11 @@ import { execFileSync, spawn } from 'node:child_process'
 import { once } from 'node:events'
 import { readFileSync, writeFileSync } from 'node:fs'
 import { createServer } from 'node:http'
-import { setTimeout as sleep } from 'node:timers/promises'
+import { withModel } from './session.ts'
 import { endpoint } from '../src/model.ts'
 import { prompt, readTickets } from '../src/report.ts'
-import { build, doctor, extract, launch, portAvailable, selectModel } from './local.ts'
+import { build, selectModel } from './local.ts'
 
-const base = new URL(endpoint).origin
 const card = selectModel(process.argv[2])
 const ms = (start: number) => Math.round(performance.now() - start)
 
@@ -86,29 +85,7 @@ function peakBytes(pid: number) {
 }
 
 async function verify() {
-  if (!await doctor(card)) throw Error('请先准备文件并确认端口空闲')
-  const { exe } = extract()
-  const start = performance.now()
-  const server = launch(exe, card)
-  const exited = once(server, 'exit')
-  const stop = () => server.kill()
-  process.once('SIGINT', stop)
-  process.once('SIGTERM', stop)
-  let results
-  try {
-    for (;;) {
-      if (server.exitCode !== null || server.signalCode) throw Error('服务提前退出')
-      if (ms(start) > 180000) throw Error('服务启动超时')
-      try {
-        const res = await fetch(base + '/health', { redirect: 'error', signal: AbortSignal.timeout(1500) })
-        await res.text()
-        if (res.ok) break
-      } catch (e) {
-        if (!(e instanceof TypeError && e.message === 'fetch failed')) throw e
-      }
-      await sleep(200)
-    }
-    const readyMs = ms(start)
+  const results = await withModel(card, async (readyMs, pid) => {
     const original = await report('lessons/000/pay.json')
     const repeat = await report('lessons/000/pay.json')
     const changed = await report('lessons/006/switch.json')
@@ -118,16 +95,10 @@ async function verify() {
     const timeout = await runCli('--timeout-ms', '1')
     assert.equal(timeout.code, 1)
     assert.match(timeout.err, /请求超时 1 ms/)
-    const peak = peakBytes(server.pid!)
+    const peak = peakBytes(pid)
     assert.ok(peak > 0)
-    results = { build, card, readyMs, original, repeat, changed, stream, assisted, assistedChanged, timeout, peak }
-  } finally {
-    stop()
-    await exited
-    process.off('SIGINT', stop)
-    process.off('SIGTERM', stop)
-  }
-  assert.ok(await portAvailable(), '端口没有释放')
+    return { build, card, readyMs, original, repeat, changed, stream, assisted, assistedChanged, timeout, peak }
+  })
   const stopped = await runCli()
   assert.equal(stopped.code, 1)
   assert.match(stopped.err, /本机 Qwen 请求失败.*未交付/)

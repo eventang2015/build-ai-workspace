@@ -1,27 +1,26 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [006 让同一份脚本连接本地推理服务](lessons/006/README.md)**
+**当前快照 · [007 一个工单编号会占多少 Token](lessons/007/README.md)**
 
-第 1 篇的命令行周报已接入真实 Qwen。比较模型自行统计与程序先统计的两份结果，亲手停一次服务。[查看 CPU 实测和原答](lessons/006/results.md)。
+用真实 Qwen 分词器给同一段正文量三次长度。看清传输字节、正文编号和完整请求用量的差别。
 
-解压完整 ZIP，在项目根目录使用 [Node.js 24 和 npm](lessons/001/README.md#install)。准备 Windows x64 CPU 环境、curl、tar 和模型缓存。[下载、校验和离线导入](lessons/006/README.md) 后无需付费 API。
+准备 [Node.js 24 和 npm](lessons/001/README.md#install)，按 [006](lessons/006/README.md) 下载或离线导入 CPU 运行器与 1.5B 模型。解压完整项目，在根目录运行，端口 18081 需空闲。
 
 ```sh
 npm ci
+npm run models:prepare
+node lessons/007/tokens.ts
 npm test
 node lessons/000/check.mjs
 npm run demo -- --model mock
-npm run models:prepare
-npm run doctor
 npm run model:verify
 ```
 
-模拟回归应显示完成 2 项、阻塞 PAY-103。真实验收会自行启动和关闭实例。原题可能报错，换单应核对 1、PAY-201 和 PAY-203。超时和停机必须停止交付。看 `.local/verify-default.json` 中的原答和判定。若提示端口占用，先确认 18081 上是否已有自己的服务。
-
-手动运行请先在终端 A 用 `npm run model:start`，再在 B 用 `npm start` 和 `npm start -- --facts-first`。在 A 停掉自己的实例，重跑 B 应退出 1。
+实验会自行开关本机服务。PAY-103 裸长度 5，套模板后 34，误把特殊标记当普通文字会数成 56。若与服务用量不符，查版本和特殊标记。模拟周报应显示 2 和 PAY-103。最后一条用真实 Qwen 验证错数拦截、超时和停机，详见 [运行记录](lessons/006/results.md)。
 
 ## 选课与下载
 
+- [007 一个工单编号会占多少 Token](lessons/007/README.md)
 - [006 让同一份脚本连接本地推理服务](lessons/006/README.md)
 - [005 为周报选择合适的模型](lessons/005/README.md)
 - [004 一次参数更新里发生了什么](lessons/004/README.md)
