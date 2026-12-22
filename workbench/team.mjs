@@ -1,4 +1,5 @@
-import { initAccess,requireAccess } from '../src/access.ts'
+import { downloads,initDownloads } from '../src/downloads.ts'
+import { initAccess } from '../src/access.ts'
 import { showDocument } from '../src/review.ts'
 import { localIdentity,configured } from './identity.mjs'
 import { initRiskReports,report,reportView } from '../src/risk-report.ts'
@@ -95,14 +96,19 @@ class TeamController {
   }
   word(req,res) {
     return respond(async()=>{
-      if(this.team.signIn) {
-        const {user}=member(this.workspace(),bearer(req),'PAY')
-        requireAccess(this.workspace(),user,req.params.id,4,'export')
+      const token=bearer(req),task=req.params.id
+      const policy=this.team.policy
+      const ticket=policy?.begin(token,task,req.headers['x-download-id'])
+      const bytes=await exportWord(this.workspace(),token,task,4)
+      const write=()=>{
+        res.setHeader('Cache-Control','no-store')
+        res.setHeader('Content-Type','application/vnd.openxmlformats-officedocument.wordprocessingml.document')
+        res.setHeader('Content-Disposition','attachment; filename="PAY-v4.docx"')
+        res.send(bytes)
       }
-      const bytes=await exportWord(this.workspace(),bearer(req),req.params.id,4)
-      res.setHeader('Content-Type','application/vnd.openxmlformats-officedocument.wordprocessingml.document')
-      res.setHeader('Content-Disposition','attachment; filename="PAY-v4.docx"')
-      res.send(bytes)
+      if(!policy) {write();return}
+      if(this.team.beforeSend) await this.team.beforeSend(ticket.request)
+      policy.send(token,ticket,write)
     })
   }
   investigation(req) {
@@ -280,7 +286,11 @@ export async function startTeam(path,engine,options={}) {
       initStudies(db)
       initRiskReports(db)
     }
-    if(tenant) initAccess(db)
+    if(tenant) {
+      initAccess(db)
+      initDownloads(db)
+    }
+    const policy=tenant?downloads(db):null
     const identity=tenant?await localIdentity(db,tenant):null
     const submit=taskService(db,engine,encode)
     const connections=new Set()
@@ -289,8 +299,8 @@ export async function startTeam(path,engine,options={}) {
       pending.add(work)
       work.catch(error=>console.error('异步任务停止',error.message)).finally(()=>pending.delete(work))
     }
-    const site=await listen([TeamController],[{provide:service,useValue:{signIn:identity?.signIn,db,submit,encode,connections,track,engine}}],assets)
-    return {origin:site.origin,db,pending,codes:identity?.codes,close:async()=>{
+    const site=await listen([TeamController],[{provide:service,useValue:{signIn:identity?.signIn,policy,beforeSend:options.beforeSend,db,submit,encode,connections,track,engine}}],assets)
+    return {origin:site.origin,db,pending,policy,codes:identity?.codes,close:async()=>{
       for(const close of connections) close()
       try { await site.close(); await Promise.allSettled(pending) }
       finally { db.close() }

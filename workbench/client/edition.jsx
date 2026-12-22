@@ -8,7 +8,7 @@ export function Edition({draft,busy,run,api,session,replaceDraft}) {
   const path='tasks/'+draft.taskId+'/v4'
   const freeze=()=>run('正在冻结',async()=>setRecord(await api(path,{note,...(risk?{risk}:{}),...(plan?{plan}:{})})))
   const download=()=>run('正在生成并核对文件',async()=>{
-    const response=await fetch('/api/'+path+'/word',{headers:{Authorization:'Bearer '+session.token}})
+    const response=await fetch('/api/'+path+'/word',{headers:{Authorization:'Bearer '+session.token,'X-Download-Id':crypto.randomUUID()}})
     if(!response.ok) throw Error((await response.json()).message)
     const a=document.createElement('a')
     a.href=URL.createObjectURL(await response.blob())

@@ -1,0 +1,107 @@
+[
+  {
+    "name": "before",
+    "status": 200,
+    "revision": 2,
+    "cache": {
+      "hits": 0,
+      "stale": 0,
+      "size": 0
+    }
+  },
+  {
+    "name": "original",
+    "status": 200,
+    "revision": 2,
+    "cache": {
+      "hits": 0,
+      "stale": 0,
+      "size": 1
+    },
+    "wordBytes": 11329
+  },
+  {
+    "name": "paused",
+    "revision": 2,
+    "cache": {
+      "hits": 1,
+      "stale": 0,
+      "size": 1
+    }
+  },
+  {
+    "name": "revoked",
+    "status": 403,
+    "revision": 3,
+    "cache": {
+      "hits": 1,
+      "stale": 0,
+      "size": 1
+    }
+  },
+  {
+    "name": "new",
+    "status": 403,
+    "revision": 3,
+    "cache": {
+      "hits": 2,
+      "stale": 1,
+      "size": 1
+    },
+    "wordBytes": 0
+  },
+  {
+    "name": "waiting",
+    "status": 403,
+    "revision": 3,
+    "cache": {
+      "hits": 2,
+      "stale": 1,
+      "size": 1
+    },
+    "wordBytes": 0
+  },
+  {
+    "name": "restored",
+    "status": 200,
+    "revision": 4,
+    "cache": {
+      "hits": 2,
+      "stale": 1,
+      "size": 1
+    }
+  },
+  {
+    "name": "replay",
+    "status": 403,
+    "revision": 4,
+    "cache": {
+      "hits": 3,
+      "stale": 2,
+      "size": 1
+    },
+    "wordBytes": 0
+  },
+  {
+    "name": "fresh",
+    "status": 200,
+    "revision": 4,
+    "cache": {
+      "hits": 4,
+      "stale": 2,
+      "size": 1
+    },
+    "wordBytes": 11329
+  },
+  {
+    "name": "after-flush",
+    "status": 403,
+    "revision": 4,
+    "cache": {
+      "hits": 4,
+      "stale": 2,
+      "size": 1
+    },
+    "wordBytes": 0
+  }
+]
