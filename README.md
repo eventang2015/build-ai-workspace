@@ -1,12 +1,12 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [085 提示词工程进阶与版本回归](lessons/085/README.md)**
+**当前快照 · [086 用单变量实验定位系统瓶颈](lessons/086/README.md)**
 
-用六道开发题比较增加约束和更换示例。逐项复算哪些错误修好了，哪些留了下来，又新增了什么，再实际回退旧版。
+用同一道交接题比较召回、输入预算和采样。读候选、最终输入和原答三份记录，找出两次相同错答背后的不同原因。
 
 在完整快照根目录使用 [Node 24](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 和 [031](lessons/031/README.md) 准备 CPU 模型或导入资源。工作台依赖、手动试用与浏览器复验见本课。
 
-预期 24 次请求，六道题回退判定一致。照抄示例人名时核对本题材料和污染判定，不要把姓名写回原单。 需要 18081 端口时，先退出自己启动的工作台。
+预期 `PROBES PASS 12 retrieval context`。检索过少与预算不足会造成相同输入，检查目标段第一次在哪一步消失。 需要 18081 端口时，先退出自己启动的工作台。
 
 ```sh
 npm ci
@@ -16,9 +16,9 @@ npm run models:prepare
 npm run encoder:prepare
 node lessons/000/check.mjs
 npm test
-node lessons/085/score.ts
-node qa/prompts.mjs
-node lessons/085/score.ts .local/prompts.json
+node lessons/086/score.ts
+node qa/probes.mjs
+node lessons/086/score.ts .local/probes.json
 npm run demo -- --model mock
 npm run pay -- --ticket PAY-103
 npm run brief -- --list
@@ -32,6 +32,7 @@ npm run workspace
 
 ## 选课与下载
 
+- [086 用单变量实验定位系统瓶颈](lessons/086/README.md)
 - [085 提示词工程进阶与版本回归](lessons/085/README.md)
 - [084 统一模型网关与预算受控的路由](lessons/084/README.md)
 - [083 沿一次请求追查错误来源](lessons/083/README.md)

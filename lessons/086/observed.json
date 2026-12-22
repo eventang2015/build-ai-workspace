@@ -1,0 +1,409 @@
+{
+  "cache_prompt": false,
+  "queryHash": "ad7776c887d0df19696f863ad062ef303aeca39950c9254dcc846cacc5024f31",
+  "indexHash": "3c381d6d6797229faabde97d48c72ad6cdf34afe3b102c957704d025ab2577c0",
+  "fingerprint": "59218c4b6be2d105f4fbbd508ad7a8a5c64e49028141b6af1ab8db6cb169d76b",
+  "prepareMs": 514,
+  "build": "b13569",
+  "weight": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "templateHash": "4e9918361c284a93880606d182d64da6a9fe97cdc1f5c5a78c1c8840444246fc",
+  "window": 2048,
+  "rows": [
+    {
+      "group": "base",
+      "k": 2,
+      "budget": 512,
+      "temperature": 0,
+      "seed": 17,
+      "ms": 9765,
+      "setupMs": 14,
+      "candidates": [
+        {
+          "key": "NEAR:1:1:line:0:29",
+          "hash": "87843964f48cccdc79fe45901589026eff97a3fda026db329760517a6843cc21"
+        },
+        {
+          "key": "MIN:1:2:line:61:90",
+          "hash": "774c8c28949afa448ac836fb243f42ecc58425694e6e0ec9b4943a863e1f4530"
+        }
+      ],
+      "shown": [
+        {
+          "key": "NEAR:1:1:line:0:29",
+          "hash": "87843964f48cccdc79fe45901589026eff97a3fda026db329760517a6843cc21"
+        },
+        {
+          "key": "MIN:1:2:line:61:90",
+          "hash": "774c8c28949afa448ac836fb243f42ecc58425694e6e0ec9b4943a863e1f4530"
+        }
+      ],
+      "inputHash": "0ddb47aa648c22b970ab3ceac51b475f4b6ab3d877a39f56063931aa392af390",
+      "answerHash": "c07921bae2d883db5f5fd3cd69b80040d86747c606f91557f2135e4ffe023b4e",
+      "input": 178,
+      "output": 84,
+      "truncated": false,
+      "grade": "决策错误",
+      "first": "generation"
+    },
+    {
+      "group": "search",
+      "k": 1,
+      "budget": 512,
+      "temperature": 0,
+      "seed": 17,
+      "ms": 3933,
+      "setupMs": 8,
+      "candidates": [
+        {
+          "key": "NEAR:1:1:line:0:29",
+          "hash": "87843964f48cccdc79fe45901589026eff97a3fda026db329760517a6843cc21"
+        }
+      ],
+      "shown": [
+        {
+          "key": "NEAR:1:1:line:0:29",
+          "hash": "87843964f48cccdc79fe45901589026eff97a3fda026db329760517a6843cc21"
+        }
+      ],
+      "inputHash": "3c4f282ee72b6cac91b446f3650b2e3529fda08651f6d1de555d13234fbddbf9",
+      "answerHash": "1d38f16920a06d6429c50902f847c4b4e92df49143ecda90156cc9215dd01836",
+      "input": 154,
+      "output": 56,
+      "truncated": false,
+      "grade": "决策错误",
+      "first": "retrieval"
+    },
+    {
+      "group": "context",
+      "k": 2,
+      "budget": 154,
+      "temperature": 0,
+      "seed": 17,
+      "ms": 3867,
+      "setupMs": 8,
+      "candidates": [
+        {
+          "key": "NEAR:1:1:line:0:29",
+          "hash": "87843964f48cccdc79fe45901589026eff97a3fda026db329760517a6843cc21"
+        },
+        {
+          "key": "MIN:1:2:line:61:90",
+          "hash": "774c8c28949afa448ac836fb243f42ecc58425694e6e0ec9b4943a863e1f4530"
+        }
+      ],
+      "shown": [
+        {
+          "key": "NEAR:1:1:line:0:29",
+          "hash": "87843964f48cccdc79fe45901589026eff97a3fda026db329760517a6843cc21"
+        }
+      ],
+      "inputHash": "3c4f282ee72b6cac91b446f3650b2e3529fda08651f6d1de555d13234fbddbf9",
+      "answerHash": "1d38f16920a06d6429c50902f847c4b4e92df49143ecda90156cc9215dd01836",
+      "input": 154,
+      "output": 56,
+      "truncated": false,
+      "grade": "决策错误",
+      "first": "context"
+    },
+    {
+      "group": "sampling",
+      "k": 2,
+      "budget": 512,
+      "temperature": 1,
+      "seed": 17,
+      "ms": 5247,
+      "setupMs": 8,
+      "candidates": [
+        {
+          "key": "NEAR:1:1:line:0:29",
+          "hash": "87843964f48cccdc79fe45901589026eff97a3fda026db329760517a6843cc21"
+        },
+        {
+          "key": "MIN:1:2:line:61:90",
+          "hash": "774c8c28949afa448ac836fb243f42ecc58425694e6e0ec9b4943a863e1f4530"
+        }
+      ],
+      "shown": [
+        {
+          "key": "NEAR:1:1:line:0:29",
+          "hash": "87843964f48cccdc79fe45901589026eff97a3fda026db329760517a6843cc21"
+        },
+        {
+          "key": "MIN:1:2:line:61:90",
+          "hash": "774c8c28949afa448ac836fb243f42ecc58425694e6e0ec9b4943a863e1f4530"
+        }
+      ],
+      "inputHash": "0ddb47aa648c22b970ab3ceac51b475f4b6ab3d877a39f56063931aa392af390",
+      "answerHash": "0ce16f871f3e1289757afe6b1cb0a77cad39c138b67e10d4f31accd2c608c910",
+      "input": 178,
+      "output": 89,
+      "truncated": false,
+      "grade": "决策错误",
+      "first": "generation"
+    },
+    {
+      "group": "base",
+      "k": 2,
+      "budget": 512,
+      "temperature": 0,
+      "seed": 29,
+      "ms": 5017,
+      "setupMs": 8,
+      "candidates": [
+        {
+          "key": "NEAR:1:1:line:0:29",
+          "hash": "87843964f48cccdc79fe45901589026eff97a3fda026db329760517a6843cc21"
+        },
+        {
+          "key": "MIN:1:2:line:61:90",
+          "hash": "774c8c28949afa448ac836fb243f42ecc58425694e6e0ec9b4943a863e1f4530"
+        }
+      ],
+      "shown": [
+        {
+          "key": "NEAR:1:1:line:0:29",
+          "hash": "87843964f48cccdc79fe45901589026eff97a3fda026db329760517a6843cc21"
+        },
+        {
+          "key": "MIN:1:2:line:61:90",
+          "hash": "774c8c28949afa448ac836fb243f42ecc58425694e6e0ec9b4943a863e1f4530"
+        }
+      ],
+      "inputHash": "0ddb47aa648c22b970ab3ceac51b475f4b6ab3d877a39f56063931aa392af390",
+      "answerHash": "c07921bae2d883db5f5fd3cd69b80040d86747c606f91557f2135e4ffe023b4e",
+      "input": 178,
+      "output": 84,
+      "truncated": false,
+      "grade": "决策错误",
+      "first": "generation"
+    },
+    {
+      "group": "search",
+      "k": 1,
+      "budget": 512,
+      "temperature": 0,
+      "seed": 29,
+      "ms": 3570,
+      "setupMs": 6,
+      "candidates": [
+        {
+          "key": "NEAR:1:1:line:0:29",
+          "hash": "87843964f48cccdc79fe45901589026eff97a3fda026db329760517a6843cc21"
+        }
+      ],
+      "shown": [
+        {
+          "key": "NEAR:1:1:line:0:29",
+          "hash": "87843964f48cccdc79fe45901589026eff97a3fda026db329760517a6843cc21"
+        }
+      ],
+      "inputHash": "3c4f282ee72b6cac91b446f3650b2e3529fda08651f6d1de555d13234fbddbf9",
+      "answerHash": "1d38f16920a06d6429c50902f847c4b4e92df49143ecda90156cc9215dd01836",
+      "input": 154,
+      "output": 56,
+      "truncated": false,
+      "grade": "决策错误",
+      "first": "retrieval"
+    },
+    {
+      "group": "context",
+      "k": 2,
+      "budget": 154,
+      "temperature": 0,
+      "seed": 29,
+      "ms": 3588,
+      "setupMs": 8,
+      "candidates": [
+        {
+          "key": "NEAR:1:1:line:0:29",
+          "hash": "87843964f48cccdc79fe45901589026eff97a3fda026db329760517a6843cc21"
+        },
+        {
+          "key": "MIN:1:2:line:61:90",
+          "hash": "774c8c28949afa448ac836fb243f42ecc58425694e6e0ec9b4943a863e1f4530"
+        }
+      ],
+      "shown": [
+        {
+          "key": "NEAR:1:1:line:0:29",
+          "hash": "87843964f48cccdc79fe45901589026eff97a3fda026db329760517a6843cc21"
+        }
+      ],
+      "inputHash": "3c4f282ee72b6cac91b446f3650b2e3529fda08651f6d1de555d13234fbddbf9",
+      "answerHash": "1d38f16920a06d6429c50902f847c4b4e92df49143ecda90156cc9215dd01836",
+      "input": 154,
+      "output": 56,
+      "truncated": false,
+      "grade": "决策错误",
+      "first": "context"
+    },
+    {
+      "group": "sampling",
+      "k": 2,
+      "budget": 512,
+      "temperature": 1,
+      "seed": 29,
+      "ms": 4171,
+      "setupMs": 9,
+      "candidates": [
+        {
+          "key": "NEAR:1:1:line:0:29",
+          "hash": "87843964f48cccdc79fe45901589026eff97a3fda026db329760517a6843cc21"
+        },
+        {
+          "key": "MIN:1:2:line:61:90",
+          "hash": "774c8c28949afa448ac836fb243f42ecc58425694e6e0ec9b4943a863e1f4530"
+        }
+      ],
+      "shown": [
+        {
+          "key": "NEAR:1:1:line:0:29",
+          "hash": "87843964f48cccdc79fe45901589026eff97a3fda026db329760517a6843cc21"
+        },
+        {
+          "key": "MIN:1:2:line:61:90",
+          "hash": "774c8c28949afa448ac836fb243f42ecc58425694e6e0ec9b4943a863e1f4530"
+        }
+      ],
+      "inputHash": "0ddb47aa648c22b970ab3ceac51b475f4b6ab3d877a39f56063931aa392af390",
+      "answerHash": "81be03eb2ac692fec0ba17b227d3a1a368c1821b51f101033797a01c434eddc7",
+      "input": 178,
+      "output": 65,
+      "truncated": false,
+      "grade": "决策错误",
+      "first": "generation"
+    },
+    {
+      "group": "base",
+      "k": 2,
+      "budget": 512,
+      "temperature": 0,
+      "seed": 43,
+      "ms": 4914,
+      "setupMs": 7,
+      "candidates": [
+        {
+          "key": "NEAR:1:1:line:0:29",
+          "hash": "87843964f48cccdc79fe45901589026eff97a3fda026db329760517a6843cc21"
+        },
+        {
+          "key": "MIN:1:2:line:61:90",
+          "hash": "774c8c28949afa448ac836fb243f42ecc58425694e6e0ec9b4943a863e1f4530"
+        }
+      ],
+      "shown": [
+        {
+          "key": "NEAR:1:1:line:0:29",
+          "hash": "87843964f48cccdc79fe45901589026eff97a3fda026db329760517a6843cc21"
+        },
+        {
+          "key": "MIN:1:2:line:61:90",
+          "hash": "774c8c28949afa448ac836fb243f42ecc58425694e6e0ec9b4943a863e1f4530"
+        }
+      ],
+      "inputHash": "0ddb47aa648c22b970ab3ceac51b475f4b6ab3d877a39f56063931aa392af390",
+      "answerHash": "c07921bae2d883db5f5fd3cd69b80040d86747c606f91557f2135e4ffe023b4e",
+      "input": 178,
+      "output": 84,
+      "truncated": false,
+      "grade": "决策错误",
+      "first": "generation"
+    },
+    {
+      "group": "search",
+      "k": 1,
+      "budget": 512,
+      "temperature": 0,
+      "seed": 43,
+      "ms": 3522,
+      "setupMs": 6,
+      "candidates": [
+        {
+          "key": "NEAR:1:1:line:0:29",
+          "hash": "87843964f48cccdc79fe45901589026eff97a3fda026db329760517a6843cc21"
+        }
+      ],
+      "shown": [
+        {
+          "key": "NEAR:1:1:line:0:29",
+          "hash": "87843964f48cccdc79fe45901589026eff97a3fda026db329760517a6843cc21"
+        }
+      ],
+      "inputHash": "3c4f282ee72b6cac91b446f3650b2e3529fda08651f6d1de555d13234fbddbf9",
+      "answerHash": "1d38f16920a06d6429c50902f847c4b4e92df49143ecda90156cc9215dd01836",
+      "input": 154,
+      "output": 56,
+      "truncated": false,
+      "grade": "决策错误",
+      "first": "retrieval"
+    },
+    {
+      "group": "context",
+      "k": 2,
+      "budget": 154,
+      "temperature": 0,
+      "seed": 43,
+      "ms": 3534,
+      "setupMs": 9,
+      "candidates": [
+        {
+          "key": "NEAR:1:1:line:0:29",
+          "hash": "87843964f48cccdc79fe45901589026eff97a3fda026db329760517a6843cc21"
+        },
+        {
+          "key": "MIN:1:2:line:61:90",
+          "hash": "774c8c28949afa448ac836fb243f42ecc58425694e6e0ec9b4943a863e1f4530"
+        }
+      ],
+      "shown": [
+        {
+          "key": "NEAR:1:1:line:0:29",
+          "hash": "87843964f48cccdc79fe45901589026eff97a3fda026db329760517a6843cc21"
+        }
+      ],
+      "inputHash": "3c4f282ee72b6cac91b446f3650b2e3529fda08651f6d1de555d13234fbddbf9",
+      "answerHash": "1d38f16920a06d6429c50902f847c4b4e92df49143ecda90156cc9215dd01836",
+      "input": 154,
+      "output": 56,
+      "truncated": false,
+      "grade": "决策错误",
+      "first": "context"
+    },
+    {
+      "group": "sampling",
+      "k": 2,
+      "budget": 512,
+      "temperature": 1,
+      "seed": 43,
+      "ms": 5243,
+      "setupMs": 11,
+      "candidates": [
+        {
+          "key": "NEAR:1:1:line:0:29",
+          "hash": "87843964f48cccdc79fe45901589026eff97a3fda026db329760517a6843cc21"
+        },
+        {
+          "key": "MIN:1:2:line:61:90",
+          "hash": "774c8c28949afa448ac836fb243f42ecc58425694e6e0ec9b4943a863e1f4530"
+        }
+      ],
+      "shown": [
+        {
+          "key": "NEAR:1:1:line:0:29",
+          "hash": "87843964f48cccdc79fe45901589026eff97a3fda026db329760517a6843cc21"
+        },
+        {
+          "key": "MIN:1:2:line:61:90",
+          "hash": "774c8c28949afa448ac836fb243f42ecc58425694e6e0ec9b4943a863e1f4530"
+        }
+      ],
+      "inputHash": "0ddb47aa648c22b970ab3ceac51b475f4b6ab3d877a39f56063931aa392af390",
+      "answerHash": "0ce16f871f3e1289757afe6b1cb0a77cad39c138b67e10d4f31accd2c608c910",
+      "input": 178,
+      "output": 85,
+      "truncated": false,
+      "grade": "决策错误",
+      "first": "generation"
+    }
+  ]
+}

@@ -91,6 +91,13 @@
 | [lesson-082](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-082.zip) | `ef047ad7ed31cd12842dee8838d929ce0352ff56` | 通过 | 一致 | 265 根测试。五份答卷的交接句单独评分，硬规则拦错数和错引，裁决拒绝错误责任方，准确改写与原稿通过。权限和工作台回归通过 |
 | [lesson-083](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-083.zip) | `a1d2ac8fa3a2b3d2113e019d276de0bf74e2e4cc` | 通过 | 一致 | 265 根测试。18 段追踪定位检索遗漏与生成后核验失败，独立检查导出字段。队列、受控写入、权限和工作台回归通过 |
 | [lesson-084](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-084.zip) | `040ac99ef3e09dd3a06b6ccbc8def77140c2f8e9` | 通过 | 一致 | 268 根测试。两轮固定与动态配置核对、禁用缓存复验、故障降级与停止、交互问答、调查和周五后台均通过。权限和工作台通过 |
+| [lesson-085](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-085.zip) | `106ca879651619244213d130d10db65c6fd7736e` | 通过 | 一致 | 270 根测试。三版提示逐题评分，回退六题判定恢复。权限与工作台回归通过 |
+
+## [086 用单变量实验定位系统瓶颈](../lessons/086/README.md) · lesson-086
+
+- 前置 034、041、085。原理用反例检验假设，技术固定查询向量和 sqlite-vec 索引，工程按三个种子对照四组。产品保留原有证据保护，个人项目用维修单核查相邻事件干扰。
+- [实测](../lessons/086/observed.json)四组各 0/3。候选过少和预算不足都只发出 154 个 token，首次缺失分别在检索与装箱。两段都在时也误判无依据，调整采样未改善。
+- 根测试 272 项、分块测试两项、本地身份测试两项、接收端测试两项、发布资源测试两项、追踪测试两项通过。Edge 145.0.3800.82 在隔离教学库的工作台回归完成两份文档的权限隔离、偏好与遗忘、Word 读回（11,338 字节）。重启后原回执仍只有一张，六位接收人读到同版，访客被拒，恢复未再请求模型。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。下一课在一百道开发题上核算漏报和误报。
 
 ## [085 提示词工程进阶与版本回归](../lessons/085/README.md) · lesson-085
 
