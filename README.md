@@ -1,22 +1,24 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [000 导读与起点自测](lessons/000/README.md)**
+**当前快照 · [001 三张工单与第一份 AI 周报](lessons/001/README.md)**
 
-周五下班前，PAY 项目负责人想知道完成了几项，还有哪张工单需要协调。你将从核对这两个事实开始，逐步写出能查资料、修订、审批和交付周报的工作台。适合会一门语言、刚开始学 AI 的开发者。
+PAY 负责人想知道本批完成几项、卡在哪张单。用 TypeScript 请求候选周报，再从原始数据复核。适合会一门语言、初学 AI 的开发者。
 
-## 现在就跑
-
-解压完整源码，进入能看到本文件和 `lessons` 的目录。准备 [Node.js 24](https://nodejs.org/dist/latest-v24.x/)（[安装与校验](lessons/000/README.md#setup)）。本课用内置模块，无需安装依赖、Git、模型或数据库。
+解压到新目录，在含 package.json 的根目录使用 [Node.js 24 和 npm](lessons/000/README.md#setup)。没有数据库。首次安装需联网，也可[预备离线缓存](lessons/001/README.md#install)。
 
 ```sh
-node -v
+npm ci
+npm test
 node lessons/000/check.mjs
+npm run demo -- --model mock
+npm run demo -- --model mock --sample wrong
 ```
 
-应先看到完成 2、阻塞 PAY-103，再看到拦截“完成 3 项”，退出码为 0。这个命令同时跑正反测试。试把脚本末尾 `checkCount(3)` 改为 `checkCount(2)`，应报 `Missing expected exception`，改回再跑。找不到脚本时检查解压后是否多了一层目录。
+前四步成功，模拟周报应显示完成 2 项、阻塞 PAY-103。最后一步故意报 3 项，应看到“完成数不符”，退出 2。`npm start` 默认请求[本机 Qwen](lessons/001/README.md#local)，未开服务会提示地址并退出 1。找不到 tsc 时检查是否在根目录安装了开发依赖。
 
 ## 选课与下载
 
+- [001 三张工单与第一份 AI 周报](lessons/001/README.md)
 - [000 导读](lessons/000/README.md) · [样本](lessons/000/pay.json) · [进度与已复验下载](docs/progress.md)
 - 在 [GitHub Tags](https://github.com/eventang2015/build-ai-workspace/tags) 找 `lesson-NNN`，选 ZIP 获得该课完整项目。只拷讲义文件夹会丢失共用代码。`main` 随写作推进，重现实验请选对应标签。
 

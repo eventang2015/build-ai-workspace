@@ -6,6 +6,13 @@
 
 | 标签与下载 | 提交 | 本地归档 | 远端提交与标签 | 下载复验 |
 |---|---|---|---|---|
+| [lesson-000](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-000.zip) | `f3a8587d61e3327f7d28503b15789f834e4bfbd9` | 通过 | 一致 | 自测通过，9 个文件一致 |
+
+## [001 三张工单与第一份 AI 周报](../lessons/001/README.md) · lesson-001
+
+- 前置 000。五条主线为统计与生成分工、TypeScript 请求、三行复核、命令行交付、客服交接迁移。沿用三单，增加 `npm start` 和 `npm run demo -- --model mock`。个人项目先选一项可核对事实。
+- Windows x64，Node 24.21.0，npm 11.19.0。`npm test` 类型检查和 8 项测试通过，000 回归通过。PAY v1 / pay-v1 显式 Mock 一次 2.29 ms，原答 2 和 PAY-103，通过两项核验，程序交付事实句。报 3、漏报、换单沿用旧答均拒绝。客服交接一项完成，两项阻塞。
+- 缓存离线安装通过。模拟无请求，真实停机检查尝试 1 次，32.82 ms 后报告 fetch failed，未交付。付费 API 费用 0。真实生成和超时留给 006。回放、低配硬件、扩展服务、真人及生产待验。下一课拆分统计、风险预测与现状叙述。
 
 ## [000 导读与起点自测](../lessons/000/README.md) · lesson-000
 
