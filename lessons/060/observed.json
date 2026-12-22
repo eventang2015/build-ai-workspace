@@ -1,0 +1,180 @@
+[
+  {
+    "mode": "memory",
+    "first": {
+      "pid": 24956,
+      "mode": "memory",
+      "step": "begin",
+      "ids": [
+        "PAY/56663d97-e9af-4a60-8885-73c406e3a651/5/1",
+        "PAY/3551cd93-6137-4893-b1b6-f5496921a503/5/1"
+      ],
+      "ready": [
+        true,
+        true
+      ],
+      "approved": null,
+      "business": [
+        {
+          "task": "56663d97-e9af-4a60-8885-73c406e3a651",
+          "version": 5,
+          "digest": "efa0a38d0732bb6e76edd8e364bf4f17999bf1dcc32f2b9c8dd4666f44a34228",
+          "stage": "resubmitted",
+          "comment": "3d601472-0d07-42fb-9946-4da7f5fed5c2",
+          "assignment": "05455be3-dc78-4033-a25b-7d640f3aae4f",
+          "reason": null,
+          "approval": null
+        },
+        {
+          "task": "3551cd93-6137-4893-b1b6-f5496921a503",
+          "version": 5,
+          "digest": "1a1b26df90e2e35284525221de532b412e1148d20b5274f05ea1785b38e14ce6",
+          "stage": "resubmitted",
+          "comment": "d1290053-d2fb-417b-97ed-91ec365881db",
+          "assignment": "80e33de6-4ad0-4dcf-8d8c-c4d9e6c8b30e",
+          "reason": null,
+          "approval": null
+        }
+      ],
+      "otherProject": "denied"
+    },
+    "second": {
+      "pid": 30024,
+      "mode": "memory",
+      "step": "resume",
+      "ids": [
+        "PAY/56663d97-e9af-4a60-8885-73c406e3a651/5/1",
+        "PAY/3551cd93-6137-4893-b1b6-f5496921a503/5/1"
+      ],
+      "ready": [
+        false,
+        false
+      ],
+      "approved": null,
+      "business": [
+        {
+          "task": "56663d97-e9af-4a60-8885-73c406e3a651",
+          "version": 5,
+          "digest": "efa0a38d0732bb6e76edd8e364bf4f17999bf1dcc32f2b9c8dd4666f44a34228",
+          "stage": "resubmitted",
+          "comment": "3d601472-0d07-42fb-9946-4da7f5fed5c2",
+          "assignment": "05455be3-dc78-4033-a25b-7d640f3aae4f",
+          "reason": null,
+          "approval": null
+        },
+        {
+          "task": "3551cd93-6137-4893-b1b6-f5496921a503",
+          "version": 5,
+          "digest": "1a1b26df90e2e35284525221de532b412e1148d20b5274f05ea1785b38e14ce6",
+          "stage": "resubmitted",
+          "comment": "d1290053-d2fb-417b-97ed-91ec365881db",
+          "assignment": "80e33de6-4ad0-4dcf-8d8c-c4d9e6c8b30e",
+          "reason": null,
+          "approval": null
+        }
+      ],
+      "otherProject": "denied"
+    }
+  },
+  {
+    "mode": "sqlite",
+    "first": {
+      "pid": 34032,
+      "mode": "sqlite",
+      "step": "begin",
+      "ids": [
+        "PAY/b300ee0b-42f1-4752-a601-ce63890fc6d5/5/1",
+        "PAY/6e82179b-e220-4d18-984c-babaa60dbf51/5/1"
+      ],
+      "ready": [
+        true,
+        true
+      ],
+      "approved": null,
+      "business": [
+        {
+          "task": "b300ee0b-42f1-4752-a601-ce63890fc6d5",
+          "version": 5,
+          "digest": "8d518782763eb7d65653647f0a734129a38bd34f86e3d80c9c3a7aa216d79289",
+          "stage": "resubmitted",
+          "comment": "6f129581-b528-402c-97c4-6cb7606d5ce1",
+          "assignment": "deeeb2bb-9c9f-4994-9b97-29524317d0d9",
+          "reason": null,
+          "approval": null
+        },
+        {
+          "task": "6e82179b-e220-4d18-984c-babaa60dbf51",
+          "version": 5,
+          "digest": "ca37f3e03622534abe543a560f8fbe664d501ad8b294022fa5bcba35c07fd0b3",
+          "stage": "resubmitted",
+          "comment": "bc146e0f-0424-4a3a-951b-b789c2579543",
+          "assignment": "9443f4f1-a6a8-4a8b-8b07-8dba0cb1e132",
+          "reason": null,
+          "approval": null
+        }
+      ],
+      "sizes": [
+        {
+          "id": "PAY/6e82179b-e220-4d18-984c-babaa60dbf51/5/1",
+          "revision": 4,
+          "bytes": 2320
+        },
+        {
+          "id": "PAY/b300ee0b-42f1-4752-a601-ce63890fc6d5/5/1",
+          "revision": 4,
+          "bytes": 2320
+        }
+      ],
+      "otherProject": "denied"
+    },
+    "second": {
+      "pid": 26068,
+      "mode": "sqlite",
+      "step": "resume",
+      "ids": [
+        "PAY/b300ee0b-42f1-4752-a601-ce63890fc6d5/5/1",
+        "PAY/6e82179b-e220-4d18-984c-babaa60dbf51/5/1"
+      ],
+      "ready": [
+        true,
+        true
+      ],
+      "approved": "9ae654f5-9c03-476f-b33d-3089bb4a746f",
+      "business": [
+        {
+          "task": "b300ee0b-42f1-4752-a601-ce63890fc6d5",
+          "version": 5,
+          "digest": "8d518782763eb7d65653647f0a734129a38bd34f86e3d80c9c3a7aa216d79289",
+          "stage": "approved",
+          "comment": "6f129581-b528-402c-97c4-6cb7606d5ce1",
+          "assignment": "deeeb2bb-9c9f-4994-9b97-29524317d0d9",
+          "reason": null,
+          "approval": "9ae654f5-9c03-476f-b33d-3089bb4a746f"
+        },
+        {
+          "task": "6e82179b-e220-4d18-984c-babaa60dbf51",
+          "version": 5,
+          "digest": "ca37f3e03622534abe543a560f8fbe664d501ad8b294022fa5bcba35c07fd0b3",
+          "stage": "resubmitted",
+          "comment": "bc146e0f-0424-4a3a-951b-b789c2579543",
+          "assignment": "9443f4f1-a6a8-4a8b-8b07-8dba0cb1e132",
+          "reason": null,
+          "approval": null
+        }
+      ],
+      "sizes": [
+        {
+          "id": "PAY/6e82179b-e220-4d18-984c-babaa60dbf51/5/1",
+          "revision": 4,
+          "bytes": 2320
+        },
+        {
+          "id": "PAY/b300ee0b-42f1-4752-a601-ce63890fc6d5/5/1",
+          "revision": 7,
+          "bytes": 3455
+        }
+      ],
+      "otherProject": "denied"
+    }
+  }
+]

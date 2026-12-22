@@ -65,6 +65,13 @@
 | [lesson-056](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-056.zip) | `b29f6dd1d8389bdd1e2ea9caf7b7279065ec8357` | 通过 | 一致 | 204 测试、五份新版复核后交付，五个不同撤权时点零交付，浏览器两次复核及十二条收件记录、工作台重启、Word、十份受限稿回归通过 |
 | [lesson-057](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-057.zip) | `ad5d928c0a1b83f41f4b7ea9e7f5df934e4f89c1` | 通过 | 一致 | 207 测试、八对模拟计时与关键错数复算、36 次真实 CPU 请求，事实联动与措辞隔离、双版重审、并发冲突、撤权、重启与六人收件通过 |
 | [lesson-058](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-058.zip) | `d356c054f05cc1130db3b1550928b87cecca4344` | 通过 | 一致 | 210 测试，三份工作流任务各在两个新进程重放，版本数 1、2、1，审批数 1、1、0。取消、回滚、工作台重启及六人同版交付回归通过 |
+| [lesson-059](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-059.zip) | `f783435097f2dcf9fed855c37728e964ee835c37` | 通过 | 一致 | 210 根测试、两项独立图测试、六个真实任务。手写循环和 LangGraph 的轨迹、引文和状态逐组相同，第三份纪要未读，工作台重启与收件回归通过 |
+
+## [060 让审批在进程重启后继续](../lessons/060/README.md) · lesson-060
+
+- 前置 059。原理区分业务批准和图进度，技术用 LangGraph 的 interrupt 和 Command 及独立 SQLite 检查点，工程用不同进程验证线程标识、项目、资格与来源权限。产品只恢复选中的复审任务。个人项目提交两份交接单的中断、恢复和越权记录。
+- [四个进程的结果](../lessons/060/observed.json)来自四份真实生成的周报。八次 CPU Qwen 请求的原答为工单完成 2 项、周报 12 项。重启后内存组找回 0/2，SQLite 组找回 2/2，只批准第一份，另一份仍待复审。跨项目拒绝，业务库共八个版本、一个批准、零交付。未验证跨库断电修复。
+- 根测试 210 项、分块测试两项、独立图测试五项通过。Edge 145.0.3800.82 工作台回归完成两份文档的权限隔离、偏好与遗忘、Word 读回（11,341 字节）。重启后原回执仍只有一张，六位接收人读到同版，访客被拒，恢复未再请求模型。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。下一课让退回和补证在工作台待办中恢复。
 
 ## [059 用 LangGraph 重组补证流程](../lessons/059/README.md) · lesson-059
 
