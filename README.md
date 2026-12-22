@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [024 用 LangChain JS 实现同一个助手](lessons/024/README.md)**
+**当前快照 · [025 框架到底帮我们省了什么](lessons/025/README.md)**
 
-保留独立手写入口，在 framework 子目录对照同一套 PAY 工具、模型与验收。
+交替运行手写和框架流程，复算配对时延和交付结果。
 
 在完整 ZIP 的项目根目录使用 [Node.js 24 和 npm](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 准备本机 CPU 运行器与 Qwen。预置后保留回环，端口 18081 需空闲。
 
@@ -12,16 +12,17 @@ npm run models:prepare
 npm test
 node lessons/000/check.mjs
 npm run demo -- --model mock
-node lessons/024/check.ts
+node lessons/025/score.ts
 npm ci --prefix framework --ignore-scripts
 npm test --prefix framework
-npm start --prefix framework
+node framework/bench.ts
 ```
 
-模拟回归应交付 2 和 PAY-103。用 `node lessons/024/check.ts .local/framework.json` 检查新结果。只跑手写版时省略带 --prefix 的三条命令，运行 `npm run skills`。 若服务无法启动，用 `npm run doctor` 核对文件和端口。
+模拟回归应交付 2 和 PAY-103。用 `node lessons/025/score.ts .local/bench.json` 核对新数据。固定响应与正式推理分组。 若服务无法启动，用 `npm run doctor` 核对文件和端口。
 
 ## 选课与下载
 
+- [025 框架到底帮我们省了什么](lessons/025/README.md)
 - [024 用 LangChain JS 实现同一个助手](lessons/024/README.md)
 - [023 把周报工作方法提炼成 Skill](lessons/023/README.md)
 - [022 让 Agent 通过 MCP 发现工具](lessons/022/README.md)

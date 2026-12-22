@@ -30,6 +30,13 @@
 | [lesson-021](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-021.zip) | `d2d8ad02764181f493cad9094b1bde7c85157a03` | 通过 | 一致 | 85 测试、真实取消、正常生成、七种故障与四条周报轨迹通过 |
 | [lesson-022](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-022.zip) | `7a10c31a1980672c1cc365cbd528d16cae193c15` | 通过 | 一致 | 89 测试、MCP 真实发现与回传、两种断连与跨项目拒绝通过 |
 | [lesson-023](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-023.zip) | `0b4ee5b5e647997cacecca4027374c11abe542ba` | 通过 | 一致 | 93 测试、两版周报、风险查询、澄清及权限检查通过 |
+| [lesson-024](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-024.zip) | `9613a0978ec0975a04da111e5fecd3f2b655720f` | 通过 | 一致 | 94 主测试与 6 框架测试、未装框架时手写入口、双路径真实生成对照通过 |
+
+## [025 框架到底帮我们省了什么](../lessons/025/README.md) · lesson-025
+
+- 018、024 → 同输入交换顺序、固定响应估算开销。局部增加只读入口并检验越权。[决策](../lessons/025/decision.md)保留手写产品路径。个人题独立设定重新选型条件。
+- Windows x64 / Node 24.21.0，006 的本机 CPU 配置，`node framework/bench.ts` [记录](../lessons/025/observed.json)共 26 条流程。正式每版 4/4、14 次生成、6 次读取，均值 6021.911 和 5949.464 ms。无接口费用，峰值、首令牌未测。
+- 根目录 96 测试，独立框架 7 测试。真人、8 GB、整机断网和长期成本待验。026 用本地页面和 CLI 验收同一个只读助手。
 
 ## [024 用 LangChain JS 实现同一个助手](../lessons/024/README.md) · lesson-024
 

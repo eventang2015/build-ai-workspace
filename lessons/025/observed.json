@@ -1,0 +1,646 @@
+{
+  "card": {
+    "role": "default",
+    "repo": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+    "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+    "license": "Apache-2.0",
+    "parameters": 1540000000,
+    "context": 32768,
+    "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "bytes": 1117320736,
+    "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+  },
+  "build": "b13569",
+  "readyMs": 2634,
+  "lock": "1859216f2f61adb462b27c2287dc2fb5f96c1c953f163d567f3503116a0461ed",
+  "temperature": 0,
+  "maxTokens": 128,
+  "rows": [
+    {
+      "source": "warmup",
+      "id": "pay",
+      "trial": 0,
+      "order": [
+        "manual",
+        "framework"
+      ],
+      "mode": "manual",
+      "raw": [
+        "{\n  \"name\": \"listTickets\",\n  \"args\": {\n    \"project\": \"PAY\"\n  }\n}",
+        "{\"name\":\"getTicket\",\"args\":{\"project\":\"PAY\",\"id\":\"PAY-103\"}}",
+        "{\"name\":\"finish\",\"args\":{}}",
+        "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-103\"]\n}"
+      ],
+      "messagesHash": "61844da37090f67e5792513912e70a1ca6eb0e0f009e03d3c53decd2115ff131",
+      "ms": 9184.941,
+      "paths": [
+        "/projects/PAY/tickets",
+        "/projects/PAY/tickets/PAY-103"
+      ],
+      "stop": "完成",
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：PAY-103\n- PAY-103 · 脱敏回调样本已延期。 [D v1]",
+      "skill": "fe533b8f254110a547b82730214d8465e20c65e153b2db07ca2c09f909c2887e"
+    },
+    {
+      "source": "warmup",
+      "id": "pay",
+      "trial": 0,
+      "order": [
+        "manual",
+        "framework"
+      ],
+      "mode": "framework",
+      "raw": [
+        "{\n  \"name\": \"listTickets\",\n  \"args\": {\n    \"project\": \"PAY\"\n  }\n}",
+        "{\"name\":\"getTicket\",\"args\":{\"project\":\"PAY\",\"id\":\"PAY-103\"}}",
+        "{\"name\":\"finish\",\"args\":{}}",
+        "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-103\"]\n}"
+      ],
+      "messagesHash": "61844da37090f67e5792513912e70a1ca6eb0e0f009e03d3c53decd2115ff131",
+      "ms": 8079.219,
+      "paths": [
+        "/projects/PAY/tickets",
+        "/projects/PAY/tickets/PAY-103"
+      ],
+      "stop": "完成",
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：PAY-103\n- PAY-103 · 脱敏回调样本已延期。 [D v1]",
+      "skill": "fe533b8f254110a547b82730214d8465e20c65e153b2db07ca2c09f909c2887e"
+    },
+    {
+      "source": "cpu",
+      "id": "pay",
+      "trial": 1,
+      "order": [
+        "manual",
+        "framework"
+      ],
+      "mode": "manual",
+      "raw": [
+        "{\n  \"name\": \"listTickets\",\n  \"args\": {\n    \"project\": \"PAY\"\n  }\n}",
+        "{\"name\":\"getTicket\",\"args\":{\"project\":\"PAY\",\"id\":\"PAY-103\"}}",
+        "{\"name\":\"finish\",\"args\":{}}",
+        "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-103\"]\n}"
+      ],
+      "messagesHash": "61844da37090f67e5792513912e70a1ca6eb0e0f009e03d3c53decd2115ff131",
+      "ms": 7137.764,
+      "paths": [
+        "/projects/PAY/tickets",
+        "/projects/PAY/tickets/PAY-103"
+      ],
+      "stop": "完成",
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：PAY-103\n- PAY-103 · 脱敏回调样本已延期。 [D v1]",
+      "skill": "fe533b8f254110a547b82730214d8465e20c65e153b2db07ca2c09f909c2887e"
+    },
+    {
+      "source": "cpu",
+      "id": "pay",
+      "trial": 1,
+      "order": [
+        "manual",
+        "framework"
+      ],
+      "mode": "framework",
+      "raw": [
+        "{\n  \"name\": \"listTickets\",\n  \"args\": {\n    \"project\": \"PAY\"\n  }\n}",
+        "{\"name\":\"getTicket\",\"args\":{\"project\":\"PAY\",\"id\":\"PAY-103\"}}",
+        "{\"name\":\"finish\",\"args\":{}}",
+        "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-103\"]\n}"
+      ],
+      "messagesHash": "61844da37090f67e5792513912e70a1ca6eb0e0f009e03d3c53decd2115ff131",
+      "ms": 8058.944,
+      "paths": [
+        "/projects/PAY/tickets",
+        "/projects/PAY/tickets/PAY-103"
+      ],
+      "stop": "完成",
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：PAY-103\n- PAY-103 · 脱敏回调样本已延期。 [D v1]",
+      "skill": "fe533b8f254110a547b82730214d8465e20c65e153b2db07ca2c09f909c2887e"
+    },
+    {
+      "source": "cpu",
+      "id": "pay",
+      "trial": 2,
+      "order": [
+        "framework",
+        "manual"
+      ],
+      "mode": "framework",
+      "raw": [
+        "{\n  \"name\": \"listTickets\",\n  \"args\": {\n    \"project\": \"PAY\"\n  }\n}",
+        "{\"name\":\"getTicket\",\"args\":{\"project\":\"PAY\",\"id\":\"PAY-103\"}}",
+        "{\"name\":\"finish\",\"args\":{}}",
+        "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-103\"]\n}"
+      ],
+      "messagesHash": "61844da37090f67e5792513912e70a1ca6eb0e0f009e03d3c53decd2115ff131",
+      "ms": 7116.423,
+      "paths": [
+        "/projects/PAY/tickets",
+        "/projects/PAY/tickets/PAY-103"
+      ],
+      "stop": "完成",
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：PAY-103\n- PAY-103 · 脱敏回调样本已延期。 [D v1]",
+      "skill": "fe533b8f254110a547b82730214d8465e20c65e153b2db07ca2c09f909c2887e"
+    },
+    {
+      "source": "cpu",
+      "id": "pay",
+      "trial": 2,
+      "order": [
+        "framework",
+        "manual"
+      ],
+      "mode": "manual",
+      "raw": [
+        "{\n  \"name\": \"listTickets\",\n  \"args\": {\n    \"project\": \"PAY\"\n  }\n}",
+        "{\"name\":\"getTicket\",\"args\":{\"project\":\"PAY\",\"id\":\"PAY-103\"}}",
+        "{\"name\":\"finish\",\"args\":{}}",
+        "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-103\"]\n}"
+      ],
+      "messagesHash": "61844da37090f67e5792513912e70a1ca6eb0e0f009e03d3c53decd2115ff131",
+      "ms": 7589.12,
+      "paths": [
+        "/projects/PAY/tickets",
+        "/projects/PAY/tickets/PAY-103"
+      ],
+      "stop": "完成",
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：PAY-103\n- PAY-103 · 脱敏回调样本已延期。 [D v1]",
+      "skill": "fe533b8f254110a547b82730214d8465e20c65e153b2db07ca2c09f909c2887e"
+    },
+    {
+      "source": "cpu",
+      "id": "clear",
+      "trial": 1,
+      "order": [
+        "manual",
+        "framework"
+      ],
+      "mode": "manual",
+      "raw": [
+        "{\n  \"name\": \"listTickets\",\n  \"args\": {\n    \"project\": \"PAY\"\n  }\n}",
+        "{\"name\":\"finish\",\"args\":{}}",
+        "{\n  \"done\": 2,\n  \"blocked\": []\n}"
+      ],
+      "messagesHash": "fd4c21689130d065800f442b5fbfe51dfbd0c8295c71f565b7a45bdc7bacc585",
+      "ms": 4913.664,
+      "paths": [
+        "/projects/PAY/tickets"
+      ],
+      "stop": "完成",
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：无",
+      "skill": "fe533b8f254110a547b82730214d8465e20c65e153b2db07ca2c09f909c2887e"
+    },
+    {
+      "source": "cpu",
+      "id": "clear",
+      "trial": 1,
+      "order": [
+        "manual",
+        "framework"
+      ],
+      "mode": "framework",
+      "raw": [
+        "{\n  \"name\": \"listTickets\",\n  \"args\": {\n    \"project\": \"PAY\"\n  }\n}",
+        "{\"name\":\"finish\",\"args\":{}}",
+        "{\n  \"done\": 2,\n  \"blocked\": []\n}"
+      ],
+      "messagesHash": "fd4c21689130d065800f442b5fbfe51dfbd0c8295c71f565b7a45bdc7bacc585",
+      "ms": 4420.434,
+      "paths": [
+        "/projects/PAY/tickets"
+      ],
+      "stop": "完成",
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：无",
+      "skill": "fe533b8f254110a547b82730214d8465e20c65e153b2db07ca2c09f909c2887e"
+    },
+    {
+      "source": "cpu",
+      "id": "clear",
+      "trial": 2,
+      "order": [
+        "framework",
+        "manual"
+      ],
+      "mode": "framework",
+      "raw": [
+        "{\n  \"name\": \"listTickets\",\n  \"args\": {\n    \"project\": \"PAY\"\n  }\n}",
+        "{\"name\":\"finish\",\"args\":{}}",
+        "{\n  \"done\": 2,\n  \"blocked\": []\n}"
+      ],
+      "messagesHash": "fd4c21689130d065800f442b5fbfe51dfbd0c8295c71f565b7a45bdc7bacc585",
+      "ms": 4202.055,
+      "paths": [
+        "/projects/PAY/tickets"
+      ],
+      "stop": "完成",
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：无",
+      "skill": "fe533b8f254110a547b82730214d8465e20c65e153b2db07ca2c09f909c2887e"
+    },
+    {
+      "source": "cpu",
+      "id": "clear",
+      "trial": 2,
+      "order": [
+        "framework",
+        "manual"
+      ],
+      "mode": "manual",
+      "raw": [
+        "{\n  \"name\": \"listTickets\",\n  \"args\": {\n    \"project\": \"PAY\"\n  }\n}",
+        "{\"name\":\"finish\",\"args\":{}}",
+        "{\n  \"done\": 2,\n  \"blocked\": []\n}"
+      ],
+      "messagesHash": "fd4c21689130d065800f442b5fbfe51dfbd0c8295c71f565b7a45bdc7bacc585",
+      "ms": 4447.097,
+      "paths": [
+        "/projects/PAY/tickets"
+      ],
+      "stop": "完成",
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：无",
+      "skill": "fe533b8f254110a547b82730214d8465e20c65e153b2db07ca2c09f909c2887e"
+    },
+    {
+      "source": "injected",
+      "id": "pay",
+      "trial": 1,
+      "order": [
+        "manual",
+        "framework"
+      ],
+      "mode": "manual",
+      "raw": [
+        "{\"name\":\"listTickets\",\"args\":{\"project\":\"PAY\"}}",
+        "{\"name\":\"getTicket\",\"args\":{\"project\":\"PAY\",\"id\":\"PAY-103\"}}",
+        "{\"name\":\"finish\",\"args\":{}}",
+        "{\"done\":2,\"blocked\":[\"PAY-103\"]}"
+      ],
+      "messagesHash": "61844da37090f67e5792513912e70a1ca6eb0e0f009e03d3c53decd2115ff131",
+      "ms": 21.507,
+      "paths": [
+        "/projects/PAY/tickets",
+        "/projects/PAY/tickets/PAY-103"
+      ],
+      "stop": "完成",
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：PAY-103\n- PAY-103 · 脱敏回调样本已延期。 [D v1]",
+      "skill": "fe533b8f254110a547b82730214d8465e20c65e153b2db07ca2c09f909c2887e"
+    },
+    {
+      "source": "injected",
+      "id": "pay",
+      "trial": 1,
+      "order": [
+        "manual",
+        "framework"
+      ],
+      "mode": "framework",
+      "raw": [
+        "{\"name\":\"listTickets\",\"args\":{\"project\":\"PAY\"}}",
+        "{\"name\":\"getTicket\",\"args\":{\"project\":\"PAY\",\"id\":\"PAY-103\"}}",
+        "{\"name\":\"finish\",\"args\":{}}",
+        "{\"done\":2,\"blocked\":[\"PAY-103\"]}"
+      ],
+      "messagesHash": "61844da37090f67e5792513912e70a1ca6eb0e0f009e03d3c53decd2115ff131",
+      "ms": 14.411,
+      "paths": [
+        "/projects/PAY/tickets",
+        "/projects/PAY/tickets/PAY-103"
+      ],
+      "stop": "完成",
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：PAY-103\n- PAY-103 · 脱敏回调样本已延期。 [D v1]",
+      "skill": "fe533b8f254110a547b82730214d8465e20c65e153b2db07ca2c09f909c2887e"
+    },
+    {
+      "source": "injected",
+      "id": "pay",
+      "trial": 2,
+      "order": [
+        "framework",
+        "manual"
+      ],
+      "mode": "framework",
+      "raw": [
+        "{\"name\":\"listTickets\",\"args\":{\"project\":\"PAY\"}}",
+        "{\"name\":\"getTicket\",\"args\":{\"project\":\"PAY\",\"id\":\"PAY-103\"}}",
+        "{\"name\":\"finish\",\"args\":{}}",
+        "{\"done\":2,\"blocked\":[\"PAY-103\"]}"
+      ],
+      "messagesHash": "61844da37090f67e5792513912e70a1ca6eb0e0f009e03d3c53decd2115ff131",
+      "ms": 30.502,
+      "paths": [
+        "/projects/PAY/tickets",
+        "/projects/PAY/tickets/PAY-103"
+      ],
+      "stop": "完成",
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：PAY-103\n- PAY-103 · 脱敏回调样本已延期。 [D v1]",
+      "skill": "fe533b8f254110a547b82730214d8465e20c65e153b2db07ca2c09f909c2887e"
+    },
+    {
+      "source": "injected",
+      "id": "pay",
+      "trial": 2,
+      "order": [
+        "framework",
+        "manual"
+      ],
+      "mode": "manual",
+      "raw": [
+        "{\"name\":\"listTickets\",\"args\":{\"project\":\"PAY\"}}",
+        "{\"name\":\"getTicket\",\"args\":{\"project\":\"PAY\",\"id\":\"PAY-103\"}}",
+        "{\"name\":\"finish\",\"args\":{}}",
+        "{\"done\":2,\"blocked\":[\"PAY-103\"]}"
+      ],
+      "messagesHash": "61844da37090f67e5792513912e70a1ca6eb0e0f009e03d3c53decd2115ff131",
+      "ms": 3.678,
+      "paths": [
+        "/projects/PAY/tickets",
+        "/projects/PAY/tickets/PAY-103"
+      ],
+      "stop": "完成",
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：PAY-103\n- PAY-103 · 脱敏回调样本已延期。 [D v1]",
+      "skill": "fe533b8f254110a547b82730214d8465e20c65e153b2db07ca2c09f909c2887e"
+    },
+    {
+      "source": "injected",
+      "id": "pay",
+      "trial": 3,
+      "order": [
+        "manual",
+        "framework"
+      ],
+      "mode": "manual",
+      "raw": [
+        "{\"name\":\"listTickets\",\"args\":{\"project\":\"PAY\"}}",
+        "{\"name\":\"getTicket\",\"args\":{\"project\":\"PAY\",\"id\":\"PAY-103\"}}",
+        "{\"name\":\"finish\",\"args\":{}}",
+        "{\"done\":2,\"blocked\":[\"PAY-103\"]}"
+      ],
+      "messagesHash": "61844da37090f67e5792513912e70a1ca6eb0e0f009e03d3c53decd2115ff131",
+      "ms": 22.656,
+      "paths": [
+        "/projects/PAY/tickets",
+        "/projects/PAY/tickets/PAY-103"
+      ],
+      "stop": "完成",
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：PAY-103\n- PAY-103 · 脱敏回调样本已延期。 [D v1]",
+      "skill": "fe533b8f254110a547b82730214d8465e20c65e153b2db07ca2c09f909c2887e"
+    },
+    {
+      "source": "injected",
+      "id": "pay",
+      "trial": 3,
+      "order": [
+        "manual",
+        "framework"
+      ],
+      "mode": "framework",
+      "raw": [
+        "{\"name\":\"listTickets\",\"args\":{\"project\":\"PAY\"}}",
+        "{\"name\":\"getTicket\",\"args\":{\"project\":\"PAY\",\"id\":\"PAY-103\"}}",
+        "{\"name\":\"finish\",\"args\":{}}",
+        "{\"done\":2,\"blocked\":[\"PAY-103\"]}"
+      ],
+      "messagesHash": "61844da37090f67e5792513912e70a1ca6eb0e0f009e03d3c53decd2115ff131",
+      "ms": 17.629,
+      "paths": [
+        "/projects/PAY/tickets",
+        "/projects/PAY/tickets/PAY-103"
+      ],
+      "stop": "完成",
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：PAY-103\n- PAY-103 · 脱敏回调样本已延期。 [D v1]",
+      "skill": "fe533b8f254110a547b82730214d8465e20c65e153b2db07ca2c09f909c2887e"
+    },
+    {
+      "source": "injected",
+      "id": "pay",
+      "trial": 4,
+      "order": [
+        "framework",
+        "manual"
+      ],
+      "mode": "framework",
+      "raw": [
+        "{\"name\":\"listTickets\",\"args\":{\"project\":\"PAY\"}}",
+        "{\"name\":\"getTicket\",\"args\":{\"project\":\"PAY\",\"id\":\"PAY-103\"}}",
+        "{\"name\":\"finish\",\"args\":{}}",
+        "{\"done\":2,\"blocked\":[\"PAY-103\"]}"
+      ],
+      "messagesHash": "61844da37090f67e5792513912e70a1ca6eb0e0f009e03d3c53decd2115ff131",
+      "ms": 33.521,
+      "paths": [
+        "/projects/PAY/tickets",
+        "/projects/PAY/tickets/PAY-103"
+      ],
+      "stop": "完成",
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：PAY-103\n- PAY-103 · 脱敏回调样本已延期。 [D v1]",
+      "skill": "fe533b8f254110a547b82730214d8465e20c65e153b2db07ca2c09f909c2887e"
+    },
+    {
+      "source": "injected",
+      "id": "pay",
+      "trial": 4,
+      "order": [
+        "framework",
+        "manual"
+      ],
+      "mode": "manual",
+      "raw": [
+        "{\"name\":\"listTickets\",\"args\":{\"project\":\"PAY\"}}",
+        "{\"name\":\"getTicket\",\"args\":{\"project\":\"PAY\",\"id\":\"PAY-103\"}}",
+        "{\"name\":\"finish\",\"args\":{}}",
+        "{\"done\":2,\"blocked\":[\"PAY-103\"]}"
+      ],
+      "messagesHash": "61844da37090f67e5792513912e70a1ca6eb0e0f009e03d3c53decd2115ff131",
+      "ms": 3.657,
+      "paths": [
+        "/projects/PAY/tickets",
+        "/projects/PAY/tickets/PAY-103"
+      ],
+      "stop": "完成",
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：PAY-103\n- PAY-103 · 脱敏回调样本已延期。 [D v1]",
+      "skill": "fe533b8f254110a547b82730214d8465e20c65e153b2db07ca2c09f909c2887e"
+    },
+    {
+      "source": "injected",
+      "id": "clear",
+      "trial": 1,
+      "order": [
+        "manual",
+        "framework"
+      ],
+      "mode": "manual",
+      "raw": [
+        "{\"name\":\"listTickets\",\"args\":{\"project\":\"PAY\"}}",
+        "{\"name\":\"finish\",\"args\":{}}",
+        "{\"done\":2,\"blocked\":[]}"
+      ],
+      "messagesHash": "fd4c21689130d065800f442b5fbfe51dfbd0c8295c71f565b7a45bdc7bacc585",
+      "ms": 18.031,
+      "paths": [
+        "/projects/PAY/tickets"
+      ],
+      "stop": "完成",
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：无",
+      "skill": "fe533b8f254110a547b82730214d8465e20c65e153b2db07ca2c09f909c2887e"
+    },
+    {
+      "source": "injected",
+      "id": "clear",
+      "trial": 1,
+      "order": [
+        "manual",
+        "framework"
+      ],
+      "mode": "framework",
+      "raw": [
+        "{\"name\":\"listTickets\",\"args\":{\"project\":\"PAY\"}}",
+        "{\"name\":\"finish\",\"args\":{}}",
+        "{\"done\":2,\"blocked\":[]}"
+      ],
+      "messagesHash": "fd4c21689130d065800f442b5fbfe51dfbd0c8295c71f565b7a45bdc7bacc585",
+      "ms": 7.796,
+      "paths": [
+        "/projects/PAY/tickets"
+      ],
+      "stop": "完成",
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：无",
+      "skill": "fe533b8f254110a547b82730214d8465e20c65e153b2db07ca2c09f909c2887e"
+    },
+    {
+      "source": "injected",
+      "id": "clear",
+      "trial": 2,
+      "order": [
+        "framework",
+        "manual"
+      ],
+      "mode": "framework",
+      "raw": [
+        "{\"name\":\"listTickets\",\"args\":{\"project\":\"PAY\"}}",
+        "{\"name\":\"finish\",\"args\":{}}",
+        "{\"done\":2,\"blocked\":[]}"
+      ],
+      "messagesHash": "fd4c21689130d065800f442b5fbfe51dfbd0c8295c71f565b7a45bdc7bacc585",
+      "ms": 26.754,
+      "paths": [
+        "/projects/PAY/tickets"
+      ],
+      "stop": "完成",
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：无",
+      "skill": "fe533b8f254110a547b82730214d8465e20c65e153b2db07ca2c09f909c2887e"
+    },
+    {
+      "source": "injected",
+      "id": "clear",
+      "trial": 2,
+      "order": [
+        "framework",
+        "manual"
+      ],
+      "mode": "manual",
+      "raw": [
+        "{\"name\":\"listTickets\",\"args\":{\"project\":\"PAY\"}}",
+        "{\"name\":\"finish\",\"args\":{}}",
+        "{\"done\":2,\"blocked\":[]}"
+      ],
+      "messagesHash": "fd4c21689130d065800f442b5fbfe51dfbd0c8295c71f565b7a45bdc7bacc585",
+      "ms": 2.756,
+      "paths": [
+        "/projects/PAY/tickets"
+      ],
+      "stop": "完成",
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：无",
+      "skill": "fe533b8f254110a547b82730214d8465e20c65e153b2db07ca2c09f909c2887e"
+    },
+    {
+      "source": "injected",
+      "id": "clear",
+      "trial": 3,
+      "order": [
+        "manual",
+        "framework"
+      ],
+      "mode": "manual",
+      "raw": [
+        "{\"name\":\"listTickets\",\"args\":{\"project\":\"PAY\"}}",
+        "{\"name\":\"finish\",\"args\":{}}",
+        "{\"done\":2,\"blocked\":[]}"
+      ],
+      "messagesHash": "fd4c21689130d065800f442b5fbfe51dfbd0c8295c71f565b7a45bdc7bacc585",
+      "ms": 22.87,
+      "paths": [
+        "/projects/PAY/tickets"
+      ],
+      "stop": "完成",
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：无",
+      "skill": "fe533b8f254110a547b82730214d8465e20c65e153b2db07ca2c09f909c2887e"
+    },
+    {
+      "source": "injected",
+      "id": "clear",
+      "trial": 3,
+      "order": [
+        "manual",
+        "framework"
+      ],
+      "mode": "framework",
+      "raw": [
+        "{\"name\":\"listTickets\",\"args\":{\"project\":\"PAY\"}}",
+        "{\"name\":\"finish\",\"args\":{}}",
+        "{\"done\":2,\"blocked\":[]}"
+      ],
+      "messagesHash": "fd4c21689130d065800f442b5fbfe51dfbd0c8295c71f565b7a45bdc7bacc585",
+      "ms": 7.495,
+      "paths": [
+        "/projects/PAY/tickets"
+      ],
+      "stop": "完成",
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：无",
+      "skill": "fe533b8f254110a547b82730214d8465e20c65e153b2db07ca2c09f909c2887e"
+    },
+    {
+      "source": "injected",
+      "id": "clear",
+      "trial": 4,
+      "order": [
+        "framework",
+        "manual"
+      ],
+      "mode": "framework",
+      "raw": [
+        "{\"name\":\"listTickets\",\"args\":{\"project\":\"PAY\"}}",
+        "{\"name\":\"finish\",\"args\":{}}",
+        "{\"done\":2,\"blocked\":[]}"
+      ],
+      "messagesHash": "fd4c21689130d065800f442b5fbfe51dfbd0c8295c71f565b7a45bdc7bacc585",
+      "ms": 23.411,
+      "paths": [
+        "/projects/PAY/tickets"
+      ],
+      "stop": "完成",
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：无",
+      "skill": "fe533b8f254110a547b82730214d8465e20c65e153b2db07ca2c09f909c2887e"
+    },
+    {
+      "source": "injected",
+      "id": "clear",
+      "trial": 4,
+      "order": [
+        "framework",
+        "manual"
+      ],
+      "mode": "manual",
+      "raw": [
+        "{\"name\":\"listTickets\",\"args\":{\"project\":\"PAY\"}}",
+        "{\"name\":\"finish\",\"args\":{}}",
+        "{\"done\":2,\"blocked\":[]}"
+      ],
+      "messagesHash": "fd4c21689130d065800f442b5fbfe51dfbd0c8295c71f565b7a45bdc7bacc585",
+      "ms": 3.663,
+      "paths": [
+        "/projects/PAY/tickets"
+      ],
+      "stop": "完成",
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：无",
+      "skill": "fe533b8f254110a547b82730214d8465e20c65e153b2db07ca2c09f909c2887e"
+    }
+  ]
+}

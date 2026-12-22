@@ -5,7 +5,7 @@
   "engines": { "node": "24.x" },
   "scripts": {
     "start": "cd .. && node framework/run.ts",
-    "test": "tsc --noEmit && node --test framework.test.ts"
+    "test": "tsc --noEmit && node --test framework.test.ts extension.test.ts"
   },
   "dependencies": {
     "@langchain/core": "1.5.6",
