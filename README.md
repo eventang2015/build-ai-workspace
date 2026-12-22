@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [019 让模型申请调用第一个业务工具](lessons/019/README.md)**
+**当前快照 · [020 从一次调用走到 Agent Loop](lessons/020/README.md)**
 
-让本机模型在列表和详情之间选择。应用层动作与原生调用共用一套授权检查。
+用本周三单和无阻塞批次比较固定流程与模型循环。检查每轮查询、停止与最终私稿。
 
 在完整 ZIP 的项目根目录使用 [Node.js 24 和 npm](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 准备本机 CPU 运行器与 Qwen。预置后保留回环，端口 18081 需空闲。
 
@@ -12,13 +12,14 @@ npm run models:prepare
 npm test
 node lessons/000/check.mjs
 npm run demo -- --model mock
-npm run tools
+npm run loop
 ```
 
-模拟回归应交付 2 和 PAY-103。`node src/query.ts getTicket PAY PAY-103` 应显示阻塞及来源 D。用 `node --test test/tools.test.ts` 查越界、空结果和故障。 若服务无法启动，用 `npm run doctor` 核对文件和端口。
+模拟回归应交付 2 和 PAY-103。`node lessons/020/check.ts .local/loop.json` 应确认四条轨迹一致。`node --test test/loop.test.ts` 复验提前停止、多余查询和五轮上限。 若服务无法启动，用 `npm run doctor` 核对文件和端口。
 
 ## 选课与下载
 
+- [020 从一次调用走到 Agent Loop](lessons/020/README.md)
 - [019 让模型申请调用第一个业务工具](lessons/019/README.md)
 - [018 建立会随课程长大的评测集](lessons/018/README.md)
 - [017 一轮对话能放多少资料、花多少钱](lessons/017/README.md)

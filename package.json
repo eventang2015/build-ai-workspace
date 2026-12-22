@@ -17,7 +17,8 @@
     "budget": "node lessons/017/boundary.ts",
     "eval:run": "node lessons/018/run.ts",
     "eval:score": "node lessons/018/score.ts",
-    "tools": "node lessons/019/compare.ts"
+    "tools": "node lessons/019/compare.ts",
+    "loop": "node lessons/020/compare.ts"
   },
   "devDependencies": {
     "@types/node": "24.10.1",

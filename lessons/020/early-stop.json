@@ -1,0 +1,187 @@
+{
+  "card": {
+    "role": "default",
+    "repo": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+    "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+    "license": "Apache-2.0",
+    "parameters": 1540000000,
+    "context": 32768,
+    "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "bytes": 1117320736,
+    "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+  },
+  "build": "b13569",
+  "readyMs": 2132,
+  "temperature": 0,
+  "maxTokens": 128,
+  "results": [
+    {
+      "file": "lessons/000/pay.json",
+      "mode": "fixed",
+      "stop": "完成",
+      "trace": [
+        {
+          "round": 1,
+          "raw": "{\"name\":\"listTickets\",\"args\":{\"project\":\"PAY\"}}",
+          "result": {
+            "callId": "137704f6-3ddf-4db7-bb53-aab20877964f",
+            "status": "ok",
+            "action": {
+              "name": "listTickets",
+              "args": {
+                "project": "PAY"
+              }
+            },
+            "data": [
+              {
+                "id": "PAY-101",
+                "status": "已完成"
+              },
+              {
+                "id": "PAY-102",
+                "status": "已完成"
+              },
+              {
+                "id": "PAY-103",
+                "status": "阻塞"
+              }
+            ]
+          }
+        },
+        {
+          "round": 2,
+          "raw": "{\"name\":\"getTicket\",\"args\":{\"project\":\"PAY\",\"id\":\"PAY-103\"}}",
+          "result": {
+            "callId": "a962f513-964d-4c2c-ba38-bf38c3c388b3",
+            "status": "ok",
+            "action": {
+              "name": "getTicket",
+              "args": {
+                "project": "PAY",
+                "id": "PAY-103"
+              }
+            },
+            "data": {
+              "id": "PAY-103",
+              "status": "阻塞",
+              "note": "脱敏回调样本已延期。",
+              "source": "D",
+              "version": 1
+            }
+          }
+        },
+        {
+          "round": 3,
+          "raw": "{\"name\":\"finish\",\"args\":{}}"
+        },
+        {
+          "round": 3,
+          "request": [
+            {
+              "role": "user",
+              "content": "把已核周报事实原样输出为 JSON。{\"done\":2,\"blocked\":[\"PAY-103\"]}"
+            }
+          ],
+          "answer": "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-103\"]\n}"
+        }
+      ],
+      "calls": 1,
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：PAY-103\n- PAY-103 · 脱敏回调样本已延期。 [D v1]",
+      "ms": 1819
+    },
+    {
+      "file": "lessons/000/pay.json",
+      "mode": "agent",
+      "stop": "证据不足",
+      "trace": [
+        {
+          "round": 1,
+          "raw": "{\"name\":\"finish\",\"args\":{}}",
+          "messages": [
+            {
+              "role": "system",
+              "content": "为 PAY 周报选择下一步。没有列表时用 listTickets，参数 project 为 PAY。有待查阻塞编号时用 getTicket，参数 project 为 PAY，id 为待查编号。已有列表且待查为空时用 finish，参数为空对象。禁止重复。"
+            },
+            {
+              "role": "user",
+              "content": "{\"列表\":\"尚未查询\",\"详情\":[]}"
+            }
+          ]
+        }
+      ],
+      "calls": 1,
+      "ms": 1170
+    },
+    {
+      "file": "lessons/020/clear.json",
+      "mode": "fixed",
+      "stop": "完成",
+      "trace": [
+        {
+          "round": 1,
+          "raw": "{\"name\":\"listTickets\",\"args\":{\"project\":\"PAY\"}}",
+          "result": {
+            "callId": "26740201-09a8-46e2-9672-e1a88c8f8e55",
+            "status": "ok",
+            "action": {
+              "name": "listTickets",
+              "args": {
+                "project": "PAY"
+              }
+            },
+            "data": [
+              {
+                "id": "PAY-101",
+                "status": "已完成"
+              },
+              {
+                "id": "PAY-102",
+                "status": "已完成"
+              }
+            ]
+          }
+        },
+        {
+          "round": 2,
+          "raw": "{\"name\":\"finish\",\"args\":{}}"
+        },
+        {
+          "round": 2,
+          "request": [
+            {
+              "role": "user",
+              "content": "把已核周报事实原样输出为 JSON。{\"done\":2,\"blocked\":[]}"
+            }
+          ],
+          "answer": "{\n  \"done\": 2,\n  \"blocked\": []\n}"
+        }
+      ],
+      "calls": 1,
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：无",
+      "ms": 920
+    },
+    {
+      "file": "lessons/020/clear.json",
+      "mode": "agent",
+      "stop": "证据不足",
+      "trace": [
+        {
+          "round": 1,
+          "raw": "{\"name\":\"finish\",\"args\":{}}",
+          "messages": [
+            {
+              "role": "system",
+              "content": "为 PAY 周报选择下一步。没有列表时用 listTickets，参数 project 为 PAY。有待查阻塞编号时用 getTicket，参数 project 为 PAY，id 为待查编号。已有列表且待查为空时用 finish，参数为空对象。禁止重复。"
+            },
+            {
+              "role": "user",
+              "content": "{\"列表\":\"尚未查询\",\"详情\":[]}"
+            }
+          ]
+        }
+      ],
+      "calls": 1,
+      "ms": 600
+    }
+  ]
+}

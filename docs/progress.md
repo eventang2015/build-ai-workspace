@@ -25,6 +25,13 @@
 | [lesson-016](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-016.zip) | `c8aeceda332bba25294eda3d5e48d2b15f3bdd85` | 通过 | 一致 | 62 测试、两组真实生成、错数与漏单拦截、合法私稿通过 |
 | [lesson-017](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-017.zip) | `e073ec0ed3db7f9bd5ce87a19d616362131e0deb` | 通过 | 一致 | 66 测试、三种窗口边界、零生成和五轮会话通过 |
 | [lesson-018](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-018.zip) | `ddfd23750d5abe6bb50d79e19a6928a7f2eaaec2` | 通过 | 一致 | 71 测试、16 次真实推理、空目录复算、错数及第二领域对照通过 |
+| [lesson-019](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-019.zip) | `e38d7fca564fda89d83542a2692dabead1d2e9c0` | 通过 | 一致 | 75 测试、两种协议真实请求与回传、查单及空结果通过 |
+
+## [020 从一次调用走到 Agent Loop](../lessons/020/README.md) · lesson-020
+
+- 013、019 → 同一工具、两种决策，证据齐全后核对统计，输出带来源私稿。个人练习比较继续与停止两条路径。
+- 006 本机 CPU / Windows x64 / Node 24.21.0，`npm run loop` 四条[实测轨迹](../lessons/020/observed.json)通过。固定流程各 1 次模型请求，循环 4 和 3 次。早停和多余详情两版失败原答随课保留。没有接口费用，未测首令牌与内存峰值。
+- 80 测试通过，注入重复请求止于五轮，模拟周报仍是 2 和 PAY-103。无未见题、真人、8 GB 或整机断网结论。021 抽取权限与时间预算控制。
 
 ## [019 让模型申请调用第一个业务工具](../lessons/019/README.md) · lesson-019
 
