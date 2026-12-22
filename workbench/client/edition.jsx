@@ -40,12 +40,13 @@ export function Edition({draft,busy,run,api,session,replaceDraft}) {
   </>
 }
 
-export function Contents({view,digest,label,children}) {
+export function Contents({view,digest,label,children,riskAction}) {
   return <section className="edition" aria-label={label}>
     <div className="row"><h2>{view.title}</h2><small>已冻结</small></div>
     <p>{view.byline}</p>
     {view.blocks.map(b=><div key={b.title} className="block">
-      <h3>{b.title}</h3>{b.lines.map((text,i)=><p key={i}>{text}</p>)}</div>)}
+      <h3>{b.title}</h3>{b.lines.map((text,i)=><p key={i}>{text}</p>)}
+      {b.title==='风险'&&riskAction}</div>)}
     <h3>引文清单</h3>
     {view.references.map(text=><p key={text} className="ref">{text}</p>)}
     <p>内容摘要 {digest.slice(0,16)}</p>

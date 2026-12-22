@@ -1,3 +1,4 @@
+import { initStudies,inquiry,plan,execute } from '../src/investigation.ts'
 import 'reflect-metadata'
 import { Controller, Get, Post, Inject, Req, Res, HttpException } from '@nestjs/common'
 import { listen } from './http.mjs'
@@ -95,6 +96,15 @@ class TeamController {
       res.setHeader('Content-Disposition','attachment; filename="PAY-v4.docx"')
       res.send(bytes)
     })
+  }
+  investigation(req) {
+    return respond(()=>({study:inquiry(this.workspace(),bearer(req),req.params.id)}))
+  }
+  proposeQuery(req) {
+    return respond(()=>plan(this.workspace(),bearer(req),req.params.id,req.body,this.team.engine))
+  }
+  executeQuery(req) {
+    return respond(()=>execute(this.workspace(),bearer(req),req.params.id,req.body))
   }
   flows(req) {
     return respond(()=>queue(this.workspace(),bearer(req)))
@@ -219,6 +229,8 @@ const proto=TeamController.prototype
 Res()(proto,'events',1)
 Res()(proto,'word',1)
 for(const [name,route] of [['login',Post('login')],['logout',Post('logout')],
+  ['investigation',Get('flows/:id/study')],['proposeQuery',Post('flows/:id/plan')],
+  ['executeQuery',Post('flows/:id/query')],
   ['flows',Get('flows')],['flow',Get('flows/:id')],['decide',Post('flows/:id')],
   ['thread',Get('threads/:id/:version')],['comment',Post('threads/:id/:version/comments')],
   ['edit',Post('threads/:id/:version/edit')],['anchor',Get('comments/:id')],
@@ -247,6 +259,7 @@ export async function startTeam(path,engine,options={}) {
       await prepareFiles(db,encode)
       initSharing(db)
       initChanges(db)
+      initStudies(db)
     }
     const submit=taskService(db,engine,encode)
     const connections=new Set()

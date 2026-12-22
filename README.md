@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [061 处理退回重做与过期审批](lessons/061/README.md)**
+**当前快照 · [062 让 Agent 先提交延期调查计划](lessons/062/README.md)**
 
-把退回和补证接到工作台待办。重启后重试一次旧批准、两次新版批准，再撤回审核资格，检查哪条回执仍然有效。
+从被退回的风险段发起调查。先批准工单，核对缺项，再单独批准纪要。记录 Qwen 的提议、实际查询次数与复审结果。
 
 在完整快照根目录使用 [Node 24](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 和 [031](lessons/031/README.md) 准备 CPU 模型或导入资源。工作台依赖、手动试用与浏览器复验见本课。
 
@@ -22,10 +22,11 @@ npm run team:check -- --fixed
 npm run workspace
 ```
 
-用 Ctrl+C 停止本次启动的服务。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/resume.mjs` 和 `node qa/product.mjs`。图恢复扩展按 [061](lessons/061/README.md) 单独安装。
+用 Ctrl+C 停止本次启动的服务。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/investigation.mjs` 和 `node qa/product.mjs`。
 
 ## 选课与下载
 
+- [062 让 Agent 先提交延期调查计划](lessons/062/README.md)
 - [061 处理退回重做与过期审批](lessons/061/README.md)
 - [060 让审批在进程重启后继续](lessons/060/README.md)
 - [059 用 LangGraph 重组补证流程](lessons/059/README.md)

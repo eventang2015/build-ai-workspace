@@ -1,3 +1,4 @@
+import {Investigation} from './investigation.jsx'
 import {useEffect,useRef,useState} from 'react'
 import {Contents} from './edition.jsx'
 
@@ -56,7 +57,9 @@ export function Flow({request,session,link}) {
         {record.approval&&<p>复核回执　{record.approval}</p>}
         {record.comment&&<p><a href={'#comment/'+record.comment}>查看本次批注</a></p>}
       </section>
-      <Contents {...record} label="审核原稿"/>
+      <Contents {...record} label="审核原稿" riskAction={
+        record.owner&&record.stage==='returned'&&record.version===4&&
+        <Investigation {...{record,path,reload,session,request}}/>}/>
       <section className="discussion">
         <h2>本次处理</h2>
         {record.owner&&record.stage==='generated'&&<>
