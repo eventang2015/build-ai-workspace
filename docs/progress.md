@@ -37,6 +37,13 @@
 | [lesson-028](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-028.zip) | `9923f27be63a894aaa897ef8150d0e098ea9d8b8` | 通过 | 一致 | 104 测试、PDF 导入、重启分组回查、OCR 错字隔离与工具回归通过 |
 | [lesson-029](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-029.zip) | `e70702c01954543d7daeb2dda01e80bbd3171883` | 通过 | 一致 | 106 测试、三种切法、同名跨页回读、档案与工单回归通过 |
 | [lesson-030](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-030.zip) | `53cc62ae1be396fc3fb8f3fac905d9fbeb9cb256` | 通过 | 一致 | 109 测试、BM25 与 FTS5 排序、真实 Qwen 删除前后及跨页回读通过 |
+| [lesson-031](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-031.zip) | `2163b1daacbbacf32c992ff31ee00ee32c5d30e0` | 通过 | 一致 | 112 测试、离线安装、CPU 真编码与重启查距、撤权、拒绝混查及 030 本机 Qwen 回归通过 |
+
+## [032 用 Hybrid Search 融合关键词和向量排名](../lessons/032/README.md) · lesson-032
+
+- 前置 030、031。原理手算倒数排名融合。技术两张 Map 去重排序。工程用同一读事务限制两路范围，验证并列、撤回、空榜与故障。产品 `npm run hybrid` 输出候选、名次和引文，暂不自动采纳第一名。个人项目复算客服两路投票。
+- Windows x64 / Node 24.21.0，115 测试通过。沿用 031 CPU BGE 与 sqlite-vec，4 题交集依次 3、2、4、0，完整交样题正确依据第一，退款依据由向量第一降为融合第三。工具 D、模拟周报与分组检查通过。
+- 应用层离线，无付费 API。本课未调用生成模型，整机断网、真人与规模效果待验。下一课在同批候选内重排。
 
 ## [031 用 BGE 与 sqlite-vec 找回不同措辞的资料](../lessons/031/README.md) · lesson-031
 

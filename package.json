@@ -29,7 +29,8 @@
     "chunks": "node lessons/029/run.ts",
     "bm25": "node lessons/030/run.ts",
     "encoder:prepare": "node encoder/resources.mjs",
-    "vector": "node lessons/031/run.ts"
+    "vector": "node lessons/031/run.ts",
+    "hybrid": "node lessons/032/run.ts"
   },
   "devDependencies": {
     "@types/node": "24.10.1",

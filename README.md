@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [031 用 BGE 与 sqlite-vec 找回不同措辞的资料](lessons/031/README.md)**
+**当前快照 · [032 用 Hybrid Search 融合关键词和向量排名](lessons/032/README.md)**
 
-本机 CPU 给新问题编码，在获准候选里按余弦距离找到原文，检查相邻工单号干扰。
+在同一批获准片段上同时核对两个排名，以及融合是否真的找对了资料。
 
 在完整 ZIP 根目录使用 [Node.js 24 和 npm](lessons/001/README.md#install)。首次联网安装，按 [031](lessons/031/README.md) 准备和校验 BGE 或导入离线资源。无需旧库、独显或密钥。
 
@@ -15,15 +15,16 @@ node lessons/000/check.mjs
 npm run demo -- --model mock
 npm run vector -- doctor
 npm run vector -- build
-npm run vector -- search "办理退钱时得记下哪些信息？"
-npm run vector -- check "联调用的示例数据该找哪个小组要？"
-node lessons/031/probe.ts
+npm run hybrid
+npm run hybrid -- "PAY-999"
+node --test test/hybrid.test.ts
 ```
 
-模拟周报仍完成 2 项、阻塞 PAY-103。向量建库应为 PAY 32 条、OPS 6 条。撤回纪要后 PAY 只余 7 条。单搜 PAY-103 曾把 PAY-102 排第一。若报扩展缺失，请保留平台可选依赖并核对架构。
+模拟周报仍完成 2 项、阻塞 PAY-103。查 PAY-999 时关键词零命中，五个向量邻居都不支持该单。 若报缺少向量，请核对资源和本次建库结果。
 
 ## 选课与下载
 
+- [032 用 Hybrid Search 融合关键词和向量排名](lessons/032/README.md)
 - [031 用 BGE 与 sqlite-vec 找回不同措辞的资料](lessons/031/README.md)
 - [030 用 BM25 替代手工挑选证据](lessons/030/README.md)
 - [029 段落切在哪里会改变引用质量](lessons/029/README.md)
