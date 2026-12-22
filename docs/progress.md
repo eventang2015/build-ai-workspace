@@ -34,6 +34,13 @@
 | [lesson-025](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-025.zip) | `85b51ea3a6968300c9206391871e9810095f6834` | 通过 | 一致 | 96 主测试与 7 框架测试、26 条流程配对重跑和评分复算通过 |
 | [lesson-026](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-026.zip) | `e6cac33f0375dd19b77e4517d04b750b2d319d66` | 通过 | 一致 | 98 测试、真实命令行与 Edge 双样本、五档宽度和断连清空通过 |
 | [lesson-027](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-027.zip) | `d6eb1d04ec7cd8130600dcf500609b92c4497555` | 通过 | 一致 | 102 测试、真实 Qwen 三组依据对照、手选 CLI 与无依据回归通过 |
+| [lesson-028](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-028.zip) | `9923f27be63a894aaa897ef8150d0e098ea9d8b8` | 通过 | 一致 | 104 测试、PDF 导入、重启分组回查、OCR 错字隔离与工具回归通过 |
+
+## [029 段落切在哪里会改变引用质量](../lessons/029/README.md) · lesson-029
+
+- 前置 028、017。原理对照边界和预算。技术用标题路径与 UTF-16 区间。工程在 SQLite 按来源版本回查，测试撤回、同名、篡改和换版。产品复用来源层，以 `npm run chunks` 在独立样本库比较，短 Markdown 保留标题方案。个人项目迁移到客服同名审批。
+- Windows x64 / Node 24.21.0，106 测试通过。定长丢失单段完整依据，重叠增加 88 个码元，按标题 5 段、重复 0。纪要与需求分组、工具来源 D 和模拟周报 2 项完成回归通过。
+- 无模型调用、无外部费用。长章、复杂格式和真人效果待验。下一课实现 BM25 自动选择。
 
 ## [028 让需求文档与会议纪要带着出处入库](../lessons/028/README.md) · lesson-028
 

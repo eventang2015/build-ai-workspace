@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [028 让需求文档与会议纪要带着出处入库](lessons/028/README.md)**
+**当前快照 · [029 段落切在哪里会改变引用质量](lessons/029/README.md)**
 
-把需求、纪要和扫描件写入本地 SQLite，重启后按项目和受众回读。
+从同一份交接单找出责任和日期，比较定长、重叠和按标题切分。
 
 解压完整 ZIP，在含 package.json 的目录使用 [Node.js 24 与 npm](lessons/001/README.md#install)。首次联网安装或按链接准备离线缓存。使用内置 SQLite，无需旧库或模型。
 
@@ -11,16 +11,17 @@ npm ci
 npm test
 node lessons/000/check.mjs
 npm run demo -- --model mock
-npm run library
-npm run library -- read
-npm run pay -- --ticket PAY-103
-node --test test/library.test.ts
+npm run chunks
+npm run chunks -- BRIEF:1:1:heading:7:48
+npm run chunks -- BRIEF:1:2:heading:7:46
+node --test test/chunks.test.ts
 ```
 
-周报回归应交付 2 项、阻塞 PAY-103。重复导入仍为 5 页。MIN 第 2 页有交样约定，IMG 维持 pending。若提示找不到第 2 页，先从同一目录运行导入。 若找不到 tsc，请在根目录安装开发依赖。`npm start` 仍默认请求[本机 Qwen](lessons/001/README.md#local)。
+周报回归应交付 2 项、阻塞 PAY-103。定长切断约定，重叠重复 88 个码元，按标题分别读到测试组和财务组。提示 no such table 时先不带编号建库。 若找不到 tsc，请在根目录安装开发依赖。`npm start` 仍默认请求[本机 Qwen](lessons/001/README.md#local)。
 
 ## 选课与下载
 
+- [029 段落切在哪里会改变引用质量](lessons/029/README.md)
 - [028 让需求文档与会议纪要带着出处入库](lessons/028/README.md)
 - [027 先用一段纪要回答谁负责交样](lessons/027/README.md)
 - [026 在浏览器里演示只读项目助手](lessons/026/README.md)

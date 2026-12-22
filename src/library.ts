@@ -30,7 +30,7 @@ export function openLibrary(path:string) {
 export async function parseSource(source:Source,bytes:Uint8Array) {
   const hash = createHash('sha256').update(bytes).digest('hex')
   let pages:string[]
-  if (source.file.endsWith('.md')) pages = [new TextDecoder('utf-8',{fatal:true}).decode(bytes)]
+  if (source.file.endsWith('.md')) pages = new TextDecoder('utf-8',{fatal:true}).decode(bytes).split(/^<!-- page -->\r?\n/gm)
   else if (source.file.endsWith('.pdf')) {
     const task = getDocument({data:new Uint8Array(bytes),useSystemFonts:true})
     pages = []
