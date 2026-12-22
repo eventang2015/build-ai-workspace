@@ -50,6 +50,13 @@
 | [lesson-041](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-041.zip) | `c266009cf141488c53d0b5fccde80b24040b6acc` | 通过 | 一致 | 153 测试、真实分词和七次生成、直接超限零调用、切换成员和撤权回归通过 |
 | [lesson-042](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-042.zip) | `fd66f5d2cd6039926232f2c2e9c7f9fce0e16b3d` | 通过 | 一致 | 157 测试、四时点重放、双边界一毫秒、门店迁移和工具回归通过 |
 | [lesson-043](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-043.zip) | `68b4455a56cfc55eb96fb7cc6df66c7c71e7920c` | 通过 | 一致 | 162 测试、CPU Qwen 原答和程序均为 12、重开与跨周边界、迁移与工具回归通过 |
+| [lesson-044](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-044.zip) | `4fca26848466f64a82de9f6f549845fe685e1d28` | 通过 | 一致 | 166 测试、C51 和 C52 分别复算、重开数据库、两种撤权及工具回归通过 |
+
+## [045 区分查一个问题与汇总全部文档](../lessons/045/README.md) · lesson-045
+
+- 前置 034、044。原理分开相关性与完整性。技术以 SQLite 清单串行解析并复用 BM25。工程保留解码失败与无文字层的待办，产品列出时间和缺口，个人项目归档事实字典与不可比反例。
+- 第七篇验收，Windows x64 / Node 24.21.0，170 测试通过。前三段都来自同一份纪要，真实 CPU Qwen 问答期限与出处两处未通过，按 M1 核实。统计原答 12 通过。可见 3/5，失败 1、待处理 1，隔离资料名称与正文未出现。撤权阻断、门店 1/2 到 1/1、C51 单期与 C52 比较、术语与工具回归通过。
+- 第四阶段复查入口为 027 手选、034 检索与生成评分、035 更正撤权、038 遗忘、041 换人与预算、042–045 业务证据。应用层限制外连，付费 API 费用 0。物理断网、低配、外部扩展、真人与生产待验。下一课接入同一应用服务的 CLI 与 NestJS 接口。
 
 ## [044 为一份周报冻结获准使用的证据快照](../lessons/044/README.md) · lesson-044
 
