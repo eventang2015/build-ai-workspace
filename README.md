@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [050 冻结五段私稿并从同一版本导出 Word](lessons/050/README.md)**
+**当前快照 · [051 按接收人的共同权限重建分享版本](lessons/051/README.md)**
 
-在工作台生成私稿，填写来源说明并冻结 v4。刷新后重开同一份稿件，下载 Word 并核对五段、完整引文和摘要。
+选择六人都可读的 retention.md 与一份仅作者可见的上传材料。先检查受众权限，再重建、核对、确认并从收件箱读取。
 
 在完整快照根目录使用 [Node 24](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 和 [031](lessons/031/README.md) 准备 CPU 模型或导入资源。工作台依赖、手动试用与浏览器复验见本课。
 
@@ -22,10 +22,11 @@ npm run team:check -- --fixed
 npm run workspace
 ```
 
-打开终端打印的地址，用林的身份上传 [release.md](lessons/048/release.md)，只勾选该文件。用 Ctrl+C 停止本次服务。有 Edge 时可运行 `npm ci --prefix qa --ignore-scripts` 和 `node qa/word.mjs` 做完整实测。
+打开终端打印的地址，从林的教学身份开始。用 Ctrl+C 停止本次服务。有 Edge 时运行 `npm ci --prefix qa --ignore-scripts`，再依次运行 `node qa/sharing.mjs` 和 `node qa/word.mjs`。
 
 ## 选课与下载
 
+- [051 按接收人的共同权限重建分享版本](lessons/051/README.md)
 - [050 冻结五段私稿并从同一版本导出 Word](lessons/050/README.md)
 - [049 用 SSE 观察周报生成并处理断线取消](lessons/049/README.md)
 - [048 从只读页面到可以选资料的 React 工作台](lessons/048/README.md)

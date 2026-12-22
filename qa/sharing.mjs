@@ -1,0 +1,43 @@
+import assert from 'node:assert/strict'
+import { chromium } from 'playwright-core'
+import { check } from '../lessons/051/check.mjs'
+
+await check(async(origin,draftId,next)=>{
+  const browser=await chromium.launch({channel:'msedge',headless:true,chromiumSandbox:true})
+  try {
+    const page=await browser.newPage({viewport:{width:1280,height:900}})
+    page.setDefaultTimeout(120000)
+    const click=name=>page.getByRole('button',{name}).click()
+    await page.goto(origin)
+    await click(/作者/)
+    await click(new RegExp(draftId.slice(0,8)))
+    await click('核对接收人')
+    await click('用共同资料重建')
+    await page.getByText('内容摘要 '+next.digest.slice(0,16)).waitFor()
+    assert.doesNotMatch(await page.locator('article,.edition').allTextContents().then(rows=>rows.join()),/金色方案|BP730/)
+    await click('核对接收人')
+    const share=page.locator('.share')
+    await share.getByText(/陈、周、吴、许、何、赵/).waitFor()
+    await click('确认向六人交付')
+    await share.locator('a').waitFor()
+    const href=await share.locator('a').getAttribute('href')
+    assert.match(href,/^#receive\/[0-9a-f-]{36}$/)
+    await share.screenshot({path:'.local/receipt.png'})
+    await page.goto(origin+'/'+href)
+    await page.getByText('未找到任务',{exact:true}).waitFor()
+    await click('退出')
+    await page.locator('summary').click()
+    await click('吴 · 接收人')
+    const received=page.getByRole('region',{name:'收到的周报'})
+    await received.getByText('内容摘要 '+next.digest.slice(0,16)).waitFor()
+    await page.setViewportSize({width:375,height:812})
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth))
+    await page.screenshot({path:'.local/received.png',fullPage:true})
+    await click('退出')
+    await click(/访客/)
+    await page.getByText('无访问权',{exact:true}).waitFor()
+    assert.doesNotMatch(await page.locator('body').innerText(),/九十天|12项|金色方案|BP730/)
+    console.log('INBOX PASS',browser.version())
+    return href.slice(9)
+  } finally { await browser.close() }
+})

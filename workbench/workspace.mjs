@@ -7,7 +7,7 @@ import { withModel } from '../scripts/session.ts'
 import { selectModel } from '../scripts/local.ts'
 import { startTeam } from './team.mjs'
 
-async function assets() {
+export async function assets() {
   const file=name=>new URL('./client/'+name,import.meta.url)
   const {outputFiles}=await build({
     entryPoints:[fileURLToPath(file('app.jsx'))],bundle:true,minify:true,write:false,

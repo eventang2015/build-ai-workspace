@@ -15,6 +15,7 @@ import { selectModel } from '../scripts/local.ts'
 
 import { initEditions,freezeReport,openEdition } from '../src/editions.ts'
 import { exportWord } from './word.mjs'
+import { initSharing, inspect, rebuild, deliver, receive } from '../src/sharing.ts'
 import { stream } from './stream.mjs'
 import { cancel } from '../src/progress.ts'
 const service=Symbol('team')
@@ -83,6 +84,26 @@ class TeamController {
       res.send(bytes)
     })
   }
+  review(req) {
+    return respond(()=>inspect(this.workspace(),bearer(req),req.params.id))
+  }
+  rebuild(req) {
+    return respond(()=>rebuild(this.workspace(),bearer(req),req.params.id,this.team.submit))
+  }
+  deliver(req) {
+    return respond(()=>deliver(this.workspace(),bearer(req),req.params.id,req.body))
+  }
+  inbox(req) {
+    return respond(()=>{
+      const db=this.workspace()
+      const {user}=member(db,bearer(req),'PAY')
+      return db.prepare(`SELECT d.id,d.version FROM deliveries d JOIN inbox i ON d.id=i.delivery
+        WHERE i.user=? ORDER BY d.created DESC`).all(user)
+    })
+  }
+  receive(req) {
+    return respond(()=>receive(this.workspace(),bearer(req),req.params.id))
+  }
   home(req) {
     return respond(()=>projectView(this.workspace(),bearer(req),req.params.project))
   }
@@ -124,6 +145,8 @@ const proto=TeamController.prototype
 Res()(proto,'events',1)
 Res()(proto,'word',1)
 for(const [name,route] of [['login',Post('login')],['logout',Post('logout')],
+  ['review',Get('tasks/:id/v4/audience')],['rebuild',Post('tasks/:id/v4/rebuild')],
+  ['deliver',Post('tasks/:id/v4/deliver')],['inbox',Get('deliveries')],['receive',Get('deliveries/:id')],
   ['freeze',Post('tasks/:id/v4')],['edition',Get('tasks/:id/v4')],['word',Get('tasks/:id/v4/word')],
   ['start',Post('jobs')],['events',Get('jobs/:id/events')],['cancel',Post('jobs/:id/cancel')],
   ['create',Post('tasks')],['read',Get('tasks/:id')],
@@ -141,6 +164,7 @@ export async function startTeam(path,engine,options={}) {
     if(encode) {
       initEditions(db)
       await prepareFiles(db,encode)
+      initSharing(db)
     }
     const submit=taskService(db,engine,encode)
     const connections=new Set()

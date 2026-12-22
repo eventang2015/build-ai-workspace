@@ -56,6 +56,13 @@
 | [lesson-047](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-047.zip) | `baf092cee12cab9bada1d3411377c9e7a6b8591d` | 通过 | 一致 | 177 测试、真实 CPU Qwen 与固定响应各八次并发，一任务一私稿，重启复查及越权阻断通过 |
 | [lesson-048](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-048.zip) | `3b1965e1fa3903b50c1964332e46020d7f88d52e` | 通过 | 一致 | 181 测试通过。首次键盘登录超时，同一下载副本原样复测通过，真实 BGE、CPU Qwen、Edge 选材和刷新换人均通过 |
 | [lesson-049](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-049.zip) | `2349c0bc30fdcaa52191454fa664ab1074f51bc0` | 通过 | 一致 | 183 测试和两项分块实验通过，Edge、BGE 与 CPU Qwen 三轮断线、关页、取消共两份稿，选材与换人回归通过 |
+| [lesson-050](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-050.zip) | `94f3133c6b8af704050db3cbaa9c9f48e5a294e7` | 通过 | 一致 | 186 测试、Edge 实测 Qwen 与 BGE、DOCX 下载、XML 和渲染器 21 段一致，撤权无文件，旧接口回归通过 |
+
+## [051 按接收人的共同权限重建分享版本](../lessons/051/README.md) · lesson-051
+
+- 前置 035、047、050。原理取共同可读范围，技术按证据重建，工程复核原始输入、唯一回执及撤权，产品新增定向链接和本机收件箱。个人项目做门店赔付权限对照。
+- Windows x64 / Node 24.21.0，190 测试及两项分块实验通过。Edge、BGE 与 CPU Qwen 实测 30 次请求，十份受限原稿全部阻断。五份重建输入无受限原文或摘要，重新确认后五个回执和三十条收件记录，五份缺必填稿零交付。工作底稿修改不影响旧链接，访客被拒。Word、接口、工单回归通过。
+- 应用层限制外连，付费 API 费用 0。物理断网、低配、真人、生产与自由文本泄密识别待验。下一课在干净环境重启核查交付。
 
 ## [050 冻结五段私稿并从同一版本导出 Word](../lessons/050/README.md) · lesson-050
 

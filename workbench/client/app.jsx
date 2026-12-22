@@ -1,4 +1,5 @@
 import {useState,useEffect,useRef} from 'react'
+import {Inbox} from './inbox.jsx'
 import {Edition} from './edition.jsx'
 import {subscribe} from './stream.mjs'
 import {createRoot} from 'react-dom/client'
@@ -18,6 +19,12 @@ const brand=<strong className="brand"><span className="mark" aria-hidden="true">
 
 function App() {
   const [session,setSession]=useState(()=>JSON.parse(sessionStorage.getItem('pay')||'null'))
+  const [link,setLink]=useState(location.hash)
+  useEffect(()=>{
+    const update=()=>setLink(location.hash)
+    window.addEventListener('hashchange',update)
+    return ()=>window.removeEventListener('hashchange',update)
+  },[])
   const [project,setProject]=useState(session?.projects[0])
   const [error,fail]=useState('')
   const [busy,wait]=useState(false)
@@ -40,13 +47,20 @@ function App() {
     {brand}<h1>周报工作台</h1><p>仅使用随课虚构资料。选择教学身份进入本机项目。</p>
     <div className="roles">{[['author','林','作者'],['member','陈','同组成员'],['guest','访客','无项目权限']].map(([id,name,role])=>
       <button key={id} disabled={busy} onClick={()=>change(id)}><b>{name}</b><span>{role}</span><span aria-hidden="true">→</span></button>)}</div>
+    <details><summary>其他接收人</summary><div className="roles">
+      {['周','吴','许','何','赵'].map((name,i)=><button key={name} disabled={busy}
+        onClick={()=>change('reader'+(i+1))}>{name} · 接收人</button>)}
+    </div></details>
     {error&&<p role="alert">{error}</p>}</main>
   return <>
     <header><div className="shell bar">{brand}
       <div className="access"><span className="local">本机运行</span>
+        {session.user==='陈'&&!link.startsWith('#receive/')&&<a href="#receive/">收件箱</a>}
         <b>{session.user}</b><button className="link" disabled={busy} onClick={()=>change()}>退出</button>
       </div></div></header>
-    {project?<Project key={project} {...{project,session,setProject}}/>:
+    {link.startsWith('#receive/')||!['陈','林','访客'].includes(session.user)?
+      <Inbox key={session.user+link} id={link.slice(9)} session={session} request={request}/>:
+      project?<Project key={project} {...{project,session,setProject}}/>:
       <main className="shell"><h1>暂无可访问项目</h1><p>请退出后选择获准成员。</p></main>}
   </>
 }
@@ -154,6 +168,14 @@ function Project({project,session,setProject}) {
     choose([])
     note('已打开历史私稿')
   })
+  async function replaceDraft(id) {
+    const child=await api('tasks/'+id)
+    await refresh()
+    update([])
+    choose([])
+    show(child.draft)
+    note('新稿已冻结，请重新核对内容和接收人')
+  }
   const ready=view?.files.filter(f=>f.state==='可用').length
   return <main className="shell">
     <div className="intro"><div><h1>周报工作台</h1><p>2026 年 12 月 14 日 — 12 月 20 日　·　上海时间</p></div>
@@ -212,7 +234,7 @@ function Project({project,session,setProject}) {
             </svg><h3>从选择资料开始</h3>
             <p>周报会核对本期事件、阻塞与延期记录。<br/>补充资料仅使用本次勾选的文件。</p></div>}
         </section>
-        {draft?.citations&&<Edition key={draft.taskId} {...{draft,busy,run,api,session}}/>}
+        {draft?.citations&&<Edition key={draft.taskId} {...{draft,busy,run,api,session,replaceDraft}}/>}
         <section><div className="row"><h2>已保存的私稿</h2><small>{view.drafts.length} 份</small></div>
           {!view.drafts.length?<p>生成后可在这里重新打开。</p>:view.drafts.map(d=>
             <button key={d.id} disabled={!!busy} className="draft" onClick={()=>reopen(d.id)}>
