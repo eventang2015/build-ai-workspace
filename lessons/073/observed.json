@@ -1,0 +1,140 @@
+[
+  {
+    "mode": "pause",
+    "duration": 1600,
+    "first": {
+      "lease": {
+        "id": "f4fe8967-0270-42fd-b4ed-812e4d812a2f",
+        "worker": "A",
+        "attempt": 1
+      },
+      "pid": 35468
+    },
+    "healthy": {
+      "job": "f4fe8967-0270-42fd-b4ed-812e4d812a2f",
+      "worker": "A",
+      "started": 1797970509470,
+      "ended": null,
+      "error": null,
+      "attempt": 1,
+      "beat": 1797970511107,
+      "expires": 1797970512707
+    },
+    "ticks": 4,
+    "signal": null,
+    "before": {
+      "job": "f4fe8967-0270-42fd-b4ed-812e4d812a2f",
+      "worker": "A",
+      "started": 1797970509470,
+      "ended": null,
+      "error": null,
+      "attempt": 1,
+      "beat": 1797970511107,
+      "expires": 1797970512707
+    },
+    "second": {
+      "lease": {
+        "id": "f4fe8967-0270-42fd-b4ed-812e4d812a2f",
+        "worker": "B",
+        "attempt": 2
+      },
+      "pid": 16408
+    },
+    "receipt": "573a39fe-9326-469d-b7d0-9c86dcf403f2",
+    "stale": {
+      "denied": true,
+      "ticks": 4
+    },
+    "history": [
+      {
+        "job": "f4fe8967-0270-42fd-b4ed-812e4d812a2f",
+        "attempt": 1,
+        "worker": "A",
+        "started": 1797970509470,
+        "beat": 1797970511107,
+        "expires": 1797970512707,
+        "ended": 1797970512801,
+        "reason": "expired"
+      }
+    ],
+    "current": {
+      "job": "f4fe8967-0270-42fd-b4ed-812e4d812a2f",
+      "worker": "B",
+      "started": 1797970512801,
+      "ended": 1797970512823,
+      "error": null,
+      "attempt": 2,
+      "beat": 1797970512801,
+      "expires": 1797970514401
+    }
+  },
+  {
+    "mode": "exit",
+    "duration": 1600,
+    "first": {
+      "lease": {
+        "id": "18145c99-48fe-48ce-8460-55d5d2c7b8f7",
+        "worker": "A",
+        "attempt": 1
+      },
+      "pid": 18616
+    },
+    "healthy": {
+      "job": "18145c99-48fe-48ce-8460-55d5d2c7b8f7",
+      "worker": "A",
+      "started": 1797970513626,
+      "ended": null,
+      "error": null,
+      "attempt": 1,
+      "beat": 1797970515270,
+      "expires": 1797970516870
+    },
+    "ticks": null,
+    "signal": [
+      null,
+      "SIGKILL"
+    ],
+    "before": {
+      "job": "18145c99-48fe-48ce-8460-55d5d2c7b8f7",
+      "worker": "A",
+      "started": 1797970513626,
+      "ended": null,
+      "error": null,
+      "attempt": 1,
+      "beat": 1797970515270,
+      "expires": 1797970516870
+    },
+    "second": {
+      "lease": {
+        "id": "18145c99-48fe-48ce-8460-55d5d2c7b8f7",
+        "worker": "B",
+        "attempt": 2
+      },
+      "pid": 26124
+    },
+    "receipt": "1785d602-101b-4ad7-b0c5-5e504d173c3f",
+    "stale": null,
+    "history": [
+      {
+        "job": "18145c99-48fe-48ce-8460-55d5d2c7b8f7",
+        "attempt": 1,
+        "worker": "A",
+        "started": 1797970513626,
+        "beat": 1797970515270,
+        "expires": 1797970516870,
+        "ended": 1797970516962,
+        "reason": "expired"
+      }
+    ],
+    "current": {
+      "job": "18145c99-48fe-48ce-8460-55d5d2c7b8f7",
+      "worker": "B",
+      "started": 1797970516962,
+      "ended": 1797970516987,
+      "error": null,
+      "attempt": 2,
+      "beat": 1797970516962,
+      "expires": 1797970518562
+    }
+  }
+]
