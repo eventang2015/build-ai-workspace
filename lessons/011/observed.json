@@ -1,0 +1,90 @@
+{
+  "build": "b13569",
+  "card": {
+    "role": "default",
+    "repo": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+    "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+    "license": "Apache-2.0",
+    "parameters": 1540000000,
+    "context": 32768,
+    "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "bytes": 1117320736,
+    "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+  },
+  "readyMs": 1935,
+  "config": {
+    "model": "qwen-local",
+    "messages": [
+      {
+        "role": "user",
+        "content": "PAY-103 仍阻塞。请写一句简短的中文交接提醒。"
+      }
+    ],
+    "max_tokens": 48,
+    "seed": 42,
+    "top_k": 4,
+    "top_p": 0.95
+  },
+  "rows": [
+    {
+      "temperature": 0,
+      "text": "请稍等，PAY-103 仍处于阻塞状态。",
+      "stop": "stop",
+      "usage": {
+        "completion_tokens": 17,
+        "prompt_tokens": 49,
+        "total_tokens": 66,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "logprobs": null,
+      "elapsedMs": 1148
+    },
+    {
+      "temperature": 0,
+      "text": "请稍等，PAY-103 仍处于阻塞状态。",
+      "stop": "stop",
+      "usage": {
+        "completion_tokens": 17,
+        "prompt_tokens": 49,
+        "total_tokens": 66,
+        "prompt_tokens_details": {
+          "cached_tokens": 48
+        }
+      },
+      "logprobs": null,
+      "elapsedMs": 752
+    },
+    {
+      "temperature": 0.9,
+      "text": "请您稍等，PAY-103 仍存在阻塞情况，我们正在处理中。",
+      "stop": "stop",
+      "usage": {
+        "completion_tokens": 22,
+        "prompt_tokens": 49,
+        "total_tokens": 71,
+        "prompt_tokens_details": {
+          "cached_tokens": 48
+        }
+      },
+      "logprobs": null,
+      "elapsedMs": 1007
+    },
+    {
+      "temperature": 0.9,
+      "text": "请您稍等，PAY-103 仍存在阻塞情况，我们正在处理中。",
+      "stop": "stop",
+      "usage": {
+        "completion_tokens": 22,
+        "prompt_tokens": 49,
+        "total_tokens": 71,
+        "prompt_tokens_details": {
+          "cached_tokens": 48
+        }
+      },
+      "logprobs": null,
+      "elapsedMs": 969
+    }
+  ]
+}

@@ -16,6 +16,13 @@
 | [lesson-007](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-007.zip) | `80227140729c84f2ab28efe27315bb3b9644d777` | 通过 | 一致 | 26 测试、六组真实分词比对及 006 推理回归通过 |
 | [lesson-008](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-008.zip) | `7c17bbb5b9df04b229c4e8eea3121b8f8bfcbfd0` | 通过 | 一致 | 29 测试、向量反例、分词记录与周报回归通过 |
 | [lesson-009](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-009.zip) | `c86e56793947bde670aeaa6c64ff25fc8111b3fb` | 通过 | 一致 | 32 测试、权重及向量实验和周报回归通过 |
+| [lesson-010](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-010.zip) | `c27a6dc5b2b8d40be1e2f631e38e2aaec7d5b02a` | 通过 | 一致 | 35 测试、因果掩码反例、权重与周报回归通过 |
+
+## [011 同一问题为什么会有不同答案](../lessons/011/README.md) · lesson-011
+
+- 前置 009、010。五条主线为自回归、手算截断与采样、预算结束原因、审核新增状态、客服短回答。个人练习保留缺证据样例。
+- Windows x64，Node 24.21.0，`node lessons/011/decode.ts` 四候选 v1 单次 1.08 ms，38 测试与模拟周报通过。手写策略不替换推理服务。
+- 扩展 `node lessons/011/live.ts` 用 006 默认 CPU、Qwen、种子 42 真实请求四次，[原答与耗时](../lessons/011/observed.json) 可查。0.9 多写处理状态，未披露概率。付费 API 费用 0。真人和生产待验。下一课区分表达和证据。
 
 ## [010 Transformer 怎样读取前文](../lessons/010/README.md) · lesson-010
 
