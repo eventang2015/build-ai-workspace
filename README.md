@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [014 把业务需求写成可测试的提示](lessons/014/README.md)**
+**当前快照 · [015 用示例教会格式，也要防止照抄](lessons/015/README.md)**
 
-比较两版提示，看看误导文字能不能改掉工单统计。
+固定 PAY 工单，替换示例里的人名和日期。把示例污染与业务错误分开打分。
 
 在完整 ZIP 的项目根目录使用 [Node.js 24 和 npm](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 准备本机 CPU 运行器与 Qwen。预置后保留回环，端口 18081 需空闲。
 
@@ -12,13 +12,14 @@ npm run models:prepare
 npm test
 node lessons/000/check.mjs
 npm run demo -- --model mock
-node lessons/014/compare.ts
+node lessons/015/examples.ts
 ```
 
-模拟回归应交付 2 和 PAY-103。看 .local/prompts.json 的四组原答。两条误导样本曾同时写错数字和来源。用 `node --test test/prompts.test.ts` 复算评分反例。 若服务无法启动，用 `npm run doctor` 核对文件和端口。
+模拟回归应交付 2 和 PAY-103。用 `node lessons/015/rescore.ts .local/examples.json` 复算新记录。照抄示例应失败。用 `node --test test/examples.test.ts` 检查主动注入的反例。 若服务无法启动，用 `npm run doctor` 核对文件和端口。
 
 ## 选课与下载
 
+- [015 用示例教会格式，也要防止照抄](lessons/015/README.md)
 - [014 把业务需求写成可测试的提示](lessons/014/README.md)
 - [013 追问时，模型还记得什么](lessons/013/README.md)
 - [012 答案很流畅，事实从哪里来](lessons/012/README.md)

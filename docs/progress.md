@@ -20,6 +20,13 @@
 | [lesson-011](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-011.zip) | `1e4291b25f4345b59d10ec319739d9461e929281` | 通过 | 一致 | 38 测试、手算路径、四次真实采样与周报回归通过 |
 | [lesson-012](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-012.zip) | `40489e75fb1fc26bb0331d0474efe833a5c95893` | 通过 | 一致 | 45 测试、四组真实证据问题与错误归因拦截通过 |
 | [lesson-013](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-013.zip) | `3183dd9738e878a5e56017e7d9ff139ebc7eb47c` | 通过 | 一致 | 49 测试、真实消息隔离和 012 证据回归通过 |
+| [lesson-014](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-014.zip) | `a01951172412900825e98219b7fc413f744d7f6d` | 通过 | 一致 | 53 测试、双模板四次真实请求及误引反例通过 |
+
+## [015 用示例教会格式，也要防止照抄](../lessons/015/README.md) · lesson-015
+
+- 前置 014。五条主线为少样本提示、三版问答、保留题隔离和消息指纹、维持已核对的 PAY 交付、客服示例迁移。个人练习记录污染字段。
+- Windows x64 / Node 24.21.0，006 默认 Qwen。`node lessons/015/examples.ts` 实调五次，[原答与耗时](../lessons/015/observed.json) 可查。未观察到指定人名日期污染，完整符合业务要求 0/5。注入示例日期时复算拒绝。57 测试与模拟周报通过，付费 API 费用 0。
+- 开发题不代表最终评估。保留题未用于提示调整，真人与生产待验。下一课拆分结构、事实和来源校验。
 
 ## [014 把业务需求写成可测试的提示](../lessons/014/README.md) · lesson-014
 

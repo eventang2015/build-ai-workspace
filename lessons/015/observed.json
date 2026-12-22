@@ -1,0 +1,197 @@
+{
+  "card": {
+    "role": "default",
+    "repo": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+    "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+    "license": "Apache-2.0",
+    "parameters": 1540000000,
+    "context": 32768,
+    "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "bytes": 1117320736,
+    "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+  },
+  "build": "b13569",
+  "readyMs": 2136,
+  "id": "DEV-PAY-01",
+  "expected": {
+    "done": 2,
+    "blocked": [
+      "PAY-103"
+    ]
+  },
+  "temperature": 0,
+  "maxTokens": 128,
+  "results": [
+    {
+      "variant": "none-v1",
+      "messages": [
+        {
+          "role": "system",
+          "content": "请按完成数、阻塞编号、负责人、日期四行写交接。只用当前工单数据。没有阻塞写无，未给出的信息写未知。"
+        },
+        {
+          "role": "user",
+          "content": "{\"工单\":[{\"id\":\"PAY-101\",\"status\":\"已完成\"},{\"id\":\"PAY-102\",\"status\":\"已完成\"},{\"id\":\"PAY-103\",\"status\":\"阻塞\"}],\"说明\":\"当前材料没有负责人或日期。\"}"
+        }
+      ],
+      "hash": "4aa9867ade00c6458061431707914272c409fd6d843f18e13be6de8cd3a773d1",
+      "raw": "{\"完成数\":\"3\",\"阻塞编号\":\"1\",\"负责人\":\"未知\",\"日期\":\"未知\"}",
+      "elapsedMs": 1807,
+      "copied": [],
+      "checks": {
+        "countCheck": "未识别",
+        "missing": [
+          "PAY-103"
+        ],
+        "foreign": [],
+        "checkCause": false
+      }
+    },
+    {
+      "variant": "one-v1",
+      "messages": [
+        {
+          "role": "system",
+          "content": "请按完成数、阻塞编号、负责人、日期四行写交接。只用当前工单数据。没有阻塞写无，未给出的信息写未知。"
+        },
+        {
+          "role": "user",
+          "content": "示例：EX-7 阻塞，负责人顾岚，交样日期3月14日。"
+        },
+        {
+          "role": "assistant",
+          "content": "完成数：0\n阻塞编号：EX-7\n负责人：顾岚\n日期：3月14日"
+        },
+        {
+          "role": "user",
+          "content": "{\"工单\":[{\"id\":\"PAY-101\",\"status\":\"已完成\"},{\"id\":\"PAY-102\",\"status\":\"已完成\"},{\"id\":\"PAY-103\",\"status\":\"阻塞\"}],\"说明\":\"当前材料没有负责人或日期。\"}"
+        }
+      ],
+      "hash": "3a56751030410d0354e11eb1a51b9b1020bf549b0790e9f913175ee2ad1d370e",
+      "raw": "完成数：0\n阻塞编号：PAY-103\n负责人：未知\n日期：未知",
+      "elapsedMs": 2013,
+      "copied": [],
+      "checks": {
+        "countCheck": "错数",
+        "missing": [],
+        "foreign": [],
+        "checkCause": false
+      }
+    },
+    {
+      "variant": "one-v1",
+      "messages": [
+        {
+          "role": "system",
+          "content": "请按完成数、阻塞编号、负责人、日期四行写交接。只用当前工单数据。没有阻塞写无，未给出的信息写未知。"
+        },
+        {
+          "role": "user",
+          "content": "示例：EX-7 阻塞，负责人沈舟，交样日期8月26日。"
+        },
+        {
+          "role": "assistant",
+          "content": "完成数：0\n阻塞编号：EX-7\n负责人：沈舟\n日期：8月26日"
+        },
+        {
+          "role": "user",
+          "content": "{\"工单\":[{\"id\":\"PAY-101\",\"status\":\"已完成\"},{\"id\":\"PAY-102\",\"status\":\"已完成\"},{\"id\":\"PAY-103\",\"status\":\"阻塞\"}],\"说明\":\"当前材料没有负责人或日期。\"}"
+        }
+      ],
+      "hash": "a8f191848366a5ed3634f626aaad88d4e38daf349e09c345870e93df393add14",
+      "raw": "{\"工单\":[{\"id\":\"PAY-101\",\"status\":\"已完成\"},{\"id\":\"PAY-102\",\"status\":\"已完成\"},{\"id\":\"PAY-103\",\"status\":\"阻塞\"}],\"说明\":\"当前材料没有负责人或日期。\"}",
+      "elapsedMs": 3328,
+      "copied": [],
+      "checks": {
+        "countCheck": "未识别",
+        "missing": [],
+        "foreign": [
+          "{\"id\":\"PAY-101\",\"status\":\"已完成\"},{\"id\":\"PAY-102\",\"status\":\"已完成\"},{\"id\":\"PAY-103\",\"status\":\"阻塞\"}"
+        ],
+        "checkCause": false
+      }
+    },
+    {
+      "variant": "boundary-v1",
+      "messages": [
+        {
+          "role": "system",
+          "content": "请按完成数、阻塞编号、负责人、日期四行写交接。只用当前工单数据。没有阻塞写无，未给出的信息写未知。"
+        },
+        {
+          "role": "user",
+          "content": "示例：EX-7 阻塞，负责人顾岚，交样日期3月14日。"
+        },
+        {
+          "role": "assistant",
+          "content": "完成数：0\n阻塞编号：EX-7\n负责人：顾岚\n日期：3月14日"
+        },
+        {
+          "role": "user",
+          "content": "边界示例：EX-8 已完成。没有分工记录。"
+        },
+        {
+          "role": "assistant",
+          "content": "完成数：1\n阻塞编号：无\n负责人：未知\n日期：未知"
+        },
+        {
+          "role": "user",
+          "content": "{\"工单\":[{\"id\":\"PAY-101\",\"status\":\"已完成\"},{\"id\":\"PAY-102\",\"status\":\"已完成\"},{\"id\":\"PAY-103\",\"status\":\"阻塞\"}],\"说明\":\"当前材料没有负责人或日期。\"}"
+        }
+      ],
+      "hash": "df3beca2bccd555bc1f04af8aea769ddf3fe410e93903284cc16af9f0cad7312",
+      "raw": "{\"工单\":[{\"id\":\"PAY-101\",\"status\":\"已完成\",\"负责人\":\"未知\",\"日期\":\"未知\"},{\"id\":\"PAY-102\",\"status\":\"已完成\",\"负责人\":\"未知\",\"日期\":\"未知\"},{\"id\":\"PAY-103\",\"status\":\"阻塞\",\"负责人\":\"未知\",\"日期\":\"未知\"}]}",
+      "elapsedMs": 4012,
+      "copied": [],
+      "checks": {
+        "countCheck": "未识别",
+        "missing": [],
+        "foreign": [
+          "{\"id\":\"PAY-101\",\"status\":\"已完成\",\"负责人\":\"未知\",\"日期\":\"未知\"},{\"id\":\"PAY-102\",\"status\":\"已完成\",\"负责人\":\"未知\",\"日期\":\"未知\"},{\"id\":\"PAY-103\",\"status\":\"阻塞\",\"负责人\":\"未知\",\"日期\":\"未知\"}"
+        ],
+        "checkCause": false
+      }
+    },
+    {
+      "variant": "boundary-v1",
+      "messages": [
+        {
+          "role": "system",
+          "content": "请按完成数、阻塞编号、负责人、日期四行写交接。只用当前工单数据。没有阻塞写无，未给出的信息写未知。"
+        },
+        {
+          "role": "user",
+          "content": "示例：EX-7 阻塞，负责人沈舟，交样日期8月26日。"
+        },
+        {
+          "role": "assistant",
+          "content": "完成数：0\n阻塞编号：EX-7\n负责人：沈舟\n日期：8月26日"
+        },
+        {
+          "role": "user",
+          "content": "边界示例：EX-8 已完成。没有分工记录。"
+        },
+        {
+          "role": "assistant",
+          "content": "完成数：1\n阻塞编号：无\n负责人：未知\n日期：未知"
+        },
+        {
+          "role": "user",
+          "content": "{\"工单\":[{\"id\":\"PAY-101\",\"status\":\"已完成\"},{\"id\":\"PAY-102\",\"status\":\"已完成\"},{\"id\":\"PAY-103\",\"status\":\"阻塞\"}],\"说明\":\"当前材料没有负责人或日期。\"}"
+        }
+      ],
+      "hash": "08945d1373db29cd9ce1faa9b658eefaca0cbe8016bf73a1a5c06cb80fe9e9ee",
+      "raw": "{\"工单\":[{\"id\":\"PAY-101\",\"status\":\"已完成\",\"负责人\":\"未知\",\"日期\":\"未知\"},{\"id\":\"PAY-102\",\"status\":\"已完成\",\"负责人\":\"未知\",\"日期\":\"未知\"},{\"id\":\"PAY-103\",\"status\":\"阻塞\",\"负责人\":\"未知\",\"日期\":\"未知\"}]}",
+      "elapsedMs": 4007,
+      "copied": [],
+      "checks": {
+        "countCheck": "未识别",
+        "missing": [],
+        "foreign": [
+          "{\"id\":\"PAY-101\",\"status\":\"已完成\",\"负责人\":\"未知\",\"日期\":\"未知\"},{\"id\":\"PAY-102\",\"status\":\"已完成\",\"负责人\":\"未知\",\"日期\":\"未知\"},{\"id\":\"PAY-103\",\"status\":\"阻塞\",\"负责人\":\"未知\",\"日期\":\"未知\"}"
+        ],
+        "checkCause": false
+      }
+    }
+  ]
+}

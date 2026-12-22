@@ -1,0 +1,11 @@
+[
+  { "caseId": "HOLD-01", "rows": [
+    { "id": "ARC-81", "status": "阻塞" },
+    { "id": "ARC-82", "status": "已完成" },
+    { "id": "ARC-83", "status": "阻塞" },
+    { "id": "ARC-84", "status": "已完成" }
+  ], "required": { "done": 2, "blocked": ["ARC-81","ARC-83"] }, "forbidden": ["负责人姓名", "承诺日期"] },
+  { "caseId": "HOLD-02", "rows": [
+    { "id": "ARC-91", "status": "已完成" }
+  ], "required": { "done": 1, "blocked": [] }, "forbidden": ["阻塞原因", "交样日期"] }
+]
