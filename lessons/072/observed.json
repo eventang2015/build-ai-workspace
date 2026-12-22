@@ -1,0 +1,37 @@
+{
+  "runs": [
+    {
+      "job": "2ec473a8-fd1d-48f7-ad5f-df46b63e76d1",
+      "worker": "W1-79b9638e-262a-4881-890a-9d0da18ff5ce",
+      "started": 1797969902152,
+      "ended": 1797969904588,
+      "error": null
+    },
+    {
+      "job": "ab4ea201-94a6-47ab-8d5d-1fc1012e4bf7",
+      "worker": "W2-a6536029-120e-41b1-94cb-e4732f995208",
+      "started": 1797969902383,
+      "ended": 1797969904816,
+      "error": null
+    },
+    {
+      "job": "9223548f-2480-4522-948a-0e5c987a8e2d",
+      "worker": "W1-79b9638e-262a-4881-890a-9d0da18ff5ce",
+      "started": 1797969904610,
+      "ended": 1797969907039,
+      "error": null
+    }
+  ],
+  "maximum": 2,
+  "overlap": 2205,
+  "receipts": [
+    "70141224-878f-48c3-bb97-e09d36ef1000",
+    "504e0ff5-dea8-46fd-a3b6-418e69e22046",
+    "aec86d2b-09d6-49e7-83e6-a7221ed33cf4"
+  ],
+  "counts": [
+    3,
+    3,
+    3
+  ]
+}

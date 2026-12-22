@@ -1,3 +1,4 @@
+import { startWorkers } from './workers.mjs'
 import { tenants } from './identity.mjs'
 import { readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
@@ -34,12 +35,15 @@ export async function workspace(path,engine=local,tenant) {
 }
 
 // 两个独立的 Nest 应用，共用本机只读的编码器和同一个推理进程。
-export async function organizations(files,engine=local,encoderFactory=openEncoder) {
+export async function organizations(files,engine=local,encoderFactory=openEncoder,dispatch=false) {
   const encoder=await encoderFactory()
-  const sites={}
+  const sites={},pools=[]
   async function close() {
-    try {await Promise.all(Object.values(sites).map(site=>site.close()))}
-    finally {await encoder.close()}
+    try {await Promise.all(pools.map(pool=>pool.close()))}
+    finally {
+      try {await Promise.all(Object.values(sites).map(site=>site.close()))}
+      finally {await encoder.close()}
+    }
   }
   try {
     for(const tenant of Object.keys(tenants)) {
@@ -48,6 +52,7 @@ export async function organizations(files,engine=local,encoderFactory=openEncode
         encode:encoder.encode,assets:await assets(tenant),tenant
       })
     }
+    if(dispatch) for(const tenant of Object.keys(tenants)) pools.push(await startWorkers(files[tenant]))
     return {sites,close}
   } catch(e) {await close();throw e}
 }
@@ -55,7 +60,7 @@ export async function organizations(files,engine=local,encoderFactory=openEncode
 if(import.meta.main) {
   if(!process.stdout.isTTY) throw Error('口令仅在本机交互终端显示，请勿重定向')
   await withModel(selectModel(),async()=>{
-    const group=await organizations({north:'.local/north.sqlite',south:'.local/south.sqlite'})
+    const group=await organizations({north:'.local/north.sqlite',south:'.local/south.sqlite'},local,openEncoder,true)
     try {
       console.log('本机虚构企业，每次启动轮换临时口令。请勿录屏或转发。按 Ctrl+C 退出')
       for(const [tenant,site] of Object.entries(group.sites)) {

@@ -77,6 +77,13 @@
 | [lesson-068](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-068.zip) | `3b72c0e0abbba95cd1216562a48c34430941a308` | 通过 | 一致 | 229 根测试。撤权后新旧下载拒绝，恢复后新编号通过，清缓存后旧编号仍拒绝。权限矩阵、重启与六人收件通过 |
 | [lesson-069](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-069.zip) | `d813f9d1b45f3d870441e44954e234de272831a5` | 通过 | 一致 | 232 根测试。三个时点 39 次实读，八张清理回执，五件退款成果摘要不变。权限矩阵、重启和六人收件通过 |
 | [lesson-070](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-070.zip) | `42fe7858e50913ea53b78cca9307c3fdf70c041c` | 通过 | 一致 | 235 根测试。两组 468 次实读复算通过。个人撤权清六条缓存、零误拒、零越权。权限矩阵、重启与六人收件通过。已核对 000 至 070 的 71 个注释标签、142 个压缩包与 40,660 个文件条目 |
+| [lesson-071](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-071.zip) | `956e2f5cfc4d1db14dc9f798d2fbef511e078a03` | 通过 | 一致 | 237 根测试。两个进程一人领到，异常回滚后按原键生成一份、一张回执，两份向量导出各核对十二个近邻。重启与六人收件通过 |
+
+## [072 从本地队列理解 Redis 与 BullMQ 的分工](../lessons/072/README.md) · lesson-072
+
+- 前置 071。原理区分队列与业务任务，技术用两个 Node 进程轮询 SQLite，工程以起止时间计算并发与重叠。产品在收件箱新增个人阅读版和状态查询。个人项目记录验收单的排队、执行和回执。
+- [实测](../lessons/072/observed.json)四次申请得到三个任务、三份正文和三张回执。前两项重叠 2,205 毫秒，最大并发 2。进程退出后各自读回。Qwen 原答分开三张工单与全周事件，程序拒绝代交。人为延时不代表吞吐量，Redis 与 BullMQ 替换待验。
+- 根测试 239 项、分块测试两项、本地身份测试两项通过。Edge 145.0.3800.82 在隔离教学库的工作台回归完成两份文档的权限隔离、偏好与遗忘、Word 读回（11,339 字节）。重启后原回执仍只有一张，六位接收人读到同版，访客被拒，恢复未再请求模型。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。下一课暂停心跳，验证接管与迟到写入。
 
 ## [071 从 SQLite 并发领取到 PostgreSQL 迁移对照](../lessons/071/README.md) · lesson-071
 

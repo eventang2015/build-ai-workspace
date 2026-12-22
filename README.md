@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [071 从 SQLite 并发领取到 PostgreSQL 迁移对照](lessons/071/README.md)**
+**当前快照 · [072 从本地队列理解 Redis 与 BullMQ 的分工](lessons/072/README.md)**
 
-让两个进程争取同一份个人阅读版，故意在成果与回执之间中断，重启再查。另导出授权与向量，独立验算迁移基线。
+在收件箱重复申请一份个人阅读版。跟着三个浏览器观察两个执行进程如何排队，在它们退出后逐一查回执。
 
 在完整快照根目录使用 [Node 24](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 和 [031](lessons/031/README.md) 准备 CPU 模型或导入资源。工作台依赖、手动试用与浏览器复验见本课。
 
@@ -23,10 +23,11 @@ node --test workbench/identity.test.mjs
 npm run workspace
 ```
 
-在本机交互终端查看两家虚构企业的地址和临时口令。每次重启轮换口令，旧会话失效。不要转发终端输出。用 Ctrl+C 停止本次启动的服务。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/race.mjs`、`node qa/access.mjs` 和 `node qa/product.mjs`。
+在本机交互终端查看两家虚构企业的地址和临时口令。每次重启轮换口令，旧会话失效。不要转发终端输出。用 Ctrl+C 停止本次启动的服务。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/queue.mjs`、`node qa/access.mjs` 和 `node qa/product.mjs`。
 
 ## 选课与下载
 
+- [072 从本地队列理解 Redis 与 BullMQ 的分工](lessons/072/README.md)
 - [071 从 SQLite 并发领取到 PostgreSQL 迁移对照](lessons/071/README.md)
 - [070 只收回一名成员的资料权限](lessons/070/README.md)
 - [069 沿数据血缘收回失效的会议纪要](lessons/069/README.md)

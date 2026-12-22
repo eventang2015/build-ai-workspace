@@ -114,3 +114,10 @@ a:focus-visible,summary:focus-visible {outline-offset:2px}
 .identity input {font:inherit;font-weight:400;font-size:16px;color:inherit;background:white;
   min-width:0;width:100%;padding:10px 12px;border-radius:8px;border:1px solid #b0b7d0}
 .identity .primary {min-height:48px}
+
+.reading {border-top:1px solid #d4d9ec;padding:clamp(16px,3vw,28px)}
+.reading article {border:1px solid #d4d9ec;border-radius:12px;padding:18px;background:white;margin-top:12px}
+.reading article b,.reading summary {color:var(--accent)}
+.reading summary {cursor:pointer;padding:8px 0}
+.reading pre {font:inherit;line-height:1.8;white-space:pre-wrap;overflow-wrap:anywhere;background:#f5f6fb;padding:16px}
+.reading p {overflow-wrap:anywhere}

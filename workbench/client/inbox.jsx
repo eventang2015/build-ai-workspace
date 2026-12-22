@@ -1,3 +1,4 @@
+import {Readings} from './readings.jsx'
 import {useEffect,useState} from 'react'
 import {Contents} from './edition.jsx'
 
@@ -20,5 +21,7 @@ export function Inbox({session,id,request}) {
         {!result.length?<p>尚未收到周报</p>:result.map(r=>
           <p key={r.id}><a href={'#receive/'+r.id}>PAY 周报 v{r.version} · {r.id}</a></p>)}
       </section>}
+    {document.documentElement.dataset.tenant&&result&&!error&&
+      <Readings delivery={id} session={session} request={request}/>}
   </main>
 }
