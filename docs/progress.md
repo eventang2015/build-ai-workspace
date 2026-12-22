@@ -48,6 +48,13 @@
 | [lesson-039](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-039.zip) | `080d42779059cb6915fc4a0ce1862d95e31aa34a` | 通过 | 一致 | 145 测试、本地两库三题、未授权零读取和撤权遗忘复查通过，外部服务待验 |
 | [lesson-040](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-040.zip) | `5573680388851fb7fa257fe1c36f1b0d63b19d56` | 通过 | 一致 | 149 测试、四次真实装配、双纪要冲突及撤权、记录复算与工具回归通过 |
 | [lesson-041](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-041.zip) | `c266009cf141488c53d0b5fccde80b24040b6acc` | 通过 | 一致 | 153 测试、真实分词和七次生成、直接超限零调用、切换成员和撤权回归通过 |
+| [lesson-042](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-042.zip) | `fd66f5d2cd6039926232f2c2e9c7f9fce0e16b3d` | 通过 | 一致 | 157 测试、四时点重放、双边界一毫秒、门店迁移和工具回归通过 |
+
+## [043 从十六条事件复算本周首次完成数](../lessons/043/README.md) · lesson-043
+
+- 前置 001、042。原理区分事件与投递，技术用 SQLite 排序、两张映射去重，工程复算时区、重开和同号冲突。产品逐项列出依据，个人项目迁移门店并补去重定义。
+- Windows x64 / Node 24.21.0，162 测试通过。16 行剔除测试 1、重复 2、作废 1，倒序导入明细相同。边界样本计入 2。真实 CPU Qwen 输入 469、输出 8，原答和程序均为 12，错数与额外结论被拦截。工具 D v1、术语与入门样本均回归。复用 006 的峰值采集函数，原模型验收含超时与停机重跑通过。
+- 应用层限制外连，付费 API 费用 0。整机断网、低配、真人与生产待验。下一课固化来源、授权和统计水位，核对上期可比性。
 
 ## [042 把业务术语变成可以查询的定义](../lessons/042/README.md) · lesson-042
 

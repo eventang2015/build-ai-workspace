@@ -1,24 +1,28 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [042 把业务术语变成可以查询的定义](lessons/042/README.md)**
+**当前快照 · [043 从十六条事件复算本周首次完成数](lessons/043/README.md)**
 
-查清 T17 延期时适用的规则和当时系统已知的规则。两版规则、两条意见与一条工单事件都可以在本地复核。
+先看每次投递为什么被计入或排除，再让本机 Qwen 用核过的数字写一句话。只跑统计可跳过资源准备和最后的生成。
 
-完整 ZIP 解压后，在根目录使用 [Node.js 24](lessons/001/README.md#install) 和 npm，核心无需生成模型。无需旧库、独显或密钥。
+完整 ZIP 解压后，在根目录使用 [Node.js 24](lessons/001/README.md#install)，按 [006](lessons/006/README.md) 准备本机 Qwen 或导入离线资源。无需旧库、独显或密钥。
 
 ```sh
 npm ci
+npm run models:prepare
 node lessons/000/check.mjs
 npm test
 npm run demo -- --model mock
 npm run pay -- --ticket PAY-103
 npm run terms
+npm run week -- --count
+npm run week
 ```
 
-预期 TERMS PASS 4。周四晚查到 v1，周五补录后查到 v2，延期原因仍未核实。
+预期 COUNT PASS 12 与 WEEK PASS 12。原答单列核对，入门的三张工单仍是另一份样本。
 
 ## 选课与下载
 
+- [043 从十六条事件复算本周首次完成数](lessons/043/README.md)
 - [042 把业务术语变成可以查询的定义](lessons/042/README.md)
 - [041 预算不足时怎样保住关键证据](lessons/041/README.md)
 - [040 上下文工程如何处理互相矛盾的信息](lessons/040/README.md)

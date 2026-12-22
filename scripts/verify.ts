@@ -1,8 +1,9 @@
+import { peakBytes } from './peak.ts'
 // 独立验收入口。仅启动并关闭本次创建的子进程。
 import assert from 'node:assert/strict'
-import { execFileSync, spawn } from 'node:child_process'
+import { spawn } from 'node:child_process'
 import { once } from 'node:events'
-import { readFileSync, writeFileSync } from 'node:fs'
+import { writeFileSync } from 'node:fs'
 import { createServer } from 'node:http'
 import { withModel } from './session.ts'
 import { endpoint } from '../src/model.ts'
@@ -71,17 +72,6 @@ async function firstText() {
   }
   assert.ok(done && first !== undefined, '没有收到完整文本流')
   return { first, total: ms(start), text }
-}
-
-function peakBytes(pid: number) {
-  if (process.platform === 'win32') {
-    const output = execFileSync('powershell.exe', ['-NoProfile', '-NonInteractive', '-Command',
-      `(Get-Process -Id ${pid}).PeakWorkingSet64`], { windowsHide: true, encoding: 'utf8' })
-    return Number(output.trim())
-  }
-  const match = /VmHWM:\s+(\d+) kB/.exec(readFileSync(`/proc/${pid}/status`, 'utf8'))
-  if (!match) throw Error('无法读取进程峰值')
-  return Number(match[1]) * 1024
 }
 
 async function verify() {
