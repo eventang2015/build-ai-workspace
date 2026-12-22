@@ -14,6 +14,13 @@
 | [lesson-005](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-005.zip) | `c7167df485c270b0ca6aed7c66b8ae490041d81c` | 通过 | 一致 | 20 测试、模型卡预算、004 推理与周报回归通过 |
 | [lesson-006](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-006.zip) | `bec35ced7eeb6c0b73375b63deb56541de99cd3e` | 通过 | 一致 | 24 测试、真实 Qwen 原题与换单、超时和停机通过（应用层离线） |
 | [lesson-007](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-007.zip) | `80227140729c84f2ab28efe27315bb3b9644d777` | 通过 | 一致 | 26 测试、六组真实分词比对及 006 推理回归通过 |
+| [lesson-008](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-008.zip) | `7c17bbb5b9df04b229c4e8eea3121b8f8bfcbfd0` | 通过 | 一致 | 29 测试、向量反例、分词记录与周报回归通过 |
+
+## [009 把分数变成权重与加权结果](../lessons/009/README.md) · lesson-009
+
+- 前置 008。五条主线为指数归一化、手写加权和、极值与全屏蔽、区分位置权重和业务可信度、客服材料撤回。个人练习保留删除前后的计算。
+- Windows x64，Node 24.21.0，`node lessons/009/weights.ts` 三位置 v1 单次 1.58 ms。屏蔽第三项后第一维由 2/3 变 1/3，整体平移 ±1000 权重不变。全屏蔽中止。32 测试和模拟周报回归通过。
+- 独立数组实验未接入生成路径。无提示、推理、回放与外部调用，付费 API 费用 0。真人、扩展和生产待验。下一课验证因果掩码。
 
 ## [008 从编号查表到向量相似度](../lessons/008/README.md) · lesson-008
 

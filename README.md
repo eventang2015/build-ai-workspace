@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [008 从编号查表到向量相似度](lessons/008/README.md)**
+**当前快照 · [009 把分数变成权重与加权结果](lessons/009/README.md)**
 
-同义词的编号应该相邻吗？用自己构造的三行二维向量做反例。
+给三个历史位置分配权重。先算完整输入，再隐藏得分最高的位置。
 
 解压完整 ZIP，在含 package.json 的目录使用 [Node.js 24 与 npm](lessons/001/README.md#install)。首次联网安装或按链接准备离线缓存。无需模型和数据库。
 
@@ -11,14 +11,15 @@ npm ci
 npm test
 node lessons/000/check.mjs
 npm run demo -- --model mock
+node lessons/009/weights.ts
 node lessons/008/vectors.ts
-node --test test/tokens.test.ts
 ```
 
-周报回归应交付 2 项、阻塞 PAY-103。本课应显示四个余弦 0、1、1、−1，并检出零向量。查表越界时只用教学编号 0 至 2。末条仅复核上课记录。 若找不到 tsc，请在根目录安装开发依赖。`npm start` 仍默认请求[本机 Qwen](lessons/001/README.md#local)。
+周报回归应交付 2 项、阻塞 PAY-103。两次加权结果约为 [0.666667,2] 和 [0.333333,2]。全部位置隐藏会被拒绝。检查掩码长度是否等于位置数。 若找不到 tsc，请在根目录安装开发依赖。`npm start` 仍默认请求[本机 Qwen](lessons/001/README.md#local)。
 
 ## 选课与下载
 
+- [009 把分数变成权重与加权结果](lessons/009/README.md)
 - [008 从编号查表到向量相似度](lessons/008/README.md)
 - [007 一个工单编号会占多少 Token](lessons/007/README.md)
 - [006 让同一份脚本连接本地推理服务](lessons/006/README.md)
