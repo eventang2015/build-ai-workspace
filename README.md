@@ -1,17 +1,17 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [089 用一个小分类器跑通训练循环](lessons/089/README.md)**
+**当前快照 · [090 按业务事件切分数据并防止泄漏](lessons/090/README.md)**
 
-手算一个权重的梯度，对照两种学习率，再把同一套损失用于预测下一个词。用未参与更新的四张交接单检查误报和漏报。
+把同一交接事件的工单和纪要放在同一组。核查标注、许可、近重复与三组事件交集，冻结训练词表和最终留出集。
 
-先使用 [Windows x64、Python 3.11 与 CPU 包](training/README.md) 建立独立环境。学习率 0.3 时首步高风险权重应为 0.05，学习率为零时仍是 0。若分数不变，按顺序查梯度、学习率、更新调用。 以下命令从完整快照根目录运行。
+先使用 [Windows x64、Python 3.11 与 CPU 包](training/README.md) 建立独立环境。复核三份冻结清单，应看到事件交集为零。跨组改写应被拒，若摘要不符先核对文件来源，不要覆盖清单。 以下命令从完整快照根目录运行。
 
 ```powershell
 $env:PYTHONUTF8 = '1'
 $env:PYTHONDONTWRITEBYTECODE = '1'
 $py = (Resolve-Path .local/learn/Scripts/python.exe).Path
-& $py -m training.step
-& $py -m unittest discover -s lessons/089 -v
+& $py -m training.corpus
+& $py -m unittest discover -s lessons/090 -v
 ```
 
 结束 Python 实验后再启动工作台。在完整快照根目录使用 [Node 24](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 和 [031](lessons/031/README.md) 准备 CPU 模型或导入资源。工作台依赖、手动试用与浏览器复验见本课。
@@ -37,6 +37,7 @@ npm run workspace
 
 ## 选课与下载
 
+- [090 按业务事件切分数据并防止泄漏](lessons/090/README.md)
 - [089 用一个小分类器跑通训练循环](lessons/089/README.md)
 - [088 从 TypeScript 数组到 Python 张量](lessons/088/README.md)
 - [087 为风险分类建立微调前基线](lessons/087/README.md)

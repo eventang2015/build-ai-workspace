@@ -1,0 +1,16 @@
+{"event":"Z-001","source":"交接簿","version":1,"text":"回执格式手册。昨天到期，昨天已完成交付。","permission":"synthetic-course","review":[false,false]}
+{"event":"Z-002","source":"交接簿","version":1,"text":"重试验收成果。后天到期，提前提交完毕。","permission":"synthetic-course","review":[false,false]}
+{"event":"Z-003","source":"交接簿","version":1,"text":"商户终端操作图。昨日已经截止，材料尚未提供。","permission":"synthetic-course","review":[true,true]}
+{"event":"Z-004","source":"交接簿","version":1,"text":"通道检查笔记。前天要交，交付至今没有完成。","permission":"synthetic-course","review":[true,true]}
+{"event":"Z-005","source":"交接簿","version":1,"text":"交易核对清册。前天截止，迟了一天但已经交了。","permission":"synthetic-course","review":[false,false]}
+{"event":"Z-006","source":"交接簿","version":1,"text":"告警说明卡。原定上周交，双方已同意延期至后天，尚未交。","permission":"synthetic-course","review":[false,false]}
+{"event":"Z-007","source":"交接簿","version":1,"text":"冲突回放记录。原计划今天交，双方改为下周，资料未交。","permission":"synthetic-course","review":[false,false]}
+{"event":"Z-008","source":"交接簿","version":1,"text":"退款模板示范。当前期限就是今天，文件还未交。","permission":"synthetic-course","review":[true,true]}
+{"event":"Z-009","source":"交接簿","version":1,"text":"导入渠道配置。今天是约好的截止日，现已交完。","permission":"synthetic-course","review":[false,false]}
+{"event":"Z-010","source":"交接簿","version":1,"text":"月结操作录像。本应昨天交接，负责人确认仍然欠交。","permission":"synthetic-course","review":[true,true]}
+{"event":"Z-011","source":"交接簿","version":1,"text":"状态校正说明。本周一应交，今天周三，仍然没有交付。","permission":"synthetic-course","review":[true,true]}
+{"event":"Z-012","source":"交接簿","version":1,"text":"值守通知截图。明天才需要提交，暂未交付。","permission":"synthetic-course","review":[false,false]}
+{"event":"Z-013","source":"交接簿","version":1,"text":"撤销登记表。今天应该移交，但交接人说还没交。","permission":"synthetic-course","review":[true,true]}
+{"event":"Z-014","source":"交接簿","version":1,"text":"付款演示附件。本周五截止，今天周二，还没有交。","permission":"synthetic-course","review":[false,false]}
+{"event":"Z-015","source":"交接簿","version":1,"text":"拆账规则校对单。必须昨天送达，至今未提交。","permission":"synthetic-course","review":[true,true]}
+{"event":"Z-016","source":"交接簿","version":1,"text":"区间查询简表。双方确认截止日没有更改，今日到期且未交。","permission":"synthetic-course","review":[true,true]}

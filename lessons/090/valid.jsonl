@@ -1,0 +1,8 @@
+{"event":"V-1","source":"工单","version":1,"text":"手续费差异报告。今天截止，至今没有交付。","permission":"synthetic-course","review":[true,true]}
+{"event":"V-2","source":"工单","version":1,"text":"签收位置演示。昨天到期，仍没交件。","permission":"synthetic-course","review":[true,true]}
+{"event":"V-3","source":"工单","version":1,"text":"核验结果备忘。今日交接，负责人说尚未提交。","permission":"synthetic-course","review":[true,true]}
+{"event":"V-4","source":"工单","version":1,"text":"发货通知样张。上周截止，至今还没交。","permission":"synthetic-course","review":[true,true]}
+{"event":"V-5","source":"工单","version":1,"text":"账期应用清单。今天要交，已经签收。","permission":"synthetic-course","review":[false,false]}
+{"event":"V-6","source":"工单","version":1,"text":"原始凭据手册。明天才到期，尚未提交。","permission":"synthetic-course","review":[false,false]}
+{"event":"V-7","source":"工单","version":1,"text":"退款字段注释。原约今日交付，已经双方同意顺延三天，未交。","permission":"synthetic-course","review":[false,false]}
+{"event":"V-8","source":"工单","version":1,"text":"值班记录汇编。昨晚到期，现已补交。","permission":"synthetic-course","review":[false,false]}

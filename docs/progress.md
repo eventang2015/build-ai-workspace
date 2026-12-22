@@ -95,6 +95,13 @@
 | [lesson-086](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-086.zip) | `bc4798734499b55898acf7b4dafee0d44400f1d2` | 通过 | 一致 | 272 根测试。四组三次对照均未答对，检索遗漏与输入丢失按记录区分。权限和工作台通过 |
 | [lesson-087](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-087.zip) | `02c4f9482bc788dfdd8806e7dc0a7ee96bbb8816` | 通过 | 一致 | 275 根测试。首十条后恢复九十条，开发目录与两份独立 ZIP 的百项判定逐条一致。配置追踪、权限与工作台通过 |
 | [lesson-088](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-088.zip) | `2017a86fdd7d0eadc38878c68437c6f6404491dd` | 通过 | 一致 | 275 根测试，四项 Python 测试。独立 CPU 环境安装、两种语言编号、掩码拒绝与工作台通过 |
+| [lesson-089](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-089.zip) | `d813f98da6194816dd248c827e702edc309e1907` | 通过 | 一致 | 275 根测试，三项 Python 测试。两种学习率复算、检查集异错与下一词预测、权限和工作台通过 |
+
+## [090 按业务事件切分数据并防止泄漏](../lessons/090/README.md) · lesson-090
+
+- 前置 018、087、088。原理区分行与事件，技术用三字符集合检查近重复，工程登记来源、许可与冻结清单。工作台与训练数据隔离，个人项目练习改写归组。
+- [实测](../lessons/090/observed.json)训练、验证、最终分别 24、8、16 个事件，两两交集为零，训练词表共 198 项。五项 Python 测试通过。跨组改写命令退出 1，未许可、未复核与异常版本被拒绝。最终组只做完整性与数据质量检查，未进行推理。
+- 根测试 275 项、分块测试两项、本地身份测试两项、接收端测试两项、发布资源测试两项、追踪测试两项通过。Edge 145.0.3800.82 在隔离教学库的工作台回归完成两份文档的权限隔离、偏好与遗忘、Word 读回（11,337 字节）。重启后原回执仍只有一张，六位接收人读到同版，访客被拒，恢复未再请求模型。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。下一课仅用训练组与验证组进行监督微调。
 
 ## [089 用一个小分类器跑通训练循环](../lessons/089/README.md) · lesson-089
 
