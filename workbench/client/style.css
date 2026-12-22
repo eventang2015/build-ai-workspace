@@ -100,3 +100,11 @@ a:focus-visible,summary:focus-visible {outline-offset:2px}
 .wording p,.wording .actions {margin-top:12px}
 .freeze details {margin-bottom:16px}
 .freeze summary {cursor:pointer;color:var(--accent)}
+.discussion label {display:block;margin:14px 0}
+.discussion select {margin-left:10px}
+.discussion textarea {display:block;max-width:100%;width:100%;min-height:88px;border-radius:10px;padding:10px;font:inherit;border:1px solid #babfd3}
+.comment {margin-top:14px;padding:14px;background:#f5f5fa;border-radius:10px}
+.comment[data-focused=true] {box-shadow:inset 4px 0 var(--accent)}
+.comment p {margin:8px 0;font-size:16px}
+.inbox>[role] {margin:16px 0;padding:12px;background:#eeedf9}
+@media(max-width:460px){.bar .access:has(a) {gap:6px;font-size:14px}.bar .access:has(a) .link {padding:4px}}

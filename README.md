@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [054 一项事实从十二更正到十五会影响哪里](lessons/054/README.md)**
+**当前快照 · [055 把评论和复核任务交给已有权限的同事](lessons/055/README.md)**
 
-在周报补录三条完成事件，比较只改措辞和同时更正两个区块的影响。切断保存过程，重开 SQLite 核对两处数字。
+给五段周报批注，把复核交给有权限的同事。用两个独立登录验证保存冲突、输入保护与旧评论定位。
 
 在完整快照根目录使用 [Node 24](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 和 [031](lessons/031/README.md) 准备 CPU 模型或导入资源。工作台依赖、手动试用与浏览器复验见本课。
 
@@ -19,13 +19,14 @@ npm run pay -- --ticket PAY-103
 npm run brief -- --list
 npm run reports:check -- --fixed
 npm run team:check -- --fixed
-node lessons/054/check.mjs
+npm run workspace
 ```
 
-本课使用独立实验库，无需启动工作台。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/product.mjs`。
+用 Ctrl+C 停止本次启动的服务。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/review.mjs` 和 `node qa/product.mjs`。
 
 ## 选课与下载
 
+- [055 把评论和复核任务交给已有权限的同事](lessons/055/README.md)
 - [054 一项事实从十二更正到十五会影响哪里](lessons/054/README.md)
 - [053 只修改指定段落并保留人工修订](lessons/053/README.md)
 - [052 在干净环境启动并验收周报工作台](lessons/052/README.md)

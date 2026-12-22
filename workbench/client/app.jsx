@@ -1,4 +1,5 @@
 import {useState,useEffect,useRef} from 'react'
+import {Review} from './review.jsx'
 import {Inbox} from './inbox.jsx'
 import {Edition} from './edition.jsx'
 import {subscribe} from './stream.mjs'
@@ -55,10 +56,13 @@ function App() {
   return <>
     <header><div className="shell bar">{brand}
       <div className="access"><span className="local">本机运行</span>
+        {session.user==='陈'&&<a href="#reviews">待办</a>}
         {session.user==='陈'&&!link.startsWith('#receive/')&&<a href="#receive/">收件箱</a>}
         <b>{session.user}</b><button className="link" disabled={busy} onClick={()=>change()}>退出</button>
       </div></div></header>
-    {link.startsWith('#receive/')||!['陈','林','访客'].includes(session.user)?
+    {/^#(reviews$|comment\/|thread\/)/.test(link)?
+      <Review key={session.user+link} {...{link,request,session}}/>:
+      link.startsWith('#receive/')||!['陈','林','访客'].includes(session.user)?
       <Inbox key={session.user+link} id={link.slice(9)} session={session} request={request}/>:
       project?<Project key={project} {...{project,session,setProject}}/>:
       <main className="shell"><h1>暂无可访问项目</h1><p>请退出后选择获准成员。</p></main>}

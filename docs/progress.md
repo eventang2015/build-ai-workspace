@@ -60,6 +60,13 @@
 | [lesson-051](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-051.zip) | `da331e117cf044a1968fb34a5d26347cab1ab677` | 通过 | 一致 | 190 测试、Edge 六人接收和访客拒绝、30 次 CPU Qwen 请求，十份原稿阻断，五份重建各一回执，五份必填缺失零交付。Word 回归通过 |
 | [lesson-052](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-052.zip) | `b2d02da7855a5a26e14309d12b5de4e87ff80d80` | 通过 | 一致 | 193 测试、Edge 进程重启、CPU Qwen、BGE、新文档与遗忘检查、Word 读回、六人同版一回执、访客拒绝，十份受限稿回归通过 |
 | [lesson-053](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-053.zip) | `d347c3875beb01d9fb3e7c3eae9f2d7774ba0129` | 通过 | 一致 | 195 测试、三次真实请求、Edge 两个独立会话、仅第五段变动、五条引文与两处人工意见保留，六人仍收 v4，旧确认 409，重启与 Word 回归通过 |
+| [lesson-054](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-054.zip) | `99112fc82a5974cf639a29e3b6acfa5eab8cdae0` | 通过 | 一致 | 198 测试、七次 CPU Qwen 请求。五份更正中断重开均为 12，确认后两处均为 15，五份措辞对照只有第五段改变，冲突稿零回执。工作台重启、Word 与六人收件回归通过 |
+
+## [055 把评论和复核任务交给已有权限的同事](../lessons/055/README.md) · lesson-055
+
+- 前置 047、053。原理用稳定锚点和乐观并发控制保留作者意图，技术将评论、复核资格、转交和修订留在 SQLite，工程按当前资格逐次鉴权并返回冲突区块，产品从工作台待办打开指定版本。个人项目互换提交顺序再验证。
+- Edge 脚本和两次真实 Qwen 请求生成周报。五条批注指向 v4，待办定位风险段。林先保存 v5，陈的修改返回 409，仅显示 sources，未保存输入仍在。访客转交 403，无新增待办，直达链接也被拒。375 像素宽页面无横向溢出。固定输入反向测试陈先提交、林冲突，撤权后旧链接不可用。
+- 根测试 200 项与分块实验两项通过。另用工作台回归执行四次真实模型请求，完成两份新文档的隔离、偏好与遗忘、Word 读回（11,335 字节）、重启及六人同版一回执，访客被拒。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。下一课核对版本、名单和交付前的复核资格。
 
 ## [054 一项事实从十二更正到十五会影响哪里](../lessons/054/README.md) · lesson-054
 

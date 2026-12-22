@@ -17,6 +17,7 @@ import { initEditions,freezeReport,openEdition } from '../src/editions.ts'
 import { exportWord } from './word.mjs'
 import { initSharing, teamUpload, inspect, rebuild, deliver, receive } from '../src/sharing.ts'
 import { initChanges, propose, accept, latest, VersionConflict } from '../src/wording.ts'
+import { initReviews,thread,anchor,comment,assign,todos,edit,EditConflict } from '../src/review.ts'
 import { stream } from './stream.mjs'
 import { cancel } from '../src/progress.ts'
 const service=Symbol('team')
@@ -34,6 +35,10 @@ async function respond(action) {
     if(error instanceof LoginRequired) throw new HttpException('请重新选择教学身份',401)
     if(error instanceof ReportDenied) throw new HttpException('无访问权',403)
     if(error instanceof MissingTask) throw new HttpException('未找到任务',404)
+    if(error instanceof EditConflict) throw new HttpException({
+      message:'版本冲突，当前 v'+error.version+'，变化区块 '+error.changed.join('、'),
+      version:error.version,changed:error.changed
+    },409)
     if(error instanceof VersionConflict) throw new HttpException('版本已变化，请重新打开',409)
     if(error instanceof KeyConflict) throw new HttpException('请求键已用于其他参数',409)
     console.error('任务失败',error.message)
@@ -85,6 +90,24 @@ class TeamController {
       res.setHeader('Content-Disposition','attachment; filename="PAY-v4.docx"')
       res.send(bytes)
     })
+  }
+  thread(req) {
+    return respond(()=>thread(this.workspace(),bearer(req),req.params.id,Number(req.params.version)))
+  }
+  comment(req) {
+    return respond(()=>comment(this.workspace(),bearer(req),req.params.id,Number(req.params.version),req.body))
+  }
+  edit(req) {
+    return respond(()=>edit(this.workspace(),bearer(req),req.params.id,Number(req.params.version),req.body))
+  }
+  anchor(req) {
+    return respond(()=>anchor(this.workspace(),bearer(req),req.params.id))
+  }
+  assign(req) {
+    return respond(()=>assign(this.workspace(),bearer(req),req.params.id,req.body?.user))
+  }
+  todos(req) {
+    return respond(()=>todos(this.workspace(),bearer(req)))
   }
   suggest(req) {
     return respond(()=>propose(this.workspace(),bearer(req),req.params.id,req.body,this.team.engine))
@@ -166,6 +189,9 @@ const proto=TeamController.prototype
 Res()(proto,'events',1)
 Res()(proto,'word',1)
 for(const [name,route] of [['login',Post('login')],['logout',Post('logout')],
+  ['thread',Get('threads/:id/:version')],['comment',Post('threads/:id/:version/comments')],
+  ['edit',Post('threads/:id/:version/edit')],['anchor',Get('comments/:id')],
+  ['assign',Post('comments/:id/assign')],['todos',Get('reviews')],
   ['suggest',Post('tasks/:id/wording')],['accept',Post('tasks/:id/accept')],
   ['latest',Get('tasks/:id/latest')],
   ['review',Get('tasks/:id/v4/audience')],['rebuild',Post('tasks/:id/v4/rebuild')],
@@ -190,6 +216,7 @@ export async function startTeam(path,engine,options={}) {
       await prepareFiles(db,encode)
       initSharing(db)
       initChanges(db)
+      initReviews(db)
     }
     const submit=taskService(db,engine,encode)
     const connections=new Set()

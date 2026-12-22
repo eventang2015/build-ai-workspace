@@ -30,7 +30,9 @@ export function Edition({draft,busy,run,api,session,replaceDraft}) {
   const {view,digest,allowed}=record
   return <>
     <Contents view={view} digest={digest} label="冻结版本">
-      <div className="actions">{allowed?<button className="primary" onClick={download} disabled={!!busy}>导出 Word</button>:
+      <div className="actions">
+        <a href={'#thread/'+draft.taskId+'/4'}>评论与转交 v4</a>
+        {allowed?<button className="primary" onClick={download} disabled={!!busy}>导出 Word</button>:
         <small>当前身份可预览，无导出权限</small>}</div>
     </Contents>
     <Wording {...{busy,run,api,record}}/>
@@ -113,6 +115,8 @@ function Wording({busy,run,api,record}) {
         </div>
       </>}
     </section>
-    {current.item.version>4&&<Contents {...current} label="修订后私稿"/>}
+    {current.item.version>4&&<Contents {...current} label="修订后私稿">
+      <a href={'#thread/'+current.item.task+'/'+current.item.version}>评论与转交 v{current.item.version}</a>
+    </Contents>}
   </>
 }
