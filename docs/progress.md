@@ -68,6 +68,13 @@
 | [lesson-059](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-059.zip) | `f783435097f2dcf9fed855c37728e964ee835c37` | 通过 | 一致 | 210 根测试、两项独立图测试、六个真实任务。手写循环和 LangGraph 的轨迹、引文和状态逐组相同，第三份纪要未读，工作台重启与收件回归通过 |
 | [lesson-060](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-060.zip) | `d49b9a141e1f69666a65f2a2132628a1f4644d16` | 通过 | 一致 | 210 根测试、五项图测试。两组各暂停两份任务，重启后内存找回 0/2，SQLite 找回 2/2，仅第一份批准。跨项目拒绝，工作台重启与六人收件回归通过 |
 | [lesson-061](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-061.zip) | `d65942e1eaa5897a21cc822d67e3073de81f97f1` | 通过 | 一致 | 212 根测试、五项图测试。三进程重放只保留一个新版批准，撤权后三次拒绝，图恢复重试无新增批准，工作台重启与六人收件通过 |
+| [lesson-062](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-062.zip) | `59f737cc81ffbbcfdf8d7c7b57344af40e9d67c4` | 通过 | 一致 | 215 根测试。CPU 提议 ticket、minutes，两次单独批准后各读取一次，v5 获一次确认。重启与六人收件回归通过 |
+
+## [063 拆分风险分析与数据核对任务](../lessons/063/README.md) · lesson-063
+
+- 前置 044、062。原理区分分支独立和并行执行，技术用本机 Qwen 串行运行四个角色，工程核对材料范围、时间窗、工具权限与总预算。产品先在独立实验中生成待审稿，尚未写回私稿。个人项目提交签收和未签原因的冲突记录。
+- [三轮调试](../lessons/063/trials.json)曾漏掉交样方，也曾拒绝正确稿。[最终记录](../lessons/063/observed.json)中完整题答 12 项、测试组、原因未核实，四处出处可查。缺 MIN、截止时间不一致和模拟数据分支超时都未成稿。另测 11 项与产品组两份错稿，模型错放第二份，程序拒绝两份。双槽并行待验。
+- 根测试 218 项、分块测试两项通过。Edge 145.0.3800.82 工作台回归完成两份文档的权限隔离、偏好与遗忘、Word 读回（11,337 字节）。重启后原回执仍只有一张，六位接收人读到同版，访客被拒，恢复未再请求模型。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。下一课配对比较三条路线并接回工作台。
 
 ## [062 让 Agent 先提交延期调查计划](../lessons/062/README.md) · lesson-062
 
