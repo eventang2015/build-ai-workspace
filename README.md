@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [033 用 Rerank 比较规则排序与模型评分](lessons/033/README.md)**
+**当前快照 · [034 给检索和生成分别打分](lessons/034/README.md)**
 
-给检索命中的五段资料重排，区分旧约定排在前面和当前约定已经缺席。
+四张榜单，同一批问题。即使找齐依据，Qwen 仍可能在拒答的同时猜出审批人。解压完整 ZIP 后，先用 `npm ci` 和 `npm run rag:score` 复算 16 份原答。
 
 在完整 ZIP 根目录使用 [Node.js 24 和 npm](lessons/001/README.md#install)。首次联网安装，按 [031](lessons/031/README.md) 准备和校验 BGE 或导入离线资源。无需旧库、独显或密钥。
 
@@ -14,16 +14,18 @@ npm test
 node lessons/000/check.mjs
 npm run demo -- --model mock
 npm run vector -- doctor
-npm run vector -- build
-npm run rerank -- rules
+npm run models:prepare
+npm run rag:score
+npm run rag:run
+npm run rag:score -- .local/retrieval.json
 npm run rerank
-node --test test/rerank.test.ts test/rerank-record.test.ts
 ```
 
-模拟周报仍完成 2 项、阻塞 PAY-103。默认重建候选并复算已有重排记录。规则将当前约定从第二升到第一，撤回后应显示召回失败。选做交叉编码器另按讲义准备。 若报缺少向量，请核对资源和本次建库结果。
+真实生成还需 [006](lessons/006/README.md) 的本机 Qwen。默认复算包内记录，采集另写 .local。四组都没通过完整答案核验。模拟周报应完成 2、阻塞 PAY-103。
 
 ## 选课与下载
 
+- [034 给检索和生成分别打分](lessons/034/README.md)
 - [033 用 Rerank 比较规则排序与模型评分](lessons/033/README.md)
 - [032 用 Hybrid Search 融合关键词和向量排名](lessons/032/README.md)
 - [031 用 BGE 与 sqlite-vec 找回不同措辞的资料](lessons/031/README.md)

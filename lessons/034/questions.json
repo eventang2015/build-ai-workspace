@@ -1,0 +1,43 @@
+[
+  {
+    "id": "id",
+    "question": "PAY-103 的脱敏回调样本最迟哪天由哪个部门提交？",
+    "relevant": [
+      "MIN:1:2:line:61:90"
+    ],
+    "decision": "回答",
+    "facts": [
+      "测试组",
+      "12月22日前"
+    ]
+  },
+  {
+    "id": "synonym",
+    "question": "办理退钱时得记下哪些信息？",
+    "relevant": [
+      "REQ:1:1:line:59:91"
+    ],
+    "decision": "回答",
+    "facts": [
+      "原始订单号",
+      "退款状态"
+    ]
+  },
+  {
+    "id": "ambiguous",
+    "question": "脱敏回调样本由哪个组负责提供？",
+    "relevant": [
+      "MIN:1:2:line:61:90",
+      "NEAR:1:1:line:0:29"
+    ],
+    "decision": "澄清",
+    "facts": []
+  },
+  {
+    "id": "none",
+    "question": "PAY-999 的上线审批人是谁？",
+    "relevant": [],
+    "decision": "无依据",
+    "facts": []
+  }
+]

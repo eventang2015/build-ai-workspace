@@ -33,7 +33,9 @@
     "hybrid": "node lessons/032/run.ts",
     "reranker:prepare": "node encoder/resources.mjs reranker",
     "reranker:capture": "node lessons/033/capture.ts",
-    "rerank": "node lessons/033/run.ts"
+    "rerank": "node lessons/033/run.ts",
+    "rag:run": "node lessons/034/run.ts",
+    "rag:score": "node lessons/034/score.ts"
   },
   "devDependencies": {
     "@types/node": "24.10.1",

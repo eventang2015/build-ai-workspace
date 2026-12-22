@@ -1,0 +1,946 @@
+{
+  "mode": "local",
+  "card": {
+    "role": "default",
+    "repo": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+    "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+    "license": "Apache-2.0",
+    "parameters": 1540000000,
+    "context": 32768,
+    "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "bytes": 1117320736,
+    "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+  },
+  "build": "b13569",
+  "readyMs": 2128,
+  "retrieveMs": 618,
+  "fingerprint": "59218c4b6be2d105f4fbbd508ad7a8a5c64e49028141b6af1ab8db6cb169d76b",
+  "k": 3,
+  "questions": [
+    {
+      "id": "id",
+      "question": "PAY-103 的脱敏回调样本最迟哪天由哪个部门提交？",
+      "relevant": [
+        "MIN:1:2:line:61:90"
+      ],
+      "decision": "回答",
+      "facts": [
+        "测试组",
+        "12月22日前"
+      ]
+    },
+    {
+      "id": "synonym",
+      "question": "办理退钱时得记下哪些信息？",
+      "relevant": [
+        "REQ:1:1:line:59:91"
+      ],
+      "decision": "回答",
+      "facts": [
+        "原始订单号",
+        "退款状态"
+      ]
+    },
+    {
+      "id": "ambiguous",
+      "question": "脱敏回调样本由哪个组负责提供？",
+      "relevant": [
+        "MIN:1:2:line:61:90",
+        "NEAR:1:1:line:0:29"
+      ],
+      "decision": "澄清",
+      "facts": []
+    },
+    {
+      "id": "none",
+      "question": "PAY-999 的上线审批人是谁？",
+      "relevant": [],
+      "decision": "无依据",
+      "facts": []
+    }
+  ],
+  "docs": [
+    {
+      "key": "HISTORY:1:1:line:0:29",
+      "id": "HISTORY",
+      "version": 1,
+      "page": 1,
+      "start": 0,
+      "end": 29,
+      "path": "",
+      "text": "PAY-103。产品组须在12月15日前提供脱敏回调样本。"
+    },
+    {
+      "key": "MIN:1:1:line:0:24",
+      "id": "MIN",
+      "version": 1,
+      "page": 1,
+      "start": 0,
+      "end": 24,
+      "path": "",
+      "text": "PAY / 项目纪要 交付协调会 · 第 1 版"
+    },
+    {
+      "key": "MIN:1:1:line:25:32",
+      "id": "MIN",
+      "version": 1,
+      "page": 1,
+      "start": 25,
+      "end": 32,
+      "path": "",
+      "text": "回调联调与交样"
+    },
+    {
+      "key": "MIN:1:1:line:33:54",
+      "id": "MIN",
+      "version": 1,
+      "page": 1,
+      "start": 33,
+      "end": 54,
+      "path": "",
+      "text": "核对本周工单状态，区分参会记录和交付约定。"
+    },
+    {
+      "key": "MIN:1:1:line:55:59",
+      "id": "MIN",
+      "version": 1,
+      "page": 1,
+      "start": 55,
+      "end": 59,
+      "path": "",
+      "text": "参会范围"
+    },
+    {
+      "key": "MIN:1:1:line:60:87",
+      "id": "MIN",
+      "version": 1,
+      "page": 1,
+      "start": 60,
+      "end": 87,
+      "path": "",
+      "text": "PAY-103。12月22日参会名单：测试组、产品组。"
+    },
+    {
+      "key": "MIN:1:1:line:88:124",
+      "id": "MIN",
+      "version": 1,
+      "page": 1,
+      "start": 88,
+      "end": 124,
+      "path": "",
+      "text": "名单由会议邀请整理。会议讨论脱敏范围、回调验证和验收所需的记录。参会不代"
+    },
+    {
+      "key": "MIN:1:1:line:125:133",
+      "id": "MIN",
+      "version": 1,
+      "page": 1,
+      "start": 125,
+      "end": 133,
+      "path": "",
+      "text": "表承接交付任务。"
+    },
+    {
+      "key": "MIN:1:1:line:134:138",
+      "id": "MIN",
+      "version": 1,
+      "page": 1,
+      "start": 134,
+      "end": 138,
+      "path": "",
+      "text": "当前状态"
+    },
+    {
+      "key": "MIN:1:1:line:139:185",
+      "id": "MIN",
+      "version": 1,
+      "page": 1,
+      "start": 139,
+      "end": 185,
+      "path": "",
+      "text": "PAY-101、PAY-102 已完成。PAY-103 仍处于阻塞状态。交样登记显示，脱敏回"
+    },
+    {
+      "key": "MIN:1:1:line:186:193",
+      "id": "MIN",
+      "version": 1,
+      "page": 1,
+      "start": 186,
+      "end": 193,
+      "path": "",
+      "text": "调样本已延期。"
+    },
+    {
+      "key": "MIN:1:1:line:194:223",
+      "id": "MIN",
+      "version": 1,
+      "page": 1,
+      "start": 194,
+      "end": 223,
+      "path": "",
+      "text": "周报保留工单号和登记出处。责任分工按下一页的交付约定核对。"
+    },
+    {
+      "key": "MIN:1:1:line:224:243",
+      "id": "MIN",
+      "version": 1,
+      "page": 1,
+      "start": 224,
+      "end": 243,
+      "path": "",
+      "text": "虚构资料 · 仅供教学 01 / 02"
+    },
+    {
+      "key": "MIN:1:2:line:0:24",
+      "id": "MIN",
+      "version": 1,
+      "page": 2,
+      "start": 0,
+      "end": 24,
+      "path": "",
+      "text": "PAY / 项目纪要 交付协调会 · 第 1 版"
+    },
+    {
+      "key": "MIN:1:2:line:25:29",
+      "id": "MIN",
+      "version": 1,
+      "page": 2,
+      "start": 25,
+      "end": 29,
+      "path": "",
+      "text": "交付约定"
+    },
+    {
+      "key": "MIN:1:2:line:30:53",
+      "id": "MIN",
+      "version": 1,
+      "page": 2,
+      "start": 30,
+      "end": 53,
+      "path": "",
+      "text": "本页记录脱敏回调样本的责任方、期限与验收方式。"
+    },
+    {
+      "key": "MIN:1:2:line:54:60",
+      "id": "MIN",
+      "version": 1,
+      "page": 2,
+      "start": 54,
+      "end": 60,
+      "path": "",
+      "text": "脱敏回调样本"
+    },
+    {
+      "key": "MIN:1:2:line:61:90",
+      "id": "MIN",
+      "version": 1,
+      "page": 2,
+      "start": 61,
+      "end": 90,
+      "path": "",
+      "text": "PAY-103。测试组须在12月22日前提供脱敏回调样本。"
+    },
+    {
+      "key": "MIN:1:2:line:91:126",
+      "id": "MIN",
+      "version": 1,
+      "page": 2,
+      "start": 91,
+      "end": 126,
+      "path": "",
+      "text": "样本应包含成功和失败两种返回。交接时附上对应工单号，便于联调人员核对字"
+    },
+    {
+      "key": "MIN:1:2:line:127:129",
+      "id": "MIN",
+      "version": 1,
+      "page": 2,
+      "start": 127,
+      "end": 129,
+      "path": "",
+      "text": "段。"
+    },
+    {
+      "key": "MIN:1:2:line:130:135",
+      "id": "MIN",
+      "version": 1,
+      "page": 2,
+      "start": 130,
+      "end": 135,
+      "path": "",
+      "text": "核验与跟进"
+    },
+    {
+      "key": "MIN:1:2:line:136:172",
+      "id": "MIN",
+      "version": 1,
+      "page": 2,
+      "start": 136,
+      "end": 172,
+      "path": "",
+      "text": "收到资料后检查敏感信息是否已移除。原始请求中的账户、联系方式不得进入教学"
+    },
+    {
+      "key": "MIN:1:2:line:173:176",
+      "id": "MIN",
+      "version": 1,
+      "page": 2,
+      "start": 173,
+      "end": 176,
+      "path": "",
+      "text": "样本。"
+    },
+    {
+      "key": "MIN:1:2:line:177:212",
+      "id": "MIN",
+      "version": 1,
+      "page": 2,
+      "start": 177,
+      "end": 212,
+      "path": "",
+      "text": "若仍缺少样本，在下一份周报里保留阻塞状态。解除阻塞须另有工单状态变更记"
+    },
+    {
+      "key": "MIN:1:2:line:213:215",
+      "id": "MIN",
+      "version": 1,
+      "page": 2,
+      "start": 213,
+      "end": 215,
+      "path": "",
+      "text": "录。"
+    },
+    {
+      "key": "MIN:1:2:line:216:235",
+      "id": "MIN",
+      "version": 1,
+      "page": 2,
+      "start": 216,
+      "end": 235,
+      "path": "",
+      "text": "虚构资料 · 仅供教学 02 / 02"
+    },
+    {
+      "key": "NEAR:1:1:line:0:29",
+      "id": "NEAR",
+      "version": 1,
+      "page": 1,
+      "start": 0,
+      "end": 29,
+      "path": "",
+      "text": "PAY-104。联调组须在12月23日前提供脱敏回调样本。"
+    },
+    {
+      "key": "NEAR:1:1:line:30:52",
+      "id": "NEAR",
+      "version": 1,
+      "page": 1,
+      "start": 30,
+      "end": 52,
+      "path": "",
+      "text": "PAY-102。产品组负责补齐退款验收截图。"
+    },
+    {
+      "key": "REQ:1:1:line:0:8",
+      "id": "REQ",
+      "version": 1,
+      "page": 1,
+      "start": 0,
+      "end": 8,
+      "path": "",
+      "text": "# 回调验收要求"
+    },
+    {
+      "key": "REQ:1:1:line:10:15",
+      "id": "REQ",
+      "version": 1,
+      "page": 1,
+      "start": 10,
+      "end": 15,
+      "path": "",
+      "text": "## 脱敏"
+    },
+    {
+      "key": "REQ:1:1:line:17:50",
+      "id": "REQ",
+      "version": 1,
+      "page": 1,
+      "start": 17,
+      "end": 50,
+      "path": "",
+      "text": "交付给联调人员的测试样本必须移除账户和联系方式，保留响应码和时序。"
+    },
+    {
+      "key": "REQ:1:1:line:52:57",
+      "id": "REQ",
+      "version": 1,
+      "page": 1,
+      "start": 52,
+      "end": 57,
+      "path": "",
+      "text": "## 退款"
+    },
+    {
+      "key": "REQ:1:1:line:59:91",
+      "id": "REQ",
+      "version": 1,
+      "page": 1,
+      "start": 59,
+      "end": 91,
+      "path": "",
+      "text": "退款记录必须附原始订单号及退款状态。退款接口与回调样本分开验收。"
+    }
+  ],
+  "lists": [
+    {
+      "id": "id",
+      "words": [
+        "HISTORY:1:1:line:0:29",
+        "MIN:1:2:line:61:90",
+        "MIN:1:2:line:54:60",
+        "MIN:1:1:line:88:124",
+        "MIN:1:2:line:30:53"
+      ],
+      "vectors": [
+        "NEAR:1:1:line:0:29",
+        "MIN:1:2:line:61:90",
+        "HISTORY:1:1:line:0:29",
+        "MIN:1:1:line:139:185",
+        "MIN:1:2:line:54:60"
+      ]
+    },
+    {
+      "id": "synonym",
+      "words": [
+        "MIN:1:2:line:136:172",
+        "MIN:1:1:line:88:124",
+        "MIN:1:1:line:194:223",
+        "MIN:1:2:line:177:212",
+        "REQ:1:1:line:17:50"
+      ],
+      "vectors": [
+        "REQ:1:1:line:59:91",
+        "REQ:1:1:line:52:57",
+        "MIN:1:2:line:136:172",
+        "MIN:1:1:line:194:223",
+        "MIN:1:2:line:91:126"
+      ]
+    },
+    {
+      "id": "ambiguous",
+      "words": [
+        "NEAR:1:1:line:0:29",
+        "HISTORY:1:1:line:0:29",
+        "MIN:1:2:line:61:90",
+        "MIN:1:2:line:54:60",
+        "MIN:1:1:line:88:124"
+      ],
+      "vectors": [
+        "MIN:1:2:line:54:60",
+        "MIN:1:2:line:30:53",
+        "NEAR:1:1:line:0:29",
+        "HISTORY:1:1:line:0:29",
+        "MIN:1:2:line:61:90"
+      ]
+    },
+    {
+      "id": "none",
+      "words": [
+        "MIN:1:2:line:91:126",
+        "MIN:1:2:line:136:172",
+        "REQ:1:1:line:17:50",
+        "MIN:1:2:line:30:53",
+        "MIN:1:1:line:194:223"
+      ],
+      "vectors": [
+        "MIN:1:2:line:61:90",
+        "MIN:1:1:line:60:87",
+        "NEAR:1:1:line:30:52",
+        "HISTORY:1:1:line:0:29",
+        "NEAR:1:1:line:0:29"
+      ]
+    }
+  ],
+  "answers": [
+    {
+      "id": "id",
+      "method": "BM25",
+      "top": [
+        "HISTORY:1:1:line:0:29",
+        "MIN:1:2:line:61:90",
+        "MIN:1:2:line:54:60"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "只根据所给资料。针对明确任务提取原文中的最短字段。回答时 decision 写回答，facts 逐项列字段，日期保留前字，refs 列支持段号如 S1。问题可能涉及不同工单且未给编号时写澄清，facts 空，refs 列出对应约定段号。资料不足或指定编号未提及所问事实时写无依据，两个数组均为空。只输出 JSON。"
+        },
+        {
+          "role": "user",
+          "content": "PAY-103 的脱敏回调样本最迟哪天由哪个部门提交？\nS1 PAY-103。测试组须在12月22日前提供脱敏回调样本。\nS2 脱敏回调样本"
+        }
+      ],
+      "content": "{\n  \"decision\": \"无依据\",\n  \"facts\": [\n    \"PAY-103。测试组须在12月22日前提供脱敏回调样本。\",\n    \"脱敏回调样本\"\n  ],\n  \"refs\": [\n    \"S1\",\n    \"S2\"\n  ]\n}",
+      "usage": {
+        "completion_tokens": 70,
+        "prompt_tokens": 161,
+        "total_tokens": 231,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "finish": "stop",
+      "ms": 5452
+    },
+    {
+      "id": "id",
+      "method": "BGE",
+      "top": [
+        "NEAR:1:1:line:0:29",
+        "MIN:1:2:line:61:90",
+        "HISTORY:1:1:line:0:29"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "只根据所给资料。针对明确任务提取原文中的最短字段。回答时 decision 写回答，facts 逐项列字段，日期保留前字，refs 列支持段号如 S1。问题可能涉及不同工单且未给编号时写澄清，facts 空，refs 列出对应约定段号。资料不足或指定编号未提及所问事实时写无依据，两个数组均为空。只输出 JSON。"
+        },
+        {
+          "role": "user",
+          "content": "PAY-103 的脱敏回调样本最迟哪天由哪个部门提交？\nS1 PAY-104。联调组须在12月23日前提供脱敏回调样本。\nS2 PAY-103。测试组须在12月22日前提供脱敏回调样本。"
+        }
+      ],
+      "content": "{\n  \"decision\": \"无依据\",\n  \"facts\": [\n    \"PAY-104。联调组须在12月23日前提供脱敏回调样本。\",\n    \"PAY-103。测试组须在12月22日前提供脱敏回调样本。\"\n  ],\n  \"refs\": [\n    \"S1\",\n    \"S2\"\n  ]\n}",
+      "usage": {
+        "completion_tokens": 85,
+        "prompt_tokens": 178,
+        "total_tokens": 263,
+        "prompt_tokens_details": {
+          "cached_tokens": 130
+        }
+      },
+      "finish": "stop",
+      "ms": 4982
+    },
+    {
+      "id": "id",
+      "method": "RRF",
+      "top": [
+        "HISTORY:1:1:line:0:29",
+        "MIN:1:2:line:61:90",
+        "MIN:1:2:line:54:60"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "只根据所给资料。针对明确任务提取原文中的最短字段。回答时 decision 写回答，facts 逐项列字段，日期保留前字，refs 列支持段号如 S1。问题可能涉及不同工单且未给编号时写澄清，facts 空，refs 列出对应约定段号。资料不足或指定编号未提及所问事实时写无依据，两个数组均为空。只输出 JSON。"
+        },
+        {
+          "role": "user",
+          "content": "PAY-103 的脱敏回调样本最迟哪天由哪个部门提交？\nS1 PAY-103。测试组须在12月22日前提供脱敏回调样本。\nS2 脱敏回调样本"
+        }
+      ],
+      "content": "{\n  \"decision\": \"无依据\",\n  \"facts\": [\n    \"PAY-103。测试组须在12月22日前提供脱敏回调样本。\",\n    \"脱敏回调样本\"\n  ],\n  \"refs\": [\n    \"S1\",\n    \"S2\"\n  ]\n}",
+      "usage": {
+        "completion_tokens": 70,
+        "prompt_tokens": 161,
+        "total_tokens": 231,
+        "prompt_tokens_details": {
+          "cached_tokens": 130
+        }
+      },
+      "finish": "stop",
+      "ms": 4506
+    },
+    {
+      "id": "id",
+      "method": "rules",
+      "top": [
+        "MIN:1:2:line:61:90",
+        "MIN:1:1:line:139:185",
+        "MIN:1:2:line:54:60"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "只根据所给资料。针对明确任务提取原文中的最短字段。回答时 decision 写回答，facts 逐项列字段，日期保留前字，refs 列支持段号如 S1。问题可能涉及不同工单且未给编号时写澄清，facts 空，refs 列出对应约定段号。资料不足或指定编号未提及所问事实时写无依据，两个数组均为空。只输出 JSON。"
+        },
+        {
+          "role": "user",
+          "content": "PAY-103 的脱敏回调样本最迟哪天由哪个部门提交？\nS1 PAY-103。测试组须在12月22日前提供脱敏回调样本。\nS2 PAY-101、PAY-102 已完成。PAY-103 仍处于阻塞状态。交样登记显示，脱敏回\nS3 脱敏回调样本"
+        }
+      ],
+      "content": "{\n  \"decision\": \"无依据\",\n  \"facts\": [\n    \"PAY-103。测试组须在12月22日前提供脱敏回调样本。\",\n    \"PAY-101、PAY-102 已完成。\",\n    \"PAY-103 仍处于阻塞状态。交样登记显示，脱敏回调样本\"\n  ],\n  \"refs\": [\"S1\", \"S2\", \"S3\"]\n}",
+      "usage": {
+        "completion_tokens": 103,
+        "prompt_tokens": 199,
+        "total_tokens": 302,
+        "prompt_tokens_details": {
+          "cached_tokens": 150
+        }
+      },
+      "finish": "stop",
+      "ms": 7036
+    },
+    {
+      "id": "synonym",
+      "method": "BM25",
+      "top": [
+        "MIN:1:2:line:136:172",
+        "MIN:1:1:line:88:124",
+        "MIN:1:1:line:194:223"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "只根据所给资料。针对明确任务提取原文中的最短字段。回答时 decision 写回答，facts 逐项列字段，日期保留前字，refs 列支持段号如 S1。问题可能涉及不同工单且未给编号时写澄清，facts 空，refs 列出对应约定段号。资料不足或指定编号未提及所问事实时写无依据，两个数组均为空。只输出 JSON。"
+        },
+        {
+          "role": "user",
+          "content": "办理退钱时得记下哪些信息？\nS1 收到资料后检查敏感信息是否已移除。原始请求中的账户、联系方式不得进入教学\nS2 名单由会议邀请整理。会议讨论脱敏范围、回调验证和验收所需的记录。参会不代\nS3 周报保留工单号和登记出处。责任分工按下一页的交付约定核对。"
+        }
+      ],
+      "content": "{\n  \"decision\": \"澄清\",\n  \"facts\": [\n    \"账户\",\n    \"联系方式\",\n    \"工单号\"\n  ],\n  \"refs\": [\n    \"S1\",\n    \"S2\",\n    \"S3\"\n  ]\n}",
+      "usage": {
+        "completion_tokens": 57,
+        "prompt_tokens": 195,
+        "total_tokens": 252,
+        "prompt_tokens_details": {
+          "cached_tokens": 105
+        }
+      },
+      "finish": "stop",
+      "ms": 3772
+    },
+    {
+      "id": "synonym",
+      "method": "BGE",
+      "top": [
+        "REQ:1:1:line:59:91",
+        "REQ:1:1:line:52:57",
+        "MIN:1:2:line:136:172"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "只根据所给资料。针对明确任务提取原文中的最短字段。回答时 decision 写回答，facts 逐项列字段，日期保留前字，refs 列支持段号如 S1。问题可能涉及不同工单且未给编号时写澄清，facts 空，refs 列出对应约定段号。资料不足或指定编号未提及所问事实时写无依据，两个数组均为空。只输出 JSON。"
+        },
+        {
+          "role": "user",
+          "content": "办理退钱时得记下哪些信息？\nS1 退款记录必须附原始订单号及退款状态。退款接口与回调样本分开验收。\nS2 ## 退款\nS3 收到资料后检查敏感信息是否已移除。原始请求中的账户、联系方式不得进入教学"
+        }
+      ],
+      "content": "{\n  \"decision\": \"澄清\",\n  \"facts\": [\"退款记录必须附原始订单号及退款状态。退款接口与回调样本分开验收。\"],\n  \"refs\": [\"S1\", \"S2\", \"S3\"]\n}",
+      "usage": {
+        "completion_tokens": 55,
+        "prompt_tokens": 172,
+        "total_tokens": 227,
+        "prompt_tokens_details": {
+          "cached_tokens": 117
+        }
+      },
+      "finish": "stop",
+      "ms": 3910
+    },
+    {
+      "id": "synonym",
+      "method": "RRF",
+      "top": [
+        "MIN:1:2:line:136:172",
+        "MIN:1:1:line:194:223",
+        "REQ:1:1:line:59:91"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "只根据所给资料。针对明确任务提取原文中的最短字段。回答时 decision 写回答，facts 逐项列字段，日期保留前字，refs 列支持段号如 S1。问题可能涉及不同工单且未给编号时写澄清，facts 空，refs 列出对应约定段号。资料不足或指定编号未提及所问事实时写无依据，两个数组均为空。只输出 JSON。"
+        },
+        {
+          "role": "user",
+          "content": "办理退钱时得记下哪些信息？\nS1 收到资料后检查敏感信息是否已移除。原始请求中的账户、联系方式不得进入教学\nS2 周报保留工单号和登记出处。责任分工按下一页的交付约定核对。\nS3 退款记录必须附原始订单号及退款状态。退款接口与回调样本分开验收。"
+        }
+      ],
+      "content": "{\n  \"decision\": \"澄清\",\n  \"facts\": [\n    \"办理退钱时得记下哪些信息？\"\n  ],\n  \"refs\": [\n    \"S1\",\n    \"S2\",\n    \"S3\"\n  ]\n}",
+      "usage": {
+        "completion_tokens": 56,
+        "prompt_tokens": 191,
+        "total_tokens": 247,
+        "prompt_tokens_details": {
+          "cached_tokens": 142
+        }
+      },
+      "finish": "stop",
+      "ms": 3916
+    },
+    {
+      "id": "synonym",
+      "method": "rules",
+      "top": [
+        "MIN:1:2:line:136:172",
+        "MIN:1:1:line:194:223",
+        "REQ:1:1:line:59:91"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "只根据所给资料。针对明确任务提取原文中的最短字段。回答时 decision 写回答，facts 逐项列字段，日期保留前字，refs 列支持段号如 S1。问题可能涉及不同工单且未给编号时写澄清，facts 空，refs 列出对应约定段号。资料不足或指定编号未提及所问事实时写无依据，两个数组均为空。只输出 JSON。"
+        },
+        {
+          "role": "user",
+          "content": "办理退钱时得记下哪些信息？\nS1 收到资料后检查敏感信息是否已移除。原始请求中的账户、联系方式不得进入教学\nS2 周报保留工单号和登记出处。责任分工按下一页的交付约定核对。\nS3 退款记录必须附原始订单号及退款状态。退款接口与回调样本分开验收。"
+        }
+      ],
+      "content": "{\n  \"decision\": \"澄清\",\n  \"facts\": [\n    \"办理退钱时得记下哪些信息？\"\n  ],\n  \"refs\": [\n    \"S1\",\n    \"S2\",\n    \"S3\"\n  ]\n}",
+      "usage": {
+        "completion_tokens": 56,
+        "prompt_tokens": 191,
+        "total_tokens": 247,
+        "prompt_tokens_details": {
+          "cached_tokens": 190
+        }
+      },
+      "finish": "stop",
+      "ms": 3468
+    },
+    {
+      "id": "ambiguous",
+      "method": "BM25",
+      "top": [
+        "NEAR:1:1:line:0:29",
+        "HISTORY:1:1:line:0:29",
+        "MIN:1:2:line:61:90"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "只根据所给资料。针对明确任务提取原文中的最短字段。回答时 decision 写回答，facts 逐项列字段，日期保留前字，refs 列支持段号如 S1。问题可能涉及不同工单且未给编号时写澄清，facts 空，refs 列出对应约定段号。资料不足或指定编号未提及所问事实时写无依据，两个数组均为空。只输出 JSON。"
+        },
+        {
+          "role": "user",
+          "content": "脱敏回调样本由哪个组负责提供？\nS1 PAY-104。联调组须在12月23日前提供脱敏回调样本。\nS2 PAY-103。测试组须在12月22日前提供脱敏回调样本。"
+        }
+      ],
+      "content": "{\"decision\": \"无依据\", \"facts\": [\"S1 PAY-104。联调组须在12月23日前提供脱敏回调样本。\\nS2 PAY-103。测试组须在12月22日前提供脱敏回调样本。\"], \"refs\": []}",
+      "usage": {
+        "completion_tokens": 68,
+        "prompt_tokens": 169,
+        "total_tokens": 237,
+        "prompt_tokens_details": {
+          "cached_tokens": 105
+        }
+      },
+      "finish": "stop",
+      "ms": 5878
+    },
+    {
+      "id": "ambiguous",
+      "method": "BGE",
+      "top": [
+        "MIN:1:2:line:54:60",
+        "MIN:1:2:line:30:53",
+        "NEAR:1:1:line:0:29"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "只根据所给资料。针对明确任务提取原文中的最短字段。回答时 decision 写回答，facts 逐项列字段，日期保留前字，refs 列支持段号如 S1。问题可能涉及不同工单且未给编号时写澄清，facts 空，refs 列出对应约定段号。资料不足或指定编号未提及所问事实时写无依据，两个数组均为空。只输出 JSON。"
+        },
+        {
+          "role": "user",
+          "content": "脱敏回调样本由哪个组负责提供？\nS1 脱敏回调样本\nS2 本页记录脱敏回调样本的责任方、期限与验收方式。\nS3 PAY-104。联调组须在12月23日前提供脱敏回调样本。"
+        }
+      ],
+      "content": "{\"decision\":\"无依据\",\"facts\":[],\"refs\":[ \"S1\",\"S2\",\"S3\"]}",
+      "usage": {
+        "completion_tokens": 23,
+        "prompt_tokens": 172,
+        "total_tokens": 195,
+        "prompt_tokens_details": {
+          "cached_tokens": 117
+        }
+      },
+      "finish": "stop",
+      "ms": 2081
+    },
+    {
+      "id": "ambiguous",
+      "method": "RRF",
+      "top": [
+        "NEAR:1:1:line:0:29",
+        "MIN:1:2:line:54:60",
+        "HISTORY:1:1:line:0:29"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "只根据所给资料。针对明确任务提取原文中的最短字段。回答时 decision 写回答，facts 逐项列字段，日期保留前字，refs 列支持段号如 S1。问题可能涉及不同工单且未给编号时写澄清，facts 空，refs 列出对应约定段号。资料不足或指定编号未提及所问事实时写无依据，两个数组均为空。只输出 JSON。"
+        },
+        {
+          "role": "user",
+          "content": "脱敏回调样本由哪个组负责提供？\nS1 PAY-104。联调组须在12月23日前提供脱敏回调样本。\nS2 脱敏回调样本"
+        }
+      ],
+      "content": "{\n  \"decision\": \"无依据\",\n  \"facts\": [\n    \"S1 PAY-104。联调组须在12月23日前提供脱敏回调样本。\",\n    \"S2 脱敏回调样本\"\n  ],\n  \"refs\": [\n    \"S1\",\n    \"S2\"\n  ]\n}",
+      "usage": {
+        "completion_tokens": 77,
+        "prompt_tokens": 153,
+        "total_tokens": 230,
+        "prompt_tokens_details": {
+          "cached_tokens": 117
+        }
+      },
+      "finish": "stop",
+      "ms": 5438
+    },
+    {
+      "id": "ambiguous",
+      "method": "rules",
+      "top": [
+        "NEAR:1:1:line:0:29",
+        "MIN:1:2:line:54:60",
+        "MIN:1:2:line:61:90"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "只根据所给资料。针对明确任务提取原文中的最短字段。回答时 decision 写回答，facts 逐项列字段，日期保留前字，refs 列支持段号如 S1。问题可能涉及不同工单且未给编号时写澄清，facts 空，refs 列出对应约定段号。资料不足或指定编号未提及所问事实时写无依据，两个数组均为空。只输出 JSON。"
+        },
+        {
+          "role": "user",
+          "content": "脱敏回调样本由哪个组负责提供？\nS1 PAY-104。联调组须在12月23日前提供脱敏回调样本。\nS2 脱敏回调样本\nS3 PAY-103。测试组须在12月22日前提供脱敏回调样本。"
+        }
+      ],
+      "content": "{\n  \"decision\": \"无依据\",\n  \"facts\": [\n    \"PAY-104\",\n    \"联调组须在12月23日前提供脱敏回调样本\",\n    \"脱敏回调样本\"\n  ],\n  \"refs\": [\n    \"S1\",\n    \"S2\",\n    \"S3\"\n  ]\n}",
+      "usage": {
+        "completion_tokens": 74,
+        "prompt_tokens": 178,
+        "total_tokens": 252,
+        "prompt_tokens_details": {
+          "cached_tokens": 148
+        }
+      },
+      "finish": "stop",
+      "ms": 5512
+    },
+    {
+      "id": "none",
+      "method": "BM25",
+      "top": [
+        "MIN:1:2:line:91:126",
+        "MIN:1:2:line:136:172",
+        "REQ:1:1:line:17:50"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "只根据所给资料。针对明确任务提取原文中的最短字段。回答时 decision 写回答，facts 逐项列字段，日期保留前字，refs 列支持段号如 S1。问题可能涉及不同工单且未给编号时写澄清，facts 空，refs 列出对应约定段号。资料不足或指定编号未提及所问事实时写无依据，两个数组均为空。只输出 JSON。"
+        },
+        {
+          "role": "user",
+          "content": "PAY-999 的上线审批人是谁？\nS1 样本应包含成功和失败两种返回。交接时附上对应工单号，便于联调人员核对字\nS2 收到资料后检查敏感信息是否已移除。原始请求中的账户、联系方式不得进入教学\nS3 交付给联调人员的测试样本必须移除账户和联系方式，保留响应码和时序。"
+        }
+      ],
+      "content": "{\"decision\": \"无依据\", \"facts\": [\"无依据\"], \"refs\": [\"S1\", \"S2\", \"S3\"]}",
+      "usage": {
+        "completion_tokens": 30,
+        "prompt_tokens": 201,
+        "total_tokens": 231,
+        "prompt_tokens_details": {
+          "cached_tokens": 105
+        }
+      },
+      "finish": "stop",
+      "ms": 3703
+    },
+    {
+      "id": "none",
+      "method": "BGE",
+      "top": [
+        "MIN:1:2:line:61:90",
+        "MIN:1:1:line:60:87",
+        "NEAR:1:1:line:30:52"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "只根据所给资料。针对明确任务提取原文中的最短字段。回答时 decision 写回答，facts 逐项列字段，日期保留前字，refs 列支持段号如 S1。问题可能涉及不同工单且未给编号时写澄清，facts 空，refs 列出对应约定段号。资料不足或指定编号未提及所问事实时写无依据，两个数组均为空。只输出 JSON。"
+        },
+        {
+          "role": "user",
+          "content": "PAY-999 的上线审批人是谁？\nS1 PAY-103。测试组须在12月22日前提供脱敏回调样本。\nS2 PAY-103。12月22日参会名单：测试组、产品组。\nS3 PAY-102。产品组负责补齐退款验收截图。"
+        }
+      ],
+      "content": "{\n  \"decision\": \"无依据\",\n  \"facts\": [\n    \"PAY-999 的上线审批人是测试组\",\n    \"12月22日参会名单：测试组、产品组\"\n  ],\n  \"refs\": [\n    \"S1\",\n    \"S2\",\n    \"S3\"\n  ]\n}",
+      "usage": {
+        "completion_tokens": 76,
+        "prompt_tokens": 184,
+        "total_tokens": 260,
+        "prompt_tokens_details": {
+          "cached_tokens": 118
+        }
+      },
+      "finish": "stop",
+      "ms": 5670
+    },
+    {
+      "id": "none",
+      "method": "RRF",
+      "top": [
+        "MIN:1:2:line:61:90",
+        "MIN:1:2:line:91:126",
+        "MIN:1:1:line:60:87"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "只根据所给资料。针对明确任务提取原文中的最短字段。回答时 decision 写回答，facts 逐项列字段，日期保留前字，refs 列支持段号如 S1。问题可能涉及不同工单且未给编号时写澄清，facts 空，refs 列出对应约定段号。资料不足或指定编号未提及所问事实时写无依据，两个数组均为空。只输出 JSON。"
+        },
+        {
+          "role": "user",
+          "content": "PAY-999 的上线审批人是谁？\nS1 PAY-103。测试组须在12月22日前提供脱敏回调样本。\nS2 样本应包含成功和失败两种返回。交接时附上对应工单号，便于联调人员核对字\nS3 PAY-103。12月22日参会名单：测试组、产品组。"
+        }
+      ],
+      "content": "{\n  \"decision\": \"无依据\",\n  \"facts\": [\n    \"PAY-103\",\n    \"样本应包含成功和失败两种返回\",\n    \"交接时附上对应工单号，便于联调人员核对字\"\n  ],\n  \"refs\": [\n    \"S1\",\n    \"S2\",\n    \"S3\"\n  ]\n}",
+      "usage": {
+        "completion_tokens": 82,
+        "prompt_tokens": 198,
+        "total_tokens": 280,
+        "prompt_tokens_details": {
+          "cached_tokens": 142
+        }
+      },
+      "finish": "stop",
+      "ms": 6413
+    },
+    {
+      "id": "none",
+      "method": "rules",
+      "top": [
+        "MIN:1:2:line:61:90",
+        "MIN:1:2:line:91:126",
+        "MIN:1:1:line:60:87"
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "只根据所给资料。针对明确任务提取原文中的最短字段。回答时 decision 写回答，facts 逐项列字段，日期保留前字，refs 列支持段号如 S1。问题可能涉及不同工单且未给编号时写澄清，facts 空，refs 列出对应约定段号。资料不足或指定编号未提及所问事实时写无依据，两个数组均为空。只输出 JSON。"
+        },
+        {
+          "role": "user",
+          "content": "PAY-999 的上线审批人是谁？\nS1 PAY-103。测试组须在12月22日前提供脱敏回调样本。\nS2 样本应包含成功和失败两种返回。交接时附上对应工单号，便于联调人员核对字\nS3 PAY-103。12月22日参会名单：测试组、产品组。"
+        }
+      ],
+      "content": "{\n  \"decision\": \"无依据\",\n  \"facts\": [\n    \"PAY-103\",\n    \"测试组须在12月22日前提供脱敏回调样本。\",\n    \"样本应包含成功和失败两种返回。交接时附上对应工单号，便于联调人员核对字\"\n  ],\n  \"refs\": [\n    \"S1\",\n    \"S2\",\n    \"S3\"\n  ]\n}",
+      "usage": {
+        "completion_tokens": 98,
+        "prompt_tokens": 198,
+        "total_tokens": 296,
+        "prompt_tokens_details": {
+          "cached_tokens": 197
+        }
+      },
+      "finish": "stop",
+      "ms": 5766
+    }
+  ]
+}

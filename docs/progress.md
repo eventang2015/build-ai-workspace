@@ -39,6 +39,13 @@
 | [lesson-030](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-030.zip) | `53cc62ae1be396fc3fb8f3fac905d9fbeb9cb256` | 通过 | 一致 | 109 测试、BM25 与 FTS5 排序、真实 Qwen 删除前后及跨页回读通过 |
 | [lesson-031](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-031.zip) | `2163b1daacbbacf32c992ff31ee00ee32c5d30e0` | 通过 | 一致 | 112 测试、离线安装、CPU 真编码与重启查距、撤权、拒绝混查及 030 本机 Qwen 回归通过 |
 | [lesson-032](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-032.zip) | `ca2d877e884e52021b1e9019d12bf45205e652fc` | 通过 | 一致 | 115 测试、双路真实检索、同分与空榜、回查失权和工具回归通过 |
+| [lesson-033](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-033.zip) | `71ed1d3732733f4c305916a936e6d9afb3eed8f1` | 通过 | 一致 | 118 测试、CPU 两批规则与重排分数复算、交叉编码器实测、撤回与工具回归通过 |
+
+## [034 给检索和生成分别打分](../lessons/034/README.md) · lesson-034
+
+- 前置 018、033。原理手算前三精确率、召回率与 MRR。技术四路同库对照。工程复算次序、消息和引文。产品隔离不合格答案，保留 PAY 周报。个人项目用客服审批复核歧义。
+- Windows x64 / Node 24.21.0，122 测试通过。33 段，3 道有据题平均召回依次 .667、.833、.833、1。CPU BGE 建库检索 618 ms，本机 Qwen 16 次合计 77503 ms，12 份决策错误，4 份拒答不合格（含 3 份无据结论）。原答见讲义，复算和 033 模型分数回放单列。
+- 应用层阻止外连，付费 API 费用 0。整机断网、峰值、低配、真人与生产待验。下一课验证版本和权限切换。
 
 ## [033 用 Rerank 比较规则排序与模型评分](../lessons/033/README.md) · lesson-033
 
