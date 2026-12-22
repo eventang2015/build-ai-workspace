@@ -34,7 +34,8 @@ export function identifiers() {
   return {taskId:randomUUID(),draftId:randomUUID()}
 }
 
-export type Engine={mode:'qwen'|'fixed',invoke:typeof complete}
+export type Engine={mode:'qwen'|'fixed',invoke:typeof complete,
+  route?:(task:string,kind:'weekly'|'investigation',check:()=>void)=>typeof complete}
 export const local:Engine={mode:'qwen',invoke:complete}
 
 export function createReports(db:DatabaseSync,engine:Engine=local,encode?:Encode,

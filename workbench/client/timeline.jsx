@@ -1,5 +1,7 @@
 import { useState } from 'react'
 
+const status={complete:'已核对',budget:'额度不足',unsupported:'配置不适用',unavailable:'不可用',
+  limited:'受到限流',sent:'已尝试，结果未核实',stopped:'已停止'}
 const titles={draft:'生成全程',waiting:'排队',run:'处理',list:'工单列表',detail:'工单详情',
   retrieve:'资料检索',model:'模型请求',verify:'统计核对',approve:'审批',
   handoff:'交接检查',handoffSearch:'交接检索',handoffModel:'交接请求',handoffCheck:'交接核对'}
@@ -27,6 +29,16 @@ export function Timeline({task,api,run,busy}) {
         <span>+{Math.round(row.start-rows[0].start)} ms</span>
         <b>{row.ms.toFixed(1)} ms</b>
       </li>)}</ol>
+      {record.attempts?.length>0&&<>
+        <h3>模型配置与用量</h3>
+        <p>同一本机 Qwen · 窗口 / 输出上限 · 实际输入 / 输出</p>
+        <ol className="routes">{record.attempts.map((item,i)=><li key={i}>
+          <span>{item.kind==='weekly'?'周报':'调查'} · {item.profile}</span>
+          <small>{item.window} / {item.cap} · {status[item.status]}</small>
+          <span>{item.input??'—'} / {item.output??'—'}</span>
+          <b>{item.ms.toFixed(1)} ms</b>
+        </li>)}</ol>
+      </>}
     </>)}
   </section>
 }

@@ -65,12 +65,18 @@ export function taskService(db:DatabaseSync,engine:Engine,encode?:Encode,dispatc
     const execute=async()=>{
       // 登记已提交。仅首次持有任务的请求执行生成，模型等待期间没有写事务。
       try {
-        const generate=createReports(db,{mode:engine.mode,invoke:async (...args)=>{
+        const authorize=()=>{
           member(db,token,project)
           if(db.prepare("SELECT state FROM tasks_weekly WHERE id=?").get(ids.taskId)?.state!=='running')
             throw new AlreadyEnded()
+          if(JSON.stringify(bindings(db,claim.scope,request.documents))!==JSON.stringify(claim.bound))
+            throw new ReportDenied('资料已变化')
           check?.()
-          return step('model',()=>engine.invoke(...args))
+        }
+        const invoke=engine.route?.(ids.taskId,'weekly',authorize)??engine.invoke
+        const generate=createReports(db,{mode:engine.mode,invoke:async (...args)=>{
+          authorize()
+          return step('model',()=>invoke(...args))
         }},encode,step=>record(db,ids.taskId,step))
         const draft=await generate(claim.scope,request,ids)
         transaction(db,()=>{

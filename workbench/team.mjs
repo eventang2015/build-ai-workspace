@@ -1,3 +1,4 @@
+import { gateway } from '../src/gateway.ts'
 import { traceBook } from './telemetry.mjs'
 import { publisher } from './publication.mjs'
 import { initFollowups,followup,act } from '../src/followup.ts'
@@ -123,12 +124,19 @@ class TeamController {
   investigation(req) {
     return respond(()=>({study:inquiry(this.workspace(),bearer(req),req.params.id)}))
   }
+  investigator(req) {
+    const engine=this.team.engine
+    if(!engine.route) return engine
+    const token=bearer(req),task=req.params.id
+    const verify=()=>inquiry(this.workspace(),token,task)
+    return {mode:engine.mode,invoke:engine.route(task,'investigation',verify)}
+  }
   proposeQuery(req) {
-    return respond(()=>plan(this.workspace(),bearer(req),req.params.id,req.body,this.team.engine))
+    return respond(()=>plan(this.workspace(),bearer(req),req.params.id,req.body,this.investigator(req)))
   }
   executeQuery(req) {
     if(req.body?.report===true)
-      return respond(()=>report(this.workspace(),bearer(req),req.params.id,req.body,this.team.engine))
+      return respond(()=>report(this.workspace(),bearer(req),req.params.id,req.body,this.investigator(req)))
     return respond(()=>execute(this.workspace(),bearer(req),req.params.id,req.body))
   }
   cancelReading(req) {
@@ -413,6 +421,13 @@ export async function startTeam(path,engine,options={}) {
     const policy=tenant?downloads(db):null
     const identity=tenant?await localIdentity(db,tenant):null
     if(tenant) book=traceBook(engine.mode)
+    if(book&&engine.mode==='qwen') {
+      const send=engine.invoke
+      engine={...engine,route:(task,kind,check)=>gateway({
+        kind,scope:kind==='weekly'?'team':'restricted',
+        policy:options.routing??'adaptive',tokens:4096,attempts:2
+      },check,{send,record:event=>book.attempt(task,event)}).invoke}
+    }
     const submit=taskService(db,engine,encode,book?.dispatch)
     const connections=new Set()
     const pending=new Set()

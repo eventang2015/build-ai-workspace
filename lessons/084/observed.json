@@ -1,0 +1,495 @@
+{
+  "panels": [
+    {
+      "policy": "fixed",
+      "task": "993e3496-86ad-494f-b1c6-cc1475c75d51",
+      "traceId": "b8f18b1ab799cabccd63b984d963cd47",
+      "quality": {
+        "chatRaw": true,
+        "chatDelivered": "阻塞工单为 PAY-103",
+        "weekly": true,
+        "done": 12,
+        "tool": "ticket"
+      },
+      "attempts": [
+        {
+          "kind": "chat",
+          "policy": "fixed",
+          "profile": "full",
+          "window": 2048,
+          "cap": 128,
+          "measured": 51,
+          "ms": 637.901,
+          "input": 51,
+          "output": 6,
+          "status": "complete",
+          "externalBill": null,
+          "simulated": false
+        },
+        {
+          "kind": "weekly",
+          "policy": "fixed",
+          "profile": "full",
+          "window": 2048,
+          "cap": 128,
+          "measured": 65,
+          "ms": 1590.353,
+          "input": 65,
+          "output": 25,
+          "status": "complete",
+          "externalBill": null,
+          "simulated": false
+        },
+        {
+          "kind": "weekly",
+          "policy": "fixed",
+          "profile": "full",
+          "window": 2048,
+          "cap": 64,
+          "measured": 523,
+          "ms": 4350.008,
+          "input": 523,
+          "output": 8,
+          "status": "complete",
+          "externalBill": null,
+          "simulated": false
+        },
+        {
+          "kind": "investigation",
+          "policy": "fixed",
+          "profile": "full",
+          "window": 2048,
+          "cap": 48,
+          "measured": 96,
+          "ms": 1411.888,
+          "input": 96,
+          "output": 14,
+          "status": "complete",
+          "externalBill": null,
+          "simulated": false
+        }
+      ]
+    },
+    {
+      "policy": "adaptive",
+      "task": "97c8abf1-67c2-401c-8e89-9ca00e6a6714",
+      "traceId": "d40999a18a1cda5d9621fd90c54e0db2",
+      "quality": {
+        "chatRaw": true,
+        "chatDelivered": "阻塞工单为 PAY-103",
+        "weekly": true,
+        "done": 12,
+        "tool": "ticket"
+      },
+      "attempts": [
+        {
+          "kind": "chat",
+          "policy": "adaptive",
+          "profile": "compact",
+          "window": 512,
+          "cap": 64,
+          "measured": 51,
+          "ms": 271.978,
+          "input": 51,
+          "output": 6,
+          "status": "complete",
+          "externalBill": null,
+          "simulated": false
+        },
+        {
+          "kind": "weekly",
+          "policy": "adaptive",
+          "profile": "compact",
+          "window": 512,
+          "cap": 64,
+          "measured": 65,
+          "ms": 1160.046,
+          "input": 65,
+          "output": 25,
+          "status": "complete",
+          "externalBill": null,
+          "simulated": false
+        },
+        {
+          "kind": "weekly",
+          "policy": "adaptive",
+          "profile": "full",
+          "window": 2048,
+          "cap": 64,
+          "measured": 523,
+          "ms": 377.274,
+          "input": 523,
+          "output": 8,
+          "status": "complete",
+          "externalBill": null,
+          "simulated": false
+        },
+        {
+          "kind": "investigation",
+          "policy": "adaptive",
+          "profile": "full",
+          "window": 2048,
+          "cap": 48,
+          "measured": 96,
+          "ms": 678.88,
+          "input": 96,
+          "output": 14,
+          "status": "complete",
+          "externalBill": null,
+          "simulated": false
+        }
+      ]
+    }
+  ],
+  "faults": [
+    {
+      "type": "unavailable",
+      "logs": [
+        {
+          "kind": "chat",
+          "policy": "adaptive",
+          "profile": "compact",
+          "window": 512,
+          "cap": 64,
+          "measured": 51,
+          "ms": 0.054,
+          "input": null,
+          "output": null,
+          "status": "unavailable",
+          "externalBill": null,
+          "simulated": true
+        },
+        {
+          "kind": "chat",
+          "policy": "adaptive",
+          "profile": "full",
+          "window": 2048,
+          "cap": 128,
+          "measured": 51,
+          "ms": 266.493,
+          "input": 51,
+          "output": 6,
+          "status": "complete",
+          "externalBill": null,
+          "simulated": false
+        }
+      ],
+      "sent": 1
+    },
+    {
+      "type": "limited",
+      "logs": [
+        {
+          "kind": "chat",
+          "policy": "adaptive",
+          "profile": "compact",
+          "window": 512,
+          "cap": 64,
+          "measured": 51,
+          "ms": 0.01,
+          "input": null,
+          "output": null,
+          "status": "limited",
+          "externalBill": null,
+          "simulated": true
+        },
+        {
+          "kind": "chat",
+          "policy": "adaptive",
+          "profile": "full",
+          "window": 2048,
+          "cap": 128,
+          "measured": 51,
+          "ms": 288.563,
+          "input": 51,
+          "output": 6,
+          "status": "complete",
+          "externalBill": null,
+          "simulated": false
+        }
+      ],
+      "sent": 1
+    },
+    {
+      "type": "restricted",
+      "logs": [
+        {
+          "kind": "chat",
+          "policy": "adaptive",
+          "profile": "full",
+          "window": 2048,
+          "cap": 128,
+          "measured": 51,
+          "ms": 0.002,
+          "input": null,
+          "output": null,
+          "status": "unavailable",
+          "externalBill": null,
+          "simulated": true
+        }
+      ],
+      "sent": 0
+    },
+    {
+      "type": "budget",
+      "logs": [
+        {
+          "kind": "chat",
+          "policy": "adaptive",
+          "profile": "compact",
+          "window": 512,
+          "cap": 64,
+          "measured": 51,
+          "ms": 0.036,
+          "input": null,
+          "output": null,
+          "status": "budget",
+          "externalBill": null,
+          "simulated": false
+        }
+      ],
+      "sent": 0
+    }
+  ],
+  "uncached": false,
+  "cached": [
+    0,
+    3,
+    3,
+    3,
+    50,
+    64,
+    522,
+    95,
+    50,
+    50
+  ],
+  "control": {
+    "panels": [
+      {
+        "policy": "adaptive",
+        "task": "1f77a831-773d-4c3f-aa4e-52208f6f2b90",
+        "traceId": "4870ef620bf6f1a1bbb6f3f0f26bd684",
+        "quality": {
+          "chatRaw": true,
+          "chatDelivered": "阻塞工单为 PAY-103",
+          "weekly": true,
+          "done": 12,
+          "tool": "ticket"
+        },
+        "attempts": [
+          {
+            "kind": "chat",
+            "policy": "adaptive",
+            "profile": "compact",
+            "window": 512,
+            "cap": 64,
+            "measured": 51,
+            "ms": 642.875,
+            "input": 51,
+            "output": 6,
+            "status": "complete",
+            "externalBill": null,
+            "simulated": false
+          },
+          {
+            "kind": "weekly",
+            "policy": "adaptive",
+            "profile": "compact",
+            "window": 512,
+            "cap": 64,
+            "measured": 65,
+            "ms": 1640.053,
+            "input": 65,
+            "output": 25,
+            "status": "complete",
+            "externalBill": null,
+            "simulated": false
+          },
+          {
+            "kind": "weekly",
+            "policy": "adaptive",
+            "profile": "full",
+            "window": 2048,
+            "cap": 64,
+            "measured": 523,
+            "ms": 4230.352,
+            "input": 523,
+            "output": 8,
+            "status": "complete",
+            "externalBill": null,
+            "simulated": false
+          },
+          {
+            "kind": "investigation",
+            "policy": "adaptive",
+            "profile": "full",
+            "window": 2048,
+            "cap": 48,
+            "measured": 96,
+            "ms": 1280.631,
+            "input": 96,
+            "output": 14,
+            "status": "complete",
+            "externalBill": null,
+            "simulated": false
+          }
+        ]
+      },
+      {
+        "policy": "fixed",
+        "task": "b7be9cdd-e306-4c20-8cf8-cd93b739073c",
+        "traceId": "35129e8be1de061640b4bf286b6b9994",
+        "quality": {
+          "chatRaw": true,
+          "chatDelivered": "阻塞工单为 PAY-103",
+          "weekly": true,
+          "done": 12,
+          "tool": "ticket"
+        },
+        "attempts": [
+          {
+            "kind": "chat",
+            "policy": "fixed",
+            "profile": "full",
+            "window": 2048,
+            "cap": 128,
+            "measured": 51,
+            "ms": 613.234,
+            "input": 51,
+            "output": 6,
+            "status": "complete",
+            "externalBill": null,
+            "simulated": false
+          },
+          {
+            "kind": "weekly",
+            "policy": "fixed",
+            "profile": "full",
+            "window": 2048,
+            "cap": 128,
+            "measured": 65,
+            "ms": 1569.719,
+            "input": 65,
+            "output": 25,
+            "status": "complete",
+            "externalBill": null,
+            "simulated": false
+          },
+          {
+            "kind": "weekly",
+            "policy": "fixed",
+            "profile": "full",
+            "window": 2048,
+            "cap": 64,
+            "measured": 523,
+            "ms": 4305.351,
+            "input": 523,
+            "output": 8,
+            "status": "complete",
+            "externalBill": null,
+            "simulated": false
+          },
+          {
+            "kind": "investigation",
+            "policy": "fixed",
+            "profile": "full",
+            "window": 2048,
+            "cap": 48,
+            "measured": 96,
+            "ms": 1344.482,
+            "input": 96,
+            "output": 14,
+            "status": "complete",
+            "externalBill": null,
+            "simulated": false
+          }
+        ]
+      }
+    ],
+    "faults": [],
+    "uncached": true,
+    "cached": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "friday": {
+    "task": "a3ac0415-2863-4513-976a-b1625bf63015",
+    "traceId": "b70ac3b88c97388951a2f2d4153bbd90",
+    "attempts": [
+      {
+        "kind": "weekly",
+        "policy": "adaptive",
+        "profile": "compact",
+        "window": 512,
+        "cap": 64,
+        "measured": 65,
+        "ms": 1660.863,
+        "input": 65,
+        "output": 25,
+        "status": "complete",
+        "externalBill": null,
+        "simulated": false
+      },
+      {
+        "kind": "weekly",
+        "policy": "adaptive",
+        "profile": "full",
+        "window": 2048,
+        "cap": 64,
+        "measured": 518,
+        "ms": 4263.332,
+        "input": 518,
+        "output": 8,
+        "status": "complete",
+        "externalBill": null,
+        "simulated": false
+      }
+    ]
+  },
+  "dialog": [
+    {
+      "raw": "PAY-103",
+      "delivery": "阻塞工单为 PAY-103",
+      "route": {
+        "kind": "chat",
+        "policy": "adaptive",
+        "profile": "compact",
+        "window": 512,
+        "cap": 64,
+        "measured": 51,
+        "ms": 613.539,
+        "input": 51,
+        "output": 6,
+        "status": "complete",
+        "externalBill": null,
+        "simulated": false
+      }
+    },
+    {
+      "raw": "未知",
+      "delivery": "PAY-103 的交样负责人未知，请补交分工记录。",
+      "route": {
+        "kind": "chat",
+        "policy": "adaptive",
+        "profile": "compact",
+        "window": 512,
+        "cap": 64,
+        "measured": 86,
+        "ms": 369.458,
+        "input": 86,
+        "output": 2,
+        "status": "complete",
+        "externalBill": null,
+        "simulated": false
+      }
+    }
+  ]
+}

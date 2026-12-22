@@ -1,3 +1,4 @@
+import { gateway } from './gateway.ts'
 import { createInterface } from 'node:readline/promises'
 import { writeFileSync } from 'node:fs'
 import { count, readTickets } from './report.ts'
@@ -83,7 +84,10 @@ async function run() {
           dialogs.clear(session)
           console.log('当前对话已清空', session)
         } else if (action === 'blocked' || action === 'owner') {
-          const row = await dialogs.ask(session, action, chat, { window })
+          const {invoke,logs}=gateway({kind:'chat',scope:'sample',policy:'adaptive',
+            tokens:window,attempts:2},()=>key(session))
+          const result=await dialogs.ask(session,action,async messages=>(await invoke(messages,{})).content,{window})
+          const row={...result,routing:logs}
           console.log(JSON.stringify(row, null, 2))
           if (!terminal) rows.push(row)
         } else console.log('请使用菜单中的命令')
@@ -92,7 +96,7 @@ async function run() {
       terminal?.close()
     }
     if (!terminal) writeFileSync('.local/chat.json',
-      JSON.stringify({ card, build, readyMs, window, version: 'chat-v2', demo: 'A1 → A2 → B1 → 清空 A1', rows }, null, 2))
+      JSON.stringify({ card, build, readyMs, window, version: 'chat-v3', demo: 'A1 → A2 → B1 → 清空 A1', rows }, null, 2))
   })
 }
 

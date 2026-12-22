@@ -66,7 +66,7 @@ export function traceBook(mode) {
     const root=begin(task,'draft')
     const context=trace.setSpanContext(ROOT_CONTEXT,root.spanContext())
     if(books.size===32) books.delete(books.keys().next().value)
-    books.set(task,{context,rows:[],partial:false})
+    books.set(task,{context,rows:[],attempts:[],partial:false})
     const wait=begin(task,'waiting',context)
     // 单企业内的生成按登记顺序排队。始终释放下一项，失败仍返回原调用方。
     const previous=tail
@@ -88,11 +88,18 @@ export function traceBook(mode) {
     if(!book) return action()
     return measured(task,name,book.context,action,null,true)
   }
+  function attempt(task,event) {
+    const book=books.get(task)
+    if(!book) return
+    const {kind,policy,profile,window,cap,measured,ms,input,output,status,externalBill,simulated}=event
+    book.attempts.push({kind,policy,profile,window,cap,measured,ms,input,output,status,externalBill,simulated})
+    if(book.attempts.length>32) {book.attempts.shift();book.partial=true}
+  }
   async function read(task) {
     await provider.forceFlush()
     collect()
     const book=books.get(task)
-    return {task,partial:!!book?.partial,rows:book?.rows.toSorted((a,b)=>a.start-b.start)??[]}
+    return {task,attempts:book?.attempts.slice()??[],partial:!!book?.partial,rows:book?.rows.toSorted((a,b)=>a.start-b.start)??[]}
   }
-  return {dispatch,related,read,close:()=>provider.shutdown()}
+  return {dispatch,related,read,attempt,close:()=>provider.shutdown()}
 }

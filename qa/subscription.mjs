@@ -91,10 +91,18 @@ await withModel(card,async(readyMs,pid)=>{
         .map(table=>db.prepare('SELECT count(*) n FROM '+table).get().n)
       assert.deepEqual(counts,[2,2,1,1,1,0,0])
       assert.equal(calls.length,2)
+      const traced=await request(site,author.token,'tasks/'+task+'/trace')
+      assert.equal(traced.status,200)
+      const {rows,attempts}=traced.body
+      assert.equal(attempts.length,2)
+      assert.ok(attempts.every((r,i)=>r.kind==='weekly'&&r.status==='complete'&&r.policy==='adaptive'&&
+        r.input===calls[i].result.usage.prompt_tokens&&r.output===calls[i].result.usage.completion_tokens))
+      assert.equal((await request(site,member.token,'tasks/'+task+'/trace')).status,404)
+      const routing={task,traceId:rows[0].traceId,attempts}
       assert.deepEqual(errors,[])
       await author.panel.screenshot({path:'.local/friday.png'})
       const peak=process.platform==='win32'||process.platform==='linux'?peakBytes(pid):null
-      const proof={events,queued,ready,counts,reminders,before,pref,after,other:denied.status}
+      const proof={routing,events,queued,ready,counts,reminders,before,pref,after,other:denied.status}
       writeFileSync('.local/subscription.json',JSON.stringify({card,build,window,templateHash,readyMs,peak,calls,proof},null,2))
       console.log('SUBSCRIPTION PASS',counts.join(','),denied.status,calls.length)
     } finally {await browser.close()}
