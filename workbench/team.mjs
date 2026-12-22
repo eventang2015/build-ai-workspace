@@ -13,6 +13,8 @@ import { fixed } from '../lessons/046/sample.mjs'
 import { withModel } from '../scripts/session.ts'
 import { selectModel } from '../scripts/local.ts'
 
+import { initEditions,freezeReport,openEdition } from '../src/editions.ts'
+import { exportWord } from './word.mjs'
 import { stream } from './stream.mjs'
 import { cancel } from '../src/progress.ts'
 const service=Symbol('team')
@@ -67,6 +69,20 @@ class TeamController {
   cancel(req) {
     return respond(()=>cancel(this.workspace(),bearer(req),req.params.id))
   }
+  freeze(req) {
+    return respond(()=>freezeReport(this.workspace(),bearer(req),req.params.id,req.body))
+  }
+  edition(req) {
+    return respond(()=>openEdition(this.workspace(),bearer(req),req.params.id,4))
+  }
+  word(req,res) {
+    return respond(async()=>{
+      const bytes=await exportWord(this.workspace(),bearer(req),req.params.id,4)
+      res.setHeader('Content-Type','application/vnd.openxmlformats-officedocument.wordprocessingml.document')
+      res.setHeader('Content-Disposition','attachment; filename="PAY-v4.docx"')
+      res.send(bytes)
+    })
+  }
   home(req) {
     return respond(()=>projectView(this.workspace(),bearer(req),req.params.project))
   }
@@ -92,14 +108,23 @@ class TeamController {
     })
   }
   read(req) {
-    return respond(()=>readTask(this.team.db,bearer(req),req.params.id))
+    return respond(()=>{
+      const {db,encode}=this.team
+      const token=bearer(req)
+      const task=readTask(db,token,req.params.id)
+      if(encode && task.draft && db.prepare('SELECT 1 FROM editions WHERE task=? AND version=4').get(task.id))
+        task.draft.frozen=openEdition(db,token,task.id,4)
+      return task
+    })
   }
 }
 
 Inject(service)(TeamController,undefined,0)
 const proto=TeamController.prototype
 Res()(proto,'events',1)
+Res()(proto,'word',1)
 for(const [name,route] of [['login',Post('login')],['logout',Post('logout')],
+  ['freeze',Post('tasks/:id/v4')],['edition',Get('tasks/:id/v4')],['word',Get('tasks/:id/v4/word')],
   ['start',Post('jobs')],['events',Get('jobs/:id/events')],['cancel',Post('jobs/:id/cancel')],
   ['create',Post('tasks')],['read',Get('tasks/:id')],
   ['home',Get('projects/:project')],['file',Get('projects/:project/files/:id')],
@@ -113,7 +138,10 @@ export async function startTeam(path,engine,options={}) {
   const {encode,assets}=options
   const db=openTeam(path,encode?openVectors:undefined)
   try {
-    if(encode) await prepareFiles(db,encode)
+    if(encode) {
+      initEditions(db)
+      await prepareFiles(db,encode)
+    }
     const submit=taskService(db,engine,encode)
     const connections=new Set()
     const pending=new Set()

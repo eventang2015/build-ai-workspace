@@ -1,4 +1,5 @@
 import {useState,useEffect,useRef} from 'react'
+import {Edition} from './edition.jsx'
 import {subscribe} from './stream.mjs'
 import {createRoot} from 'react-dom/client'
 
@@ -211,6 +212,7 @@ function Project({project,session,setProject}) {
             </svg><h3>从选择资料开始</h3>
             <p>周报会核对本期事件、阻塞与延期记录。<br/>补充资料仅使用本次勾选的文件。</p></div>}
         </section>
+        {draft?.citations&&<Edition key={draft.taskId} {...{draft,busy,run,api,session}}/>}
         <section><div className="row"><h2>已保存的私稿</h2><small>{view.drafts.length} 份</small></div>
           {!view.drafts.length?<p>生成后可在这里重新打开。</p>:view.drafts.map(d=>
             <button key={d.id} disabled={!!busy} className="draft" onClick={()=>reopen(d.id)}>

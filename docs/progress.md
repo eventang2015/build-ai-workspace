@@ -55,6 +55,13 @@
 | [lesson-046](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-046.zip) | `fbf81dd1e591fcee27485d11fafc2e34da657460` | 通过 | 一致 | 173 测试、两端固定响应与六次真实生成、偏好恢复、非法项目零生成及覆盖回归通过 |
 | [lesson-047](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-047.zip) | `baf092cee12cab9bada1d3411377c9e7a6b8591d` | 通过 | 一致 | 177 测试、真实 CPU Qwen 与固定响应各八次并发，一任务一私稿，重启复查及越权阻断通过 |
 | [lesson-048](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-048.zip) | `3b1965e1fa3903b50c1964332e46020d7f88d52e` | 通过 | 一致 | 181 测试通过。首次键盘登录超时，同一下载副本原样复测通过，真实 BGE、CPU Qwen、Edge 选材和刷新换人均通过 |
+| [lesson-049](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-049.zip) | `2349c0bc30fdcaa52191454fa664ab1074f51bc0` | 通过 | 一致 | 183 测试和两项分块实验通过，Edge、BGE 与 CPU Qwen 三轮断线、关页、取消共两份稿，选材与换人回归通过 |
+
+## [050 冻结五段私稿并从同一版本导出 Word](../lessons/050/README.md) · lesson-050
+
+- 前置 016、044、049。原理区分证据快照、冻结内容与文档。技术用 SQLite、React、DOCX 和 XML，工程复查权限与实际段落，产品可冻结、重开和导出。个人项目迁移至门店签收。
+- Windows x64 / Node 24.21.0。186 测试、两项分块实验、接口、幂等和工单等回归通过。Edge 实测上传、BGE 编码、Qwen 两次原答均通过。冻结稿与文件读回、独立渲染 21 段一致，五条引文齐全，交付 12 项。授权移除时不返回附件，打包期间撤权同样拒绝。
+- 应用层限制外连，付费 API 费用 0。LibreOffice 不可用，实测 docx-preview。桌面 Word、物理断网、低配、真人和生产待验。下一课按六位接收人的共同权限重建。
 
 ## [049 用 SSE 观察周报生成并处理断线取消](../lessons/049/README.md) · lesson-049
 

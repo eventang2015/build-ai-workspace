@@ -81,3 +81,10 @@ dialog pre {padding:14px;border-radius:8px;background:#f6f7fb}
 .progress li {padding:5px 9px;border:1px solid var(--line);border-radius:7px;font-size:14px;background:white;color:#4e5570}
 .progress li:last-child {background:#5140c9;color:white;border-color:#5140c9}
 .progress p {margin-top:12px}
+
+.freeze p,.freeze label,.edition p {display:block;margin:8px 0}
+.freeze input {display:block;width:100%;margin:6px 0 16px;color:inherit;font:inherit;padding:12px;border-radius:8px;border:1px solid #babfd3}
+.edition .block p {font-size:16px;color:inherit}
+.edition h3 {color:#4937ad}
+.edition .ref {font-size:14px}
+.edition .row {border-bottom:1px solid var(--line);padding-bottom:12px}

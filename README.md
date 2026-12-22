@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [049 用 SSE 观察周报生成并处理断线取消](lessons/049/README.md)**
+**当前快照 · [050 冻结五段私稿并从同一版本导出 Word](lessons/050/README.md)**
 
-选择林和 retention.md，在生成过程中断开进度再连接，另做一次关页与一次取消，核对私稿数。
+在工作台生成私稿，填写来源说明并冻结 v4。刷新后重开同一份稿件，下载 Word 并核对五段、完整引文和摘要。
 
 在完整快照根目录使用 [Node 24](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 和 [031](lessons/031/README.md) 准备 CPU 模型或导入资源。工作台依赖、手动试用与浏览器复验见本课。
 
@@ -22,10 +22,11 @@ npm run team:check -- --fixed
 npm run workspace
 ```
 
-打开终端打印的地址。用 Ctrl+C 停止自己启动的服务。有本机 Edge 时运行 `npm ci --prefix qa --ignore-scripts`，再依次执行 `node qa/progress.mjs`、`node --test qa/frames.test.mjs` 和 `node qa/workspace.mjs`。
+打开终端打印的地址，用林的身份上传 [release.md](lessons/048/release.md)，只勾选该文件。用 Ctrl+C 停止本次服务。有 Edge 时可运行 `npm ci --prefix qa --ignore-scripts` 和 `node qa/word.mjs` 做完整实测。
 
 ## 选课与下载
 
+- [050 冻结五段私稿并从同一版本导出 Word](lessons/050/README.md)
 - [049 用 SSE 观察周报生成并处理断线取消](lessons/049/README.md)
 - [048 从只读页面到可以选资料的 React 工作台](lessons/048/README.md)
 - [047 在 SQLite 中保存会话、任务和幂等请求](lessons/047/README.md)
