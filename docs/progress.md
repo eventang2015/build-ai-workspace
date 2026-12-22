@@ -81,6 +81,13 @@
 | [lesson-072](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-072.zip) | `584babedf3948cad6427b7b5683acaf6d11c7fae` | 通过 | 一致 | 239 根测试。两个进程执行三个任务，重复申请合并，执行重叠且并发上限为二。停队列后逐项读回，重启与六人收件通过 |
 | [lesson-073](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-073.zip) | `e58a04b9c34da531f2f9b0702f0372557c8d771b` | 通过 | 一致 | 241 根测试。GitHub ZIP 首轮在预定终止前续期失败，第二项零成果零回执。重新下载同一标签，暂停、终止、接管、旧提交拒绝及全套回归通过 |
 | [lesson-074](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-074.zip) | `4d4d755d45d18e028cb287e33b2d7ace7dcc10dd` | 通过 | 一致 | 244 根测试。五项任务九次工具调用，两次取消无交付，持续失败恢复后全库两张阅读版回执。重启与六人收件通过 |
+| [lesson-075](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-075.zip) | `612204e7c30031bdb2565f3d6c51190af5b3c155` | 通过 | 一致 | 246 根测试。两个进程恢复两项等待，测试时钟跨 17 小时，旧信号拒绝，新信号重送只产生一次批准和交付，未批准任务仍被拒 |
+
+## [076 用事务发件箱补发遗漏的事件](../lessons/076/README.md) · lesson-076
+
+- 前置 047、058、068。原理是至少一次投递，技术用事务发件箱与独立消费库，工程按事件去重并按版本防倒序。产品在撤回时立即拒绝原链接。个人项目保留两边的回执与写入次数。
+- [实测](../lessons/076/observed.json)五轮待投数为 1、1、0、0、0。丢回执重投复用原消费回执，状态只写一次。倒序时旧发布记为 stale，原链接返回 403。Qwen 原答本批完成 2 项、PAY-103 阻塞、周首次完成 12 项。未发外部消息，PostgreSQL 与 BullMQ 扩展待验。
+- 根测试 248 项、分块测试两项、本地身份测试两项通过。Edge 145.0.3800.82 在隔离教学库的工作台回归完成两份文档的权限隔离、偏好与遗忘、Word 读回（11,341 字节）。重启后原回执仍只有一张，六位接收人读到同版，访客被拒，恢复未再请求模型。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。下一课比较直接恢复审批和用队列重试交付。
 
 ## [075 跨天审批恢复与 Temporal 的执行历史](../lessons/075/README.md) · lesson-075
 

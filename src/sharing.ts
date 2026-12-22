@@ -1,3 +1,4 @@
+import { initOutbox,registerLink } from './outbox.ts'
 import { requireAccess,permits } from './access.ts'
 import type { Encode } from './revisions.ts'
 import { consistent } from './correction.ts'
@@ -40,6 +41,7 @@ export function initSharing(db:DatabaseSync) {
   })
   initReviews(db)
   initApprovals(db)
+  initOutbox(db)
 }
 
 function accessible(db:DatabaseSync,user:string,project:string,ref:Reference) {
@@ -122,6 +124,7 @@ export function deliver(db:DatabaseSync,token:string,task:string,input:unknown,v
     const created=db.prepare(`INSERT INTO deliveries VALUES(?,?,?,?,?,?)
       ON CONFLICT(task,version,audience) DO NOTHING`).run(id,task,version,decision.digest,audience,Date.now())
     if(created.changes) {
+      registerLink(db,id)
       db.prepare('INSERT INTO delivery_approval VALUES(?,?)').run(id,decision.approval)
       const add=db.prepare('INSERT INTO inbox VALUES(?,?)')
       for(const user of recipients) add.run(id,user)
@@ -146,6 +149,7 @@ export function receivedBy(db:DatabaseSync,user:string,id:string) {
       JOIN editions e ON e.task=d.task AND e.version=d.version
       WHERE i.user=? AND d.id=?`).get(user,id)
     if(!row) throw new MissingTask()
+    if(!db.prepare('SELECT 1 FROM delivery_links WHERE delivery=? AND revision=1').get(id)) throw new ReportDenied()
     const payload=String(row.payload)
     const item=JSON.parse(payload) as Edition
     if(item.project!==project || item.task!==row.task || item.version!==row.version || row.digest!==row.expected ||

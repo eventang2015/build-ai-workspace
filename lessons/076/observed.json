@@ -1,0 +1,122 @@
+{
+  "stages": [
+    {
+      "mode": "before",
+      "pid": 37748,
+      "consumer": 18180,
+      "results": [],
+      "waiting": 1,
+      "seen": [],
+      "current": null
+    },
+    {
+      "mode": "after",
+      "pid": 6124,
+      "consumer": 34584,
+      "results": [
+        {
+          "id": "64f66c17-08e3-4f1e-9d51-5e72ae0ce287",
+          "receipt": "1065b5da-8904-4588-9953-4141138c6c1e",
+          "state": "applied"
+        }
+      ],
+      "waiting": 1,
+      "seen": [
+        {
+          "revision": 1,
+          "receipt": "1065b5da-8904-4588-9953-4141138c6c1e",
+          "applied": 1
+        }
+      ],
+      "current": {
+        "revision": 1,
+        "active": 1,
+        "writes": 1
+      }
+    },
+    {
+      "mode": "drain",
+      "pid": 33740,
+      "consumer": 3524,
+      "results": [
+        {
+          "id": "64f66c17-08e3-4f1e-9d51-5e72ae0ce287",
+          "receipt": "1065b5da-8904-4588-9953-4141138c6c1e",
+          "state": "duplicate"
+        }
+      ],
+      "waiting": 0,
+      "seen": [
+        {
+          "revision": 1,
+          "receipt": "1065b5da-8904-4588-9953-4141138c6c1e",
+          "applied": 1
+        }
+      ],
+      "current": {
+        "revision": 1,
+        "active": 1,
+        "writes": 1
+      }
+    },
+    {
+      "mode": "loop",
+      "pid": 33060,
+      "consumer": 31228,
+      "results": [],
+      "waiting": 0,
+      "seen": [
+        {
+          "revision": 1,
+          "receipt": "1065b5da-8904-4588-9953-4141138c6c1e",
+          "applied": 1
+        },
+        {
+          "revision": 2,
+          "receipt": "3a8639d3-78f7-485e-8c23-f41a81e5aca6",
+          "applied": 1
+        }
+      ],
+      "current": {
+        "revision": 2,
+        "active": 0,
+        "writes": 2
+      }
+    },
+    {
+      "mode": "reverse",
+      "pid": 17572,
+      "consumer": 37588,
+      "results": [
+        {
+          "id": "b43640fc-d7ce-4b02-a956-8dba330e263c",
+          "receipt": "5a8409f6-71aa-4258-8b1b-ca260a6aa630",
+          "state": "applied"
+        },
+        {
+          "id": "64f66c17-08e3-4f1e-9d51-5e72ae0ce287",
+          "receipt": "641135a7-8ccb-4b79-9a7a-42002a24e249",
+          "state": "stale"
+        }
+      ],
+      "waiting": 0,
+      "seen": [
+        {
+          "revision": 2,
+          "receipt": "5a8409f6-71aa-4258-8b1b-ca260a6aa630",
+          "applied": 1
+        },
+        {
+          "revision": 1,
+          "receipt": "641135a7-8ccb-4b79-9a7a-42002a24e249",
+          "applied": 0
+        }
+      ],
+      "current": {
+        "revision": 2,
+        "active": 0,
+        "writes": 1
+      }
+    }
+  ]
+}

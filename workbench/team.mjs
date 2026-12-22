@@ -222,6 +222,7 @@ class TeamController {
       const db=this.workspace()
       const {user}=member(db,bearer(req),'PAY')
       return db.prepare(`SELECT d.id,d.version FROM deliveries d JOIN inbox i ON d.id=i.delivery
+        JOIN delivery_links l ON l.delivery=d.id AND l.revision=1
         WHERE i.user=? ORDER BY d.created DESC`).all(user)
     })
   }

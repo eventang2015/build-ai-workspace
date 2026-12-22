@@ -1,3 +1,4 @@
+import { launchRelay } from './relay-start.mjs'
 import { startWorkers } from './workers.mjs'
 import { tenants } from './identity.mjs'
 import { readFileSync } from 'node:fs'
@@ -52,7 +53,10 @@ export async function organizations(files,engine=local,encoderFactory=openEncode
         encode:encoder.encode,assets:await assets(tenant),tenant
       })
     }
-    if(dispatch) for(const tenant of Object.keys(tenants)) pools.push(await startWorkers(files[tenant]))
+    if(dispatch) for(const tenant of Object.keys(tenants)) {
+      pools.push(await startWorkers(files[tenant]))
+      pools.push(launchRelay(files[tenant],files[tenant]+'.notifications.sqlite'))
+    }
     return {sites,close}
   } catch(e) {await close();throw e}
 }
