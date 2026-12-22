@@ -1,27 +1,26 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [039 用同一组记忆对照自研模块与 Hindsight](lessons/039/README.md)**
+**当前快照 · [040 上下文工程如何处理互相矛盾的信息](lessons/040/README.md)**
 
-在两个本地记忆库查询个人偏好和冲突纪要。区分原始命中与宿主采用，复验撤权和遗忘。
+同一份周报里，工单、聊天、纪要和个人偏好各自能决定什么？先读发送前的依据清单，再核对四份真实原答。
 
-在完整 ZIP 根目录使用 [Node.js 24 和 npm](lessons/001/README.md#install)。首次联网安装，按 [031](lessons/031/README.md) 准备和校验 BGE 或导入离线资源。无需旧库、独显或密钥。
+完整 ZIP 解压后，在根目录使用 [Node.js 24](lessons/001/README.md#install)，按 [006](lessons/006/README.md) 准备本机 Qwen 或导入离线资源。无需旧库、独显或密钥。
 
 ```sh
 npm ci
-npm ci --prefix encoder --ignore-scripts
-npm run encoder:prepare
-npm test
+npm run models:prepare
 node lessons/000/check.mjs
+npm test
 npm run demo -- --model mock
-npm run vector -- doctor
-npm run banks
 npm run pay -- --ticket PAY-103
+npm run context
 ```
 
-看到 BANK PASS 后检查未授权读取与撤销后采用均为 0。Hindsight 扩展没有配套实测记录，按待核对显示。默认不启动外部服务。
+预期 CONTEXT PASS 4。重复运行时重建内存库。第二轮原答通过 2/4，最终周报保留两份同级冲突依据，标为待核实。
 
 ## 选课与下载
 
+- [040 上下文工程如何处理互相矛盾的信息](lessons/040/README.md)
 - [039 用同一组记忆对照自研模块与 Hindsight](lessons/039/README.md)
 - [038 让语义记忆召回尊重项目与有效期](lessons/038/README.md)
 - [037 从自然语言提取并更新可撤销的偏好](lessons/037/README.md)

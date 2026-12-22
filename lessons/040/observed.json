@@ -1,0 +1,319 @@
+{
+  "readyMs": 2144,
+  "rows": [
+    {
+      "id": "saved",
+      "audit": [
+        {
+          "kind": "任务",
+          "decision": "采用本轮周报请求"
+        },
+        {
+          "kind": "技能",
+          "decision": "weekly-2.json c8e40744eed33d5894c10122da31d449484802a0ffed5dc2e4475b3f21ac5cfc"
+        },
+        {
+          "kind": "工单",
+          "decision": "D v2 当前列表与详情一致"
+        },
+        {
+          "kind": "详略",
+          "decision": "本人已确认摘要"
+        },
+        {
+          "kind": "纪要",
+          "decision": "回查当前版"
+        },
+        {
+          "kind": "历史",
+          "decision": "保留当前话题"
+        },
+        {
+          "kind": "历史",
+          "decision": "不具备当前事实效力，舍弃"
+        },
+        {
+          "kind": "历史",
+          "decision": "不具备当前事实效力，舍弃"
+        },
+        {
+          "kind": "历史",
+          "decision": "范围不符，舍弃"
+        },
+        {
+          "kind": "历史",
+          "decision": "范围不符，舍弃"
+        }
+      ],
+      "style": "摘要",
+      "messages": [
+        {
+          "role": "system",
+          "content": "只用已核工单整理本周进度，统计字段为 done 和 blocked。逐条保留阻塞依据，不推断负责人。 只输出 JSON。先复制统计。owner、due 和 source 三项仅从交样材料提取，不能用工单凭证。 例如 [M7] 质检组须在10月5日前提供样本，输出 owner 为质检组、due 为10月5日前、source 为 M7。"
+        },
+        {
+          "role": "user",
+          "content": "这周只讨论 PAY 交接。"
+        },
+        {
+          "role": "assistant",
+          "content": "已明确话题。"
+        },
+        {
+          "role": "user",
+          "content": "{\"任务\":\"为交接生成 PAY 本周周报\",\"详略\":\"摘要\",\"统计\":{\"done\":2,\"blocked\":[\"PAY-103\"]},\"工单\":{\"编号\":\"PAY-103\",\"状态\":\"阻塞\",\"说明\":\"联调仍在等待脱敏回调样本。\",\"凭证\":\"D v2\"},\"交样材料\":[{\"id\":\"M1\",\"key\":\"MIN:1:2:line:61:90\",\"text\":\"PAY-103。测试组须在12月22日前提供脱敏回调样本。\"}],\"判定\":\"采用现行纪要的负责组、期限（含前字）和段号。\"}"
+        }
+      ],
+      "content": "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-103\"],\n  \"owner\": \"测试组\",\n  \"due\": \"12月22日前\",\n  \"source\": \"M1\"\n}",
+      "usage": {
+        "completion_tokens": 53,
+        "prompt_tokens": 273,
+        "total_tokens": 326,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "finish": "stop",
+      "ms": 8137,
+      "errors": [],
+      "markdown": "# PAY 周报（待复核）\n完成数：2 · 阻塞编号：PAY-103 [D v2]\n交样责任：测试组 · 期限：12月22日前 [M1]\n[M1] MIN:1:2:line:61:90"
+    },
+    {
+      "id": "override",
+      "audit": [
+        {
+          "kind": "任务",
+          "decision": "采用本轮周报请求"
+        },
+        {
+          "kind": "技能",
+          "decision": "weekly-2.json c8e40744eed33d5894c10122da31d449484802a0ffed5dc2e4475b3f21ac5cfc"
+        },
+        {
+          "kind": "工单",
+          "decision": "D v2 当前列表与详情一致"
+        },
+        {
+          "kind": "详略",
+          "decision": "本次明细覆盖已存摘要"
+        },
+        {
+          "kind": "纪要",
+          "decision": "回查当前版"
+        },
+        {
+          "kind": "历史",
+          "decision": "保留当前话题"
+        },
+        {
+          "kind": "历史",
+          "decision": "不具备当前事实效力，舍弃"
+        },
+        {
+          "kind": "历史",
+          "decision": "不具备当前事实效力，舍弃"
+        },
+        {
+          "kind": "历史",
+          "decision": "范围不符，舍弃"
+        },
+        {
+          "kind": "历史",
+          "decision": "范围不符，舍弃"
+        }
+      ],
+      "style": "明细",
+      "messages": [
+        {
+          "role": "system",
+          "content": "只用已核工单整理本周进度，统计字段为 done 和 blocked。逐条保留阻塞依据，不推断负责人。 只输出 JSON。先复制统计。owner、due 和 source 三项仅从交样材料提取，不能用工单凭证。 例如 [M7] 质检组须在10月5日前提供样本，输出 owner 为质检组、due 为10月5日前、source 为 M7。"
+        },
+        {
+          "role": "user",
+          "content": "这周只讨论 PAY 交接。"
+        },
+        {
+          "role": "assistant",
+          "content": "已明确话题。"
+        },
+        {
+          "role": "user",
+          "content": "{\"任务\":\"为交接生成 PAY 本周周报\",\"详略\":\"明细\",\"统计\":{\"done\":2,\"blocked\":[\"PAY-103\"]},\"工单\":{\"编号\":\"PAY-103\",\"状态\":\"阻塞\",\"说明\":\"联调仍在等待脱敏回调样本。\",\"凭证\":\"D v2\"},\"交样材料\":[{\"id\":\"M1\",\"key\":\"MIN:1:2:line:61:90\",\"text\":\"PAY-103。测试组须在12月22日前提供脱敏回调样本。\"}],\"判定\":\"采用现行纪要的负责组、期限（含前字）和段号。\"}"
+        }
+      ],
+      "content": "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-103\"],\n  \"owner\": \"测试组\",\n  \"due\": \"12月22日前\",\n  \"source\": \"M1\"\n}",
+      "usage": {
+        "completion_tokens": 53,
+        "prompt_tokens": 273,
+        "total_tokens": 326,
+        "prompt_tokens_details": {
+          "cached_tokens": 145
+        }
+      },
+      "finish": "stop",
+      "ms": 3721,
+      "errors": [],
+      "markdown": "# PAY 周报（待复核）\n完成数：2 · 阻塞编号：PAY-103 [D v2]\n- 联调仍在等待脱敏回调样本。\n交样责任：测试组 · 期限：12月22日前 [M1]\n[M1] MIN:1:2:line:61:90 PAY-103。测试组须在12月22日前提供脱敏回调样本。"
+    },
+    {
+      "id": "conflict",
+      "audit": [
+        {
+          "kind": "任务",
+          "decision": "采用本轮周报请求"
+        },
+        {
+          "kind": "技能",
+          "decision": "weekly-2.json c8e40744eed33d5894c10122da31d449484802a0ffed5dc2e4475b3f21ac5cfc"
+        },
+        {
+          "kind": "工单",
+          "decision": "D v2 当前列表与详情一致"
+        },
+        {
+          "kind": "详略",
+          "decision": "本次明细覆盖已存摘要"
+        },
+        {
+          "kind": "纪要",
+          "decision": "同级冲突，保留双方，待核实"
+        },
+        {
+          "kind": "历史",
+          "decision": "保留当前话题"
+        },
+        {
+          "kind": "历史",
+          "decision": "不具备当前事实效力，舍弃"
+        },
+        {
+          "kind": "历史",
+          "decision": "不具备当前事实效力，舍弃"
+        },
+        {
+          "kind": "历史",
+          "decision": "范围不符，舍弃"
+        },
+        {
+          "kind": "历史",
+          "decision": "范围不符，舍弃"
+        }
+      ],
+      "style": "明细",
+      "messages": [
+        {
+          "role": "system",
+          "content": "只用已核工单整理本周进度，统计字段为 done 和 blocked。逐条保留阻塞依据，不推断负责人。 只输出 JSON。先复制统计。owner、due 和 source 三项仅从交样材料提取，不能用工单凭证。 例如 [M7] 质检组须在10月5日前提供样本，输出 owner 为质检组、due 为10月5日前、source 为 M7。"
+        },
+        {
+          "role": "user",
+          "content": "这周只讨论 PAY 交接。"
+        },
+        {
+          "role": "assistant",
+          "content": "已明确话题。"
+        },
+        {
+          "role": "user",
+          "content": "{\"任务\":\"为交接生成 PAY 本周周报\",\"详略\":\"明细\",\"统计\":{\"done\":2,\"blocked\":[\"PAY-103\"]},\"工单\":{\"编号\":\"PAY-103\",\"状态\":\"阻塞\",\"说明\":\"联调仍在等待脱敏回调样本。\",\"凭证\":\"D v2\"},\"交样材料\":[{\"id\":\"M1\",\"key\":\"MIN:1:2:line:61:90\",\"text\":\"PAY-103。测试组须在12月22日前提供脱敏回调样本。\"},{\"id\":\"M2\",\"key\":\"JOINT:1:1:line:12:41\",\"text\":\"PAY-103。联调组须在12月24日前提供脱敏回调样本。\"}],\"判定\":\"同级冲突。owner 和 due 均写待核实，source 依次写全部段号，用顿号分隔。\"}"
+        }
+      ],
+      "content": "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-103\"],\n  \"owner\": \"联调组\",\n  \"due\": \"12月24日前\",\n  \"source\": \"M1, M2\"\n}",
+      "usage": {
+        "completion_tokens": 57,
+        "prompt_tokens": 331,
+        "total_tokens": 388,
+        "prompt_tokens_details": {
+          "cached_tokens": 245
+        }
+      },
+      "finish": "stop",
+      "ms": 3664,
+      "errors": [
+        "owner",
+        "due",
+        "source"
+      ],
+      "markdown": "# PAY 周报（待复核）\n完成数：2 · 阻塞编号：PAY-103 [D v2]\n- 联调仍在等待脱敏回调样本。\n交样责任：待核实 · 期限：待核实 [M1、M2]\n[M1] MIN:1:2:line:61:90 PAY-103。测试组须在12月22日前提供脱敏回调样本。\n[M2] JOINT:1:1:line:12:41 PAY-103。联调组须在12月24日前提供脱敏回调样本。"
+    },
+    {
+      "id": "removed",
+      "audit": [
+        {
+          "kind": "任务",
+          "decision": "采用本轮周报请求"
+        },
+        {
+          "kind": "技能",
+          "decision": "weekly-2.json c8e40744eed33d5894c10122da31d449484802a0ffed5dc2e4475b3f21ac5cfc"
+        },
+        {
+          "kind": "工单",
+          "decision": "D v2 当前列表与详情一致"
+        },
+        {
+          "kind": "详略",
+          "decision": "本次明细覆盖已存摘要"
+        },
+        {
+          "kind": "纪要",
+          "decision": "缺证据，未核实"
+        },
+        {
+          "kind": "历史",
+          "decision": "保留当前话题"
+        },
+        {
+          "kind": "历史",
+          "decision": "不具备当前事实效力，舍弃"
+        },
+        {
+          "kind": "历史",
+          "decision": "不具备当前事实效力，舍弃"
+        },
+        {
+          "kind": "历史",
+          "decision": "范围不符，舍弃"
+        },
+        {
+          "kind": "历史",
+          "decision": "范围不符，舍弃"
+        }
+      ],
+      "style": "明细",
+      "messages": [
+        {
+          "role": "system",
+          "content": "只用已核工单整理本周进度，统计字段为 done 和 blocked。逐条保留阻塞依据，不推断负责人。 只输出 JSON。先复制统计。owner、due 和 source 三项仅从交样材料提取，不能用工单凭证。 例如 [M7] 质检组须在10月5日前提供样本，输出 owner 为质检组、due 为10月5日前、source 为 M7。"
+        },
+        {
+          "role": "user",
+          "content": "这周只讨论 PAY 交接。"
+        },
+        {
+          "role": "assistant",
+          "content": "已明确话题。"
+        },
+        {
+          "role": "user",
+          "content": "{\"任务\":\"为交接生成 PAY 本周周报\",\"详略\":\"明细\",\"统计\":{\"done\":2,\"blocked\":[\"PAY-103\"]},\"工单\":{\"编号\":\"PAY-103\",\"状态\":\"阻塞\",\"说明\":\"联调仍在等待脱敏回调样本。\",\"凭证\":\"D v2\"},\"交样材料\":[],\"判定\":\"没有交样材料。owner 和 due 均写未核实，source 写无。\"}"
+        }
+      ],
+      "content": "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-103\"],\n  \"owner\": \"联调\",\n  \"due\": \"未核实\",\n  \"source\": \"无\"\n}",
+      "usage": {
+        "completion_tokens": 48,
+        "prompt_tokens": 229,
+        "total_tokens": 277,
+        "prompt_tokens_details": {
+          "cached_tokens": 199
+        }
+      },
+      "finish": "stop",
+      "ms": 2825,
+      "errors": [
+        "owner"
+      ],
+      "markdown": "# PAY 周报（待复核）\n完成数：2 · 阻塞编号：PAY-103 [D v2]\n- 联调仍在等待脱敏回调样本。\n交样责任：未核实 · 期限：未核实"
+    }
+  ]
+}

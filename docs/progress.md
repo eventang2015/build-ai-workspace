@@ -45,6 +45,13 @@
 | [lesson-036](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-036.zip) | `53ad43a01dec57e2e51e834cbbb55a0a200f0529` | 通过 | 一致 | 130 测试、空库重建、五份 PAY 与一份 OPS 比较、初版纪要回查和工具回归通过 |
 | [lesson-037](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-037.zip) | `2453ab90e7731410835b93c2ab9354a746478776` | 通过 | 一致 | 135 测试、真实六步分类、跨进程保存摘要与遗忘后生成明细、工具回归通过 |
 | [lesson-038](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-038.zip) | `d3a8117a5203e7be7e915f3678a9c6612bb4ad6c` | 通过 | 一致 | 140 测试、CPU 语义召回、真实补充消息、撤权与遗忘重放、工单回归通过 |
+| [lesson-039](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-039.zip) | `080d42779059cb6915fc4a0ce1862d95e31aa34a` | 通过 | 一致 | 145 测试、本地两库三题、未授权零读取和撤权遗忘复查通过，外部服务待验 |
+
+## [040 上下文工程如何处理互相矛盾的信息](../lessons/040/README.md) · lesson-040
+
+- 前置 023、035、038。原理按字段判断权威来源。技术装配技能、历史、当前工具数据、纪要和偏好。工程发送与交付前复查。产品交接周报保留双引文，个人项目判断客服退款与审批冲突。
+- Windows x64 / Node 24.21.0，149 项测试通过。真实本机 Qwen 两轮各四次。首轮引文误用工单 D，第二轮单一依据两题通过，冲突和无材料各一题失败。程序单独交付四份合格周报，工单 D v2 在所有演练中仍为阻塞。基础工具 D v1 与模拟周报回归通过。
+- 应用层限制外连，付费 API 费用 0。整机断网、峰值、低配、真人和生产并发待验。下一课测量上下文预算并验证第六篇。
 
 ## [039 用同一组记忆对照自研模块与 Hindsight](../lessons/039/README.md) · lesson-039
 

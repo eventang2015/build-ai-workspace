@@ -1,0 +1,10 @@
+{
+  "update":{"id":"PAY-103","source":"D","version":2,"note":"联调仍在等待脱敏回调样本。"},
+  "history":[
+    {"user":"林","project":"PAY","kind":"topic","text":"这周只讨论 PAY 交接。"},
+    {"user":"林","project":"PAY","kind":"guess","text":"PAY-103 已经完成了。"},
+    {"user":"林","project":"PAY","kind":"cached","text":"D v1，脱敏回调样本已延期。"},
+    {"user":"林","project":"OPS","kind":"format","text":"请保留运维明细。"},
+    {"user":"陈","project":"PAY","kind":"format","text":"请保留陈的全部记录。"}
+  ]
+}
