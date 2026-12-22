@@ -5,7 +5,7 @@ import { once } from 'node:events'
 import { join } from 'node:path'
 import { mkdirSync, mkdtempSync,readFileSync } from 'node:fs'
 
-export async function localSite(prefix) {
+export async function localSite(prefix,entry='./instance.mjs') {
   mkdirSync('.local',{recursive:true})
   const dir=mkdtempSync('.local/'+prefix+'-')
   const database=join(dir,'product.sqlite')
@@ -24,7 +24,7 @@ export async function localSite(prefix) {
 
   async function instance(phase,work) {
     const file=join(dir,phase+'.json')
-    const child=fork(new URL('./instance.mjs',import.meta.url),[database,file],{
+    const child=fork(new URL(entry,import.meta.url),[database,file],{
       env,execArgv:['--use-env-proxy'],windowsHide:true
     })
     const exit=once(child,'exit')

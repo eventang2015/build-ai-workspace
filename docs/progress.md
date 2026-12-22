@@ -69,6 +69,13 @@
 | [lesson-060](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-060.zip) | `d49b9a141e1f69666a65f2a2132628a1f4644d16` | 通过 | 一致 | 210 根测试、五项图测试。两组各暂停两份任务，重启后内存找回 0/2，SQLite 找回 2/2，仅第一份批准。跨项目拒绝，工作台重启与六人收件回归通过 |
 | [lesson-061](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-061.zip) | `d65942e1eaa5897a21cc822d67e3073de81f97f1` | 通过 | 一致 | 212 根测试、五项图测试。三进程重放只保留一个新版批准，撤权后三次拒绝，图恢复重试无新增批准，工作台重启与六人收件通过 |
 | [lesson-062](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-062.zip) | `59f737cc81ffbbcfdf8d7c7b57344af40e9d67c4` | 通过 | 一致 | 215 根测试。CPU 提议 ticket、minutes，两次单独批准后各读取一次，v5 获一次确认。重启与六人收件回归通过 |
+| [lesson-063](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-063.zip) | `de014f5729d94dc21642340eb03668fee570d897` | 通过 | 一致 | 218 根测试、四题与两份额外错稿，冲突和缺证均停止，程序拒绝两份错稿。重启和六人收件通过 |
+
+## [064 比较固定流程、单 Agent 和多 Agent](../lessons/064/README.md) · lesson-064
+
+- 前置 018、058、063。原理区分路线选择和分工，技术用相同 CPU 模型和冻结材料比较三条路径，工程用输入指纹配对、关键错误优先和模块隔离检查。产品采用单 Agent。个人项目提交一次配对比较与中断后的选择依据。
+- [九组实测](../lessons/064/observed.json)中，固定流程在完整题漏掉交样方，程序拦截。单 Agent 和多角色均通过三题，各查六次，分别花 1,074 和 1,447 个 token。接入前后业务结果和用量一致。禁用其他路线后，重启继续核数并生成[复审回执](../lessons/064/compared.png)。原答 12 项、测试组、原因未核实。v5 有一次批准，零交付。
+- 第十篇复验旧批准、重复请求和失权恢复，均未多写。根测试 222 项、分块测试两项通过。Edge 145.0.3800.82 工作台回归完成两份文档的权限隔离、偏好与遗忘、Word 读回（11,337 字节）。重启后原回执仍只有一张，六位接收人读到同版，访客被拒，恢复未再请求模型。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。下一篇从两个企业的账号认证开始。
 
 ## [063 拆分风险分析与数据核对任务](../lessons/063/README.md) · lesson-063
 

@@ -1,3 +1,4 @@
+import { initRiskReports,report,reportView } from '../src/risk-report.ts'
 import { initStudies,inquiry,plan,execute } from '../src/investigation.ts'
 import 'reflect-metadata'
 import { Controller, Get, Post, Inject, Req, Res, HttpException } from '@nestjs/common'
@@ -20,7 +21,7 @@ import { initSharing, teamUpload, inspect, rebuild, deliver, receive } from '../
 import { initChanges, propose, accept, latest, VersionConflict } from '../src/wording.ts'
 import { approve,recipients } from '../src/approval.ts'
 import { thread,anchor,comment,assign,todos,edit,EditConflict } from '../src/review.ts'
-import { queue,detail,decide } from '../src/desk-flow.ts'
+import { queue,decide } from '../src/desk-flow.ts'
 import { status } from '../src/workflow.ts'
 import { readForReview } from '../src/review.ts'
 import { transaction } from '../src/snapshot.ts'
@@ -104,13 +105,15 @@ class TeamController {
     return respond(()=>plan(this.workspace(),bearer(req),req.params.id,req.body,this.team.engine))
   }
   executeQuery(req) {
+    if(req.body?.report===true)
+      return respond(()=>report(this.workspace(),bearer(req),req.params.id,req.body,this.team.engine))
     return respond(()=>execute(this.workspace(),bearer(req),req.params.id,req.body))
   }
   flows(req) {
     return respond(()=>queue(this.workspace(),bearer(req)))
   }
   flow(req) {
-    return respond(()=>detail(this.workspace(),bearer(req),req.params.id))
+    return respond(()=>reportView(this.workspace(),bearer(req),req.params.id))
   }
   decide(req) {
     return respond(()=>decide(this.workspace(),bearer(req),req.params.id,req.body))
@@ -260,6 +263,7 @@ export async function startTeam(path,engine,options={}) {
       initSharing(db)
       initChanges(db)
       initStudies(db)
+      initRiskReports(db)
     }
     const submit=taskService(db,engine,encode)
     const connections=new Set()

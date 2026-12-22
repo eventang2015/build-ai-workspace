@@ -57,6 +57,12 @@ export function Flow({request,session,link}) {
         {record.approval&&<p>复核回执　{record.approval}</p>}
         {record.comment&&<p><a href={'#comment/'+record.comment}>查看本次批注</a></p>}
       </section>
+      {record.receipt&&<section aria-label="调查核对回执">
+        <h2>单 Agent 核对 · v{record.version}</h2>
+        <p>首次完成 {record.receipt.draft.count} 项 · 交样方 {record.receipt.draft.owner} · 延期原因{record.receipt.draft.reason}</p>
+        <p>依据　{record.receipt.report.sources.map(r=>r.id+' v'+r.version).join('、')}</p>
+        <p>核对请求 {record.receipt.requests} 次 · {record.receipt.tokens} token</p>
+      </section>}
       <Contents {...record} label="审核原稿" riskAction={
         record.owner&&record.stage==='returned'&&record.version===4&&
         <Investigation {...{record,path,reload,session,request}}/>}/>

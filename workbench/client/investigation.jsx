@@ -41,7 +41,15 @@ export function Investigation({record,path,reload,session,request}) {
         <p>工单没有交样人和日期。扩大资料范围需要再次批准。</p>
         <button disabled={busy} onClick={()=>run(plan)}>申请补查计划</button>
       </>}
-      {study.phase==='proposed'&&<button className="primary" disabled={busy}
+      {study.phase==='proposed'&&step.tool==='minutes'&&<>
+        <p>同时核对本稿已有的 NOW 计数、D 工单和 T17-E1 联调记录。单 Agent 另读两个证据包，
+          最多两次选择工具、一次写作。三次生成合计不超过 4096 token，每轮 2048 内预留 64 个输出位置。检查未通过就停止。</p>
+        <button className="primary" disabled={busy}
+          onClick={()=>run(()=>api('query',{id:step.id,confirm:true,report:true}))}>
+          批准查纪要、核数并提交复审</button>
+        <p>也可以沿用手动核对的方式，只补交样约定。</p>
+      </>}
+      {study.phase==='proposed'&&<button className={step.tool==='ticket'?'primary':''} disabled={busy}
         onClick={()=>run(()=>api('query',{id:step.id,confirm:true}))}>
         {step.tool==='ticket'?'仅批准查工单':'批准查纪要、补入私稿并提交复审'}</button>}
       {study.phase==='stopped'&&<p>调查已停止，请人工核对。不会自动重发。</p>}
