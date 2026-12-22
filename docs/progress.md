@@ -53,6 +53,13 @@
 | [lesson-044](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-044.zip) | `4fca26848466f64a82de9f6f549845fe685e1d28` | 通过 | 一致 | 166 测试、C51 和 C52 分别复算、重开数据库、两种撤权及工具回归通过 |
 | [lesson-045](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-045.zip) | `22b7c2c018898183a3997f9555073d2fbf3a875c` | 通过 | 一致 | 170 测试、本机生成 12 项、3/5 覆盖及两种缺失、交样原答两字段拦截和撤权回归通过 |
 | [lesson-046](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-046.zip) | `fbf81dd1e591fcee27485d11fafc2e34da657460` | 通过 | 一致 | 173 测试、两端固定响应与六次真实生成、偏好恢复、非法项目零生成及覆盖回归通过 |
+| [lesson-047](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-047.zip) | `baf092cee12cab9bada1d3411377c9e7a6b8591d` | 通过 | 一致 | 177 测试、真实 CPU Qwen 与固定响应各八次并发，一任务一私稿，重启复查及越权阻断通过 |
+
+## [048 从只读页面到可以选资料的 React 工作台](../lessons/048/README.md) · lesson-048
+
+- 前置 026、028、047。原理区分页面状态、服务端授权和本次选择，技术用 React、NestJS、BGE、sqlite-vec 与 Qwen。工程检查真实输入、撤权和刷新。产品增加项目、上传、原文、偏好与私稿重开，个人项目做门店选材对照。
+- Windows x64 / Node 24.21.0，181 测试通过。修正新库漏建分段表。Edge 实测只选一份新增文件，索引一条真实向量，模型输入含 JH82 且无未选正文。工单与统计原答通过，交付 12。解析失败禁选，刷新重开、切换项目、换人、确认与遗忘通过。五种宽度无横向溢出。前两课固定契约、覆盖和工具回归通过。
+- 应用层限制外连，浏览器仅访问本机，付费 API 费用 0。物理断网、低配、读屏软件、真人和生产待验。下一课处理进度、断线与取消。
 
 ## [047 在 SQLite 中保存会话、任务和幂等请求](../lessons/047/README.md) · lesson-047
 

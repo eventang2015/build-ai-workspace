@@ -3,6 +3,11 @@ import { Controller, Get, Post, Inject, Req, HttpException } from '@nestjs/commo
 import { listen } from './http.mjs'
 import { openTeam, login, logout, LoginRequired, MissingTask, KeyConflict } from '../src/team.ts'
 import { readTask, taskService } from '../src/tasks.ts'
+import { member } from '../src/team.ts'
+import { openVectors } from '../src/vector.ts'
+import { projectView, original, upload, prepareFiles } from '../src/selection.ts'
+import { saveOrder } from '../src/preferences.ts'
+import { formatSession } from '../src/format.ts'
 import { local, InvalidRequest, ReportDenied } from '../src/application.ts'
 import { fixed } from '../lessons/046/sample.mjs'
 import { withModel } from '../scripts/session.ts'
@@ -31,6 +36,10 @@ async function respond(action) {
 
 class TeamController {
   constructor(team) { this.team=team }
+  workspace() {
+    if(!this.team.encode) throw new InvalidRequest('请使用工作台入口')
+    return this.team.db
+  }
   login(req) { return respond(()=>login(this.team.db,req.body)) }
   logout(req) {
     return respond(()=>{
@@ -39,7 +48,34 @@ class TeamController {
     })
   }
   create(req) {
-    return respond(()=>this.team.submit(bearer(req),req.headers['idempotency-key'],req.body))
+    return respond(()=>{
+      if(this.team.encode && !Array.isArray(req.body?.documents)) throw new InvalidRequest('请明确选择资料')
+      return this.team.submit(bearer(req),req.headers['idempotency-key'],req.body)
+    })
+  }
+  home(req) {
+    return respond(()=>projectView(this.workspace(),bearer(req),req.params.project))
+  }
+  file(req) {
+    return respond(()=>original(this.workspace(),member(this.team.db,bearer(req),req.params.project),req.params.id))
+  }
+  upload(req) {
+    return respond(()=>upload(this.workspace(),bearer(req),req.body,this.team.encode))
+  }
+  preference(req) {
+    return respond(()=>{
+      const db=this.workspace()
+      const token=bearer(req)
+      const s=member(db,token,req.params.project)
+      const {choice,confirm}=req.body
+      if(!['total','risk','forget'].includes(choice) || confirm!==true) throw new InvalidRequest('请确认本次变更')
+      if(choice==='forget') {
+        const session=formatSession(db,s)
+        session.requestForget()
+        session.decide(true)
+      } else saveOrder(db,s,choice,'确认')
+      return projectView(db,token,s.project)
+    })
   }
   read(req) {
     return respond(()=>readTask(this.team.db,bearer(req),req.params.id))
@@ -49,17 +85,21 @@ class TeamController {
 Inject(service)(TeamController,undefined,0)
 const proto=TeamController.prototype
 for(const [name,route] of [['login',Post('login')],['logout',Post('logout')],
-  ['create',Post('tasks')],['read',Get('tasks/:id')]]) {
+  ['create',Post('tasks')],['read',Get('tasks/:id')],
+  ['home',Get('projects/:project')],['file',Get('projects/:project/files/:id')],
+  ['upload',Post('files')],['preference',Post('projects/:project/preference')]]) {
   Req()(proto,name,0)
   route(proto,name,Object.getOwnPropertyDescriptor(proto,name))
 }
 Controller('api')(TeamController)
 
-export async function startTeam(path,engine) {
-  const db=openTeam(path)
+export async function startTeam(path,engine,options={}) {
+  const {encode,assets}=options
+  const db=openTeam(path,encode?openVectors:undefined)
   try {
-    const submit=taskService(db,engine)
-    const site=await listen([TeamController],[{provide:service,useValue:{db,submit}}])
+    if(encode) await prepareFiles(db,encode)
+    const submit=taskService(db,engine,encode)
+    const site=await listen([TeamController],[{provide:service,useValue:{db,submit,encode}}],assets)
     return {origin:site.origin,db,close:async()=>{try {await site.close()} finally {db.close()}}}
   } catch(error) {db.close();throw error}
 }

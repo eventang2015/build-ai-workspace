@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs'
 import { getDocument } from 'unpdf/pdfjs'
 
 export type Source = { id:string, version:number, file:string, project:string, audience:string }
-export type Scope = Pick<Source,'project'|'audience'>
+export type Scope = Pick<Source,'project'|'audience'> & {ids?:readonly string[]}
 export type Page = Source & {page:number,body:string,hash:string}
 export const team = {project:'PAY',audience:'team'}
 
@@ -99,10 +99,12 @@ export async function importSamples(db:DatabaseSync,sources:Source[]) {
 }
 
 export function readablePages(db:DatabaseSync,scope:Scope):Page[] {
+  const ids=scope.ids?JSON.stringify(scope.ids):null
   return db.prepare(`SELECT s.id,s.project,s.audience,v.version,v.file,v.hash,p.page,p.body
     FROM sources s JOIN versions v ON v.id=s.id JOIN pages p ON p.id=v.id AND p.version=v.version
-    WHERE s.project=? AND s.audience=? AND s.active=1 AND p.status='ready'
+    WHERE s.project=? AND s.audience=? AND s.active=1
+      AND (? IS NULL OR s.id IN (SELECT value FROM json_each(?))) AND p.status='ready'
       AND NOT EXISTS (SELECT 1 FROM staged t WHERE t.id=s.id AND t.kind='correct')
       AND v.version=(SELECT max(version) FROM versions WHERE id=s.id)
-    ORDER BY s.id,p.page`).all(scope.project,scope.audience) as Page[]
+    ORDER BY s.id,p.page`).all(scope.project,scope.audience,ids,ids) as Page[]
 }

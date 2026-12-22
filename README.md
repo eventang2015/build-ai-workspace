@@ -1,14 +1,17 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [047 在 SQLite 中保存会话、任务和幂等请求](lessons/047/README.md)**
+**当前快照 · [048 从只读页面到可以选资料的 React 工作台](lessons/048/README.md)**
 
-连续提交同一个请求八次，重启服务复查私稿。试着修改参数、换身份，核对服务器什么时候拒绝。
+选择教学成员林，上传 [release.md](lessons/048/release.md)，只勾选这一份，生成周报并重开私稿。只用虚构资料。
 
-在完整快照根目录用 [Node 24](lessons/001/README.md#install) 安装两份锁文件。先跑固定契约，再按 [006](lessons/006/README.md) 准备本机 CPU Qwen 复验。首次联网及离线缓存步骤见本课。无需旧库、独显或付费接口。
+在完整快照根目录使用 [Node 24](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 和 [031](lessons/031/README.md) 准备 CPU 模型或导入资源。工作台依赖、手动试用与浏览器复验见本课。
 
 ```sh
 npm ci
 npm ci --prefix workbench --ignore-scripts
+npm ci --prefix encoder --ignore-scripts
+npm run models:prepare
+npm run encoder:prepare
 node lessons/000/check.mjs
 npm test
 npm run demo -- --model mock
@@ -16,14 +19,14 @@ npm run pay -- --ticket PAY-103
 npm run brief -- --list
 npm run reports:check -- --fixed
 npm run team:check -- --fixed
-npm run models:prepare
-npm run team:check
+npm run workspace
 ```
 
-预期 TASK PASS qwen，1 个任务、1 份私稿、3 次模型调用，重启后仍能取回相同结果。
+打开终端打印的地址。选材后核对本期 12 项、延期原因未核实和新资料编号 JH82。Ctrl+C 停止本次服务。已有 Edge 可另运行 `npm ci --prefix qa --ignore-scripts` 和 `node qa/workspace.mjs`。
 
 ## 选课与下载
 
+- [048 从只读页面到可以选资料的 React 工作台](lessons/048/README.md)
 - [047 在 SQLite 中保存会话、任务和幂等请求](lessons/047/README.md)
 - [046 把命令行周报提炼成可复用的应用服务](lessons/046/README.md)
 - [045 区分查一个问题与汇总全部文档](lessons/045/README.md)

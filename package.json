@@ -35,6 +35,7 @@
     "reranker:capture": "node lessons/033/capture.ts",
     "rerank": "node lessons/033/run.ts",
     "rag:run": "node lessons/034/run.ts",
+    "workspace": "node workbench/workspace.mjs",
     "team": "node workbench/team.mjs",
     "team:check": "node lessons/047/check.mjs",
     "reports": "node workbench/main.mjs",

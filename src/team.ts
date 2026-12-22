@@ -2,7 +2,7 @@ import { DatabaseSync } from 'node:sqlite'
 import { createHash,randomBytes } from 'node:crypto'
 import { mkdirSync } from 'node:fs'
 import { dirname } from 'node:path'
-import { InvalidRequest, ReportDenied } from './application.ts'
+import { InvalidRequest, ReportDenied } from './errors.ts'
 import { transaction, permission, freeze } from './snapshot.ts'
 import { initPreferences, saveOrder } from './preferences.ts'
 import { loadInbox } from '../lessons/045/sample.ts'
@@ -12,9 +12,9 @@ export class LoginRequired extends Error {}
 export class MissingTask extends Error {}
 export class KeyConflict extends Error {}
 
-export function openTeam(path:string) {
+export function openTeam(path:string,connect=(file:string)=>new DatabaseSync(file)) {
   if(path!==':memory:') mkdirSync(dirname(path),{recursive:true})
-  const db=new DatabaseSync(path)
+  const db=connect(path)
   try {
     db.exec(`PRAGMA foreign_keys=ON; PRAGMA busy_timeout=5000;
       CREATE TABLE IF NOT EXISTS accounts(handle TEXT PRIMARY KEY,user TEXT NOT NULL UNIQUE) STRICT;

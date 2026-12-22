@@ -1,15 +1,17 @@
 import type { DatabaseSync } from 'node:sqlite'
 import { createReports, identifiers, InvalidRequest, parseReport, ReportDenied, type Engine } from './application.ts'
-import { transaction, openSnapshot } from './snapshot.ts'
+import { transaction, openSnapshot, businessFacts } from './snapshot.ts'
+import { selected } from './selection.ts'
+import type { Encode } from './revisions.ts'
 import { inventory } from './coverage.ts'
 import { member, sessionUser, KeyConflict, MissingTask } from './team.ts'
 import type { Subject } from './preferences.ts'
 
 type Draft=Awaited<ReturnType<ReturnType<typeof createReports>>>
 
-function bindings(db:DatabaseSync,scope:Subject) {
-  const {sources}=openSnapshot(db,scope,'C51')
-  const docs=inventory(db,scope)
+function bindings(db:DatabaseSync,scope:Subject,ids?:string[]) {
+  const {sources}=ids?businessFacts(db,scope):openSnapshot(db,scope,'C51')
+  const docs=ids?selected(db,scope,ids):inventory(db,scope)
   return [...sources,...docs].map(({id,version})=>({id,version}))
 }
 
@@ -34,9 +36,9 @@ export function readTask(db:DatabaseSync,token:string,id:string) {
   })
 }
 
-export function taskService(db:DatabaseSync,engine:Engine) {
+export function taskService(db:DatabaseSync,engine:Engine,encode?:Encode) {
   return async function submit(token:string,key:string,input:unknown) {
-    const request=parseReport(input)
+    const request=parseReport(input,!!encode)
     if(typeof key!=='string' || !/^[a-zA-Z0-9_-]{1,96}$/.test(key)) throw new InvalidRequest('请提供请求键')
     const {project}=request
     const params=JSON.stringify({mode:engine.mode,...request})
@@ -46,7 +48,7 @@ export function taskService(db:DatabaseSync,engine:Engine) {
       const result=db.prepare(`INSERT INTO tasks_weekly VALUES(?,?,?,?,?,?,'running')
         ON CONFLICT(user,project,request_key) DO NOTHING`)
         .run(ids.taskId,scope.user,project,key,params,Date.now())
-      if(result.changes===1) return {owner:true,scope,bound:bindings(db,scope)} as const
+      if(result.changes===1) return {owner:true,scope,bound:bindings(db,scope,request.documents)} as const
       const row=db.prepare(`SELECT id,params FROM tasks_weekly
         WHERE user=? AND project=? AND request_key=?`).get(scope.user,project,key)!
       if(row.params!==params) throw new KeyConflict()
@@ -59,11 +61,11 @@ export function taskService(db:DatabaseSync,engine:Engine) {
       const generate=createReports(db,{mode:engine.mode,invoke:async (...args)=>{
         member(db,token,project)
         return engine.invoke(...args)
-      }})
+      }},encode)
       const draft=await generate(claim.scope,request,ids)
       transaction(db,()=>{
         member(db,token,project)
-        if(JSON.stringify(bindings(db,claim.scope))!==JSON.stringify(claim.bound))
+        if(JSON.stringify(bindings(db,claim.scope,request.documents))!==JSON.stringify(claim.bound))
           throw new ReportDenied('资料已变化')
         const done=db.prepare("UPDATE tasks_weekly SET state='ready' WHERE id=? AND state='running'")
           .run(ids.taskId)

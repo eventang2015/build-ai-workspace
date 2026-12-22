@@ -130,3 +130,25 @@ export function openSnapshot(db:DatabaseSync,s:Subject,id:string) {
     return {...view,...verify(unpack(view.sources),s.project)}
   })
 }
+
+// 用户自行选文档时，只取 C51 的三项结构化业务依据，纪要由选择清单决定。
+export function businessFacts(db:DatabaseSync,s:Subject) {
+  return transaction(db,()=>{
+    const row=db.prepare(`SELECT bindings FROM evidence_snapshot
+      WHERE project=? AND owner=? AND id='C51'`).get(s.project,s.user)
+    if(!row) throw Error('无可用快照')
+    const refs=JSON.parse(String(row.bindings)) as Omit<Bound,'body'>[]
+    const keep=['NOW','D','T17-E1']
+    const live=keep.map(id=>{
+      const item=refs.find(r=>r.id===id)
+      if(!item) throw Error('缺少业务来源')
+      return authorize(db,s,id,item.version)
+    })
+    const sources=db.prepare(`SELECT j.value FROM evidence_snapshot e,json_each(e.payload) j
+      WHERE e.project=? AND e.owner=? AND e.id='C51' AND json_extract(j.value,'$.id') IN ('NOW','D','T17-E1')
+      ORDER BY j.key`).all(s.project,s.user).map(r=>JSON.parse(String(r.value)) as Bound)
+    const now=sources[0].body
+    if(typeof now==='string' || !sources.every((r,i)=>r.id===keep[i]) || sources.length!==3) throw Error('业务来源不符')
+    return {id:'C51',sources,live,current:inspect(now,s.project)}
+  })
+}

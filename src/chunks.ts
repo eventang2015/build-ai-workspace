@@ -60,7 +60,7 @@ export function cut(page:Page,strategy:Strategy):Chunk[] {
   }))
 }
 
-export function buildChunks(db:DatabaseSync,scope:Scope,strategy:Strategy) {
+export function initChunks(db:DatabaseSync) {
   db.exec(`CREATE TABLE IF NOT EXISTS chunks (
     key TEXT PRIMARY KEY, id TEXT NOT NULL, version INTEGER NOT NULL, page INTEGER NOT NULL,
     strategy TEXT NOT NULL, start INTEGER NOT NULL CHECK(start>=0), end INTEGER NOT NULL CHECK(end>start),
@@ -68,6 +68,10 @@ export function buildChunks(db:DatabaseSync,scope:Scope,strategy:Strategy) {
     FOREIGN KEY(id,version,page) REFERENCES pages(id,version,page)
   ) STRICT;
   CREATE INDEX IF NOT EXISTS chunk_page ON chunks(id,version,page,strategy,start)`)
+}
+
+export function buildChunks(db:DatabaseSync,scope:Scope,strategy:Strategy) {
+  initChunks(db)
   const add = db.prepare('INSERT INTO chunks VALUES(?,?,?,?,?,?,?,?,?)')
   const clear = db.prepare('DELETE FROM chunks WHERE id=? AND version=? AND page=? AND strategy=?')
   db.exec('BEGIN IMMEDIATE')
