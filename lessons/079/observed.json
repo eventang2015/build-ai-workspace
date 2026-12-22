@@ -1,0 +1,67 @@
+{
+  "events": [
+    {
+      "user": "林",
+      "event": "friday-Asia/Shanghai-20261225",
+      "payload": "[\"friday\",1798160700000,null,\"total\"]"
+    },
+    {
+      "user": "陈",
+      "event": "issue-UTC-20261225",
+      "payload": "[\"issue\",1798189500000,\"PAY-103\",null]"
+    }
+  ],
+  "queued": [
+    {
+      "user": "林",
+      "period": "2026-12-25",
+      "state": "queued",
+      "task": null
+    },
+    {
+      "user": "陈",
+      "period": "2026-12-25",
+      "state": "queued",
+      "task": null
+    }
+  ],
+  "ready": [
+    {
+      "user": "林",
+      "period": "2026-12-25",
+      "state": "ready",
+      "task": "f4cff557-46c3-47a4-b7a4-00f713e886ee"
+    },
+    {
+      "user": "陈",
+      "period": "2026-12-25",
+      "state": "stopped",
+      "task": null
+    }
+  ],
+  "counts": [
+    2,
+    2,
+    1,
+    1,
+    1,
+    0,
+    0
+  ],
+  "reminders": [
+    "林"
+  ],
+  "before": {
+    "from": "已保存",
+    "first": "risk"
+  },
+  "pref": {
+    "from": "本次",
+    "first": "total"
+  },
+  "after": {
+    "from": "已保存",
+    "first": "risk"
+  },
+  "other": 404
+}

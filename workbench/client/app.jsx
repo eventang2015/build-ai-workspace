@@ -1,3 +1,4 @@
+import {Friday} from './friday.jsx'
 import {Document} from './document.jsx'
 import {Flow} from './flow.jsx'
 import {useState,useEffect,useRef} from 'react'
@@ -252,6 +253,7 @@ function Project({project,session,setProject}) {
           })}</ul>
           <button className="primary" disabled={!picks.length||!!busy} onClick={generate}>生成周报私稿 · 已选 {picks.length} 份</button>
         </section>
+        {tenant&&<Friday {...{api,run,busy,reopen,refresh}}/>}
         <section><h2>个人偏好</h2><p>当前为{view.preference.first==='risk'?'风险优先':'总数优先'} · {view.preference.from}</p>
           <div className="actions">{[['total','总数优先'],['risk','风险优先'],['forget','遗忘偏好']].map(([id,name])=>
             <button disabled={!!busy} key={id} onClick={()=>propose(id)}>{name}</button>)}</div></section>

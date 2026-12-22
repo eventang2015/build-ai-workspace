@@ -1,3 +1,5 @@
+import { changeRule,initSubscriptions,subscription } from '../src/subscriptions.ts'
+import { replay } from './friday.mjs'
 import { cancelMine } from '../src/reading-failure.ts'
 import { initQueue,enqueue,readings } from '../src/reading-queue.ts'
 import { initLineage,readArtifact } from '../src/lineage.ts'
@@ -229,6 +231,24 @@ class TeamController {
   receive(req) {
     return respond(()=>receive(this.workspace(),bearer(req),req.params.id))
   }
+  subscription(req) {
+    return respond(()=>{
+      if(!this.team.signIn) throw new ReportDenied()
+      return subscription(this.workspace(),bearer(req))
+    })
+  }
+  subscribe(req) {
+    return respond(()=>{
+      if(!this.team.signIn) throw new ReportDenied()
+      return changeRule(this.workspace(),bearer(req),req.body)
+    })
+  }
+  friday(req) {
+    return respond(()=>{
+      if(!this.team.signIn) throw new ReportDenied()
+      return replay(this.team,bearer(req),req.body)
+    })
+  }
   home(req) {
     return respond(()=>projectView(this.workspace(),bearer(req),req.params.project))
   }
@@ -297,6 +317,7 @@ for(const [name,route] of [['login',Post('login')],['logout',Post('logout')],
   ['freeze',Post('tasks/:id/v4')],['edition',Get('tasks/:id/v4')],['word',Get('tasks/:id/v4/word')],
   ['start',Post('jobs')],['events',Get('jobs/:id/events')],['cancel',Post('jobs/:id/cancel')],
   ['create',Post('tasks')],['read',Get('tasks/:id')],
+  ['subscription',Get('subscription')],['subscribe',Post('subscription')],['friday',Post('subscription/replay')],
   ['home',Get('projects/:project')],['file',Get('projects/:project/files/:id')],
   ['health',Get('health')],['group',Post('files/team')],
   ['upload',Post('files')],['preference',Post('projects/:project/preference')]]) {
@@ -323,6 +344,7 @@ export async function startTeam(path,engine,options={}) {
       initDownloads(db)
       initLineage(db)
       initQueue(db)
+      initSubscriptions(db)
     }
     const policy=tenant?downloads(db):null
     const identity=tenant?await localIdentity(db,tenant):null
@@ -333,7 +355,7 @@ export async function startTeam(path,engine,options={}) {
       pending.add(work)
       work.catch(error=>console.error('异步任务停止',error.message)).finally(()=>pending.delete(work))
     }
-    const site=await listen([TeamController],[{provide:service,useValue:{signIn:identity?.signIn,policy,beforeSend:options.beforeSend,db,submit,encode,connections,track,engine}}],assets)
+    const site=await listen([TeamController],[{provide:service,useValue:{signIn:identity?.signIn,policy,afterQueued:options.afterQueued,beforeSend:options.beforeSend,db,submit,encode,connections,track,engine}}],assets)
     return {origin:site.origin,db,pending,policy,codes:identity?.codes,close:async()=>{
       for(const close of connections) close()
       try { await site.close(); await Promise.allSettled(pending) }
