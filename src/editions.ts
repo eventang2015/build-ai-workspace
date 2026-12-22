@@ -29,7 +29,7 @@ export function initEditions(db:DatabaseSync) {
 
 export type Reference={id:string,version:number,locator:string}
 export type Fact={text:string,ref:Reference}
-export type Section={title:string,facts:Fact[]}
+export type Section={key?:string,title:string,facts:Fact[],comment?:string}
 export type Edition={
   task:string,draft:string,version:number,author:string,project:string,snapshot:string,
   sections:Section[],note:string
@@ -51,7 +51,7 @@ export function preview(item:Edition) {
       const key=ref.id+' v'+ref.version+' · '+ref.locator
       if(!refs.has(key)) refs.set(key,refs.size+1)
       return text+' ['+refs.get(key)+']'
-    })
+    }).concat(section.comment?['人工补充 · '+section.comment]:[])
   }))
   blocks.push({title:'来源说明',lines:[item.note]})
   return {
@@ -61,10 +61,18 @@ export function preview(item:Edition) {
   }
 }
 
+function comment(value:unknown) {
+  if(typeof value!=='string' || value.length>80 || /[\p{Cc}\p{Cs}\uFFFE\uFFFF]/u.test(value))
+    throw new InvalidRequest('批注限单行 80 个字符')
+  return value.trim()
+}
+
 export function freezeReport(db:DatabaseSync,token:string,task:string,input:unknown) {
   return transaction(db,()=>{
-    if(!input || typeof input!=='object' || Object.keys(input).join()!=='note' ||
-      !('note' in input) || typeof input.note!=='string') throw new InvalidRequest('只接收来源说明')
+    if(!input || typeof input!=='object' || Object.keys(input).some(k=>!['note','risk','plan'].includes(k)) ||
+      !('note' in input) || typeof input.note!=='string') throw new InvalidRequest('说明或批注格式错误')
+    const risk='risk' in input ? comment(input.risk) : ''
+    const plan='plan' in input ? comment(input.plan) : ''
     const note=input.note.trim()
     if(!note || note.length>100 || /[\p{Cc}\p{Cs}\uFFFE\uFFFF]/u.test(note))
       throw new InvalidRequest('请填写 1 到 100 个字符的单行说明')
@@ -88,21 +96,26 @@ export function freezeReport(db:DatabaseSync,token:string,task:string,input:unkn
     })
     const {start,end,asOf}=current.period
     const sections=[
-      {title:'摘要',facts:[statement('本周首次完成'+current.count+'项。',now,
+      {key:'summary',title:'摘要',facts:[statement('本周首次完成'+current.count+'项。',now,
         current.definition+' ['+start.slice(0,10)+', '+end.slice(0,10)+') 截至 '+asOf)]},
-      {title:'风险',facts:[statement(ticket.body,ticket,'工单记录'),
+      {key:'risk',title:'风险',...(risk?{comment:risk}:{}),facts:[statement(ticket.body,ticket,'工单记录'),
         statement(event.body+'延期原因未核实。',event,'联调记录')]},
-      {title:'已完成',facts:[statement(current.included.map(r=>r.task).join('、'),now,
+      {key:'completed',title:'已完成',facts:[statement(current.included.map(r=>r.task).join('、'),now,
         current.included.map(r=>r.task+'/'+r.event).join('、'))]},
-      {title:'下周计划',facts:[statement('建议跟进 PAY-103 的阻塞进展，具体排期待确认。',ticket,'工单记录'),...extracts]}
+      {key:'plan',title:'下周计划',...(plan?{comment:plan}:{}),facts:[statement('建议跟进 PAY-103 的阻塞进展，具体排期待确认。',ticket,'工单记录'),...extracts]}
     ]
     const item:Edition={task,draft:draft.draftId,version:4,author:scope.user,project,snapshot:id,sections,note}
     const body=JSON.stringify(item)
     const previous=db.prepare('SELECT payload FROM editions WHERE task=? AND version=4').get(task)
     if(previous && previous.payload!==body) throw new InvalidRequest('已冻结，请打开原版本')
-    if(!previous) db.prepare('INSERT INTO editions VALUES(?,?,?,?)').run(task,4,body,digestOf(body))
+    if(!previous) insertEdition(db,item)
     return openEdition(db,token,task,4)
   })
+}
+
+export function insertEdition(db:DatabaseSync,item:Edition) {
+  const body=JSON.stringify(item)
+  db.prepare('INSERT INTO editions VALUES(?,?,?,?)').run(item.task,item.version,body,digestOf(body))
 }
 
 export function openEdition(db:DatabaseSync,token:string,task:string,version:number,download=false) {

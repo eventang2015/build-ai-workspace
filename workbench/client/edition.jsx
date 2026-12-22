@@ -3,8 +3,10 @@ import {useState} from 'react'
 export function Edition({draft,busy,run,api,session,replaceDraft}) {
   const [record,setRecord]=useState(draft.frozen)
   const [note,setNote]=useState('依据本期事件、工单及所选资料整理。')
+  const [risk,riskText]=useState('')
+  const [plan,planText]=useState('')
   const path='tasks/'+draft.taskId+'/v4'
-  const freeze=()=>run('正在冻结',async()=>setRecord(await api(path,{note})))
+  const freeze=()=>run('正在冻结',async()=>setRecord(await api(path,{note,...(risk?{risk}:{}),...(plan?{plan}:{})})))
   const download=()=>run('正在生成并核对文件',async()=>{
     const response=await fetch('/api/'+path+'/word',{headers:{Authorization:'Bearer '+session.token}})
     if(!response.ok) throw Error((await response.json()).message)
@@ -19,6 +21,10 @@ export function Edition({draft,busy,run,api,session,replaceDraft}) {
     <p>冻结后正文和引文只读。下周计划会标注为建议。</p>
     <label>来源说明<input value={note} maxLength={100} disabled={!!busy}
       onChange={e=>setNote(e.target.value)}/></label>
+    <details><summary>冻结前添加人工意见</summary>
+      <label>风险补充<input value={risk} maxLength={80} onChange={e=>riskText(e.target.value)}/></label>
+      <label>计划补充<input value={plan} maxLength={80} onChange={e=>planText(e.target.value)}/></label>
+    </details>
     <button disabled={!!busy||!note.trim()} className="primary" onClick={freeze}>冻结五段私稿</button>
   </section>
   const {view,digest,allowed}=record
@@ -27,6 +33,7 @@ export function Edition({draft,busy,run,api,session,replaceDraft}) {
       <div className="actions">{allowed?<button className="primary" onClick={download} disabled={!!busy}>导出 Word</button>:
         <small>当前身份可预览，无导出权限</small>}</div>
     </Contents>
+    <Wording {...{busy,run,api,record}}/>
     {session.user==='林'&&<Share {...{busy,run,api,path,digest,replaceDraft}}/>}
   </>
 }
@@ -71,4 +78,41 @@ function Share({busy,run,api,path,digest,replaceDraft}) {
       {plan.receipt&&<p role="status">交付回执 · 链接仅限收件人打开　<a href={'#receive/'+plan.receipt}>{plan.receipt}</a></p>}
     </>}
   </section>
+}
+
+function Wording({busy,run,api,record}) {
+  const [current,store]=useState(record)
+  const [proposal,show]=useState()
+  const path='tasks/'+current.item.task
+  const latest=()=>run('读取新版本',async()=>{
+    show(null)
+    store(await api(path+'/latest'))
+  })
+  const suggest=()=>run('改写说明',async()=>{
+    show(null)
+    show(await api(path+'/wording',{block:'sources',digest:current.digest}))
+  })
+  const accept=()=>run('保存新版本',async()=>{
+    store(await api(path+'/accept',{id:proposal.id,confirm:true}))
+    show(null)
+  })
+  return <>
+    <section className="wording">
+      <h2>局部修订 · 基于 v{current.item.version}</h2>
+      <p>只改来源说明。请核对是否保留原意，新版仅本人可见。下方分享仍对应 v4。</p>
+      <div className="actions">
+        <button disabled={!!busy} onClick={latest}>读取最新版本</button>
+        <button disabled={!!busy} onClick={suggest}>润色来源说明</button>
+      </div>
+      {proposal&&<>
+        <h3>原文</h3><p>{proposal.prior}</p>
+        <h3>建议</h3><p>{proposal.suggested}</p>
+        <div className="actions">
+          <button disabled={!!busy} onClick={()=>show(null)}>保留原文</button>
+          <button disabled={!!busy} className="primary" onClick={accept}>确认另存为 v{current.item.version+1}</button>
+        </div>
+      </>}
+    </section>
+    {current.item.version>4&&<Contents {...current} label="修订后私稿"/>}
+  </>
 }

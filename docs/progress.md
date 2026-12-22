@@ -58,6 +58,13 @@
 | [lesson-049](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-049.zip) | `2349c0bc30fdcaa52191454fa664ab1074f51bc0` | 通过 | 一致 | 183 测试和两项分块实验通过，Edge、BGE 与 CPU Qwen 三轮断线、关页、取消共两份稿，选材与换人回归通过 |
 | [lesson-050](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-050.zip) | `94f3133c6b8af704050db3cbaa9c9f48e5a294e7` | 通过 | 一致 | 186 测试、Edge 实测 Qwen 与 BGE、DOCX 下载、XML 和渲染器 21 段一致，撤权无文件，旧接口回归通过 |
 | [lesson-051](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-051.zip) | `da331e117cf044a1968fb34a5d26347cab1ab677` | 通过 | 一致 | 190 测试、Edge 六人接收和访客拒绝、30 次 CPU Qwen 请求，十份原稿阻断，五份重建各一回执，五份必填缺失零交付。Word 回归通过 |
+| [lesson-052](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-052.zip) | `b2d02da7855a5a26e14309d12b5de4e87ff80d80` | 通过 | 一致 | 193 测试、Edge 进程重启、CPU Qwen、BGE、新文档与遗忘检查、Word 读回、六人同版一回执、访客拒绝，十份受限稿回归通过 |
+
+## [053 只修改指定段落并保留人工修订](../lessons/053/README.md) · lesson-053
+
+- 前置 050、051。原理区分区块标识、事实绑定和版号，技术只向 Qwen 传入旧说明，工程复查摘要、深比较、事务追加与过期拒绝，产品保留两处人工意见与旧分享。个人项目验凭证变动与双窗口冲突。
+- 实测 Edge 和 CPU Qwen 三次请求。工单两项完成、PAY-103 阻塞，周统计 12 项，说明改为“根据本期事件、工单及选择的资料整理。”。前四段与五条引文不变，建议确认后才生成私有 v5，过期请求 409，六条收件记录只指向 v4。没有做文笔偏好评测。
+- 根测试 195 项与分块实验两项通过。另用工作台回归执行四次真实模型请求，完成两份新文档的隔离、偏好与遗忘、Word 读回（11,330 字节）、重启及六人同版一回执，访客被拒。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。下一课更正共享的完成数。
 
 ## [052 在干净环境启动并验收周报工作台](../lessons/052/README.md) · lesson-052
 

@@ -16,6 +16,7 @@ import { selectModel } from '../scripts/local.ts'
 import { initEditions,freezeReport,openEdition } from '../src/editions.ts'
 import { exportWord } from './word.mjs'
 import { initSharing, teamUpload, inspect, rebuild, deliver, receive } from '../src/sharing.ts'
+import { initChanges, propose, accept, latest, VersionConflict } from '../src/wording.ts'
 import { stream } from './stream.mjs'
 import { cancel } from '../src/progress.ts'
 const service=Symbol('team')
@@ -33,6 +34,7 @@ async function respond(action) {
     if(error instanceof LoginRequired) throw new HttpException('请重新选择教学身份',401)
     if(error instanceof ReportDenied) throw new HttpException('无访问权',403)
     if(error instanceof MissingTask) throw new HttpException('未找到任务',404)
+    if(error instanceof VersionConflict) throw new HttpException('版本已变化，请重新打开',409)
     if(error instanceof KeyConflict) throw new HttpException('请求键已用于其他参数',409)
     console.error('任务失败',error.message)
     throw new HttpException('任务失败，请检查本机服务与依据',503)
@@ -83,6 +85,15 @@ class TeamController {
       res.setHeader('Content-Disposition','attachment; filename="PAY-v4.docx"')
       res.send(bytes)
     })
+  }
+  suggest(req) {
+    return respond(()=>propose(this.workspace(),bearer(req),req.params.id,req.body,this.team.engine))
+  }
+  accept(req) {
+    return respond(()=>accept(this.workspace(),bearer(req),req.params.id,req.body))
+  }
+  latest(req) {
+    return respond(()=>latest(this.workspace(),bearer(req),req.params.id))
   }
   review(req) {
     return respond(()=>inspect(this.workspace(),bearer(req),req.params.id))
@@ -155,6 +166,8 @@ const proto=TeamController.prototype
 Res()(proto,'events',1)
 Res()(proto,'word',1)
 for(const [name,route] of [['login',Post('login')],['logout',Post('logout')],
+  ['suggest',Post('tasks/:id/wording')],['accept',Post('tasks/:id/accept')],
+  ['latest',Get('tasks/:id/latest')],
   ['review',Get('tasks/:id/v4/audience')],['rebuild',Post('tasks/:id/v4/rebuild')],
   ['deliver',Post('tasks/:id/v4/deliver')],['inbox',Get('deliveries')],['receive',Get('deliveries/:id')],
   ['freeze',Post('tasks/:id/v4')],['edition',Get('tasks/:id/v4')],['word',Get('tasks/:id/v4/word')],
@@ -176,6 +189,7 @@ export async function startTeam(path,engine,options={}) {
       initEditions(db)
       await prepareFiles(db,encode)
       initSharing(db)
+      initChanges(db)
     }
     const submit=taskService(db,engine,encode)
     const connections=new Set()
@@ -184,7 +198,7 @@ export async function startTeam(path,engine,options={}) {
       pending.add(work)
       work.catch(error=>console.error('异步任务停止',error.message)).finally(()=>pending.delete(work))
     }
-    const site=await listen([TeamController],[{provide:service,useValue:{db,submit,encode,connections,track}}],assets)
+    const site=await listen([TeamController],[{provide:service,useValue:{db,submit,encode,connections,track,engine}}],assets)
     return {origin:site.origin,db,pending,close:async()=>{
       for(const close of connections) close()
       try { await site.close(); await Promise.allSettled(pending) }

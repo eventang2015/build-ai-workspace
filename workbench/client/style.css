@@ -97,3 +97,6 @@ a:focus-visible,summary:focus-visible {outline-offset:2px}
 @media(max-width:450px){.bar:has(a) .brand span:last-child {display:none}}
 .grant {display:flex;align-items:center;gap:10px;margin:12px 0;padding:10px;border-radius:8px;background:#f5f5fa}
 .grant:has(:checked) {color:#4538ab;background:#edeafb}
+.wording p,.wording .actions {margin-top:12px}
+.freeze details {margin-bottom:16px}
+.freeze summary {cursor:pointer;color:var(--accent)}
