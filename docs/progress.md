@@ -10,6 +10,13 @@
 | [lesson-001](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-001.zip) | `fe99b300556ab00f6754d0468f418883d3effe29` | 通过 | 一致 | 8 测试、模拟正反例、换单、停机及客服迁移通过 |
 | [lesson-002](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-002.zip) | `1da74cc26f4474da423eeeaa9a7e849335e959c6` | 通过 | 一致 | 11 测试、三张卡、错误说明及周报回归通过 |
 | [lesson-003](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-003.zip) | `c011c532983f2d91d2135323f2c5ebbfe3834c0a` | 通过 | 一致 | 15 测试、风险预测、去除完成日和周报回归通过 |
+| [lesson-004](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-004.zip) | `f904b407272a42ad8c03ee0e939d59bb27ea5f1a` | 通过 | 一致 | 18 测试、两条曲线、风险与周报回归通过 |
+
+## [005 为周报选择合适的模型](../lessons/005/README.md) · lesson-005
+
+- 前置 002、004。五条主线为量化与上下文、本地模型卡、文件预算反例、为 PAY 选择指令模型、客服检索与交接。个人选型需列失效条件。
+- Windows x64 / Node 24.21.0，`node lessons/005/estimate.ts` 一次 3.90 ms。两份 Qwen 卡片的修订见 models.json。8 亿字节预算无法容纳 1.5B 的 Q4_K_M 文件。类型检查、20 测试、004 推理及模拟周报回归通过。
+- 本课仅查发布元数据与复算，未加载权重。无提示、推理或回放，付费 API 费用 0。0.5B 对照、8 GB、真人与生产待验。下一课准备运行器并补测 001。
 
 ## [004 一次参数更新里发生了什么](../lessons/004/README.md) · lesson-004
 
