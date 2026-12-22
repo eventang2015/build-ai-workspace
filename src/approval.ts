@@ -1,3 +1,4 @@
+import { initWorkflow,flowAllows } from './workflow-state.ts'
 import { randomUUID } from 'node:crypto'
 import type { DatabaseSync } from 'node:sqlite'
 import type { Edition } from './editions.ts'
@@ -10,6 +11,7 @@ import { VersionConflict } from './wording.ts'
 export const recipients=Object.freeze(['陈','周','吴','许','何','赵'])
 
 export function initApprovals(db:DatabaseSync) {
+  initWorkflow(db)
   db.exec(`CREATE TABLE IF NOT EXISTS approvals(
     id TEXT PRIMARY KEY,assignment TEXT NOT NULL REFERENCES assignments(id),
     task TEXT NOT NULL,version INTEGER NOT NULL,digest TEXT NOT NULL,audience TEXT NOT NULL,
@@ -75,6 +77,6 @@ export function effective(db:DatabaseSync,item:Edition,digest:string) {
     JOIN memberships m ON m.project=r.project AND m.user=r.user
     WHERE p.task=? AND p.version=? AND p.digest=? AND p.audience=? ORDER BY p.rowid DESC`)
     .all(item.project,item.task,item.version,digest,JSON.stringify(recipients))
-  const active=rows.find(row=>independent(db,item,String(row.actor)))
+  const active=rows.find(row=>independent(db,item,String(row.actor)) && flowAllows(db,item.task,item.version,String(row.id)))
   return active?String(active.id):null
 }

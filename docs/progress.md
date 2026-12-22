@@ -63,6 +63,13 @@
 | [lesson-054](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-054.zip) | `99112fc82a5974cf639a29e3b6acfa5eab8cdae0` | 通过 | 一致 | 198 测试、七次 CPU Qwen 请求。五份更正中断重开均为 12，确认后两处均为 15，五份措辞对照只有第五段改变，冲突稿零回执。工作台重启、Word 与六人收件回归通过 |
 | [lesson-055](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-055.zip) | `c7873806484a1540ef7d7e6003288bdb6ca88809` | 通过 | 一致 | 200 测试、Edge 双窗口并发和访客拒绝、五条评论绑定 v4、v5 保存后冲突返回 409 且保留输入。CPU Qwen、BGE、工作台重启、Word 与六人收件回归通过 |
 | [lesson-056](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-056.zip) | `b29f6dd1d8389bdd1e2ea9caf7b7279065ec8357` | 通过 | 一致 | 204 测试、五份新版复核后交付，五个不同撤权时点零交付，浏览器两次复核及十二条收件记录、工作台重启、Word、十份受限稿回归通过 |
+| [lesson-057](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-057.zip) | `ad5d928c0a1b83f41f4b7ea9e7f5df934e4f89c1` | 通过 | 一致 | 207 测试、八对模拟计时与关键错数复算、36 次真实 CPU 请求，事实联动与措辞隔离、双版重审、并发冲突、撤权、重启与六人收件通过 |
+
+## [058 用状态机管理周报审核](../lessons/058/README.md) · lesson-058
+
+- 前置 047、056。原理从审核路径推导合法转移，技术用 TypeScript 状态表和 SQLite 事务写入审批。工程按任务、操作者、请求内容核对重试，产品使用原有私稿、转交与分享服务。个人项目保存一份补签和一次取消后的迟到确认。
+- [两次重放记录](../lessons/058/observed.json)显示三份任务的版本数保持 1、2、1，批准数保持 1、1、0。六次 CPU Qwen 请求生成三份工单结论和三句周报，原答报完成 2 张工单、本周首次完成 12 项。模型没有执行复核。取消后批准被拒，写入异常回滚，旧稿不能替新版过审。
+- 根测试 210 项、分块测试两项通过。Edge 145.0.3800.82 工作台回归完成两份文档的权限隔离、偏好与遗忘、Word 读回（11,338 字节）。重启后原回执仍只有一张，六位接收人读到同版，访客被拒，恢复未再请求模型。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。下一课用 LangGraph 对照手写补证循环。
 
 ## [057 这套工作台到底为谁节省了时间](../lessons/057/README.md) · lesson-057
 

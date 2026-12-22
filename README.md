@@ -1,23 +1,32 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [057 这套工作台到底为谁节省了时间](lessons/057/README.md)**
+**当前快照 · [058 用状态机管理周报审核](lessons/058/README.md)**
 
-用八对虚构周报任务复算用时降幅。把错数、接管和跨周复用拆开检查，再在真实工作台重跑第九篇的修订与审核实验。
+用三份独立周报分别演练直接通过、退回补证和取消。让两个新进程重放已处理的操作，用 SQLite 逐项清点版本与批准。
 
-在完整快照根目录使用 [Node 24](lessons/001/README.md#install)。先复算虚构的八对计时，使用下列命令无需推理服务。**模拟表仅供检查算法。**
+在完整快照根目录使用 [Node 24](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 和 [031](lessons/031/README.md) 准备 CPU 模型或导入资源。工作台依赖、手动试用与浏览器复验见本课。
 
 ```sh
-node lessons/000/check.mjs
-node lessons/057/score.ts
 npm ci
+npm ci --prefix workbench --ignore-scripts
+npm ci --prefix encoder --ignore-scripts
+npm run models:prepare
+npm run encoder:prepare
+node lessons/000/check.mjs
 npm test
 npm run demo -- --model mock
+npm run pay -- --ticket PAY-103
+npm run brief -- --list
+npm run reports:check -- --fixed
+npm run team:check -- --fixed
+node lessons/058/check.mjs
 ```
 
-完整工作台与本篇回归请按[本课的命令](lessons/057/README.md#gate)安装、运行和核对。用 `npm run workspace` 启动本机工作台。
+本课使用独立实验库，无需启动工作台。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/product.mjs`。
 
 ## 选课与下载
 
+- [058 用状态机管理周报审核](lessons/058/README.md)
 - [057 这套工作台到底为谁节省了时间](lessons/057/README.md)
 - [056 让审核只对确认过的版本和受众生效](lessons/056/README.md)
 - [055 把评论和复核任务交给已有权限的同事](lessons/055/README.md)
