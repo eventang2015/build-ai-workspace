@@ -1,3 +1,4 @@
+import { initLineage,readArtifact } from '../src/lineage.ts'
 import { downloads,initDownloads } from '../src/downloads.ts'
 import { initAccess } from '../src/access.ts'
 import { showDocument } from '../src/review.ts'
@@ -121,6 +122,12 @@ class TeamController {
     if(req.body?.report===true)
       return respond(()=>report(this.workspace(),bearer(req),req.params.id,req.body,this.team.engine))
     return respond(()=>execute(this.workspace(),bearer(req),req.params.id,req.body))
+  }
+  artifact(req) {
+    return respond(()=>{
+      if(!this.team.signIn) throw new ReportDenied()
+      return readArtifact(this.workspace(),bearer(req),req.params.id)
+    })
   }
   document(req) {
     return respond(()=>{
@@ -253,6 +260,7 @@ Res()(proto,'word',1)
 for(const [name,route] of [['login',Post('login')],['logout',Post('logout')],
   ['investigation',Get('flows/:id/study')],['proposeQuery',Post('flows/:id/plan')],
   ['executeQuery',Post('flows/:id/query')],
+  ['artifact',Get('artifacts/:id')],
   ['document',Get('documents/:id/:version')],
   ['flows',Get('flows')],['flow',Get('flows/:id')],['decide',Post('flows/:id')],
   ['thread',Get('threads/:id/:version')],['comment',Post('threads/:id/:version/comments')],
@@ -289,6 +297,7 @@ export async function startTeam(path,engine,options={}) {
     if(tenant) {
       initAccess(db)
       initDownloads(db)
+      initLineage(db)
     }
     const policy=tenant?downloads(db):null
     const identity=tenant?await localIdentity(db,tenant):null

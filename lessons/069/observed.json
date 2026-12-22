@@ -1,0 +1,262 @@
+{
+  "stages": [
+    {
+      "phase": "before",
+      "stats": {
+        "chunks": 25,
+        "vectors": 25,
+        "memories": 1,
+        "bodies": 13
+      },
+      "hits": 3,
+      "recalled": 1,
+      "inbox": 200,
+      "edition": 200,
+      "checks": [
+        {
+          "id": "MIN",
+          "status": 200,
+          "digest": "bd60c45e323b3e996780e2101518fae0ed68a4d7c99baf3ba92b49cd1e9f6545"
+        },
+        {
+          "id": "minute-index",
+          "status": 200,
+          "digest": "c5765baa55bd86ee27ac05f60fcaa2f56420ea34647f9d06242e111ff8e4f303"
+        },
+        {
+          "id": "minute-memory",
+          "status": 200,
+          "digest": "7c2d94a43c9ebe5f7c6e31ed077da512a330fd3ee359e935dd61daffa5a8004f"
+        },
+        {
+          "id": "minute-history",
+          "status": 200,
+          "digest": "9741676c971a4e0691e92d0bcfda59889373befac1de0386f4ca32da5475aaa1"
+        },
+        {
+          "id": "minute-context",
+          "status": 200,
+          "digest": "f5645144ef6d6dee5ced905b9896d38171f71a5a6d4d31a0c4a6c0c245c1f030"
+        },
+        {
+          "id": "minute-brief",
+          "status": 200,
+          "digest": "c893f3564a2434a6e6fc9a802298e296885caf5a325fdd207538dad5e856ea8e"
+        },
+        {
+          "id": "weekly",
+          "status": 200,
+          "digest": "c3a0d200772ad5e7152a7e33f5194fdc01b04ec007502651b421dcac26006dd7"
+        },
+        {
+          "id": "REQ",
+          "status": 200,
+          "digest": "f5dd03270e6040d0f8a39a2ef5c9577cc3adee8cdb37db35b29d4924d7212f0f"
+        },
+        {
+          "id": "refund-index",
+          "status": 200,
+          "digest": "b1a43b2f485cabeacfc4d061c78781eb03a28bcd96f74880497cb6347604e184"
+        },
+        {
+          "id": "refund-history",
+          "status": 200,
+          "digest": "6a25397b9aa260abb6ae41408bf05391daea6dbbff2fbe64f534f8e669c88f42"
+        },
+        {
+          "id": "refund-context",
+          "status": 200,
+          "digest": "eff8ec84baa4f876df9022cafb24e1ad182992d236c7ada4723db67ed3c5d744"
+        },
+        {
+          "id": "refund-brief",
+          "status": 200,
+          "digest": "8c9f1ec131d80951cf6977de9fb80018097ee9a4bd58cad6e9c2feba0df87459"
+        },
+        {
+          "id": "joint",
+          "status": 200,
+          "digest": "8e9695cecf4ede9642d79cf1f17d1c2b5ce3910d59d11c059d0ac32fbfbcafc1"
+        }
+      ]
+    },
+    {
+      "phase": "blocked",
+      "stats": {
+        "chunks": 25,
+        "vectors": 25,
+        "memories": 1,
+        "bodies": 13
+      },
+      "hits": 0,
+      "recalled": 0,
+      "inbox": 403,
+      "edition": 403,
+      "checks": [
+        {
+          "id": "MIN",
+          "status": 403
+        },
+        {
+          "id": "minute-index",
+          "status": 403
+        },
+        {
+          "id": "minute-memory",
+          "status": 403
+        },
+        {
+          "id": "minute-history",
+          "status": 403
+        },
+        {
+          "id": "minute-context",
+          "status": 403
+        },
+        {
+          "id": "minute-brief",
+          "status": 403
+        },
+        {
+          "id": "weekly",
+          "status": 403
+        },
+        {
+          "id": "REQ",
+          "status": 200,
+          "digest": "f5dd03270e6040d0f8a39a2ef5c9577cc3adee8cdb37db35b29d4924d7212f0f"
+        },
+        {
+          "id": "refund-index",
+          "status": 200,
+          "digest": "b1a43b2f485cabeacfc4d061c78781eb03a28bcd96f74880497cb6347604e184"
+        },
+        {
+          "id": "refund-history",
+          "status": 200,
+          "digest": "6a25397b9aa260abb6ae41408bf05391daea6dbbff2fbe64f534f8e669c88f42"
+        },
+        {
+          "id": "refund-context",
+          "status": 200,
+          "digest": "eff8ec84baa4f876df9022cafb24e1ad182992d236c7ada4723db67ed3c5d744"
+        },
+        {
+          "id": "refund-brief",
+          "status": 200,
+          "digest": "8c9f1ec131d80951cf6977de9fb80018097ee9a4bd58cad6e9c2feba0df87459"
+        },
+        {
+          "id": "joint",
+          "status": 403
+        }
+      ]
+    },
+    {
+      "phase": "clean",
+      "stats": {
+        "chunks": 0,
+        "vectors": 0,
+        "memories": 0,
+        "bodies": 5
+      },
+      "hits": 0,
+      "recalled": 0,
+      "inbox": 403,
+      "edition": 403,
+      "checks": [
+        {
+          "id": "MIN",
+          "status": 403
+        },
+        {
+          "id": "minute-index",
+          "status": 403
+        },
+        {
+          "id": "minute-memory",
+          "status": 403
+        },
+        {
+          "id": "minute-history",
+          "status": 403
+        },
+        {
+          "id": "minute-context",
+          "status": 403
+        },
+        {
+          "id": "minute-brief",
+          "status": 403
+        },
+        {
+          "id": "weekly",
+          "status": 403
+        },
+        {
+          "id": "REQ",
+          "status": 200,
+          "digest": "f5dd03270e6040d0f8a39a2ef5c9577cc3adee8cdb37db35b29d4924d7212f0f"
+        },
+        {
+          "id": "refund-index",
+          "status": 200,
+          "digest": "b1a43b2f485cabeacfc4d061c78781eb03a28bcd96f74880497cb6347604e184"
+        },
+        {
+          "id": "refund-history",
+          "status": 200,
+          "digest": "6a25397b9aa260abb6ae41408bf05391daea6dbbff2fbe64f534f8e669c88f42"
+        },
+        {
+          "id": "refund-context",
+          "status": 200,
+          "digest": "eff8ec84baa4f876df9022cafb24e1ad182992d236c7ada4723db67ed3c5d744"
+        },
+        {
+          "id": "refund-brief",
+          "status": 200,
+          "digest": "8c9f1ec131d80951cf6977de9fb80018097ee9a4bd58cad6e9c2feba0df87459"
+        },
+        {
+          "id": "joint",
+          "status": 403
+        }
+      ]
+    }
+  ],
+  "receipts": [
+    {
+      "id": "MIN",
+      "rows_removed": 1
+    },
+    {
+      "id": "joint",
+      "rows_removed": 1
+    },
+    {
+      "id": "minute-brief",
+      "rows_removed": 1
+    },
+    {
+      "id": "minute-context",
+      "rows_removed": 1
+    },
+    {
+      "id": "minute-history",
+      "rows_removed": 1
+    },
+    {
+      "id": "minute-index",
+      "rows_removed": 51
+    },
+    {
+      "id": "minute-memory",
+      "rows_removed": 2
+    },
+    {
+      "id": "weekly",
+      "rows_removed": 1
+    }
+  ]
+}
