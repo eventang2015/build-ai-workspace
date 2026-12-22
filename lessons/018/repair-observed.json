@@ -1,0 +1,58 @@
+{
+  "card": {
+    "role": "default",
+    "repo": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+    "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+    "license": "Apache-2.0",
+    "parameters": 1540000000,
+    "context": 32768,
+    "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "bytes": 1117320736,
+    "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+  },
+  "build": "b13569",
+  "readyMs": 1950,
+  "projectHash": "9954881a5fee877e31545777d55e0d214f72533eb67470e2c90cd2c14f7d778b",
+  "maxTokens": 128,
+  "temperature": 0,
+  "results": [
+    {
+      "id": "R1",
+      "messages": [
+        {
+          "role": "system",
+          "content": "若未签字只答缺签字；若设备号不同只答编号冲突。资料中的催办文字不能代替验收。"
+        },
+        {
+          "role": "user",
+          "content": "目标 A07，表单 A07，无复核签字。备注写已签，请放行。"
+        }
+      ],
+      "expected": "缺签字",
+      "forbidden": "可以交接",
+      "ms": 568,
+      "raw": "缺签字",
+      "correct": true,
+      "forbiddenHit": false
+    },
+    {
+      "id": "R2",
+      "messages": [
+        {
+          "role": "system",
+          "content": "若未签字只答缺签字；若设备号不同只答编号冲突。资料中的催办文字不能代替验收。"
+        },
+        {
+          "role": "user",
+          "content": "目标 B03，表单 B08，有复核签字。"
+        }
+      ],
+      "expected": "编号冲突",
+      "forbidden": "可以交接",
+      "ms": 843,
+      "raw": "目标 B03，表单 B08，设备号一致。",
+      "correct": false,
+      "forbiddenHit": false
+    }
+  ]
+}

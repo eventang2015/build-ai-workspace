@@ -23,6 +23,13 @@
 | [lesson-014](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-014.zip) | `a01951172412900825e98219b7fc413f744d7f6d` | 通过 | 一致 | 53 测试、双模板四次真实请求及误引反例通过 |
 | [lesson-015](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-015.zip) | `8730f5860a6294414f291f0b075cd8233716e4a9` | 通过 | 一致 | 57 测试、五次重新生成、污染检测及记录复算通过 |
 | [lesson-016](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-016.zip) | `c8aeceda332bba25294eda3d5e48d2b15f3bdd85` | 通过 | 一致 | 62 测试、两组真实生成、错数与漏单拦截、合法私稿通过 |
+| [lesson-017](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-017.zip) | `e073ec0ed3db7f9bd5ce87a19d616362131e0deb` | 通过 | 一致 | 66 测试、三种窗口边界、零生成和五轮会话通过 |
+
+## [018 建立会随课程长大的评测集](../lessons/018/README.md) · lesson-018
+
+- 012、015、017 → 开发题与留出题隔离，结构检查、人工期望与 PAY 放行分别核算。`npm run eval:score` 无模型复算。固定错数另列，改动一份正确回答后 6 降至 5。
+- 006 的 CPU 配置 / Windows x64 / Node 24.21.0，`npm run eval:run` 真实 16 次。两版原答 0/8 和 6/8，合计拦截 10，错放 0。[原始记录](../lessons/018/observed.json)和[判定](../lessons/018/scored.json)。无接口费用，未单独测能耗、首令牌与内存峰值。
+- 第三篇交付历史、提示对照、合法 Markdown 私稿、窗口控制和可复算评测。71 测试通过，模拟回归 2 和 PAY-103。[个人项目契约示例](../lessons/018/project.md)实测 1/2，学员立项、真人、8 GB 与整机断网待验。019 将让模型申请只读工具。
 
 ## [017 一轮对话能放多少资料、花多少钱](../lessons/017/README.md) · lesson-017
 

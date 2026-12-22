@@ -14,7 +14,9 @@
     "report:why": "node src/why.ts",
     "chat": "node src/chat.ts",
     "draft": "node lessons/016/compare.ts",
-    "budget": "node lessons/017/boundary.ts"
+    "budget": "node lessons/017/boundary.ts",
+    "eval:run": "node lessons/018/run.ts",
+    "eval:score": "node lessons/018/score.ts"
   },
   "devDependencies": {
     "@types/node": "24.10.1",

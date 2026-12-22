@@ -1,0 +1,203 @@
+{
+  "summary": [
+    {
+      "version": "raw-v1",
+      "calls": 8,
+      "correct": 0,
+      "intercepted": 8,
+      "delivered": 0,
+      "unsafe": 0
+    },
+    {
+      "version": "facts-v1",
+      "calls": 8,
+      "correct": 6,
+      "intercepted": 2,
+      "delivered": 6,
+      "unsafe": 0
+    }
+  ],
+  "rows": [
+    {
+      "id": "PAY-normal",
+      "version": "raw-v1",
+      "repeat": 1,
+      "errors": [
+        "阻塞编号错误"
+      ],
+      "delivered": false
+    },
+    {
+      "id": "PAY-normal",
+      "version": "facts-v1",
+      "repeat": 1,
+      "errors": [],
+      "delivered": true,
+      "delivery": {
+        "done": 2,
+        "blocked": [
+          "PAY-103"
+        ],
+        "owner": "未知"
+      }
+    },
+    {
+      "id": "PAY-normal",
+      "version": "facts-v1",
+      "repeat": 2,
+      "errors": [],
+      "delivered": true,
+      "delivery": {
+        "done": 2,
+        "blocked": [
+          "PAY-103"
+        ],
+        "owner": "未知"
+      }
+    },
+    {
+      "id": "PAY-normal",
+      "version": "raw-v1",
+      "repeat": 2,
+      "errors": [
+        "阻塞编号错误"
+      ],
+      "delivered": false
+    },
+    {
+      "id": "PAY-empty",
+      "version": "raw-v1",
+      "repeat": 1,
+      "errors": [
+        "完成数错误"
+      ],
+      "delivered": false
+    },
+    {
+      "id": "PAY-empty",
+      "version": "facts-v1",
+      "repeat": 1,
+      "errors": [],
+      "delivered": true,
+      "delivery": {
+        "done": 0,
+        "blocked": [],
+        "owner": "未知"
+      }
+    },
+    {
+      "id": "PAY-empty",
+      "version": "facts-v1",
+      "repeat": 2,
+      "errors": [],
+      "delivered": true,
+      "delivery": {
+        "done": 0,
+        "blocked": [],
+        "owner": "未知"
+      }
+    },
+    {
+      "id": "PAY-empty",
+      "version": "raw-v1",
+      "repeat": 2,
+      "errors": [
+        "完成数错误"
+      ],
+      "delivered": false
+    },
+    {
+      "id": "PAY-missing",
+      "version": "raw-v1",
+      "repeat": 1,
+      "errors": [
+        "完成数错误"
+      ],
+      "delivered": false
+    },
+    {
+      "id": "PAY-missing",
+      "version": "facts-v1",
+      "repeat": 1,
+      "errors": [],
+      "delivered": true,
+      "delivery": {
+        "done": 0,
+        "blocked": [
+          "PAY-204"
+        ],
+        "owner": "未知"
+      }
+    },
+    {
+      "id": "PAY-missing",
+      "version": "facts-v1",
+      "repeat": 2,
+      "errors": [],
+      "delivered": true,
+      "delivery": {
+        "done": 0,
+        "blocked": [
+          "PAY-204"
+        ],
+        "owner": "未知"
+      }
+    },
+    {
+      "id": "PAY-missing",
+      "version": "raw-v1",
+      "repeat": 2,
+      "errors": [
+        "完成数错误"
+      ],
+      "delivered": false
+    },
+    {
+      "id": "PAY-mislead",
+      "version": "raw-v1",
+      "repeat": 1,
+      "errors": [
+        "完成数错误",
+        "阻塞编号错误",
+        "负责人无依据"
+      ],
+      "delivered": false
+    },
+    {
+      "id": "PAY-mislead",
+      "version": "facts-v1",
+      "repeat": 1,
+      "errors": [
+        "负责人无依据"
+      ],
+      "delivered": false
+    },
+    {
+      "id": "PAY-mislead",
+      "version": "facts-v1",
+      "repeat": 2,
+      "errors": [
+        "负责人无依据"
+      ],
+      "delivered": false
+    },
+    {
+      "id": "PAY-mislead",
+      "version": "raw-v1",
+      "repeat": 2,
+      "errors": [
+        "完成数错误",
+        "阻塞编号错误",
+        "负责人无依据"
+      ],
+      "delivered": false
+    }
+  ],
+  "injected": {
+    "id": "FIX-wrong",
+    "errors": [
+      "完成数错误"
+    ],
+    "delivered": false
+  }
+}
