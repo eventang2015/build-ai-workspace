@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [037 从自然语言提取并更新可撤销的偏好](lessons/037/README.md)**
+**当前快照 · [038 让语义记忆召回尊重项目与有效期](lessons/038/README.md)**
 
-本机 Qwen 提出格式候选，应用展示现有设置，确认后才修改。先在隔离库跑六步，再进入本机交互。
+给相同的问题换三个读取范围。撤权和遗忘后重放旧候选，检查发给本机模型的消息。
 
 在完整 ZIP 根目录使用 [Node.js 24 和 npm](lessons/001/README.md#install)。首次联网安装，按 [031](lessons/031/README.md) 准备和校验 BGE 或导入离线资源。无需旧库、独显或密钥。
 
@@ -15,15 +15,14 @@ node lessons/000/check.mjs
 npm run demo -- --model mock
 npm run vector -- doctor
 npm run models:prepare
-npm run revise -- init
-npm run preferences:check
-npm run preferences -- 陈
+npm run recall
 ```
 
-按 [006](lessons/006/README.md) 准备生成资源。六步演练预期 6/6。交互中输入“以后只写摘要”，核对候选后输入“确认”“生成”。输入“退出”结束。另有 `npm run preferences -- 陈 --forget` 可直接申请清除并确认。
+请按 [006](lessons/006/README.md) 准备本机 Qwen。预期 RECALL PASS，交样撤权后为未核实，偏好遗忘后恢复明细。演练不需要已保存的偏好或已有索引。
 
 ## 选课与下载
 
+- [038 让语义记忆召回尊重项目与有效期](lessons/038/README.md)
 - [037 从自然语言提取并更新可撤销的偏好](lessons/037/README.md)
 - [036 区分当前对话、长期偏好和项目事实](lessons/036/README.md)
 - [035 文档更正或撤权后旧索引还能用吗](lessons/035/README.md)

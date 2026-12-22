@@ -43,6 +43,13 @@
 | [lesson-034](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-034.zip) | `1e7a87df62458b22b35dcf6e2579c7d7bbacf621` | 通过 | 一致 | 122 测试、四路判分、BGE 与 16 次本机 Qwen 采集、记录复算和工具回归通过 |
 | [lesson-035](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-035.zip) | `2880f390254aa47f339edfce2d10c8d6cdf5b37b` | 通过 | 一致 | 127 测试、四路复算、真实增量编码及重启、Edge 五档宽度、Qwen 引文与撤权前后回归通过 |
 | [lesson-036](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-036.zip) | `53ad43a01dec57e2e51e834cbbb55a0a200f0529` | 通过 | 一致 | 130 测试、空库重建、五份 PAY 与一份 OPS 比较、初版纪要回查和工具回归通过 |
+| [lesson-037](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-037.zip) | `2453ab90e7731410835b93c2ab9354a746478776` | 通过 | 一致 | 135 测试、真实六步分类、跨进程保存摘要与遗忘后生成明细、工具回归通过 |
+
+## [038 让语义记忆召回尊重项目与有效期](../lessons/038/README.md) · lesson-038
+
+- 前置 031、035、037。原理先筛范围再比较距离。技术 SQLite 分表存记忆、触发器失效和二次回源。工程测试到期、同分、改版与撤权。产品通过读取实际请求复查交样，个人项目演练跨店物流记录。
+- Windows x64 / Node 24.21.0，140 测试通过。真实 BGE 上林在 OPS 的明细距离 .521，比 PAY 的摘要 .541 更近，未混入候选。初版补充漏期限与引用，复用 035 提示后真实 Qwen 三步通过。撤权保留摘要，遗忘恢复明细。另在工作目录用 Edge 145 回归 035 页面。确认动作使用脚本。
+- 仅应用层限制外连，付费 API 费用 0。未测物理断网、内存峰值、低配、真人与生产。下一课对照记忆服务的检索、归纳和宿主授权。
 
 ## [037 从自然语言提取并更新可撤销的偏好](../lessons/037/README.md) · lesson-037
 

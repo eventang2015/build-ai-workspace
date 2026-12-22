@@ -28,6 +28,16 @@ export function locate(db:DatabaseSync,key:string) {
   } finally { db.exec('RELEASE locate') }
 }
 
+export async function withCitation(db:DatabaseSync,draft:string,keys:string[],ask?:Parameters<typeof enrich>[3]) {
+  const report = await enrich(db,draft,keys,ask,[
+    {role:'user',content:'阻塞编号：EX-8\n原文：[M7] EX-8。样例组须在10月5日前提供脱敏回调样本。'},
+    {role:'assistant',content:'{"blocked":"EX-8","owner":"样例组","due":"10月5日前","source":"M7"}'}
+  ])
+  const location = report.key && locate(db,report.key)
+  if (report.key && !location) throw Error('交付前引用已失效')
+  return {...report,full:report.markdown+(location?'\n出处：'+location.label:'')}
+}
+
 // 复用周报 Skill 和 MCP 工单读取。只把当前服务端批准的原文交给补充步骤。
 export function indexedTasks(db:DatabaseSync,encode:Encode,
   observe?:(report:Awaited<ReturnType<typeof enrich>>)=>void):typeof runTask {
@@ -35,14 +45,9 @@ export function indexedTasks(db:DatabaseSync,encode:Encode,
     const base = await runTask(task,ask)
     if (task.kind!=='draft' || task.sample!=='pay' || !base.markdown) return base
     const {keys} = await search(db,encode)
-    const report = await enrich(db,base.markdown,keys,undefined,[
-      {role:'user',content:'阻塞编号：EX-8\n原文：[M7] EX-8。样例组须在10月5日前提供脱敏回调样本。'},
-      {role:'assistant',content:'{"blocked":"EX-8","owner":"样例组","due":"10月5日前","source":"M7"}'}
-    ])
-    const location = report.key && locate(db,report.key)
-    if (report.key && !location) throw Error('交付前引用已失效')
+    const report = await withCitation(db,base.markdown,keys)
     observe?.(report)
-    return {markdown:report.markdown+(location?'\n出处：'+location.label:'')}
+    return {markdown:report.full}
   }
 }
 

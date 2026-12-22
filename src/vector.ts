@@ -38,7 +38,7 @@ export function openVectors(path:string) {
   }
 }
 
-function blob({model,values:vector}:Vector) {
+export function blob({model,values:vector}:Vector) {
   if (model!==fingerprint) throw Error('向量模型不符')
   if (!(vector instanceof Float32Array) || vector.length!==settings.dimensions) throw Error('向量维度不符')
   const length = Math.hypot(...vector)

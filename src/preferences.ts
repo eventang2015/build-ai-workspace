@@ -16,7 +16,10 @@ function order(value:unknown):Order {
 
 export function openPreferences(path='.local/preferences.sqlite') {
   mkdirSync('.local',{recursive:true})
-  const db = new DatabaseSync(path)
+  return initPreferences(new DatabaseSync(path))
+}
+
+export function initPreferences(db:DatabaseSync) {
   db.exec(`CREATE TABLE IF NOT EXISTS report_order (
     user TEXT NOT NULL, project TEXT NOT NULL,
     first TEXT NOT NULL CHECK(first IN ('risk','total')),
