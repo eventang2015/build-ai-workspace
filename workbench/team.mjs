@@ -15,7 +15,7 @@ import { selectModel } from '../scripts/local.ts'
 
 import { initEditions,freezeReport,openEdition } from '../src/editions.ts'
 import { exportWord } from './word.mjs'
-import { initSharing, inspect, rebuild, deliver, receive } from '../src/sharing.ts'
+import { initSharing, teamUpload, inspect, rebuild, deliver, receive } from '../src/sharing.ts'
 import { stream } from './stream.mjs'
 import { cancel } from '../src/progress.ts'
 const service=Symbol('team')
@@ -110,6 +110,16 @@ class TeamController {
   file(req) {
     return respond(()=>original(this.workspace(),member(this.team.db,bearer(req),req.params.project),req.params.id))
   }
+  health() {
+    return respond(()=>{
+      const db=this.workspace()
+      db.prepare('SELECT id FROM deliveries LIMIT 1').get()
+      return {status:'ok',storage:'sqlite'}
+    })
+  }
+  group(req) {
+    return respond(()=>teamUpload(this.workspace(),bearer(req),req.body,this.team.encode))
+  }
   upload(req) {
     return respond(()=>upload(this.workspace(),bearer(req),req.body,this.team.encode))
   }
@@ -151,6 +161,7 @@ for(const [name,route] of [['login',Post('login')],['logout',Post('logout')],
   ['start',Post('jobs')],['events',Get('jobs/:id/events')],['cancel',Post('jobs/:id/cancel')],
   ['create',Post('tasks')],['read',Get('tasks/:id')],
   ['home',Get('projects/:project')],['file',Get('projects/:project/files/:id')],
+  ['health',Get('health')],['group',Post('files/team')],
   ['upload',Post('files')],['preference',Post('projects/:project/preference')]]) {
   Req()(proto,name,0)
   route(proto,name,Object.getOwnPropertyDescriptor(proto,name))

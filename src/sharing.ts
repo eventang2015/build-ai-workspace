@@ -1,3 +1,5 @@
+import type { Encode } from './revisions.ts'
+import { upload,selected } from './selection.ts'
 import type { DatabaseSync } from 'node:sqlite'
 import { createHash, randomUUID } from 'node:crypto'
 import { transaction, permission } from './snapshot.ts'
@@ -129,4 +131,25 @@ export function receive(db:DatabaseSync,token:string,id:string) {
     if(!refs(item).every(ref=>accessible(db,user,project,ref))) throw new ReportDenied()
     return {id,digest:row.digest,view:preview(item)}
   })
+}
+
+// 只授权这一轮新上传的文件。旧私稿及其他附件不随它公开。
+export async function teamUpload(db:DatabaseSync,token:string,input:unknown,encode:Encode) {
+  const scope=member(db,token,'PAY')
+  if(scope.user!=='林') throw new ReportDenied()
+  if(!input || typeof input!=='object' || !('recipients' in input) ||
+    JSON.stringify(input.recipients)!==JSON.stringify(recipients)) throw new InvalidRequest('请确认六人名单')
+  const {recipients:_,...fields}=input
+  const file=await upload(db,token,fields,encode)
+  if(file.state!=='可用') return file
+  transaction(db,()=>{
+    member(db,token,'PAY')
+    selected(db,scope,[file.id])
+    for(const user of recipients) {
+      if(!db.prepare("SELECT 1 FROM memberships WHERE project='PAY' AND user=?").get(user))
+        throw new ReportDenied('成员有变动，文件仍为私有')
+      permission(db,{project:'PAY',user},file.id,file.version,true)
+    }
+  })
+  return file
 }

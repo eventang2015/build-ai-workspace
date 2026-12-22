@@ -57,6 +57,13 @@
 | [lesson-048](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-048.zip) | `3b1965e1fa3903b50c1964332e46020d7f88d52e` | 通过 | 一致 | 181 测试通过。首次键盘登录超时，同一下载副本原样复测通过，真实 BGE、CPU Qwen、Edge 选材和刷新换人均通过 |
 | [lesson-049](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-049.zip) | `2349c0bc30fdcaa52191454fa664ab1074f51bc0` | 通过 | 一致 | 183 测试和两项分块实验通过，Edge、BGE 与 CPU Qwen 三轮断线、关页、取消共两份稿，选材与换人回归通过 |
 | [lesson-050](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-050.zip) | `94f3133c6b8af704050db3cbaa9c9f48e5a294e7` | 通过 | 一致 | 186 测试、Edge 实测 Qwen 与 BGE、DOCX 下载、XML 和渲染器 21 段一致，撤权无文件，旧接口回归通过 |
+| [lesson-051](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-051.zip) | `da331e117cf044a1968fb34a5d26347cab1ab677` | 通过 | 一致 | 190 测试、Edge 六人接收和访客拒绝、30 次 CPU Qwen 请求，十份原稿阻断，五份重建各一回执，五份必填缺失零交付。Word 回归通过 |
+
+## [052 在干净环境启动并验收周报工作台](../lessons/052/README.md) · lesson-052
+
+- 前置 048、049、051。原理区分资料授权、交付和阅读，技术整合 React、NestJS、BGE、sqlite-vec 与本机 Qwen。工程从空库构建、重启、查权限和读回 Word，产品完成六人定向交付。个人项目补最小入口和独立试用记录。
+- Windows x64 / Node 24.21.0，193 测试及两项分块实验通过。脚本实测两个工作台进程、两份新材料、四次真实 Qwen 请求，确认与遗忘、两份向量、定位原文、12 项、延期原因未核实、五段和引文均符合。重启后同一 v4、一回执六人可读，访客和私有稿访问被拒。另验十份预算稿和 30 次真实请求，五份重建交付、五份停止。详见[保留记录](../lessons/052/observed.json)。
+- 第八篇本机脚本走查通过。两次应用外连探针均被拦截，付费 API 费用 0。整机物理断网、低配、桌面 Word、真人首次使用与生产待验。未组织十人试用，无真人成绩。下一篇从保留人工文字的局部改稿开始。
 
 ## [051 按接收人的共同权限重建分享版本](../lessons/051/README.md) · lesson-051
 

@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [051 按接收人的共同权限重建分享版本](lessons/051/README.md)**
+**当前快照 · [052 在干净环境启动并验收周报工作台](lessons/052/README.md)**
 
-选择六人都可读的 retention.md 与一份仅作者可见的上传材料。先检查受众权限，再重建、核对、确认并从收件箱读取。
+第八篇交付检查。用两份虚构资料走完本机生成、查引文、遗忘偏好、冻结与 Word 导出、六人交付、重启复查和访客拒绝。
 
 在完整快照根目录使用 [Node 24](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 和 [031](lessons/031/README.md) 准备 CPU 模型或导入资源。工作台依赖、手动试用与浏览器复验见本课。
 
@@ -22,10 +22,11 @@ npm run team:check -- --fixed
 npm run workspace
 ```
 
-打开终端打印的地址，从林的教学身份开始。用 Ctrl+C 停止本次服务。有 Edge 时运行 `npm ci --prefix qa --ignore-scripts`，再依次运行 `node qa/sharing.mjs` 和 `node qa/word.mjs`。
+打开打印的地址。上传[负责人资料](lessons/052/private.md)保持私有，明示授权后再上传[共享通知](lessons/052/shared.md)。验收步骤见讲义。用 Ctrl+C 停止自己的服务。已有 Edge 时运行 `npm ci --prefix qa --ignore-scripts`，再依次执行 `node qa/product.mjs` 和 `node qa/sharing.mjs`。
 
 ## 选课与下载
 
+- [052 在干净环境启动并验收周报工作台](lessons/052/README.md)
 - [051 按接收人的共同权限重建分享版本](lessons/051/README.md)
 - [050 冻结五段私稿并从同一版本导出 Word](lessons/050/README.md)
 - [049 用 SSE 观察周报生成并处理断线取消](lessons/049/README.md)

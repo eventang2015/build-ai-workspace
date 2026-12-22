@@ -84,6 +84,8 @@ function Project({project,session,setProject}) {
   useEffect(()=>{if(draft && window.innerWidth<900) preview.current?.focus()},[draft])
   const dialog=useRef(null)
   const input=useRef(null)
+  const [grant,allow]=useState(false)
+  const recipients=['陈','周','吴','许','何','赵']
   const path='projects/'+project
   const api=(...args)=>request(session,...args)
   async function refresh() {save(await api(path))}
@@ -100,10 +102,12 @@ function Project({project,session,setProject}) {
   function dismiss() {open(null);propose(null);dialog.current.close()}
   async function upload(file) {
     if(!file) return
+    allow(false)
     await run('正在解析和编码 '+file.name,async()=>{
       if(!file.size || file.size>32768) throw Error('请上传 1 字节至 32 KiB 的文件')
       const base64=btoa(String.fromCharCode(...new Uint8Array(await file.arrayBuffer())))
-      const row=await api('files',{project,file:file.name,base64})
+      const row=await api(grant?'files/team':'files',{project,file:file.name,base64,
+        ...(grant?{recipients}:{})})
       await refresh()
       note(row.file+' · '+row.state)
     })
@@ -190,6 +194,9 @@ function Project({project,session,setProject}) {
           <input type="file" hidden ref={input} accept=".md" onChange={e=>{upload(e.target.files[0]);e.target.value=''}}/>
           <button disabled={!!busy} onClick={()=>input.current.click()}>＋ 上传</button></div>
           <p>选择 1 至 3 份。支持 UTF-8 Markdown，最大 32 KiB。</p>
+          {session.user==='林'&&<label className="grant"><input type="checkbox" disabled={!!busy}
+            checked={grant} onChange={e=>allow(e.target.checked)}/>
+            允许{recipients.join('、')}读取下一份上传原文</label>}
           <ul>{view.files.map(f=>{
             const checked=picks.includes(f.id)
             const ok=f.state==='可用'
