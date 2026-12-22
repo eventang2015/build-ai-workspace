@@ -1,12 +1,12 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [076 用事务发件箱补发遗漏的事件](lessons/076/README.md)**
+**当前快照 · [077 为同一审批任务选择恢复机制](lessons/077/README.md)**
 
-在同一个事务中登记周报交付与通知。两次中断之后重投原事件，再把旧发布送到已收到撤回的独立通知库。
+给同一份待审周报安排两条恢复路径。先让写入回滚，再丢掉真实提交后的响应。对照两边的尝试、回执与撤回结果。
 
 在完整快照根目录使用 [Node 24](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 和 [031](lessons/031/README.md) 准备 CPU 模型或导入资源。工作台依赖、手动试用与浏览器复验见本课。
 
-运行 `node qa/outbox.mjs`，预期待投数为 1、1、0、0、0。丢回执重投不增加通知写入。若撤回后又生效，检查顺序比较和去重表。 需要 18081 端口时，先退出自己启动的工作台。
+先带 `--direct` 跑直接交付，再比较两种恢复路径。未获批准的请求必须被拒，每个副本最终各有一张批准与一张交付回执。收不到结果时按任务号分开查询租约、等待和业务回执。 需要 18081 端口时，先退出自己启动的工作台。
 
 ```sh
 npm ci
@@ -25,10 +25,11 @@ node --test workbench/identity.test.mjs
 npm run workspace
 ```
 
-在本机交互终端查看两家虚构企业的地址和临时口令。每次重启轮换口令，旧会话失效。不要转发终端输出。用 Ctrl+C 停止本次启动的服务。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/outbox.mjs`、`node qa/access.mjs` 和 `node qa/product.mjs`。
+在本机交互终端查看两家虚构企业的地址和临时口令。每次重启轮换口令，旧会话失效。不要转发终端输出。用 Ctrl+C 停止本次启动的服务。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/mechanisms.mjs --direct`、`node qa/mechanisms.mjs`、`node qa/access.mjs` 和 `node qa/product.mjs`。
 
 ## 选课与下载
 
+- [077 为同一审批任务选择恢复机制](lessons/077/README.md)
 - [076 用事务发件箱补发遗漏的事件](lessons/076/README.md)
 - [075 跨天审批恢复与 Temporal 的执行历史](lessons/075/README.md)
 - [074 区分可重试失败、取消和人工接管](lessons/074/README.md)

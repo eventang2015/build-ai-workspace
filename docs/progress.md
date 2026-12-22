@@ -82,6 +82,13 @@
 | [lesson-073](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-073.zip) | `e58a04b9c34da531f2f9b0702f0372557c8d771b` | 通过 | 一致 | 241 根测试。GitHub ZIP 首轮在预定终止前续期失败，第二项零成果零回执。重新下载同一标签，暂停、终止、接管、旧提交拒绝及全套回归通过 |
 | [lesson-074](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-074.zip) | `4d4d755d45d18e028cb287e33b2d7ace7dcc10dd` | 通过 | 一致 | 244 根测试。五项任务九次工具调用，两次取消无交付，持续失败恢复后全库两张阅读版回执。重启与六人收件通过 |
 | [lesson-075](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-075.zip) | `612204e7c30031bdb2565f3d6c51190af5b3c155` | 通过 | 一致 | 246 根测试。两个进程恢复两项等待，测试时钟跨 17 小时，旧信号拒绝，新信号重送只产生一次批准和交付，未批准任务仍被拒 |
+| [lesson-076](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-076.zip) | `c45ad56ccb7a8024d26824b7b30cb2c463a03b73` | 通过 | 一致 | 248 根测试。消费后漏记回执再投只写一次，撤回先到时旧发布记为 stale，原链接被拒。工作台六人收件与重启通过 |
+
+## [077 为同一审批任务选择恢复机制](../lessons/077/README.md) · lesson-077
+
+- 前置 074、075、076。原理是先查明业务是否已提交，技术对照本地状态机、单消费者队列和独立 LangGraph。工程分开确认与补偿。产品默认按原键查证交付。个人项目归档失败恢复和人工接管条件。
+- [实测](../lessons/077/observed.json)同稿两条路径分别尝试 2、3 次，各一张回执，六人收件，撤回前后 200、403。单独直接路径也通过。重跑暂停、终止接管、取消、通知反序与图检查点，图批准未交付。Qwen 原答本批完成 2 项、PAY-103 阻塞、周首次完成 12 项。PostgreSQL、BullMQ、Temporal 服务未验。
+- 根测试 250 项、分块测试两项、本地身份测试两项、独立图测试五项通过。Edge 145.0.3800.82 在隔离教学库的工作台回归完成两份文档的权限隔离、偏好与遗忘、Word 读回（11,341 字节）。重启后原回执仍只有一张，六位接收人读到同版，访客被拒，恢复未再请求模型。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。下一篇从分页读取工单开始，核对工具返回的资料是否完整。
 
 ## [076 用事务发件箱补发遗漏的事件](../lessons/076/README.md) · lesson-076
 

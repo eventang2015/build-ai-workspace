@@ -1,0 +1,402 @@
+{
+  "first": {
+    "phase": "open",
+    "pid": 30752,
+    "proof": {
+      "id": "21fac1ac-80c2-4d1f-a704-4aba5413f1f6",
+      "base": {
+        "version": 4,
+        "digest": "6f854b727f6db303d11df818afd78b2ad63cbcf330b5ab8a164cf54b044218e0"
+      },
+      "wait": {
+        "pending": [
+          "21fac1ac-80c2-4d1f-a704-4aba5413f1f6"
+        ],
+        "approvals": [],
+        "receipts": [],
+        "inbox": 0,
+        "events": []
+      }
+    },
+    "attempts": 0
+  },
+  "paths": [
+    {
+      "method": "direct",
+      "attempts": 2,
+      "lost": {
+        "phase": "lost",
+        "pid": 29780,
+        "calls": [],
+        "proof": {
+          "resumed": {
+            "pending": [
+              "21fac1ac-80c2-4d1f-a704-4aba5413f1f6"
+            ],
+            "approvals": [],
+            "receipts": [],
+            "inbox": 0,
+            "events": []
+          },
+          "failed": {
+            "pending": [],
+            "approvals": [
+              "d4271eeb-5677-4d40-807a-a656d08e60f9"
+            ],
+            "receipts": [],
+            "inbox": 0,
+            "events": []
+          },
+          "lost": {
+            "pending": [],
+            "approvals": [
+              "d4271eeb-5677-4d40-807a-a656d08e60f9"
+            ],
+            "receipts": [
+              "05ec9f18-4478-49d8-826a-ba5940493eb6"
+            ],
+            "inbox": 6,
+            "events": [
+              "published"
+            ]
+          }
+        },
+        "attempts": 2
+      },
+      "next": {
+        "phase": "recover",
+        "pid": 19984,
+        "calls": [],
+        "proof": {
+          "recovered": {
+            "pending": [],
+            "approvals": [
+              "d4271eeb-5677-4d40-807a-a656d08e60f9"
+            ],
+            "receipts": [
+              "05ec9f18-4478-49d8-826a-ba5940493eb6"
+            ],
+            "inbox": 6,
+            "events": [
+              "published"
+            ]
+          },
+          "receipt": "05ec9f18-4478-49d8-826a-ba5940493eb6",
+          "before": 200,
+          "after": 403,
+          "final": {
+            "pending": [],
+            "approvals": [
+              "d4271eeb-5677-4d40-807a-a656d08e60f9"
+            ],
+            "receipts": [
+              "05ec9f18-4478-49d8-826a-ba5940493eb6"
+            ],
+            "inbox": 6,
+            "events": [
+              "published",
+              "withdrawn"
+            ]
+          }
+        },
+        "attempts": 0
+      }
+    },
+    {
+      "method": "queue",
+      "attempts": 3,
+      "lost": {
+        "phase": "lost",
+        "pid": 13732,
+        "calls": [],
+        "proof": {
+          "resumed": {
+            "pending": [
+              "21fac1ac-80c2-4d1f-a704-4aba5413f1f6"
+            ],
+            "approvals": [],
+            "receipts": [],
+            "inbox": 0,
+            "events": [],
+            "jobs": []
+          },
+          "failed": {
+            "pending": [],
+            "approvals": [
+              "9170fce3-c9e4-461f-89ac-ff17eb59f1e1"
+            ],
+            "receipts": [],
+            "inbox": 0,
+            "events": [],
+            "jobs": [
+              {
+                "seq": 1,
+                "attempts": 1,
+                "receipt": null
+              }
+            ]
+          },
+          "lost": {
+            "pending": [],
+            "approvals": [
+              "9170fce3-c9e4-461f-89ac-ff17eb59f1e1"
+            ],
+            "receipts": [
+              "fce60091-4660-43f9-bbd4-b9c3b7778217"
+            ],
+            "inbox": 6,
+            "events": [
+              "published"
+            ],
+            "jobs": [
+              {
+                "seq": 1,
+                "attempts": 2,
+                "receipt": null
+              }
+            ]
+          }
+        },
+        "attempts": 2
+      },
+      "next": {
+        "phase": "recover",
+        "pid": 29612,
+        "calls": [],
+        "proof": {
+          "recovered": {
+            "pending": [],
+            "approvals": [
+              "9170fce3-c9e4-461f-89ac-ff17eb59f1e1"
+            ],
+            "receipts": [
+              "fce60091-4660-43f9-bbd4-b9c3b7778217"
+            ],
+            "inbox": 6,
+            "events": [
+              "published"
+            ],
+            "jobs": [
+              {
+                "seq": 1,
+                "attempts": 3,
+                "receipt": "fce60091-4660-43f9-bbd4-b9c3b7778217"
+              }
+            ]
+          },
+          "receipt": "fce60091-4660-43f9-bbd4-b9c3b7778217",
+          "before": 200,
+          "after": 403,
+          "final": {
+            "pending": [],
+            "approvals": [
+              "9170fce3-c9e4-461f-89ac-ff17eb59f1e1"
+            ],
+            "receipts": [
+              "fce60091-4660-43f9-bbd4-b9c3b7778217"
+            ],
+            "inbox": 6,
+            "events": [
+              "published",
+              "withdrawn"
+            ],
+            "jobs": [
+              {
+                "seq": 1,
+                "attempts": 3,
+                "receipt": "fce60091-4660-43f9-bbd4-b9c3b7778217"
+              }
+            ]
+          }
+        },
+        "attempts": 1
+      }
+    }
+  ],
+  "single": {
+    "first": {
+      "phase": "open",
+      "pid": 10124,
+      "proof": {
+        "id": "5d79a2f6-164e-48e4-9930-853b83d08671",
+        "base": {
+          "version": 4,
+          "digest": "85b6347ff7ab6ca13fc4e2a9c5553d760a5a376a4952f7d3108ee16779818527"
+        },
+        "wait": {
+          "pending": [
+            "5d79a2f6-164e-48e4-9930-853b83d08671"
+          ],
+          "approvals": [],
+          "receipts": [],
+          "inbox": 0,
+          "events": []
+        }
+      },
+      "attempts": 0
+    },
+    "paths": [
+      {
+        "method": "direct",
+        "attempts": 2,
+        "lost": {
+          "phase": "lost",
+          "pid": 3436,
+          "calls": [],
+          "proof": {
+            "resumed": {
+              "pending": [
+                "5d79a2f6-164e-48e4-9930-853b83d08671"
+              ],
+              "approvals": [],
+              "receipts": [],
+              "inbox": 0,
+              "events": []
+            },
+            "failed": {
+              "pending": [],
+              "approvals": [
+                "3c63638d-5dfb-4fc4-9cf3-58859efafe99"
+              ],
+              "receipts": [],
+              "inbox": 0,
+              "events": []
+            },
+            "lost": {
+              "pending": [],
+              "approvals": [
+                "3c63638d-5dfb-4fc4-9cf3-58859efafe99"
+              ],
+              "receipts": [
+                "f4f554df-0e84-473f-9376-f03ad7f7626d"
+              ],
+              "inbox": 6,
+              "events": [
+                "published"
+              ]
+            }
+          },
+          "attempts": 2
+        },
+        "next": {
+          "phase": "recover",
+          "pid": 13148,
+          "calls": [],
+          "proof": {
+            "recovered": {
+              "pending": [],
+              "approvals": [
+                "3c63638d-5dfb-4fc4-9cf3-58859efafe99"
+              ],
+              "receipts": [
+                "f4f554df-0e84-473f-9376-f03ad7f7626d"
+              ],
+              "inbox": 6,
+              "events": [
+                "published"
+              ]
+            },
+            "receipt": "f4f554df-0e84-473f-9376-f03ad7f7626d",
+            "before": 200,
+            "after": 403,
+            "final": {
+              "pending": [],
+              "approvals": [
+                "3c63638d-5dfb-4fc4-9cf3-58859efafe99"
+              ],
+              "receipts": [
+                "f4f554df-0e84-473f-9376-f03ad7f7626d"
+              ],
+              "inbox": 6,
+              "events": [
+                "published",
+                "withdrawn"
+              ]
+            }
+          },
+          "attempts": 0
+        }
+      }
+    ]
+  },
+  "lease": [
+    {
+      "mode": "pause",
+      "duration": 1600,
+      "signal": null,
+      "stale": {
+        "denied": true,
+        "ticks": 4
+      },
+      "ticks": 4,
+      "history": [
+        {
+          "job": "73504bc7-5cae-4870-ac49-4d93c87721fc",
+          "attempt": 1,
+          "worker": "A",
+          "started": 1797973440065,
+          "beat": 1797973441702,
+          "expires": 1797973443302,
+          "ended": 1797973443397,
+          "reason": "expired"
+        }
+      ]
+    },
+    {
+      "mode": "exit",
+      "duration": 1600,
+      "signal": [
+        null,
+        "SIGKILL"
+      ],
+      "stale": null,
+      "ticks": null,
+      "history": [
+        {
+          "job": "0612fa95-16f8-4c90-a873-30183ccc403f",
+          "attempt": 1,
+          "worker": "A",
+          "started": 1797973444221,
+          "beat": 1797973445874,
+          "expires": 1797973447474,
+          "ended": 1797973447563,
+          "reason": "expired"
+        }
+      ]
+    }
+  ],
+  "graph": [
+    {
+      "mode": "memory",
+      "first": [
+        true,
+        true
+      ],
+      "afterRestart": [
+        false,
+        false
+      ],
+      "approved": null,
+      "states": [
+        "resubmitted",
+        "resubmitted"
+      ]
+    },
+    {
+      "mode": "sqlite",
+      "first": [
+        true,
+        true
+      ],
+      "afterRestart": [
+        true,
+        true
+      ],
+      "approved": "1f6c6cc4-265f-4852-890c-4d6b70483ed8",
+      "states": [
+        "approved",
+        "resubmitted"
+      ]
+    }
+  ]
+}
