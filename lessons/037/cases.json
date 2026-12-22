@@ -1,0 +1,8 @@
+[
+  {"input":"本次简短","term":"本次","value":"摘要","confirm":true,"expected":"无","used":"摘要"},
+  {"input":"以后保留明细","term":"长期","value":"明细","confirm":true,"expected":"明细","used":"明细"},
+  {"input":"以后只写摘要","term":"长期","value":"摘要","confirm":false,"expected":"明细","used":"明细"},
+  {"input":"以后只写摘要","term":"长期","value":"摘要","confirm":true,"expected":"摘要","used":"摘要"},
+  {"input":"这次写详细些","term":"本次","value":"明细","confirm":true,"expected":"摘要","used":"明细"},
+  {"input":"忘记格式要求","term":"遗忘","value":"无","confirm":true,"expected":"无","used":"明细"}
+]

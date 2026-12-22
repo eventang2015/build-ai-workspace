@@ -42,6 +42,13 @@
 | [lesson-033](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-033.zip) | `71ed1d3732733f4c305916a936e6d9afb3eed8f1` | 通过 | 一致 | 118 测试、CPU 两批规则与重排分数复算、交叉编码器实测、撤回与工具回归通过 |
 | [lesson-034](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-034.zip) | `1e7a87df62458b22b35dcf6e2579c7d7bbacf621` | 通过 | 一致 | 122 测试、四路判分、BGE 与 16 次本机 Qwen 采集、记录复算和工具回归通过 |
 | [lesson-035](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-035.zip) | `2880f390254aa47f339edfce2d10c8d6cdf5b37b` | 通过 | 一致 | 127 测试、四路复算、真实增量编码及重启、Edge 五档宽度、Qwen 引文与撤权前后回归通过 |
+| [lesson-036](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-036.zip) | `53ad43a01dec57e2e51e834cbbb55a0a200f0529` | 通过 | 一致 | 130 测试、空库重建、五份 PAY 与一份 OPS 比较、初版纪要回查和工具回归通过 |
+
+## [037 从自然语言提取并更新可撤销的偏好](../lessons/037/README.md) · lesson-037
+
+- 前置 036、016。原理区分候选与生效值。技术受约束 JSON 提议、原话复核与 SQLite 事务。工程测试跨会话冲突和确认失效。产品交互支持拒绝、单次、长期、遗忘与独立撤销。个人项目逐步核对客服交接状态。
+- Windows x64 / Node 24.21.0，135 测试通过。CPU 本机 Qwen 三轮真实分类和重启核对依次 5/6、5/6、6/6。忘记被误判成不明，临时被误判为长期，两次均未错误写入。另实跑命令行跨进程确认摘要、遗忘后恢复明细。脚本选择与真人分开。
+- 应用层阻止外连，付费 API 费用 0。未测物理断网、内存峰值、低配、真人与生产。下一课验证语义记忆召回后的权限与时效。
 
 ## [036 区分当前对话、长期偏好和项目事实](../lessons/036/README.md) · lesson-036
 

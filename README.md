@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [036 区分当前对话、长期偏好和项目事实](lessons/036/README.md)**
+**当前快照 · [037 从自然语言提取并更新可撤销的偏好](lessons/037/README.md)**
 
-让林先看风险，陈先看统计。跨进程保留一次明确确认的顺序，再换用户与项目核对。
+本机 Qwen 提出格式候选，应用展示现有设置，确认后才修改。先在隔离库跑六步，再进入本机交互。
 
 在完整 ZIP 根目录使用 [Node.js 24 和 npm](lessons/001/README.md#install)。首次联网安装，按 [031](lessons/031/README.md) 准备和校验 BGE 或导入离线资源。无需旧库、独显或密钥。
 
@@ -16,18 +16,15 @@ npm run demo -- --model mock
 npm run vector -- doctor
 npm run models:prepare
 npm run revise -- init
-npm run memory -- once
-npm run memory -- show 林 PAY
-npm run memory -- save 林 PAY risk 确认
-npm run memory -- compare
-npm run memory -- show 林 PAY
-node lessons/036/check.ts
+npm run preferences:check
+npm run preferences -- 陈
 ```
 
-生成需 [006 的 Qwen](lessons/006/README.md)。看到 ORDER PASS 6 后，检查林和陈的 PAY 顺序不同、原文相同，OPS 不含 PAY 事实。请用新目录从空偏好表开始。
+按 [006](lessons/006/README.md) 准备生成资源。六步演练预期 6/6。交互中输入“以后只写摘要”，核对候选后输入“确认”“生成”。输入“退出”结束。另有 `npm run preferences -- 陈 --forget` 可直接申请清除并确认。
 
 ## 选课与下载
 
+- [037 从自然语言提取并更新可撤销的偏好](lessons/037/README.md)
 - [036 区分当前对话、长期偏好和项目事实](lessons/036/README.md)
 - [035 文档更正或撤权后旧索引还能用吗](lessons/035/README.md)
 - [034 给检索和生成分别打分](lessons/034/README.md)

@@ -21,6 +21,10 @@ export function openPreferences(path='.local/preferences.sqlite') {
     user TEXT NOT NULL, project TEXT NOT NULL,
     first TEXT NOT NULL CHECK(first IN ('risk','total')),
     PRIMARY KEY(user,project)
+  ) STRICT;
+  CREATE TABLE IF NOT EXISTS report_detail (
+    user TEXT NOT NULL, project TEXT NOT NULL, id TEXT NOT NULL UNIQUE,
+    detail TEXT NOT NULL CHECK(detail IN ('摘要','明细')), PRIMARY KEY(user,project)
   ) STRICT`)
   return db
 }

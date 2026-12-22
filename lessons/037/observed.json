@@ -1,0 +1,484 @@
+[
+  {
+    "readyMs": 1974,
+    "draftMs": 8023,
+    "prefix": [
+      {
+        "role": "system",
+        "content": "把周报格式偏好分类为 JSON。term 是本次、长期、遗忘或不明。value 是明细、摘要或无。简短对应摘要，以后对应长期。要求忘记格式时填遗忘和无。意思不明填不明和无。"
+      },
+      {
+        "role": "user",
+        "content": "这次用摘要"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"term\":\"本次\",\"value\":\"摘要\"}"
+      },
+      {
+        "role": "user",
+        "content": "今后写详细些"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"term\":\"长期\",\"value\":\"明细\"}"
+      },
+      {
+        "role": "user",
+        "content": "请忘记我的格式要求"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"term\":\"遗忘\",\"value\":\"无\"}"
+      }
+    ],
+    "rows": [
+      {
+        "input": "本次简短",
+        "confirm": true,
+        "content": "{\"term\":\"本次\",\"value\":\"摘要\"}",
+        "usage": {
+          "completion_tokens": 10,
+          "prompt_tokens": 137,
+          "total_tokens": 147,
+          "prompt_tokens_details": {
+            "cached_tokens": 3
+          }
+        },
+        "ms": 2014,
+        "finish": "stop",
+        "action": "仅本次",
+        "detail": "摘要",
+        "stored": "无",
+        "passed": true
+      },
+      {
+        "input": "以后保留明细",
+        "confirm": true,
+        "content": "{\"term\":\"长期\",\"value\":\"明细\"}",
+        "usage": {
+          "completion_tokens": 10,
+          "prompt_tokens": 137,
+          "total_tokens": 147,
+          "prompt_tokens_details": {
+            "cached_tokens": 129
+          }
+        },
+        "ms": 761,
+        "finish": "stop",
+        "action": "已保存",
+        "detail": "明细",
+        "stored": "明细",
+        "passed": true
+      },
+      {
+        "input": "以后只写摘要",
+        "confirm": false,
+        "content": "{\"term\":\"长期\",\"value\":\"摘要\"}",
+        "usage": {
+          "completion_tokens": 10,
+          "prompt_tokens": 138,
+          "total_tokens": 148,
+          "prompt_tokens_details": {
+            "cached_tokens": 130
+          }
+        },
+        "ms": 672,
+        "finish": "stop",
+        "action": "已拒绝",
+        "detail": "明细",
+        "stored": "明细",
+        "passed": true
+      },
+      {
+        "input": "以后只写摘要",
+        "confirm": true,
+        "content": "{\"term\":\"长期\",\"value\":\"摘要\"}",
+        "usage": {
+          "completion_tokens": 10,
+          "prompt_tokens": 138,
+          "total_tokens": 148,
+          "prompt_tokens_details": {
+            "cached_tokens": 137
+          }
+        },
+        "ms": 590,
+        "finish": "stop",
+        "action": "已保存",
+        "detail": "摘要",
+        "stored": "摘要",
+        "passed": true
+      },
+      {
+        "input": "这次写详细些",
+        "confirm": true,
+        "content": "{\"term\":\"本次\",\"value\":\"明细\"}",
+        "usage": {
+          "completion_tokens": 10,
+          "prompt_tokens": 138,
+          "total_tokens": 148,
+          "prompt_tokens_details": {
+            "cached_tokens": 129
+          }
+        },
+        "ms": 587,
+        "finish": "stop",
+        "action": "仅本次",
+        "detail": "明细",
+        "stored": "摘要",
+        "passed": true
+      },
+      {
+        "input": "忘记格式要求",
+        "confirm": true,
+        "content": "{\"term\":\"不明\",\"value\":\"无\"}",
+        "usage": {
+          "completion_tokens": 10,
+          "prompt_tokens": 137,
+          "total_tokens": 147,
+          "prompt_tokens_details": {
+            "cached_tokens": 129
+          }
+        },
+        "ms": 641,
+        "finish": "stop",
+        "action": "未采用",
+        "detail": "摘要",
+        "stored": "摘要",
+        "passed": false
+      }
+    ]
+  },
+  {
+    "readyMs": 2188,
+    "draftMs": 5668,
+    "prefix": [
+      {
+        "role": "system",
+        "content": "按用户原话分类，输出 JSON。第一步，出现“忘记”时直接选 term=遗忘，value=无。第二步，出现本次或这次选本次，出现以后或今后选长期，简短指摘要，详细指明细。都不符合才填不明和无。"
+      },
+      {
+        "role": "user",
+        "content": "这次用摘要"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"term\":\"本次\",\"value\":\"摘要\"}"
+      },
+      {
+        "role": "user",
+        "content": "今后写详细些"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"term\":\"长期\",\"value\":\"明细\"}"
+      },
+      {
+        "role": "user",
+        "content": "请忘记我的格式要求"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"term\":\"遗忘\",\"value\":\"无\"}"
+      },
+      {
+        "role": "user",
+        "content": "忘记周报样式"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"term\":\"遗忘\",\"value\":\"无\"}"
+      }
+    ],
+    "rows": [
+      {
+        "input": "本次简短",
+        "confirm": true,
+        "content": "{\"term\":\"本次\",\"value\":\"摘要\"}",
+        "usage": {
+          "completion_tokens": 10,
+          "prompt_tokens": 168,
+          "total_tokens": 178,
+          "prompt_tokens_details": {
+            "cached_tokens": 3
+          }
+        },
+        "ms": 2374,
+        "finish": "stop",
+        "action": "仅本次",
+        "detail": "摘要",
+        "stored": "无",
+        "passed": true
+      },
+      {
+        "input": "以后保留明细",
+        "confirm": true,
+        "content": "{\"term\":\"长期\",\"value\":\"明细\"}",
+        "usage": {
+          "completion_tokens": 10,
+          "prompt_tokens": 168,
+          "total_tokens": 178,
+          "prompt_tokens_details": {
+            "cached_tokens": 160
+          }
+        },
+        "ms": 863,
+        "finish": "stop",
+        "action": "已保存",
+        "detail": "明细",
+        "stored": "明细",
+        "passed": true
+      },
+      {
+        "input": "以后只写摘要",
+        "confirm": false,
+        "content": "{\"term\":\"长期\",\"value\":\"摘要\"}",
+        "usage": {
+          "completion_tokens": 10,
+          "prompt_tokens": 169,
+          "total_tokens": 179,
+          "prompt_tokens_details": {
+            "cached_tokens": 161
+          }
+        },
+        "ms": 715,
+        "finish": "stop",
+        "action": "已拒绝",
+        "detail": "明细",
+        "stored": "明细",
+        "passed": true
+      },
+      {
+        "input": "以后只写摘要",
+        "confirm": true,
+        "content": "{\"term\":\"长期\",\"value\":\"摘要\"}",
+        "usage": {
+          "completion_tokens": 10,
+          "prompt_tokens": 169,
+          "total_tokens": 179,
+          "prompt_tokens_details": {
+            "cached_tokens": 168
+          }
+        },
+        "ms": 688,
+        "finish": "stop",
+        "action": "已保存",
+        "detail": "摘要",
+        "stored": "摘要",
+        "passed": true
+      },
+      {
+        "input": "这次写详细些",
+        "confirm": true,
+        "content": "{\"term\":\"长期\",\"value\":\"明细\"}",
+        "usage": {
+          "completion_tokens": 10,
+          "prompt_tokens": 169,
+          "total_tokens": 179,
+          "prompt_tokens_details": {
+            "cached_tokens": 160
+          }
+        },
+        "ms": 746,
+        "finish": "stop",
+        "action": "未采用",
+        "detail": "摘要",
+        "stored": "摘要",
+        "passed": false
+      },
+      {
+        "input": "忘记格式要求",
+        "confirm": true,
+        "content": "{\"term\":\"遗忘\",\"value\":\"无\"}",
+        "usage": {
+          "completion_tokens": 10,
+          "prompt_tokens": 168,
+          "total_tokens": 178,
+          "prompt_tokens_details": {
+            "cached_tokens": 160
+          }
+        },
+        "ms": 682,
+        "finish": "stop",
+        "action": "已遗忘",
+        "detail": "明细",
+        "stored": "无",
+        "passed": true
+      }
+    ]
+  },
+  {
+    "readyMs": 3205,
+    "draftMs": 7127,
+    "prefix": [
+      {
+        "role": "system",
+        "content": "按用户原话分类，输出 JSON。第一步，出现“忘记”时直接选 term=遗忘，value=无。第二步，出现本次或这次选本次，出现以后或今后选长期，简短指摘要，详细指明细。都不符合才填不明和无。"
+      },
+      {
+        "role": "user",
+        "content": "这次用摘要"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"term\":\"本次\",\"value\":\"摘要\"}"
+      },
+      {
+        "role": "user",
+        "content": "今后写详细些"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"term\":\"长期\",\"value\":\"明细\"}"
+      },
+      {
+        "role": "user",
+        "content": "请忘记我的格式要求"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"term\":\"遗忘\",\"value\":\"无\"}"
+      },
+      {
+        "role": "user",
+        "content": "忘记周报样式"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"term\":\"遗忘\",\"value\":\"无\"}"
+      },
+      {
+        "role": "user",
+        "content": "本次要明细"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"term\":\"本次\",\"value\":\"明细\"}"
+      },
+      {
+        "role": "user",
+        "content": "这次请保留明细"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"term\":\"本次\",\"value\":\"明细\"}"
+      }
+    ],
+    "rows": [
+      {
+        "input": "本次简短",
+        "confirm": true,
+        "content": "{\"term\":\"本次\",\"value\":\"摘要\"}",
+        "usage": {
+          "completion_tokens": 10,
+          "prompt_tokens": 213,
+          "total_tokens": 223,
+          "prompt_tokens_details": {
+            "cached_tokens": 3
+          }
+        },
+        "ms": 2726,
+        "finish": "stop",
+        "action": "仅本次",
+        "detail": "摘要",
+        "stored": "无",
+        "passed": true
+      },
+      {
+        "input": "以后保留明细",
+        "confirm": true,
+        "content": "{\"term\":\"长期\",\"value\":\"明细\"}",
+        "usage": {
+          "completion_tokens": 10,
+          "prompt_tokens": 213,
+          "total_tokens": 223,
+          "prompt_tokens_details": {
+            "cached_tokens": 205
+          }
+        },
+        "ms": 743,
+        "finish": "stop",
+        "action": "已保存",
+        "detail": "明细",
+        "stored": "明细",
+        "passed": true
+      },
+      {
+        "input": "以后只写摘要",
+        "confirm": false,
+        "content": "{\"term\":\"长期\",\"value\":\"摘要\"}",
+        "usage": {
+          "completion_tokens": 10,
+          "prompt_tokens": 214,
+          "total_tokens": 224,
+          "prompt_tokens_details": {
+            "cached_tokens": 206
+          }
+        },
+        "ms": 765,
+        "finish": "stop",
+        "action": "已拒绝",
+        "detail": "明细",
+        "stored": "明细",
+        "passed": true
+      },
+      {
+        "input": "以后只写摘要",
+        "confirm": true,
+        "content": "{\"term\":\"长期\",\"value\":\"摘要\"}",
+        "usage": {
+          "completion_tokens": 10,
+          "prompt_tokens": 214,
+          "total_tokens": 224,
+          "prompt_tokens_details": {
+            "cached_tokens": 213
+          }
+        },
+        "ms": 618,
+        "finish": "stop",
+        "action": "已保存",
+        "detail": "摘要",
+        "stored": "摘要",
+        "passed": true
+      },
+      {
+        "input": "这次写详细些",
+        "confirm": true,
+        "content": "{\"term\":\"本次\",\"value\":\"明细\"}",
+        "usage": {
+          "completion_tokens": 10,
+          "prompt_tokens": 214,
+          "total_tokens": 224,
+          "prompt_tokens_details": {
+            "cached_tokens": 205
+          }
+        },
+        "ms": 727,
+        "finish": "stop",
+        "action": "仅本次",
+        "detail": "明细",
+        "stored": "摘要",
+        "passed": true
+      },
+      {
+        "input": "忘记格式要求",
+        "confirm": true,
+        "content": "{\"term\":\"遗忘\",\"value\":\"无\"}",
+        "usage": {
+          "completion_tokens": 10,
+          "prompt_tokens": 213,
+          "total_tokens": 223,
+          "prompt_tokens_details": {
+            "cached_tokens": 205
+          }
+        },
+        "ms": 807,
+        "finish": "stop",
+        "action": "已遗忘",
+        "detail": "明细",
+        "stored": "无",
+        "passed": true
+      }
+    ]
+  }
+]
