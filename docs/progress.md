@@ -29,6 +29,13 @@
 | [lesson-020](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-020.zip) | `c9f639dc98147d081dfe76d3c0977050f5ef6c57` | 通过 | 一致 | 80 测试、四条真实轨迹及私稿复核、早停和多余查询回放通过 |
 | [lesson-021](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-021.zip) | `d2d8ad02764181f493cad9094b1bde7c85157a03` | 通过 | 一致 | 85 测试、真实取消、正常生成、七种故障与四条周报轨迹通过 |
 | [lesson-022](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-022.zip) | `7a10c31a1980672c1cc365cbd528d16cae193c15` | 通过 | 一致 | 89 测试、MCP 真实发现与回传、两种断连与跨项目拒绝通过 |
+| [lesson-023](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-023.zip) | `0b4ee5b5e647997cacecca4027374c11abe542ba` | 通过 | 一致 | 93 测试、两版周报、风险查询、澄清及权限检查通过 |
+
+## [024 用 LangChain JS 实现同一个助手](../lessons/024/README.md) · lesson-024
+
+- 021、023 → 提取共享观察、停止检查和规则注入，独立引入 LangChain JS。个人项目按权限、消息、工具拆分检查。
+- Windows x64 / Node 24.21.0，006 的本机 CPU 模型，`npm start --prefix framework` [两条真实记录](../lessons/024/observed.json)各 4 次模型请求、2 次业务读取。私稿和来源相同。无接口费用，未测峰值与首令牌。
+- 根目录 94 测试，框架 6 测试，包含越权和五轮上限。真人、8 GB 和整机断网待验。025 交替测量两套实现。
 
 ## [023 把周报工作方法提炼成 Skill](../lessons/023/README.md) · lesson-023
 

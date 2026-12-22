@@ -25,18 +25,22 @@ export function choose(input:string,discovered:string[],policy:Policy = {},versi
     ticket:card.id === 'risk' ? ids[0] : undefined,title,instruction,candidates:card.candidates,allowed}
 }
 
+export function withRules(instruction:string,calls:object[],ask:Generate = generate):Generate {
+  return async (messages,schema,signal) => {
+    const sent = messages.map((m,i) => i ? m : {...m,content:instruction + '\n' + m.content})
+    const raw = await ask(sent,schema,signal)
+    calls.push({sent,schema,raw})
+    return raw
+  }
+}
+
 export async function assist(input:string, read:ReadTool, discovered:string[],
   options:{policy?:Policy,version?:number,ask?:Generate,mode?:'fixed'|'agent'} = {}) {
   const skill = choose(input,discovered,options.policy,options.version)
   if (!skill) return {stop:'请指定周报或风险核对，风险核对需一个 PAY 编号'}
   const policy = {...options.policy,allowed:skill.allowed}
   const calls:object[] = []
-  const ask:Generate = async (messages,schema,signal) => {
-    const sent = messages.map((m,i) => i ? m : {...m,content:skill.instruction + '\n' + m.content})
-    const raw = await (options.ask ?? generate)(sent,schema,signal)
-    calls.push({sent,schema,raw})
-    return raw
-  }
+  const ask = withRules(skill.instruction,calls,options.ask)
   if (skill.id === 'weekly') {
     if (!skill.allowed.includes('listTickets')) return {skill,modelCalls:calls,stop:'未获准读取列表'}
     const result = await weekly(options.mode ?? 'agent',read,ask,policy)

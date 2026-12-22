@@ -1,0 +1,785 @@
+{
+  "card": {
+    "role": "default",
+    "repo": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+    "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+    "license": "Apache-2.0",
+    "parameters": 1540000000,
+    "context": 32768,
+    "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "bytes": 1117320736,
+    "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+  },
+  "build": "b13569",
+  "readyMs": 1911,
+  "lock": "1859216f2f61adb462b27c2287dc2fb5f96c1c953f163d567f3503116a0461ed",
+  "temperature": 0,
+  "maxTokens": 128,
+  "names": [
+    "listTickets",
+    "getTicket"
+  ],
+  "results": [
+    {
+      "implementation": "manual",
+      "skill": {
+        "id": "weekly",
+        "version": 1,
+        "file": "weekly-1.json",
+        "hash": "fe533b8f254110a547b82730214d8465e20c65e153b2db07ca2c09f909c2887e",
+        "title": "PAY 周报（私稿）",
+        "instruction": "整理本周进度。统计字段为 done 和 blocked。",
+        "candidates": [
+          "listTickets",
+          "getTicket"
+        ],
+        "allowed": [
+          "listTickets",
+          "getTicket"
+        ]
+      },
+      "mode": "agent",
+      "stop": "完成",
+      "trace": [
+        {
+          "round": 1,
+          "raw": "{\n  \"name\": \"listTickets\",\n  \"args\": {\n    \"project\": \"PAY\"\n  }\n}",
+          "messages": [
+            {
+              "role": "system",
+              "content": "为 PAY 周报选择下一步。没有列表时用 listTickets，参数 project 为 PAY。有待查阻塞编号时用 getTicket，参数 project 为 PAY，id 为待查编号。已有列表且待查为空时用 finish，参数为空对象。禁止重复。"
+            },
+            {
+              "role": "user",
+              "content": "请列出 PAY 项目本周工单。尚未获取列表，不能结束。"
+            }
+          ],
+          "result": {
+            "callId": "8ae4baaf-e359-42cf-9999-12bf7d15c86f",
+            "status": "ok",
+            "action": {
+              "name": "listTickets",
+              "args": {
+                "project": "PAY"
+              }
+            },
+            "data": [
+              {
+                "id": "PAY-101",
+                "status": "已完成"
+              },
+              {
+                "id": "PAY-102",
+                "status": "已完成"
+              },
+              {
+                "id": "PAY-103",
+                "status": "阻塞"
+              }
+            ]
+          }
+        },
+        {
+          "round": 2,
+          "raw": "{\"name\":\"getTicket\",\"args\":{\"project\":\"PAY\",\"id\":\"PAY-103\"}}",
+          "messages": [
+            {
+              "role": "system",
+              "content": "为 PAY 周报选择下一步。没有列表时用 listTickets，参数 project 为 PAY。有待查阻塞编号时用 getTicket，参数 project 为 PAY，id 为待查编号。已有列表且待查为空时用 finish，参数为空对象。禁止重复。"
+            },
+            {
+              "role": "user",
+              "content": "{\"已查询列表\":[{\"id\":\"PAY-101\",\"status\":\"已完成\"},{\"id\":\"PAY-102\",\"status\":\"已完成\"},{\"id\":\"PAY-103\",\"status\":\"阻塞\"}],\"已查详情\":[],\"待查阻塞编号\":[\"PAY-103\"]}。还有阻塞工单需要查详情。"
+            }
+          ],
+          "result": {
+            "callId": "d2c72a6e-3025-4b37-a1a4-0fa3a7cb329c",
+            "status": "ok",
+            "action": {
+              "name": "getTicket",
+              "args": {
+                "project": "PAY",
+                "id": "PAY-103"
+              }
+            },
+            "data": {
+              "id": "PAY-103",
+              "status": "阻塞",
+              "note": "脱敏回调样本已延期。",
+              "version": 1,
+              "source": "D"
+            }
+          }
+        },
+        {
+          "round": 3,
+          "raw": "{\"name\":\"finish\",\"args\":{}}",
+          "messages": [
+            {
+              "role": "system",
+              "content": "为 PAY 周报选择下一步。没有列表时用 listTickets，参数 project 为 PAY。有待查阻塞编号时用 getTicket，参数 project 为 PAY，id 为待查编号。已有列表且待查为空时用 finish，参数为空对象。禁止重复。"
+            },
+            {
+              "role": "user",
+              "content": "{\"已查询列表\":[{\"id\":\"PAY-101\",\"status\":\"已完成\"},{\"id\":\"PAY-102\",\"status\":\"已完成\"},{\"id\":\"PAY-103\",\"status\":\"阻塞\"}],\"已查详情\":[{\"id\":\"PAY-103\",\"status\":\"阻塞\",\"note\":\"脱敏回调样本已延期。\",\"version\":1,\"source\":\"D\"}],\"待查阻塞编号\":[]}。待查数为零，证据已齐，请结束查询。"
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "request": [
+            {
+              "role": "user",
+              "content": "把已核周报事实原样输出为 JSON。{\"done\":2,\"blocked\":[\"PAY-103\"]}"
+            }
+          ],
+          "answer": "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-103\"]\n}"
+        }
+      ],
+      "calls": 4,
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：PAY-103\n- PAY-103 · 脱敏回调样本已延期。 [D v1]",
+      "events": [
+        "轮1 listTickets 尝试1",
+        "轮2 getTicket 尝试1"
+      ],
+      "modelCalls": [
+        {
+          "sent": [
+            {
+              "role": "system",
+              "content": "整理本周进度。统计字段为 done 和 blocked。\n为 PAY 周报选择下一步。没有列表时用 listTickets，参数 project 为 PAY。有待查阻塞编号时用 getTicket，参数 project 为 PAY，id 为待查编号。已有列表且待查为空时用 finish，参数为空对象。禁止重复。"
+            },
+            {
+              "role": "user",
+              "content": "请列出 PAY 项目本周工单。尚未获取列表，不能结束。"
+            }
+          ],
+          "schema": {
+            "oneOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "name",
+                  "args"
+                ],
+                "properties": {
+                  "name": {
+                    "const": "listTickets"
+                  },
+                  "args": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                      "project": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "project"
+                    ]
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "name",
+                  "args"
+                ],
+                "properties": {
+                  "name": {
+                    "const": "getTicket"
+                  },
+                  "args": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                      "project": {
+                        "type": "string"
+                      },
+                      "id": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "project",
+                      "id"
+                    ]
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "name",
+                  "args"
+                ],
+                "properties": {
+                  "name": {
+                    "const": "finish"
+                  },
+                  "args": {
+                    "type": "object",
+                    "properties": {},
+                    "additionalProperties": false
+                  }
+                }
+              }
+            ]
+          },
+          "raw": "{\n  \"name\": \"listTickets\",\n  \"args\": {\n    \"project\": \"PAY\"\n  }\n}"
+        },
+        {
+          "sent": [
+            {
+              "role": "system",
+              "content": "整理本周进度。统计字段为 done 和 blocked。\n为 PAY 周报选择下一步。没有列表时用 listTickets，参数 project 为 PAY。有待查阻塞编号时用 getTicket，参数 project 为 PAY，id 为待查编号。已有列表且待查为空时用 finish，参数为空对象。禁止重复。"
+            },
+            {
+              "role": "user",
+              "content": "{\"已查询列表\":[{\"id\":\"PAY-101\",\"status\":\"已完成\"},{\"id\":\"PAY-102\",\"status\":\"已完成\"},{\"id\":\"PAY-103\",\"status\":\"阻塞\"}],\"已查详情\":[],\"待查阻塞编号\":[\"PAY-103\"]}。还有阻塞工单需要查详情。"
+            }
+          ],
+          "schema": {
+            "oneOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "name",
+                  "args"
+                ],
+                "properties": {
+                  "name": {
+                    "const": "listTickets"
+                  },
+                  "args": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                      "project": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "project"
+                    ]
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "name",
+                  "args"
+                ],
+                "properties": {
+                  "name": {
+                    "const": "getTicket"
+                  },
+                  "args": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                      "project": {
+                        "type": "string"
+                      },
+                      "id": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "project",
+                      "id"
+                    ]
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "name",
+                  "args"
+                ],
+                "properties": {
+                  "name": {
+                    "const": "finish"
+                  },
+                  "args": {
+                    "type": "object",
+                    "properties": {},
+                    "additionalProperties": false
+                  }
+                }
+              }
+            ]
+          },
+          "raw": "{\"name\":\"getTicket\",\"args\":{\"project\":\"PAY\",\"id\":\"PAY-103\"}}"
+        },
+        {
+          "sent": [
+            {
+              "role": "system",
+              "content": "整理本周进度。统计字段为 done 和 blocked。\n为 PAY 周报选择下一步。没有列表时用 listTickets，参数 project 为 PAY。有待查阻塞编号时用 getTicket，参数 project 为 PAY，id 为待查编号。已有列表且待查为空时用 finish，参数为空对象。禁止重复。"
+            },
+            {
+              "role": "user",
+              "content": "{\"已查询列表\":[{\"id\":\"PAY-101\",\"status\":\"已完成\"},{\"id\":\"PAY-102\",\"status\":\"已完成\"},{\"id\":\"PAY-103\",\"status\":\"阻塞\"}],\"已查详情\":[{\"id\":\"PAY-103\",\"status\":\"阻塞\",\"note\":\"脱敏回调样本已延期。\",\"version\":1,\"source\":\"D\"}],\"待查阻塞编号\":[]}。待查数为零，证据已齐，请结束查询。"
+            }
+          ],
+          "schema": {
+            "oneOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "name",
+                  "args"
+                ],
+                "properties": {
+                  "name": {
+                    "const": "listTickets"
+                  },
+                  "args": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                      "project": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "project"
+                    ]
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "name",
+                  "args"
+                ],
+                "properties": {
+                  "name": {
+                    "const": "getTicket"
+                  },
+                  "args": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                      "project": {
+                        "type": "string"
+                      },
+                      "id": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "project",
+                      "id"
+                    ]
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "name",
+                  "args"
+                ],
+                "properties": {
+                  "name": {
+                    "const": "finish"
+                  },
+                  "args": {
+                    "type": "object",
+                    "properties": {},
+                    "additionalProperties": false
+                  }
+                }
+              }
+            ]
+          },
+          "raw": "{\"name\":\"finish\",\"args\":{}}"
+        },
+        {
+          "sent": [
+            {
+              "role": "user",
+              "content": "整理本周进度。统计字段为 done 和 blocked。\n把已核周报事实原样输出为 JSON。{\"done\":2,\"blocked\":[\"PAY-103\"]}"
+            }
+          ],
+          "schema": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "done",
+              "blocked"
+            ],
+            "properties": {
+              "done": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "blocked": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "raw": "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-103\"]\n}"
+        }
+      ],
+      "paths": [
+        "/projects/PAY/tickets",
+        "/projects/PAY/tickets/PAY-103"
+      ],
+      "ms": 7985
+    },
+    {
+      "implementation": "framework",
+      "skill": {
+        "id": "weekly",
+        "version": 1,
+        "file": "weekly-1.json",
+        "hash": "fe533b8f254110a547b82730214d8465e20c65e153b2db07ca2c09f909c2887e",
+        "title": "PAY 周报（私稿）",
+        "instruction": "整理本周进度。统计字段为 done 和 blocked。",
+        "candidates": [
+          "listTickets",
+          "getTicket"
+        ],
+        "allowed": [
+          "listTickets",
+          "getTicket"
+        ]
+      },
+      "modelCalls": [
+        {
+          "sent": [
+            {
+              "role": "system",
+              "content": "整理本周进度。统计字段为 done 和 blocked。\n为 PAY 周报选择下一步。没有列表时用 listTickets，参数 project 为 PAY。有待查阻塞编号时用 getTicket，参数 project 为 PAY，id 为待查编号。已有列表且待查为空时用 finish，参数为空对象。禁止重复。"
+            },
+            {
+              "role": "user",
+              "content": "请列出 PAY 项目本周工单。尚未获取列表，不能结束。"
+            }
+          ],
+          "schema": {
+            "oneOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "name",
+                  "args"
+                ],
+                "properties": {
+                  "name": {
+                    "const": "listTickets"
+                  },
+                  "args": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                      "project": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "project"
+                    ]
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "name",
+                  "args"
+                ],
+                "properties": {
+                  "name": {
+                    "const": "getTicket"
+                  },
+                  "args": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                      "project": {
+                        "type": "string"
+                      },
+                      "id": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "project",
+                      "id"
+                    ]
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "name",
+                  "args"
+                ],
+                "properties": {
+                  "name": {
+                    "const": "finish"
+                  },
+                  "args": {
+                    "type": "object",
+                    "properties": {},
+                    "additionalProperties": false
+                  }
+                }
+              }
+            ]
+          },
+          "raw": "{\n  \"name\": \"listTickets\",\n  \"args\": {\n    \"project\": \"PAY\"\n  }\n}"
+        },
+        {
+          "sent": [
+            {
+              "role": "system",
+              "content": "整理本周进度。统计字段为 done 和 blocked。\n为 PAY 周报选择下一步。没有列表时用 listTickets，参数 project 为 PAY。有待查阻塞编号时用 getTicket，参数 project 为 PAY，id 为待查编号。已有列表且待查为空时用 finish，参数为空对象。禁止重复。"
+            },
+            {
+              "role": "user",
+              "content": "{\"已查询列表\":[{\"id\":\"PAY-101\",\"status\":\"已完成\"},{\"id\":\"PAY-102\",\"status\":\"已完成\"},{\"id\":\"PAY-103\",\"status\":\"阻塞\"}],\"已查详情\":[],\"待查阻塞编号\":[\"PAY-103\"]}。还有阻塞工单需要查详情。"
+            }
+          ],
+          "schema": {
+            "oneOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "name",
+                  "args"
+                ],
+                "properties": {
+                  "name": {
+                    "const": "listTickets"
+                  },
+                  "args": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                      "project": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "project"
+                    ]
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "name",
+                  "args"
+                ],
+                "properties": {
+                  "name": {
+                    "const": "getTicket"
+                  },
+                  "args": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                      "project": {
+                        "type": "string"
+                      },
+                      "id": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "project",
+                      "id"
+                    ]
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "name",
+                  "args"
+                ],
+                "properties": {
+                  "name": {
+                    "const": "finish"
+                  },
+                  "args": {
+                    "type": "object",
+                    "properties": {},
+                    "additionalProperties": false
+                  }
+                }
+              }
+            ]
+          },
+          "raw": "{\"name\":\"getTicket\",\"args\":{\"project\":\"PAY\",\"id\":\"PAY-103\"}}"
+        },
+        {
+          "sent": [
+            {
+              "role": "system",
+              "content": "整理本周进度。统计字段为 done 和 blocked。\n为 PAY 周报选择下一步。没有列表时用 listTickets，参数 project 为 PAY。有待查阻塞编号时用 getTicket，参数 project 为 PAY，id 为待查编号。已有列表且待查为空时用 finish，参数为空对象。禁止重复。"
+            },
+            {
+              "role": "user",
+              "content": "{\"已查询列表\":[{\"id\":\"PAY-101\",\"status\":\"已完成\"},{\"id\":\"PAY-102\",\"status\":\"已完成\"},{\"id\":\"PAY-103\",\"status\":\"阻塞\"}],\"已查详情\":[{\"id\":\"PAY-103\",\"status\":\"阻塞\",\"note\":\"脱敏回调样本已延期。\",\"version\":1,\"source\":\"D\"}],\"待查阻塞编号\":[]}。待查数为零，证据已齐，请结束查询。"
+            }
+          ],
+          "schema": {
+            "oneOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "name",
+                  "args"
+                ],
+                "properties": {
+                  "name": {
+                    "const": "listTickets"
+                  },
+                  "args": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                      "project": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "project"
+                    ]
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "name",
+                  "args"
+                ],
+                "properties": {
+                  "name": {
+                    "const": "getTicket"
+                  },
+                  "args": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                      "project": {
+                        "type": "string"
+                      },
+                      "id": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "project",
+                      "id"
+                    ]
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "name",
+                  "args"
+                ],
+                "properties": {
+                  "name": {
+                    "const": "finish"
+                  },
+                  "args": {
+                    "type": "object",
+                    "properties": {},
+                    "additionalProperties": false
+                  }
+                }
+              }
+            ]
+          },
+          "raw": "{\"name\":\"finish\",\"args\":{}}"
+        },
+        {
+          "sent": [
+            {
+              "role": "user",
+              "content": "整理本周进度。统计字段为 done 和 blocked。\n把已核周报事实原样输出为 JSON。{\"done\":2,\"blocked\":[\"PAY-103\"]}"
+            }
+          ],
+          "schema": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "done",
+              "blocked"
+            ],
+            "properties": {
+              "done": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "blocked": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "raw": "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-103\"]\n}"
+        }
+      ],
+      "steps": [
+        "model 1",
+        "tool listTickets",
+        "model 2",
+        "tool getTicket",
+        "model 3"
+      ],
+      "stop": "完成",
+      "markdown": "# PAY 周报（私稿）\n完成数：2\n阻塞编号：PAY-103\n- PAY-103 · 脱敏回调样本已延期。 [D v1]",
+      "events": [
+        "轮1 listTickets 尝试1",
+        "轮2 getTicket 尝试1"
+      ],
+      "paths": [
+        "/projects/PAY/tickets",
+        "/projects/PAY/tickets/PAY-103"
+      ],
+      "ms": 5368
+    }
+  ]
+}

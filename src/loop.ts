@@ -7,14 +7,14 @@ export type Generate = (messages:Message[], schema:object, signal?:AbortSignal) 
 export const generate:Generate = async (messages,schema,signal) =>
   (await complete(messages,{schema,maxTokens:128,signal})).content
 
-const menu = {oneOf:[...actionSchema.oneOf, {
+export const menu = {oneOf:[...actionSchema.oneOf, {
   type:'object',additionalProperties:false,required:['name','args'],
   properties:{name:{const:'finish'},args:{type:'object',properties:{},additionalProperties:false}}
 }]}
-const totals = {type:'object',additionalProperties:false,required:['done','blocked'],
+export const totals = {type:'object',additionalProperties:false,required:['done','blocked'],
   properties:{done:{type:'integer',minimum:0},blocked:{type:'array',items:{type:'string'}}}}
-type State = { rows?:Ticket[], details:Detail[] }
-function pending(state:State) {
+export type State = { rows?:Ticket[], details:Detail[] }
+export function pending(state:State) {
   return state.rows && count(state.rows).blocked.filter(id => !state.details.some(t => t.id === id))
 }
 
@@ -24,7 +24,7 @@ function fixed(state:State) {
   return id ? {name:'getTicket',args:{project:'PAY',id}} : {name:'finish',args:{}}
 }
 
-function question(state:State):Message[] {
+export function question(state:State):Message[] {
   const remaining = pending(state)
   const content = state.rows
     ? JSON.stringify({已查询列表:state.rows,已查详情:state.details,待查阻塞编号:remaining}) +
@@ -49,6 +49,26 @@ export function draftFrom(state:State, raw:string) {
     '阻塞编号：' + (expected.blocked.join('、') || '无'),...sources].join('\n')
 }
 
+export function observe(state:State,result:Awaited<ReturnType<Harness['execute']>>) {
+  if (result.status !== 'ok') return result.status
+  if (result.action.name === 'listTickets' && Array.isArray(result.data)) {
+    if (state.rows && JSON.stringify(result.data) !== JSON.stringify(state.rows)) return '列表已变化'
+    state.rows = result.data
+  } else if (result.action.name === 'getTicket' && !Array.isArray(result.data) &&
+      result.data.id === result.action.args.id && result.data.status === '阻塞') {
+    state.details.push(result.data)
+  } else return '工具返回不匹配'
+}
+
+export function reportRequest(rows:Ticket[]):Message[] {
+  return [{role:'user',content:'把已核周报事实原样输出为 JSON。' + JSON.stringify(count(rows))}]
+}
+
+export function validFinish(action:Record<string,unknown>) {
+  return Object.keys(action).length === 2 && !!action.args && !Array.isArray(action.args) &&
+    typeof action.args === 'object' && Object.keys(action.args).length === 0
+}
+
 export async function weekly(mode:'fixed'|'agent', read:ReadTool, ask:Generate = generate, policy:Policy = {}) {
   const guard = new Harness(policy)
   const state:State = {details:[]}
@@ -69,10 +89,9 @@ export async function weekly(mode:'fixed'|'agent', read:ReadTool, ask:Generate =
       }
       if (action?.name === 'finish') {
         trace.push(decision)
-        if (Object.keys(action).length !== 2 || !action.args || Array.isArray(action.args) ||
-            typeof action.args !== 'object' || Object.keys(action.args).length) return end('停止参数错误')
+        if (!validFinish(action)) return end('停止参数错误')
         if (!state.rows || pending(state)?.length) return end('证据不足')
-        const request:Message[] = [{role:'user',content:'把已核周报事实原样输出为 JSON。' + JSON.stringify(count(state.rows))}]
+        const request = reportRequest(state.rows)
         calls++
         const answer = await guard.run(signal => ask(request,totals,signal))
         trace.push({round,request,answer})
@@ -85,14 +104,8 @@ export async function weekly(mode:'fixed'|'agent', read:ReadTool, ask:Generate =
       }
       const result = await guard.execute(action,read)
       trace.push({...decision,result})
-      if (result.status !== 'ok') return end(result.status)
-      if (result.action.name === 'listTickets' && Array.isArray(result.data)) {
-        if (state.rows && JSON.stringify(result.data) !== JSON.stringify(state.rows)) return end('列表已变化')
-        state.rows = result.data
-      } else if (result.action.name === 'getTicket' && !Array.isArray(result.data) &&
-          result.data.id === result.action.args.id && result.data.status === '阻塞') {
-        state.details.push(result.data)
-      } else return end('工具返回不匹配')
+      const problem = observe(state,result)
+      if (problem) return end(problem)
     }
   } catch (error) {
     if (error instanceof Stopped) return end(error.message)
