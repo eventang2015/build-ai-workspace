@@ -1,27 +1,27 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [043 从十六条事件复算本周首次完成数](lessons/043/README.md)**
+**当前快照 · [044 为一份周报冻结获准使用的证据快照](lessons/044/README.md)**
 
-先看每次投递为什么被计入或排除，再让本机 Qwen 用核过的数字写一句话。只跑统计可跳过资源准备和最后的生成。
+先打开只含本期的 C51，再核对上期权限与可比性，另建 C52。撤销上期和共同来源，看各自影响了哪些快照。
 
-完整 ZIP 解压后，在根目录使用 [Node.js 24](lessons/001/README.md#install)，按 [006](lessons/006/README.md) 准备本机 Qwen 或导入离线资源。无需旧库、独显或密钥。
+完整 ZIP 解压后，在根目录使用 [Node.js 24](lessons/001/README.md#install) 和 npm，核心无需生成模型。无需旧库、独显或密钥。
 
 ```sh
 npm ci
-npm run models:prepare
 node lessons/000/check.mjs
 npm test
 npm run demo -- --model mock
 npm run pay -- --ticket PAY-103
 npm run terms
 npm run week -- --count
-npm run week
+npm run snapshot
 ```
 
-预期 COUNT PASS 12 与 WEEK PASS 12。原答单列核对，入门的三张工单仍是另一份样本。
+预期 SNAPSHOT PASS 12 9 3。只有获准且可比的 C52 才有上期 9 项和增加 3 项。
 
 ## 选课与下载
 
+- [044 为一份周报冻结获准使用的证据快照](lessons/044/README.md)
 - [043 从十六条事件复算本周首次完成数](lessons/043/README.md)
 - [042 把业务术语变成可以查询的定义](lessons/042/README.md)
 - [041 预算不足时怎样保住关键证据](lessons/041/README.md)

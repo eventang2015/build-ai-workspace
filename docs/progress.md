@@ -49,6 +49,13 @@
 | [lesson-040](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-040.zip) | `5573680388851fb7fa257fe1c36f1b0d63b19d56` | 通过 | 一致 | 149 测试、四次真实装配、双纪要冲突及撤权、记录复算与工具回归通过 |
 | [lesson-041](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-041.zip) | `c266009cf141488c53d0b5fccde80b24040b6acc` | 通过 | 一致 | 153 测试、真实分词和七次生成、直接超限零调用、切换成员和撤权回归通过 |
 | [lesson-042](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-042.zip) | `fd66f5d2cd6039926232f2c2e9c7f9fce0e16b3d` | 通过 | 一致 | 157 测试、四时点重放、双边界一毫秒、门店迁移和工具回归通过 |
+| [lesson-043](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-043.zip) | `68b4455a56cfc55eb96fb7cc6df66c7c71e7920c` | 通过 | 一致 | 162 测试、CPU Qwen 原答和程序均为 12、重开与跨周边界、迁移与工具回归通过 |
+
+## [044 为一份周报冻结获准使用的证据快照](../lessons/044/README.md) · lesson-044
+
+- 前置 035、041、043。原理区分历史依据和当前可读，技术用 SQLite 保存版本与水位。工程核对授权、完整性和时间窗。产品从四份来源冻结 C51，另建 C52，个人项目增加不可比输入。
+- Windows x64 / Node 24.21.0，166 测试通过。修正初次建快照时的占位符数量，重开文件库复算 12 与 9。缺权、错口径、缺行、水位不足及跨用户读取均拒绝，撤销上期仍能读 C51，撤销 MIN 两份都拒绝。术语、工单工具、Mock 与事件回归通过。
+- 无生成请求，付费 API 费用 0。低配、服务并发、真人与生产待验。下一课逐项处理授权清单并报告资料覆盖。
 
 ## [043 从十六条事件复算本周首次完成数](../lessons/043/README.md) · lesson-043
 
