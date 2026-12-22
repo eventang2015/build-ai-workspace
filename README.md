@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [009 把分数变成权重与加权结果](lessons/009/README.md)**
+**当前快照 · [010 Transformer 怎样读取前文](lessons/010/README.md)**
 
-给三个历史位置分配权重。先算完整输入，再隐藏得分最高的位置。
+改第三张工单，前两行会跟着变吗？从三行向量追到下一步的四个候选。
 
 解压完整 ZIP，在含 package.json 的目录使用 [Node.js 24 与 npm](lessons/001/README.md#install)。首次联网安装或按链接准备离线缓存。无需模型和数据库。
 
@@ -11,14 +11,15 @@ npm ci
 npm test
 node lessons/000/check.mjs
 npm run demo -- --model mock
+node lessons/010/layer.ts
 node lessons/009/weights.ts
-node lessons/008/vectors.ts
 ```
 
-周报回归应交付 2 项、阻塞 PAY-103。两次加权结果约为 [0.666667,2] 和 [0.333333,2]。全部位置隐藏会被拒绝。检查掩码长度是否等于位置数。 若找不到 tsc，请在根目录安装开发依赖。`npm start` 仍默认请求[本机 Qwen](lessons/001/README.md#local)。
+周报回归应交付 2 项、阻塞 PAY-103。第二行权重约 [0.169245,0.830755,0]。撤去掩码会改变前文。若结果不同，检查 j ≤ i 和归一化顺序。 若找不到 tsc，请在根目录安装开发依赖。`npm start` 仍默认请求[本机 Qwen](lessons/001/README.md#local)。
 
 ## 选课与下载
 
+- [010 Transformer 怎样读取前文](lessons/010/README.md)
 - [009 把分数变成权重与加权结果](lessons/009/README.md)
 - [008 从编号查表到向量相似度](lessons/008/README.md)
 - [007 一个工单编号会占多少 Token](lessons/007/README.md)

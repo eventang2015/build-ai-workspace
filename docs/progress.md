@@ -15,6 +15,13 @@
 | [lesson-006](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-006.zip) | `bec35ced7eeb6c0b73375b63deb56541de99cd3e` | 通过 | 一致 | 24 测试、真实 Qwen 原题与换单、超时和停机通过（应用层离线） |
 | [lesson-007](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-007.zip) | `80227140729c84f2ab28efe27315bb3b9644d777` | 通过 | 一致 | 26 测试、六组真实分词比对及 006 推理回归通过 |
 | [lesson-008](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-008.zip) | `7c17bbb5b9df04b229c4e8eea3121b8f8bfcbfd0` | 通过 | 一致 | 29 测试、向量反例、分词记录与周报回归通过 |
+| [lesson-009](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-009.zip) | `c86e56793947bde670aeaa6c64ff25fc8111b3fb` | 通过 | 一致 | 32 测试、权重及向量实验和周报回归通过 |
+
+## [010 Transformer 怎样读取前文](../lessons/010/README.md) · lesson-010
+
+- 前置 008、009。五条主线为因果注意力、单头解码层、未来位置改动测试、保留业务证据判断、客服更正。个人练习列各行可见范围。
+- Windows x64，Node 24.21.0，`node lessons/010/layer.ts` 教学数组 v1 单次 2.55 ms。第二行输出约 [1.869200,2.503867]。改第三项保持前两行不变，撤掩码则变化。35 测试与模拟周报通过。
+- 无真实模型调用、回放、提示或付费支出。手写层不替换 Qwen，未测真实内部注意力、真人或生产效果。下一课比较解码路径。
 
 ## [009 把分数变成权重与加权结果](../lessons/009/README.md) · lesson-009
 
