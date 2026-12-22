@@ -1,0 +1,11 @@
+{
+  "resources":["MIN","minute-index","minute-memory","minute-history","minute-context","minute-brief","weekly","REQ","refund-index","refund-history","refund-context","refund-brief","joint"],
+  "people":[
+    {"tenant":"north","handle":"author", "before":"1111111111111","after":"1111111111111"},
+    {"tenant":"north","handle":"member", "before":"1101011111111","after":"1101011111111"},
+    {"tenant":"north","handle":"reader1","before":"1101011111111","after":"0000000111110"},
+    {"tenant":"north","handle":"reader2","before":"0000000111110","after":"0000000111110"},
+    {"tenant":"north","handle":"guest",  "before":"0000000000000","after":"0000000000000"},
+    {"tenant":"south","handle":"author", "before":"0000000000000","after":"0000000000000"}
+  ]
+}

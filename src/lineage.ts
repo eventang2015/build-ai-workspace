@@ -71,11 +71,18 @@ export function readArtifact(db:DatabaseSync,token:string,id:NodeId) {
   return transaction(db,()=>{
     const {user}=member(db,token,'PAY')
     if(!Object.hasOwn(parents,id)) throw new ReportDenied()
+    const grouped=!!db.prepare("SELECT 1 FROM sqlite_schema WHERE name='coordination'").get()
+    if(grouped) {
+      const item=db.prepare('SELECT revision,active FROM personal_versions WHERE user=? AND id=?').get(user,id)
+      if(item&&item.active!==1) throw new ReportDenied()
+    }
     const seen=new Set<NodeId>()
     function verify(key:NodeId) {
       if(seen.has(key)) return
       if((key==='minute-memory'||key==='minute-context')&&user!=='林') throw new ReportDenied()
       if(key==='MIN'||key==='REQ') {
+        if(grouped&&key==='MIN'&&!db.prepare('SELECT 1 FROM coordination WHERE user=?').get(user))
+          throw new ReportDenied()
         const grant=db.prepare(`SELECT 1 FROM evidence_access e JOIN sources s
           ON s.id=e.source AND s.project=e.project AND s.active=1
           JOIN versions v ON v.id=e.source AND v.version=e.version
@@ -96,13 +103,27 @@ export function readArtifact(db:DatabaseSync,token:string,id:NodeId) {
     const row=db.prepare('SELECT version,digest,payload FROM artifacts WHERE id=?').get(id)
     if(!row||typeof row.payload!=='string'||hash(row.payload)!==row.digest||
       row.version!==(id==='weekly'?4:1)) throw new ReportDenied()
+    function result(body:string) {
+      const digest=hash(body)
+      if(grouped) {
+        db.prepare('INSERT INTO personal_versions VALUES(?,?,1,1) ON CONFLICT DO NOTHING').run(user,id)
+        // 完成现时授权和内容验证后才复用上次的摘要。它不能代替原文校验。
+        const cached=db.prepare(`SELECT c.digest FROM personal_versions v JOIN personal_cache c
+          USING(user,id,revision) WHERE v.user=? AND v.id=? AND v.active=1`).get(user,id)
+        if(cached?.digest===digest) return {body,digest:cached.digest,hit:true}
+        db.prepare(`INSERT INTO personal_cache SELECT user,id,revision,? FROM personal_versions
+          WHERE user=? AND id=? AND active=1 ON CONFLICT(user,id) DO UPDATE
+          SET revision=excluded.revision,digest=excluded.digest`).run(digest,user,id)
+      }
+      return grouped?{body,digest,hit:false}:{body,digest}
+    }
     if(id==='weekly') {
       const {task,delivery,digest}=JSON.parse(row.payload)
       const report=user==='林'?openEdition(db,token,task,4):receive(db,token,delivery)
       if(report.digest!==digest) throw new ReportDenied()
       const body=JSON.stringify(report.view)
-      return {body,digest:hash(body)}
+      return result(body)
     }
-    return {body:row.payload,digest:row.digest}
+    return result(row.payload)
   })
 }

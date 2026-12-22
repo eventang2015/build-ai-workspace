@@ -47,6 +47,11 @@ export function cleanMinute(db:DatabaseSync) {
       const extra=key==='minute-index'?before.chunks+before.vectors:key==='minute-memory'?before.memories:0
       record.run(key,1+extra)
     }
+    if(db.prepare("SELECT 1 FROM sqlite_schema WHERE name='coordination'").get()) {
+      const invalidate=db.prepare('UPDATE personal_versions SET revision=revision+1,active=0 WHERE id=? AND active=1')
+      const discard=db.prepare('DELETE FROM personal_cache WHERE id=?')
+      for(const id of ids) { invalidate.run(id);discard.run(id) }
+    }
     const after=minuteCounts(db)
     if(after.chunks||after.vectors||after.memories||after.bodies!==before.bodies-ids.length||
        db.prepare('PRAGMA foreign_key_check').get()) throw Error('清理未完成')

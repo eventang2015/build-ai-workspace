@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [069 沿数据血缘收回失效的会议纪要](lessons/069/README.md)**
+**当前快照 · [070 只收回一名成员的资料权限](lessons/070/README.md)**
 
-从纪要查到检索片段、记忆、旧对话与收件箱。先停止读取，再逐项清理，对照不受影响的退款资料。
+周退出联调组，仍要处理退款。用同一快照、六个身份和十三项资源，比较全局撤回与只收回个人权限。
 
 在完整快照根目录使用 [Node 24](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 和 [031](lessons/031/README.md) 准备 CPU 模型或导入资源。工作台依赖、手动试用与浏览器复验见本课。
 
@@ -23,10 +23,11 @@ node --test workbench/identity.test.mjs
 npm run workspace
 ```
 
-在本机交互终端查看两家虚构企业的地址和临时口令。每次重启轮换口令，旧会话失效。不要转发终端输出。用 Ctrl+C 停止本次启动的服务。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/lineage.mjs`、`node qa/access.mjs` 和 `node qa/product.mjs`。
+在本机交互终端查看两家虚构企业的地址和临时口令。每次重启轮换口令，旧会话失效。不要转发终端输出。用 Ctrl+C 停止本次启动的服务。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/group.mjs`、`node lessons/070/rescore.mjs .local/group.json`、`node qa/access.mjs` 和 `node qa/product.mjs`。
 
 ## 选课与下载
 
+- [070 只收回一名成员的资料权限](lessons/070/README.md)
 - [069 沿数据血缘收回失效的会议纪要](lessons/069/README.md)
 - [068 撤权后立即拒绝旧请求](lessons/068/README.md)
 - [067 阻断资料中的伪指令与越权调用](lessons/067/README.md)

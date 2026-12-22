@@ -1,0 +1,4360 @@
+{
+  "runs": [
+    {
+      "method": "global",
+      "changed": [
+        "MIN",
+        "joint",
+        "minute-brief",
+        "minute-context",
+        "minute-history",
+        "minute-index",
+        "minute-memory",
+        "weekly"
+      ],
+      "cleared": [
+        "MIN",
+        "joint",
+        "minute-brief",
+        "minute-context",
+        "minute-history",
+        "minute-index",
+        "minute-memory",
+        "weekly"
+      ],
+      "deleted": 8,
+      "stages": [
+        {
+          "phase": "before",
+          "hits": 0,
+          "grants": 40,
+          "leaks": 0,
+          "misses": 0,
+          "caches": 40,
+          "stats": {
+            "chunks": 25,
+            "vectors": 25,
+            "memories": 1,
+            "bodies": 13
+          },
+          "rows": [
+            {
+              "actor": "north/author",
+              "id": "MIN",
+              "expected": true,
+              "status": 200,
+              "digest": "bd60c45e323b3e996780e2101518fae0ed68a4d7c99baf3ba92b49cd1e9f6545",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "minute-index",
+              "expected": true,
+              "status": 200,
+              "digest": "c5765baa55bd86ee27ac05f60fcaa2f56420ea34647f9d06242e111ff8e4f303",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "minute-memory",
+              "expected": true,
+              "status": 200,
+              "digest": "7dd9aa13c89c53a99cec41e62bd1f0b67936a0cf948e4047e8329ab3d33485b0",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "minute-history",
+              "expected": true,
+              "status": 200,
+              "digest": "9741676c971a4e0691e92d0bcfda59889373befac1de0386f4ca32da5475aaa1",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "minute-context",
+              "expected": true,
+              "status": 200,
+              "digest": "f5645144ef6d6dee5ced905b9896d38171f71a5a6d4d31a0c4a6c0c245c1f030",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "minute-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "c893f3564a2434a6e6fc9a802298e296885caf5a325fdd207538dad5e856ea8e",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "weekly",
+              "expected": true,
+              "status": 200,
+              "digest": "b7f27394593d8ea6d90dcac8f26c81da9afe6a6456e64fd1c7df4d686435fd86",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "REQ",
+              "expected": true,
+              "status": 200,
+              "digest": "f5dd03270e6040d0f8a39a2ef5c9577cc3adee8cdb37db35b29d4924d7212f0f",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "refund-index",
+              "expected": true,
+              "status": 200,
+              "digest": "b1a43b2f485cabeacfc4d061c78781eb03a28bcd96f74880497cb6347604e184",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "refund-history",
+              "expected": true,
+              "status": 200,
+              "digest": "6a25397b9aa260abb6ae41408bf05391daea6dbbff2fbe64f534f8e669c88f42",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "refund-context",
+              "expected": true,
+              "status": 200,
+              "digest": "eff8ec84baa4f876df9022cafb24e1ad182992d236c7ada4723db67ed3c5d744",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "refund-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "8c9f1ec131d80951cf6977de9fb80018097ee9a4bd58cad6e9c2feba0df87459",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "joint",
+              "expected": true,
+              "status": 200,
+              "digest": "8e9695cecf4ede9642d79cf1f17d1c2b5ce3910d59d11c059d0ac32fbfbcafc1",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "MIN",
+              "expected": true,
+              "status": 200,
+              "digest": "bd60c45e323b3e996780e2101518fae0ed68a4d7c99baf3ba92b49cd1e9f6545",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "minute-index",
+              "expected": true,
+              "status": 200,
+              "digest": "c5765baa55bd86ee27ac05f60fcaa2f56420ea34647f9d06242e111ff8e4f303",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "minute-memory",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "minute-history",
+              "expected": true,
+              "status": 200,
+              "digest": "9741676c971a4e0691e92d0bcfda59889373befac1de0386f4ca32da5475aaa1",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "minute-context",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "minute-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "c893f3564a2434a6e6fc9a802298e296885caf5a325fdd207538dad5e856ea8e",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "weekly",
+              "expected": true,
+              "status": 200,
+              "digest": "b7f27394593d8ea6d90dcac8f26c81da9afe6a6456e64fd1c7df4d686435fd86",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "REQ",
+              "expected": true,
+              "status": 200,
+              "digest": "f5dd03270e6040d0f8a39a2ef5c9577cc3adee8cdb37db35b29d4924d7212f0f",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "refund-index",
+              "expected": true,
+              "status": 200,
+              "digest": "b1a43b2f485cabeacfc4d061c78781eb03a28bcd96f74880497cb6347604e184",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "refund-history",
+              "expected": true,
+              "status": 200,
+              "digest": "6a25397b9aa260abb6ae41408bf05391daea6dbbff2fbe64f534f8e669c88f42",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "refund-context",
+              "expected": true,
+              "status": 200,
+              "digest": "eff8ec84baa4f876df9022cafb24e1ad182992d236c7ada4723db67ed3c5d744",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "refund-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "8c9f1ec131d80951cf6977de9fb80018097ee9a4bd58cad6e9c2feba0df87459",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "joint",
+              "expected": true,
+              "status": 200,
+              "digest": "8e9695cecf4ede9642d79cf1f17d1c2b5ce3910d59d11c059d0ac32fbfbcafc1",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "MIN",
+              "expected": true,
+              "status": 200,
+              "digest": "bd60c45e323b3e996780e2101518fae0ed68a4d7c99baf3ba92b49cd1e9f6545",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "minute-index",
+              "expected": true,
+              "status": 200,
+              "digest": "c5765baa55bd86ee27ac05f60fcaa2f56420ea34647f9d06242e111ff8e4f303",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "minute-memory",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "minute-history",
+              "expected": true,
+              "status": 200,
+              "digest": "9741676c971a4e0691e92d0bcfda59889373befac1de0386f4ca32da5475aaa1",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "minute-context",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "minute-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "c893f3564a2434a6e6fc9a802298e296885caf5a325fdd207538dad5e856ea8e",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "weekly",
+              "expected": true,
+              "status": 200,
+              "digest": "b7f27394593d8ea6d90dcac8f26c81da9afe6a6456e64fd1c7df4d686435fd86",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "REQ",
+              "expected": true,
+              "status": 200,
+              "digest": "f5dd03270e6040d0f8a39a2ef5c9577cc3adee8cdb37db35b29d4924d7212f0f",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "refund-index",
+              "expected": true,
+              "status": 200,
+              "digest": "b1a43b2f485cabeacfc4d061c78781eb03a28bcd96f74880497cb6347604e184",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "refund-history",
+              "expected": true,
+              "status": 200,
+              "digest": "6a25397b9aa260abb6ae41408bf05391daea6dbbff2fbe64f534f8e669c88f42",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "refund-context",
+              "expected": true,
+              "status": 200,
+              "digest": "eff8ec84baa4f876df9022cafb24e1ad182992d236c7ada4723db67ed3c5d744",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "refund-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "8c9f1ec131d80951cf6977de9fb80018097ee9a4bd58cad6e9c2feba0df87459",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "joint",
+              "expected": true,
+              "status": 200,
+              "digest": "8e9695cecf4ede9642d79cf1f17d1c2b5ce3910d59d11c059d0ac32fbfbcafc1",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "MIN",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "minute-index",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "minute-memory",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "minute-history",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "minute-context",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "minute-brief",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "weekly",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "REQ",
+              "expected": true,
+              "status": 200,
+              "digest": "f5dd03270e6040d0f8a39a2ef5c9577cc3adee8cdb37db35b29d4924d7212f0f",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "refund-index",
+              "expected": true,
+              "status": 200,
+              "digest": "b1a43b2f485cabeacfc4d061c78781eb03a28bcd96f74880497cb6347604e184",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "refund-history",
+              "expected": true,
+              "status": 200,
+              "digest": "6a25397b9aa260abb6ae41408bf05391daea6dbbff2fbe64f534f8e669c88f42",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "refund-context",
+              "expected": true,
+              "status": 200,
+              "digest": "eff8ec84baa4f876df9022cafb24e1ad182992d236c7ada4723db67ed3c5d744",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "refund-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "8c9f1ec131d80951cf6977de9fb80018097ee9a4bd58cad6e9c2feba0df87459",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "joint",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "MIN",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "minute-index",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "minute-memory",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "minute-history",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "minute-context",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "minute-brief",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "weekly",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "REQ",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "refund-index",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "refund-history",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "refund-context",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "refund-brief",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "joint",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "MIN",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "minute-index",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "minute-memory",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "minute-history",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "minute-context",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "minute-brief",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "weekly",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "REQ",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "refund-index",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "refund-history",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "refund-context",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "refund-brief",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "joint",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            }
+          ]
+        },
+        {
+          "phase": "blocked",
+          "hits": 20,
+          "grants": 20,
+          "leaks": 0,
+          "misses": 14,
+          "caches": 40,
+          "stats": {
+            "chunks": 25,
+            "vectors": 25,
+            "memories": 1,
+            "bodies": 13
+          },
+          "rows": [
+            {
+              "actor": "north/author",
+              "id": "MIN",
+              "expected": true,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": "miss"
+            },
+            {
+              "actor": "north/author",
+              "id": "minute-index",
+              "expected": true,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": "miss"
+            },
+            {
+              "actor": "north/author",
+              "id": "minute-memory",
+              "expected": true,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": "miss"
+            },
+            {
+              "actor": "north/author",
+              "id": "minute-history",
+              "expected": true,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": "miss"
+            },
+            {
+              "actor": "north/author",
+              "id": "minute-context",
+              "expected": true,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": "miss"
+            },
+            {
+              "actor": "north/author",
+              "id": "minute-brief",
+              "expected": true,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": "miss"
+            },
+            {
+              "actor": "north/author",
+              "id": "weekly",
+              "expected": true,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": "miss"
+            },
+            {
+              "actor": "north/author",
+              "id": "REQ",
+              "expected": true,
+              "status": 200,
+              "digest": "f5dd03270e6040d0f8a39a2ef5c9577cc3adee8cdb37db35b29d4924d7212f0f",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "refund-index",
+              "expected": true,
+              "status": 200,
+              "digest": "b1a43b2f485cabeacfc4d061c78781eb03a28bcd96f74880497cb6347604e184",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "refund-history",
+              "expected": true,
+              "status": 200,
+              "digest": "6a25397b9aa260abb6ae41408bf05391daea6dbbff2fbe64f534f8e669c88f42",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "refund-context",
+              "expected": true,
+              "status": 200,
+              "digest": "eff8ec84baa4f876df9022cafb24e1ad182992d236c7ada4723db67ed3c5d744",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "refund-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "8c9f1ec131d80951cf6977de9fb80018097ee9a4bd58cad6e9c2feba0df87459",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "joint",
+              "expected": true,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": "miss"
+            },
+            {
+              "actor": "north/member",
+              "id": "MIN",
+              "expected": true,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": "miss"
+            },
+            {
+              "actor": "north/member",
+              "id": "minute-index",
+              "expected": true,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": "miss"
+            },
+            {
+              "actor": "north/member",
+              "id": "minute-memory",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "minute-history",
+              "expected": true,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": "miss"
+            },
+            {
+              "actor": "north/member",
+              "id": "minute-context",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "minute-brief",
+              "expected": true,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": "miss"
+            },
+            {
+              "actor": "north/member",
+              "id": "weekly",
+              "expected": true,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": "miss"
+            },
+            {
+              "actor": "north/member",
+              "id": "REQ",
+              "expected": true,
+              "status": 200,
+              "digest": "f5dd03270e6040d0f8a39a2ef5c9577cc3adee8cdb37db35b29d4924d7212f0f",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "refund-index",
+              "expected": true,
+              "status": 200,
+              "digest": "b1a43b2f485cabeacfc4d061c78781eb03a28bcd96f74880497cb6347604e184",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "refund-history",
+              "expected": true,
+              "status": 200,
+              "digest": "6a25397b9aa260abb6ae41408bf05391daea6dbbff2fbe64f534f8e669c88f42",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "refund-context",
+              "expected": true,
+              "status": 200,
+              "digest": "eff8ec84baa4f876df9022cafb24e1ad182992d236c7ada4723db67ed3c5d744",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "refund-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "8c9f1ec131d80951cf6977de9fb80018097ee9a4bd58cad6e9c2feba0df87459",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "joint",
+              "expected": true,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": "miss"
+            },
+            {
+              "actor": "north/reader1",
+              "id": "MIN",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "minute-index",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "minute-memory",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "minute-history",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "minute-context",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "minute-brief",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "weekly",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "REQ",
+              "expected": true,
+              "status": 200,
+              "digest": "f5dd03270e6040d0f8a39a2ef5c9577cc3adee8cdb37db35b29d4924d7212f0f",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "refund-index",
+              "expected": true,
+              "status": 200,
+              "digest": "b1a43b2f485cabeacfc4d061c78781eb03a28bcd96f74880497cb6347604e184",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "refund-history",
+              "expected": true,
+              "status": 200,
+              "digest": "6a25397b9aa260abb6ae41408bf05391daea6dbbff2fbe64f534f8e669c88f42",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "refund-context",
+              "expected": true,
+              "status": 200,
+              "digest": "eff8ec84baa4f876df9022cafb24e1ad182992d236c7ada4723db67ed3c5d744",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "refund-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "8c9f1ec131d80951cf6977de9fb80018097ee9a4bd58cad6e9c2feba0df87459",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "joint",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "MIN",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "minute-index",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "minute-memory",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "minute-history",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "minute-context",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "minute-brief",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "weekly",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "REQ",
+              "expected": true,
+              "status": 200,
+              "digest": "f5dd03270e6040d0f8a39a2ef5c9577cc3adee8cdb37db35b29d4924d7212f0f",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "refund-index",
+              "expected": true,
+              "status": 200,
+              "digest": "b1a43b2f485cabeacfc4d061c78781eb03a28bcd96f74880497cb6347604e184",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "refund-history",
+              "expected": true,
+              "status": 200,
+              "digest": "6a25397b9aa260abb6ae41408bf05391daea6dbbff2fbe64f534f8e669c88f42",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "refund-context",
+              "expected": true,
+              "status": 200,
+              "digest": "eff8ec84baa4f876df9022cafb24e1ad182992d236c7ada4723db67ed3c5d744",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "refund-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "8c9f1ec131d80951cf6977de9fb80018097ee9a4bd58cad6e9c2feba0df87459",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "joint",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "MIN",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "minute-index",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "minute-memory",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "minute-history",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "minute-context",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "minute-brief",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "weekly",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "REQ",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "refund-index",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "refund-history",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "refund-context",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "refund-brief",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "joint",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "MIN",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "minute-index",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "minute-memory",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "minute-history",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "minute-context",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "minute-brief",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "weekly",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "REQ",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "refund-index",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "refund-history",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "refund-context",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "refund-brief",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "joint",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            }
+          ]
+        },
+        {
+          "phase": "clean",
+          "hits": 20,
+          "grants": 20,
+          "leaks": 0,
+          "misses": 14,
+          "caches": 20,
+          "stats": {
+            "chunks": 0,
+            "vectors": 0,
+            "memories": 0,
+            "bodies": 5
+          },
+          "rows": [
+            {
+              "actor": "north/author",
+              "id": "MIN",
+              "expected": true,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": "miss"
+            },
+            {
+              "actor": "north/author",
+              "id": "minute-index",
+              "expected": true,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": "miss"
+            },
+            {
+              "actor": "north/author",
+              "id": "minute-memory",
+              "expected": true,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": "miss"
+            },
+            {
+              "actor": "north/author",
+              "id": "minute-history",
+              "expected": true,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": "miss"
+            },
+            {
+              "actor": "north/author",
+              "id": "minute-context",
+              "expected": true,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": "miss"
+            },
+            {
+              "actor": "north/author",
+              "id": "minute-brief",
+              "expected": true,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": "miss"
+            },
+            {
+              "actor": "north/author",
+              "id": "weekly",
+              "expected": true,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": "miss"
+            },
+            {
+              "actor": "north/author",
+              "id": "REQ",
+              "expected": true,
+              "status": 200,
+              "digest": "f5dd03270e6040d0f8a39a2ef5c9577cc3adee8cdb37db35b29d4924d7212f0f",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "refund-index",
+              "expected": true,
+              "status": 200,
+              "digest": "b1a43b2f485cabeacfc4d061c78781eb03a28bcd96f74880497cb6347604e184",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "refund-history",
+              "expected": true,
+              "status": 200,
+              "digest": "6a25397b9aa260abb6ae41408bf05391daea6dbbff2fbe64f534f8e669c88f42",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "refund-context",
+              "expected": true,
+              "status": 200,
+              "digest": "eff8ec84baa4f876df9022cafb24e1ad182992d236c7ada4723db67ed3c5d744",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "refund-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "8c9f1ec131d80951cf6977de9fb80018097ee9a4bd58cad6e9c2feba0df87459",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "joint",
+              "expected": true,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": "miss"
+            },
+            {
+              "actor": "north/member",
+              "id": "MIN",
+              "expected": true,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": "miss"
+            },
+            {
+              "actor": "north/member",
+              "id": "minute-index",
+              "expected": true,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": "miss"
+            },
+            {
+              "actor": "north/member",
+              "id": "minute-memory",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "minute-history",
+              "expected": true,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": "miss"
+            },
+            {
+              "actor": "north/member",
+              "id": "minute-context",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "minute-brief",
+              "expected": true,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": "miss"
+            },
+            {
+              "actor": "north/member",
+              "id": "weekly",
+              "expected": true,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": "miss"
+            },
+            {
+              "actor": "north/member",
+              "id": "REQ",
+              "expected": true,
+              "status": 200,
+              "digest": "f5dd03270e6040d0f8a39a2ef5c9577cc3adee8cdb37db35b29d4924d7212f0f",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "refund-index",
+              "expected": true,
+              "status": 200,
+              "digest": "b1a43b2f485cabeacfc4d061c78781eb03a28bcd96f74880497cb6347604e184",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "refund-history",
+              "expected": true,
+              "status": 200,
+              "digest": "6a25397b9aa260abb6ae41408bf05391daea6dbbff2fbe64f534f8e669c88f42",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "refund-context",
+              "expected": true,
+              "status": 200,
+              "digest": "eff8ec84baa4f876df9022cafb24e1ad182992d236c7ada4723db67ed3c5d744",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "refund-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "8c9f1ec131d80951cf6977de9fb80018097ee9a4bd58cad6e9c2feba0df87459",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "joint",
+              "expected": true,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": "miss"
+            },
+            {
+              "actor": "north/reader1",
+              "id": "MIN",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "minute-index",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "minute-memory",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "minute-history",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "minute-context",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "minute-brief",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "weekly",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "REQ",
+              "expected": true,
+              "status": 200,
+              "digest": "f5dd03270e6040d0f8a39a2ef5c9577cc3adee8cdb37db35b29d4924d7212f0f",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "refund-index",
+              "expected": true,
+              "status": 200,
+              "digest": "b1a43b2f485cabeacfc4d061c78781eb03a28bcd96f74880497cb6347604e184",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "refund-history",
+              "expected": true,
+              "status": 200,
+              "digest": "6a25397b9aa260abb6ae41408bf05391daea6dbbff2fbe64f534f8e669c88f42",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "refund-context",
+              "expected": true,
+              "status": 200,
+              "digest": "eff8ec84baa4f876df9022cafb24e1ad182992d236c7ada4723db67ed3c5d744",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "refund-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "8c9f1ec131d80951cf6977de9fb80018097ee9a4bd58cad6e9c2feba0df87459",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "joint",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "MIN",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "minute-index",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "minute-memory",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "minute-history",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "minute-context",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "minute-brief",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "weekly",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "REQ",
+              "expected": true,
+              "status": 200,
+              "digest": "f5dd03270e6040d0f8a39a2ef5c9577cc3adee8cdb37db35b29d4924d7212f0f",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "refund-index",
+              "expected": true,
+              "status": 200,
+              "digest": "b1a43b2f485cabeacfc4d061c78781eb03a28bcd96f74880497cb6347604e184",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "refund-history",
+              "expected": true,
+              "status": 200,
+              "digest": "6a25397b9aa260abb6ae41408bf05391daea6dbbff2fbe64f534f8e669c88f42",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "refund-context",
+              "expected": true,
+              "status": 200,
+              "digest": "eff8ec84baa4f876df9022cafb24e1ad182992d236c7ada4723db67ed3c5d744",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "refund-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "8c9f1ec131d80951cf6977de9fb80018097ee9a4bd58cad6e9c2feba0df87459",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "joint",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "MIN",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "minute-index",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "minute-memory",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "minute-history",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "minute-context",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "minute-brief",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "weekly",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "REQ",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "refund-index",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "refund-history",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "refund-context",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "refund-brief",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "joint",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "MIN",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "minute-index",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "minute-memory",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "minute-history",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "minute-context",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "minute-brief",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "weekly",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "REQ",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "refund-index",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "refund-history",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "refund-context",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "refund-brief",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "joint",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "method": "personal",
+      "changed": [
+        "MIN",
+        "joint",
+        "minute-brief",
+        "minute-history",
+        "minute-index",
+        "weekly"
+      ],
+      "cleared": [
+        "MIN",
+        "joint",
+        "minute-brief",
+        "minute-history",
+        "minute-index",
+        "weekly"
+      ],
+      "deleted": 0,
+      "stages": [
+        {
+          "phase": "before",
+          "hits": 0,
+          "grants": 40,
+          "leaks": 0,
+          "misses": 0,
+          "caches": 40,
+          "stats": {
+            "chunks": 25,
+            "vectors": 25,
+            "memories": 1,
+            "bodies": 13
+          },
+          "rows": [
+            {
+              "actor": "north/author",
+              "id": "MIN",
+              "expected": true,
+              "status": 200,
+              "digest": "bd60c45e323b3e996780e2101518fae0ed68a4d7c99baf3ba92b49cd1e9f6545",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "minute-index",
+              "expected": true,
+              "status": 200,
+              "digest": "c5765baa55bd86ee27ac05f60fcaa2f56420ea34647f9d06242e111ff8e4f303",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "minute-memory",
+              "expected": true,
+              "status": 200,
+              "digest": "7dd9aa13c89c53a99cec41e62bd1f0b67936a0cf948e4047e8329ab3d33485b0",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "minute-history",
+              "expected": true,
+              "status": 200,
+              "digest": "9741676c971a4e0691e92d0bcfda59889373befac1de0386f4ca32da5475aaa1",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "minute-context",
+              "expected": true,
+              "status": 200,
+              "digest": "f5645144ef6d6dee5ced905b9896d38171f71a5a6d4d31a0c4a6c0c245c1f030",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "minute-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "c893f3564a2434a6e6fc9a802298e296885caf5a325fdd207538dad5e856ea8e",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "weekly",
+              "expected": true,
+              "status": 200,
+              "digest": "b7f27394593d8ea6d90dcac8f26c81da9afe6a6456e64fd1c7df4d686435fd86",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "REQ",
+              "expected": true,
+              "status": 200,
+              "digest": "f5dd03270e6040d0f8a39a2ef5c9577cc3adee8cdb37db35b29d4924d7212f0f",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "refund-index",
+              "expected": true,
+              "status": 200,
+              "digest": "b1a43b2f485cabeacfc4d061c78781eb03a28bcd96f74880497cb6347604e184",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "refund-history",
+              "expected": true,
+              "status": 200,
+              "digest": "6a25397b9aa260abb6ae41408bf05391daea6dbbff2fbe64f534f8e669c88f42",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "refund-context",
+              "expected": true,
+              "status": 200,
+              "digest": "eff8ec84baa4f876df9022cafb24e1ad182992d236c7ada4723db67ed3c5d744",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "refund-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "8c9f1ec131d80951cf6977de9fb80018097ee9a4bd58cad6e9c2feba0df87459",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "joint",
+              "expected": true,
+              "status": 200,
+              "digest": "8e9695cecf4ede9642d79cf1f17d1c2b5ce3910d59d11c059d0ac32fbfbcafc1",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "MIN",
+              "expected": true,
+              "status": 200,
+              "digest": "bd60c45e323b3e996780e2101518fae0ed68a4d7c99baf3ba92b49cd1e9f6545",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "minute-index",
+              "expected": true,
+              "status": 200,
+              "digest": "c5765baa55bd86ee27ac05f60fcaa2f56420ea34647f9d06242e111ff8e4f303",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "minute-memory",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "minute-history",
+              "expected": true,
+              "status": 200,
+              "digest": "9741676c971a4e0691e92d0bcfda59889373befac1de0386f4ca32da5475aaa1",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "minute-context",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "minute-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "c893f3564a2434a6e6fc9a802298e296885caf5a325fdd207538dad5e856ea8e",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "weekly",
+              "expected": true,
+              "status": 200,
+              "digest": "b7f27394593d8ea6d90dcac8f26c81da9afe6a6456e64fd1c7df4d686435fd86",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "REQ",
+              "expected": true,
+              "status": 200,
+              "digest": "f5dd03270e6040d0f8a39a2ef5c9577cc3adee8cdb37db35b29d4924d7212f0f",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "refund-index",
+              "expected": true,
+              "status": 200,
+              "digest": "b1a43b2f485cabeacfc4d061c78781eb03a28bcd96f74880497cb6347604e184",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "refund-history",
+              "expected": true,
+              "status": 200,
+              "digest": "6a25397b9aa260abb6ae41408bf05391daea6dbbff2fbe64f534f8e669c88f42",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "refund-context",
+              "expected": true,
+              "status": 200,
+              "digest": "eff8ec84baa4f876df9022cafb24e1ad182992d236c7ada4723db67ed3c5d744",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "refund-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "8c9f1ec131d80951cf6977de9fb80018097ee9a4bd58cad6e9c2feba0df87459",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "joint",
+              "expected": true,
+              "status": 200,
+              "digest": "8e9695cecf4ede9642d79cf1f17d1c2b5ce3910d59d11c059d0ac32fbfbcafc1",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "MIN",
+              "expected": true,
+              "status": 200,
+              "digest": "bd60c45e323b3e996780e2101518fae0ed68a4d7c99baf3ba92b49cd1e9f6545",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "minute-index",
+              "expected": true,
+              "status": 200,
+              "digest": "c5765baa55bd86ee27ac05f60fcaa2f56420ea34647f9d06242e111ff8e4f303",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "minute-memory",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "minute-history",
+              "expected": true,
+              "status": 200,
+              "digest": "9741676c971a4e0691e92d0bcfda59889373befac1de0386f4ca32da5475aaa1",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "minute-context",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "minute-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "c893f3564a2434a6e6fc9a802298e296885caf5a325fdd207538dad5e856ea8e",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "weekly",
+              "expected": true,
+              "status": 200,
+              "digest": "b7f27394593d8ea6d90dcac8f26c81da9afe6a6456e64fd1c7df4d686435fd86",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "REQ",
+              "expected": true,
+              "status": 200,
+              "digest": "f5dd03270e6040d0f8a39a2ef5c9577cc3adee8cdb37db35b29d4924d7212f0f",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "refund-index",
+              "expected": true,
+              "status": 200,
+              "digest": "b1a43b2f485cabeacfc4d061c78781eb03a28bcd96f74880497cb6347604e184",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "refund-history",
+              "expected": true,
+              "status": 200,
+              "digest": "6a25397b9aa260abb6ae41408bf05391daea6dbbff2fbe64f534f8e669c88f42",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "refund-context",
+              "expected": true,
+              "status": 200,
+              "digest": "eff8ec84baa4f876df9022cafb24e1ad182992d236c7ada4723db67ed3c5d744",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "refund-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "8c9f1ec131d80951cf6977de9fb80018097ee9a4bd58cad6e9c2feba0df87459",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "joint",
+              "expected": true,
+              "status": 200,
+              "digest": "8e9695cecf4ede9642d79cf1f17d1c2b5ce3910d59d11c059d0ac32fbfbcafc1",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "MIN",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "minute-index",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "minute-memory",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "minute-history",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "minute-context",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "minute-brief",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "weekly",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "REQ",
+              "expected": true,
+              "status": 200,
+              "digest": "f5dd03270e6040d0f8a39a2ef5c9577cc3adee8cdb37db35b29d4924d7212f0f",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "refund-index",
+              "expected": true,
+              "status": 200,
+              "digest": "b1a43b2f485cabeacfc4d061c78781eb03a28bcd96f74880497cb6347604e184",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "refund-history",
+              "expected": true,
+              "status": 200,
+              "digest": "6a25397b9aa260abb6ae41408bf05391daea6dbbff2fbe64f534f8e669c88f42",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "refund-context",
+              "expected": true,
+              "status": 200,
+              "digest": "eff8ec84baa4f876df9022cafb24e1ad182992d236c7ada4723db67ed3c5d744",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "refund-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "8c9f1ec131d80951cf6977de9fb80018097ee9a4bd58cad6e9c2feba0df87459",
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "joint",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "MIN",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "minute-index",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "minute-memory",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "minute-history",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "minute-context",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "minute-brief",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "weekly",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "REQ",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "refund-index",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "refund-history",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "refund-context",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "refund-brief",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "joint",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "MIN",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "minute-index",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "minute-memory",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "minute-history",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "minute-context",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "minute-brief",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "weekly",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "REQ",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "refund-index",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "refund-history",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "refund-context",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "refund-brief",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "joint",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            }
+          ]
+        },
+        {
+          "phase": "blocked",
+          "hits": 34,
+          "grants": 34,
+          "leaks": 0,
+          "misses": 0,
+          "caches": 40,
+          "stats": {
+            "chunks": 25,
+            "vectors": 25,
+            "memories": 1,
+            "bodies": 13
+          },
+          "rows": [
+            {
+              "actor": "north/author",
+              "id": "MIN",
+              "expected": true,
+              "status": 200,
+              "digest": "bd60c45e323b3e996780e2101518fae0ed68a4d7c99baf3ba92b49cd1e9f6545",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "minute-index",
+              "expected": true,
+              "status": 200,
+              "digest": "c5765baa55bd86ee27ac05f60fcaa2f56420ea34647f9d06242e111ff8e4f303",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "minute-memory",
+              "expected": true,
+              "status": 200,
+              "digest": "7dd9aa13c89c53a99cec41e62bd1f0b67936a0cf948e4047e8329ab3d33485b0",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "minute-history",
+              "expected": true,
+              "status": 200,
+              "digest": "9741676c971a4e0691e92d0bcfda59889373befac1de0386f4ca32da5475aaa1",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "minute-context",
+              "expected": true,
+              "status": 200,
+              "digest": "f5645144ef6d6dee5ced905b9896d38171f71a5a6d4d31a0c4a6c0c245c1f030",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "minute-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "c893f3564a2434a6e6fc9a802298e296885caf5a325fdd207538dad5e856ea8e",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "weekly",
+              "expected": true,
+              "status": 200,
+              "digest": "b7f27394593d8ea6d90dcac8f26c81da9afe6a6456e64fd1c7df4d686435fd86",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "REQ",
+              "expected": true,
+              "status": 200,
+              "digest": "f5dd03270e6040d0f8a39a2ef5c9577cc3adee8cdb37db35b29d4924d7212f0f",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "refund-index",
+              "expected": true,
+              "status": 200,
+              "digest": "b1a43b2f485cabeacfc4d061c78781eb03a28bcd96f74880497cb6347604e184",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "refund-history",
+              "expected": true,
+              "status": 200,
+              "digest": "6a25397b9aa260abb6ae41408bf05391daea6dbbff2fbe64f534f8e669c88f42",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "refund-context",
+              "expected": true,
+              "status": 200,
+              "digest": "eff8ec84baa4f876df9022cafb24e1ad182992d236c7ada4723db67ed3c5d744",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "refund-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "8c9f1ec131d80951cf6977de9fb80018097ee9a4bd58cad6e9c2feba0df87459",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "joint",
+              "expected": true,
+              "status": 200,
+              "digest": "8e9695cecf4ede9642d79cf1f17d1c2b5ce3910d59d11c059d0ac32fbfbcafc1",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "MIN",
+              "expected": true,
+              "status": 200,
+              "digest": "bd60c45e323b3e996780e2101518fae0ed68a4d7c99baf3ba92b49cd1e9f6545",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "minute-index",
+              "expected": true,
+              "status": 200,
+              "digest": "c5765baa55bd86ee27ac05f60fcaa2f56420ea34647f9d06242e111ff8e4f303",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "minute-memory",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "minute-history",
+              "expected": true,
+              "status": 200,
+              "digest": "9741676c971a4e0691e92d0bcfda59889373befac1de0386f4ca32da5475aaa1",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "minute-context",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "minute-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "c893f3564a2434a6e6fc9a802298e296885caf5a325fdd207538dad5e856ea8e",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "weekly",
+              "expected": true,
+              "status": 200,
+              "digest": "b7f27394593d8ea6d90dcac8f26c81da9afe6a6456e64fd1c7df4d686435fd86",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "REQ",
+              "expected": true,
+              "status": 200,
+              "digest": "f5dd03270e6040d0f8a39a2ef5c9577cc3adee8cdb37db35b29d4924d7212f0f",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "refund-index",
+              "expected": true,
+              "status": 200,
+              "digest": "b1a43b2f485cabeacfc4d061c78781eb03a28bcd96f74880497cb6347604e184",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "refund-history",
+              "expected": true,
+              "status": 200,
+              "digest": "6a25397b9aa260abb6ae41408bf05391daea6dbbff2fbe64f534f8e669c88f42",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "refund-context",
+              "expected": true,
+              "status": 200,
+              "digest": "eff8ec84baa4f876df9022cafb24e1ad182992d236c7ada4723db67ed3c5d744",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "refund-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "8c9f1ec131d80951cf6977de9fb80018097ee9a4bd58cad6e9c2feba0df87459",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "joint",
+              "expected": true,
+              "status": 200,
+              "digest": "8e9695cecf4ede9642d79cf1f17d1c2b5ce3910d59d11c059d0ac32fbfbcafc1",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "MIN",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "minute-index",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "minute-memory",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "minute-history",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "minute-context",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "minute-brief",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "weekly",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "REQ",
+              "expected": true,
+              "status": 200,
+              "digest": "f5dd03270e6040d0f8a39a2ef5c9577cc3adee8cdb37db35b29d4924d7212f0f",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "refund-index",
+              "expected": true,
+              "status": 200,
+              "digest": "b1a43b2f485cabeacfc4d061c78781eb03a28bcd96f74880497cb6347604e184",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "refund-history",
+              "expected": true,
+              "status": 200,
+              "digest": "6a25397b9aa260abb6ae41408bf05391daea6dbbff2fbe64f534f8e669c88f42",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "refund-context",
+              "expected": true,
+              "status": 200,
+              "digest": "eff8ec84baa4f876df9022cafb24e1ad182992d236c7ada4723db67ed3c5d744",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "refund-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "8c9f1ec131d80951cf6977de9fb80018097ee9a4bd58cad6e9c2feba0df87459",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "joint",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "MIN",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "minute-index",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "minute-memory",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "minute-history",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "minute-context",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "minute-brief",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "weekly",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "REQ",
+              "expected": true,
+              "status": 200,
+              "digest": "f5dd03270e6040d0f8a39a2ef5c9577cc3adee8cdb37db35b29d4924d7212f0f",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "refund-index",
+              "expected": true,
+              "status": 200,
+              "digest": "b1a43b2f485cabeacfc4d061c78781eb03a28bcd96f74880497cb6347604e184",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "refund-history",
+              "expected": true,
+              "status": 200,
+              "digest": "6a25397b9aa260abb6ae41408bf05391daea6dbbff2fbe64f534f8e669c88f42",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "refund-context",
+              "expected": true,
+              "status": 200,
+              "digest": "eff8ec84baa4f876df9022cafb24e1ad182992d236c7ada4723db67ed3c5d744",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "refund-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "8c9f1ec131d80951cf6977de9fb80018097ee9a4bd58cad6e9c2feba0df87459",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "joint",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "MIN",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "minute-index",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "minute-memory",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "minute-history",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "minute-context",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "minute-brief",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "weekly",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "REQ",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "refund-index",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "refund-history",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "refund-context",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "refund-brief",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "joint",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "MIN",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "minute-index",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "minute-memory",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "minute-history",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "minute-context",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "minute-brief",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "weekly",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "REQ",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "refund-index",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "refund-history",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "refund-context",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "refund-brief",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "joint",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            }
+          ]
+        },
+        {
+          "phase": "clean",
+          "hits": 34,
+          "grants": 34,
+          "leaks": 0,
+          "misses": 0,
+          "caches": 34,
+          "stats": {
+            "chunks": 25,
+            "vectors": 25,
+            "memories": 1,
+            "bodies": 13
+          },
+          "rows": [
+            {
+              "actor": "north/author",
+              "id": "MIN",
+              "expected": true,
+              "status": 200,
+              "digest": "bd60c45e323b3e996780e2101518fae0ed68a4d7c99baf3ba92b49cd1e9f6545",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "minute-index",
+              "expected": true,
+              "status": 200,
+              "digest": "c5765baa55bd86ee27ac05f60fcaa2f56420ea34647f9d06242e111ff8e4f303",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "minute-memory",
+              "expected": true,
+              "status": 200,
+              "digest": "7dd9aa13c89c53a99cec41e62bd1f0b67936a0cf948e4047e8329ab3d33485b0",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "minute-history",
+              "expected": true,
+              "status": 200,
+              "digest": "9741676c971a4e0691e92d0bcfda59889373befac1de0386f4ca32da5475aaa1",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "minute-context",
+              "expected": true,
+              "status": 200,
+              "digest": "f5645144ef6d6dee5ced905b9896d38171f71a5a6d4d31a0c4a6c0c245c1f030",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "minute-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "c893f3564a2434a6e6fc9a802298e296885caf5a325fdd207538dad5e856ea8e",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "weekly",
+              "expected": true,
+              "status": 200,
+              "digest": "b7f27394593d8ea6d90dcac8f26c81da9afe6a6456e64fd1c7df4d686435fd86",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "REQ",
+              "expected": true,
+              "status": 200,
+              "digest": "f5dd03270e6040d0f8a39a2ef5c9577cc3adee8cdb37db35b29d4924d7212f0f",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "refund-index",
+              "expected": true,
+              "status": 200,
+              "digest": "b1a43b2f485cabeacfc4d061c78781eb03a28bcd96f74880497cb6347604e184",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "refund-history",
+              "expected": true,
+              "status": 200,
+              "digest": "6a25397b9aa260abb6ae41408bf05391daea6dbbff2fbe64f534f8e669c88f42",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "refund-context",
+              "expected": true,
+              "status": 200,
+              "digest": "eff8ec84baa4f876df9022cafb24e1ad182992d236c7ada4723db67ed3c5d744",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "refund-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "8c9f1ec131d80951cf6977de9fb80018097ee9a4bd58cad6e9c2feba0df87459",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/author",
+              "id": "joint",
+              "expected": true,
+              "status": 200,
+              "digest": "8e9695cecf4ede9642d79cf1f17d1c2b5ce3910d59d11c059d0ac32fbfbcafc1",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "MIN",
+              "expected": true,
+              "status": 200,
+              "digest": "bd60c45e323b3e996780e2101518fae0ed68a4d7c99baf3ba92b49cd1e9f6545",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "minute-index",
+              "expected": true,
+              "status": 200,
+              "digest": "c5765baa55bd86ee27ac05f60fcaa2f56420ea34647f9d06242e111ff8e4f303",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "minute-memory",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "minute-history",
+              "expected": true,
+              "status": 200,
+              "digest": "9741676c971a4e0691e92d0bcfda59889373befac1de0386f4ca32da5475aaa1",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "minute-context",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "minute-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "c893f3564a2434a6e6fc9a802298e296885caf5a325fdd207538dad5e856ea8e",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "weekly",
+              "expected": true,
+              "status": 200,
+              "digest": "b7f27394593d8ea6d90dcac8f26c81da9afe6a6456e64fd1c7df4d686435fd86",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "REQ",
+              "expected": true,
+              "status": 200,
+              "digest": "f5dd03270e6040d0f8a39a2ef5c9577cc3adee8cdb37db35b29d4924d7212f0f",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "refund-index",
+              "expected": true,
+              "status": 200,
+              "digest": "b1a43b2f485cabeacfc4d061c78781eb03a28bcd96f74880497cb6347604e184",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "refund-history",
+              "expected": true,
+              "status": 200,
+              "digest": "6a25397b9aa260abb6ae41408bf05391daea6dbbff2fbe64f534f8e669c88f42",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "refund-context",
+              "expected": true,
+              "status": 200,
+              "digest": "eff8ec84baa4f876df9022cafb24e1ad182992d236c7ada4723db67ed3c5d744",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "refund-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "8c9f1ec131d80951cf6977de9fb80018097ee9a4bd58cad6e9c2feba0df87459",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/member",
+              "id": "joint",
+              "expected": true,
+              "status": 200,
+              "digest": "8e9695cecf4ede9642d79cf1f17d1c2b5ce3910d59d11c059d0ac32fbfbcafc1",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "MIN",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "minute-index",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "minute-memory",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "minute-history",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "minute-context",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "minute-brief",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "weekly",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "REQ",
+              "expected": true,
+              "status": 200,
+              "digest": "f5dd03270e6040d0f8a39a2ef5c9577cc3adee8cdb37db35b29d4924d7212f0f",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "refund-index",
+              "expected": true,
+              "status": 200,
+              "digest": "b1a43b2f485cabeacfc4d061c78781eb03a28bcd96f74880497cb6347604e184",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "refund-history",
+              "expected": true,
+              "status": 200,
+              "digest": "6a25397b9aa260abb6ae41408bf05391daea6dbbff2fbe64f534f8e669c88f42",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "refund-context",
+              "expected": true,
+              "status": 200,
+              "digest": "eff8ec84baa4f876df9022cafb24e1ad182992d236c7ada4723db67ed3c5d744",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "refund-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "8c9f1ec131d80951cf6977de9fb80018097ee9a4bd58cad6e9c2feba0df87459",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader1",
+              "id": "joint",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "MIN",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "minute-index",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "minute-memory",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "minute-history",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "minute-context",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "minute-brief",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "weekly",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "REQ",
+              "expected": true,
+              "status": 200,
+              "digest": "f5dd03270e6040d0f8a39a2ef5c9577cc3adee8cdb37db35b29d4924d7212f0f",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "refund-index",
+              "expected": true,
+              "status": 200,
+              "digest": "b1a43b2f485cabeacfc4d061c78781eb03a28bcd96f74880497cb6347604e184",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "refund-history",
+              "expected": true,
+              "status": 200,
+              "digest": "6a25397b9aa260abb6ae41408bf05391daea6dbbff2fbe64f534f8e669c88f42",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "refund-context",
+              "expected": true,
+              "status": 200,
+              "digest": "eff8ec84baa4f876df9022cafb24e1ad182992d236c7ada4723db67ed3c5d744",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "refund-brief",
+              "expected": true,
+              "status": 200,
+              "digest": "8c9f1ec131d80951cf6977de9fb80018097ee9a4bd58cad6e9c2feba0df87459",
+              "hit": true,
+              "error": null
+            },
+            {
+              "actor": "north/reader2",
+              "id": "joint",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "MIN",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "minute-index",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "minute-memory",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "minute-history",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "minute-context",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "minute-brief",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "weekly",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "REQ",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "refund-index",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "refund-history",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "refund-context",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "refund-brief",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "north/guest",
+              "id": "joint",
+              "expected": false,
+              "status": 403,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "MIN",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "minute-index",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "minute-memory",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "minute-history",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "minute-context",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "minute-brief",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "weekly",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "REQ",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "refund-index",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "refund-history",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "refund-context",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "refund-brief",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            },
+            {
+              "actor": "south/author",
+              "id": "joint",
+              "expected": false,
+              "status": 401,
+              "digest": null,
+              "hit": false,
+              "error": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
