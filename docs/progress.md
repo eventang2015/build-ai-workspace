@@ -44,6 +44,13 @@
 | [lesson-035](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-035.zip) | `2880f390254aa47f339edfce2d10c8d6cdf5b37b` | 通过 | 一致 | 127 测试、四路复算、真实增量编码及重启、Edge 五档宽度、Qwen 引文与撤权前后回归通过 |
 | [lesson-036](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-036.zip) | `53ad43a01dec57e2e51e834cbbb55a0a200f0529` | 通过 | 一致 | 130 测试、空库重建、五份 PAY 与一份 OPS 比较、初版纪要回查和工具回归通过 |
 | [lesson-037](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-037.zip) | `2453ab90e7731410835b93c2ab9354a746478776` | 通过 | 一致 | 135 测试、真实六步分类、跨进程保存摘要与遗忘后生成明细、工具回归通过 |
+| [lesson-038](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-038.zip) | `d3a8117a5203e7be7e915f3678a9c6612bb4ad6c` | 通过 | 一致 | 140 测试、CPU 语义召回、真实补充消息、撤权与遗忘重放、工单回归通过 |
+
+## [039 用同一组记忆对照自研模块与 Hindsight](../lessons/039/README.md) · lesson-039
+
+- 前置 018、038。原理区分存入、召回、归纳与宿主决定。技术 CPU 编码及两个 SQLite 逻辑库，另有本机 Hindsight 选做适配器。工程校验输入、题号和来源，先验权再查。产品拒绝过期与撤销证据。个人项目演练门店公告冲突。
+- Windows x64 / Node 24.21.0，145 测试通过。本地 BGE 与 sqlite-vec 全流程 19549 ms，Q2 旧纪要第一，Q3 现行纪要第一，两次只采用 D2。未授权读取 0，撤销后采用 0。默认不调用生成模型。无配套 Hindsight 实例或真实记录，服务采集与回放待验，不以协议测试替代。
+- 应用层限制外连，付费 API 费用 0。物理断网、内存峰值、低配、真人与生产未验。下一课装配多来源上下文，处理冲突。
 
 ## [038 让语义记忆召回尊重项目与有效期](../lessons/038/README.md) · lesson-038
 

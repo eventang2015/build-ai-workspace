@@ -1,0 +1,144 @@
+{
+  "version": "2f9396c3d36434968904392ff5ce56dd71b0b9cb1cb4fca1c1b26a0012e001fb",
+  "fingerprint": "59218c4b6be2d105f4fbbd508ad7a8a5c64e49028141b6af1ab8db6cb169d76b",
+  "mode": "local",
+  "reads": 0,
+  "ms": 19549,
+  "cases": [
+    {
+      "id": "Q1",
+      "bank": "personal",
+      "raw": [
+        {
+          "id": "P1",
+          "distance": 0.24729548394680023
+        }
+      ],
+      "local": [
+        {
+          "id": "P1",
+          "reason": "本人确认",
+          "accepted": true,
+          "value": "摘要"
+        }
+      ],
+      "service": {
+        "mode": "待核对，缺服务记录"
+      }
+    },
+    {
+      "id": "Q2",
+      "bank": "project",
+      "raw": [
+        {
+          "id": "D1",
+          "distance": 0.23080269992351532
+        },
+        {
+          "id": "D2",
+          "distance": 0.23647812008857727
+        }
+      ],
+      "local": [
+        {
+          "id": "D1",
+          "reason": "历史记录，不能决定现行约定",
+          "accepted": false
+        },
+        {
+          "id": "D2",
+          "reason": "现行纪要",
+          "accepted": true,
+          "value": "PAY-103。测试组须在12月22日前提供脱敏回调样本。",
+          "source": "MIN:1:2:line:61:90"
+        }
+      ],
+      "service": {
+        "mode": "待核对，缺服务记录"
+      }
+    },
+    {
+      "id": "Q3",
+      "bank": "project",
+      "raw": [
+        {
+          "id": "D2",
+          "distance": 0.3508619964122772
+        },
+        {
+          "id": "D1",
+          "distance": 0.3654930889606476
+        }
+      ],
+      "local": [
+        {
+          "id": "D2",
+          "reason": "现行纪要",
+          "accepted": true,
+          "value": "PAY-103。测试组须在12月22日前提供脱敏回调样本。",
+          "source": "MIN:1:2:line:61:90"
+        },
+        {
+          "id": "D1",
+          "reason": "历史记录，不能决定现行约定",
+          "accepted": false
+        }
+      ],
+      "service": {
+        "mode": "待核对，缺服务记录"
+      }
+    }
+  ],
+  "after": [
+    {
+      "id": "Q1",
+      "old": [
+        {
+          "id": "P1",
+          "reason": "缺少匹配事件",
+          "accepted": false
+        }
+      ],
+      "fresh": [],
+      "replayed": null
+    },
+    {
+      "id": "Q2",
+      "old": [
+        {
+          "id": "D1",
+          "reason": "历史记录，不能决定现行约定",
+          "accepted": false
+        },
+        {
+          "id": "D2",
+          "reason": "无法核实原文",
+          "accepted": false
+        }
+      ],
+      "fresh": [
+        "D1"
+      ],
+      "replayed": null
+    },
+    {
+      "id": "Q3",
+      "old": [
+        {
+          "id": "D2",
+          "reason": "无法核实原文",
+          "accepted": false
+        },
+        {
+          "id": "D1",
+          "reason": "历史记录，不能决定现行约定",
+          "accepted": false
+        }
+      ],
+      "fresh": [
+        "D1"
+      ],
+      "replayed": null
+    }
+  ]
+}

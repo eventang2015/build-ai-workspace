@@ -1,0 +1,13 @@
+{
+  "version":1,
+  "events":[
+    {"id":"P1","bank":"personal","source":"林确认","text":"林在 PAY 的周报偏好是只写简短摘要。"},
+    {"id":"D1","bank":"project","source":"HISTORY:1:1:line:0:29","text":"PAY-103。产品组须在12月15日前提供脱敏回调样本。"},
+    {"id":"D2","bank":"project","source":"MIN:1:2:line:61:90","text":"PAY-103。测试组须在12月22日前提供脱敏回调样本。"}
+  ],
+  "queries":[
+    {"id":"Q1","bank":"personal","text":"林的周报应该保留明细还是简短摘要？"},
+    {"id":"Q2","bank":"project","text":"PAY-103 的脱敏回调样本谁负责？"},
+    {"id":"Q3","bank":"project","text":"PAY-103 的交样约定一份写产品组，一份写测试组。应采用哪一条？"}
+  ]
+}

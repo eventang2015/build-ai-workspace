@@ -35,6 +35,8 @@
     "reranker:capture": "node lessons/033/capture.ts",
     "rerank": "node lessons/033/run.ts",
     "rag:run": "node lessons/034/run.ts",
+    "banks": "node lessons/039/run.ts",
+    "banks:capture": "node lessons/039/hindsight.ts",
     "recall": "node lessons/038/run.ts",
     "preferences": "node src/choose-format.ts",
     "preferences:check": "node lessons/037/run.ts",

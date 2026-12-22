@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [038 让语义记忆召回尊重项目与有效期](lessons/038/README.md)**
+**当前快照 · [039 用同一组记忆对照自研模块与 Hindsight](lessons/039/README.md)**
 
-给相同的问题换三个读取范围。撤权和遗忘后重放旧候选，检查发给本机模型的消息。
+在两个本地记忆库查询个人偏好和冲突纪要。区分原始命中与宿主采用，复验撤权和遗忘。
 
 在完整 ZIP 根目录使用 [Node.js 24 和 npm](lessons/001/README.md#install)。首次联网安装，按 [031](lessons/031/README.md) 准备和校验 BGE 或导入离线资源。无需旧库、独显或密钥。
 
@@ -14,14 +14,15 @@ npm test
 node lessons/000/check.mjs
 npm run demo -- --model mock
 npm run vector -- doctor
-npm run models:prepare
-npm run recall
+npm run banks
+npm run pay -- --ticket PAY-103
 ```
 
-请按 [006](lessons/006/README.md) 准备本机 Qwen。预期 RECALL PASS，交样撤权后为未核实，偏好遗忘后恢复明细。演练不需要已保存的偏好或已有索引。
+看到 BANK PASS 后检查未授权读取与撤销后采用均为 0。Hindsight 扩展没有配套实测记录，按待核对显示。默认不启动外部服务。
 
 ## 选课与下载
 
+- [039 用同一组记忆对照自研模块与 Hindsight](lessons/039/README.md)
 - [038 让语义记忆召回尊重项目与有效期](lessons/038/README.md)
 - [037 从自然语言提取并更新可撤销的偏好](lessons/037/README.md)
 - [036 区分当前对话、长期偏好和项目事实](lessons/036/README.md)
