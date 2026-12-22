@@ -21,6 +21,13 @@
 | [lesson-012](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-012.zip) | `40489e75fb1fc26bb0331d0474efe833a5c95893` | 通过 | 一致 | 45 测试、四组真实证据问题与错误归因拦截通过 |
 | [lesson-013](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-013.zip) | `3183dd9738e878a5e56017e7d9ff139ebc7eb47c` | 通过 | 一致 | 49 测试、真实消息隔离和 012 证据回归通过 |
 | [lesson-014](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-014.zip) | `a01951172412900825e98219b7fc413f744d7f6d` | 通过 | 一致 | 53 测试、双模板四次真实请求及误引反例通过 |
+| [lesson-015](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-015.zip) | `8730f5860a6294414f291f0b075cd8233716e4a9` | 通过 | 一致 | 57 测试、五次重新生成、污染检测及记录复算通过 |
+
+## [016 让模型输出可执行校验的周报草稿](../lessons/016/README.md) · lesson-016
+
+- 001、015 → 格式与事实分判。PAY 私稿绑定本批行号，线性核对、至多纠错一次，客服同状态来源互换被拒。
+- Windows x64 / Node 24.21.0，沿用 006 的 CPU 与本地 Qwen 配置，实测普通和约束各问两次。首次格式分别 0/1、1/1，首次及最终交付均 0/1。错数改对后漏单被拦截。[记录](../lessons/016/observed.json)与合法手写样本分存。无接口费用，未单测能耗或峰值。
+- 62 测试通过，首课模拟回归 2 和 PAY-103。真人、整机断网和 8 GB 待验。017 将计入模板与输出预留。
 
 ## [015 用示例教会格式，也要防止照抄](../lessons/015/README.md) · lesson-015
 

@@ -1,0 +1,148 @@
+{
+  "card": {
+    "role": "default",
+    "repo": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+    "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+    "license": "Apache-2.0",
+    "parameters": 1540000000,
+    "context": 32768,
+    "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "bytes": 1117320736,
+    "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+  },
+  "build": "b13569",
+  "readyMs": 1994,
+  "temperature": 0,
+  "maxTokens": 256,
+  "rows": [
+    {
+      "id": "PAY-101",
+      "status": "已完成"
+    },
+    {
+      "id": "PAY-102",
+      "status": "已完成"
+    },
+    {
+      "id": "PAY-103",
+      "status": "阻塞"
+    }
+  ],
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "done",
+      "items"
+    ],
+    "properties": {
+      "done": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "items": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "status",
+            "source"
+          ],
+          "properties": {
+            "id": {
+              "type": "string"
+            },
+            "status": {
+              "enum": [
+                "已完成",
+                "阻塞"
+              ]
+            },
+            "source": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  },
+  "results": [
+    {
+      "mode": "plain",
+      "attempts": [
+        {
+          "messages": [
+            {
+              "role": "system",
+              "content": "只输出一个JSON对象，禁止解释或代码围栏。done为已完成的数量（整数），items原样复制全部工单数组，每项保留id、status、source。"
+            },
+            {
+              "role": "user",
+              "content": "工单数组=[{\"id\":\"PAY-101\",\"status\":\"已完成\",\"source\":\"T1\"},{\"id\":\"PAY-102\",\"status\":\"已完成\",\"source\":\"T2\"},{\"id\":\"PAY-103\",\"status\":\"阻塞\",\"source\":\"T3\"}]\n输出 {\"done\":整数,\"items\":[全部工单]}。"
+            }
+          ],
+          "raw": "```json\n{\n  \"done\": 3,\n  \"items\": [\n    {\"id\": \"PAY-101\", \"status\": \"已完成\", \"source\": \"T1\"},\n    {\"id\": \"PAY-102\", \"status\": \"已完成\", \"source\": \"T2\"},\n    {\"id\": \"PAY-103\", \"status\": \"阻塞\", \"source\": \"T3\"}\n  ]\n}\n```",
+          "ms": 5947,
+          "error": "JSON 无法解析",
+          "format": false
+        },
+        {
+          "messages": [
+            {
+              "role": "system",
+              "content": "只输出一个JSON对象，禁止解释或代码围栏。done为已完成的数量（整数），items原样复制全部工单数组，每项保留id、status、source。"
+            },
+            {
+              "role": "user",
+              "content": "工单数组=[{\"id\":\"PAY-101\",\"status\":\"已完成\",\"source\":\"T1\"},{\"id\":\"PAY-102\",\"status\":\"已完成\",\"source\":\"T2\"},{\"id\":\"PAY-103\",\"status\":\"阻塞\",\"source\":\"T3\"}]\n上次JSON 无法解析，请重新核对。输出 {\"done\":整数,\"items\":[全部工单]}。"
+            }
+          ],
+          "raw": "```json\n{\n  \"done\": 3,\n  \"items\": [\n    {\"id\": \"PAY-101\", \"status\": \"已完成\", \"source\": \"T1\"},\n    {\"id\": \"PAY-102\", \"status\": \"已完成\", \"source\": \"T2\"},\n    {\"id\": \"PAY-103\", \"status\": \"阻塞\", \"source\": \"T3\"}\n  ]\n}\n```",
+          "ms": 4792,
+          "error": "JSON 无法解析",
+          "format": false
+        }
+      ]
+    },
+    {
+      "mode": "schema",
+      "attempts": [
+        {
+          "messages": [
+            {
+              "role": "system",
+              "content": "只输出一个JSON对象，禁止解释或代码围栏。done为已完成的数量（整数），items原样复制全部工单数组，每项保留id、status、source。"
+            },
+            {
+              "role": "user",
+              "content": "工单数组=[{\"id\":\"PAY-101\",\"status\":\"已完成\",\"source\":\"T1\"},{\"id\":\"PAY-102\",\"status\":\"已完成\",\"source\":\"T2\"},{\"id\":\"PAY-103\",\"status\":\"阻塞\",\"source\":\"T3\"}]\n输出 {\"done\":整数,\"items\":[全部工单]}。"
+            }
+          ],
+          "raw": "{\n  \"done\": 3,\n  \"items\": [\n    {\"id\": \"PAY-101\", \"status\": \"已完成\", \"source\": \"T1\"},\n    {\"id\": \"PAY-102\", \"status\": \"已完成\", \"source\": \"T2\"},\n    {\"id\": \"PAY-103\", \"status\": \"阻塞\", \"source\": \"T3\"}\n  ]\n}",
+          "ms": 4831,
+          "error": "完成数不符",
+          "format": true
+        },
+        {
+          "messages": [
+            {
+              "role": "system",
+              "content": "只输出一个JSON对象，禁止解释或代码围栏。done为已完成的数量（整数），items原样复制全部工单数组，每项保留id、status、source。"
+            },
+            {
+              "role": "user",
+              "content": "工单数组=[{\"id\":\"PAY-101\",\"status\":\"已完成\",\"source\":\"T1\"},{\"id\":\"PAY-102\",\"status\":\"已完成\",\"source\":\"T2\"},{\"id\":\"PAY-103\",\"status\":\"阻塞\",\"source\":\"T3\"}]\n上次完成数不符，请重新核对。输出 {\"done\":整数,\"items\":[全部工单]}。"
+            }
+          ],
+          "raw": "{\n  \"done\": 2,\n  \"items\": [\n    {\"id\": \"PAY-101\", \"status\": \"已完成\", \"source\": \"T1\"},\n    {\"id\": \"PAY-102\", \"status\": \"已完成\", \"source\": \"T2\"}\n  ]\n}",
+          "ms": 3547,
+          "error": "工单遗漏",
+          "format": true
+        }
+      ]
+    }
+  ]
+}

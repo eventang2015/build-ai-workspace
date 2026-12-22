@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [015 用示例教会格式，也要防止照抄](lessons/015/README.md)**
+**当前快照 · [016 让模型输出可执行校验的周报草稿](lessons/016/README.md)**
 
-固定 PAY 工单，替换示例里的人名和日期。把示例污染与业务错误分开打分。
+核对工单、状态与出处，写出只供复核的 Markdown。用同一批工单比较普通输出和 JSON 约束。
 
 在完整 ZIP 的项目根目录使用 [Node.js 24 和 npm](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 准备本机 CPU 运行器与 Qwen。预置后保留回环，端口 18081 需空闲。
 
@@ -12,13 +12,14 @@ npm run models:prepare
 npm test
 node lessons/000/check.mjs
 npm run demo -- --model mock
-node lessons/015/examples.ts
+npm run draft
 ```
 
-模拟回归应交付 2 和 PAY-103。用 `node lessons/015/rescore.ts .local/examples.json` 复算新记录。照抄示例应失败。用 `node --test test/examples.test.ts` 检查主动注入的反例。 若服务无法启动，用 `npm run doctor` 核对文件和端口。
+模拟回归应交付 2 和 PAY-103。两次不合格会停止。用 `node lessons/016/render.ts` 查看合法样本，再用 `node --test test/draft.test.ts` 检查漏单和错数。 若服务无法启动，用 `npm run doctor` 核对文件和端口。
 
 ## 选课与下载
 
+- [016 让模型输出可执行校验的周报草稿](lessons/016/README.md)
 - [015 用示例教会格式，也要防止照抄](lessons/015/README.md)
 - [014 把业务需求写成可测试的提示](lessons/014/README.md)
 - [013 追问时，模型还记得什么](lessons/013/README.md)

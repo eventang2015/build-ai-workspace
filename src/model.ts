@@ -7,13 +7,21 @@ export async function qwen(input: string, timeoutMs = 60_000, send = fetch) {
 }
 
 export async function chat(messages: Message[], timeoutMs = 60_000, send = fetch): Promise<string> {
+  return (await complete(messages, {}, timeoutMs, send)).content
+}
+
+export async function complete(messages: Message[], options: { maxTokens?: number, schema?: object },
+  timeoutMs = 60_000, send = fetch) {
   try {
     const response = await send(endpoint, {
       method: 'POST', redirect: 'error',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         model: 'qwen-local', messages,
-        temperature: 0, max_tokens: 128
+        temperature: 0, max_tokens: options.maxTokens ?? 128,
+        response_format: options.schema && {
+          type: 'json_schema', json_schema: { name: 'draft', strict: true, schema: options.schema }
+        }
       }),
       signal: AbortSignal.timeout(timeoutMs)
     })
@@ -21,7 +29,7 @@ export async function chat(messages: Message[], timeoutMs = 60_000, send = fetch
     const result = await response.json()
     const content = result?.choices?.[0]?.message?.content
     if (typeof content !== 'string' || !content.trim()) throw Error('响应缺少正文')
-    return content
+    return { content, usage: result.usage as unknown, finish: result.choices[0].finish_reason as unknown }
   } catch (error) {
     const reason = error instanceof Error && error.name === 'TimeoutError'
       ? '请求超时 ' + timeoutMs + ' ms'
