@@ -21,7 +21,9 @@
     "loop": "node lessons/020/compare.ts",
     "harness": "node lessons/021/run.ts",
     "mcp": "node lessons/022/run.ts",
-    "skills": "node lessons/023/run.ts"
+    "skills": "node lessons/023/run.ts",
+    "desk": "node src/desk.ts --web",
+    "pay": "node src/desk.ts"
   },
   "devDependencies": {
     "@types/node": "24.10.1",

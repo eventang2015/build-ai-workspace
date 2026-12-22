@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PAY · 项目周报</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="shell bar">
+      <div class="brand"><svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#5748d3"/><path fill="#fff" d="M8 7h11a6 6 0 0 1 0 12h-4l2-4h2a2 2 0 0 0 0-4H8zm0 8h5v10H8z"/></svg>PAY <span>项目助手</span></div>
+      <span class="local">本机运行</span>
+    </div>
+  </header>
+  <main class="shell">
+    <div class="intro">
+      <div><h1>本周周报</h1><p>从工单生成私稿，核对阻塞项和来源。</p></div>
+      <form>
+        <label for="sample">工单样本</label>
+        <select id="sample"><option value="pay">本周 · 有阻塞</option><option value="clear">对照 · 无阻塞</option></select>
+        <button id="make" type="submit"><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M8 2q0 8 8 8-8 0-8 8 0-8-8-8 8 0 8-8M16 0q0 4 4 4-4 0-4 4 0-4-4-4 4 0 4-4"/></svg>生成周报</button>
+      </form>
+    </div>
+    <div class="columns">
+      <section aria-labelledby="source">
+        <h2 id="source">工单来源 <span id="total"></span></h2>
+        <div id="list"></div>
+        <div id="evidence" aria-live="polite">选择一张工单，查看原始记录。</div>
+      </section>
+      <section aria-labelledby="preview">
+        <h2 id="preview">草稿预览 <button id="copy" disabled>复制 Markdown</button></h2>
+        <div id="paper">
+          <div id="empty">
+            <svg width="124" height="100" viewBox="0 0 124 100" aria-hidden="true">
+              <ellipse cx="60" cy="87" rx="50" ry="6" fill="#eae9fa"/>
+              <rect x="24" y="19" width="56" height="66" rx="7" transform="rotate(-12 52 52)" fill="#dddcfa"/>
+              <rect x="37" y="11" width="56" height="73" rx="7" fill="white" stroke="#b7b1f4" stroke-width="2"/>
+              <path d="M49 28h20M49 43h31M49 53h31M49 63h17" fill="none" stroke="#b7b1f4" stroke-width="4" stroke-linecap="round"/>
+              <path d="M95 0q1 17 17 18-16 1-17 18-1-17-17-18 16-1 17-18" fill="#6555dd"/>
+            </svg>
+            <h3>等待生成</h3><p>选好样本后，点击「生成周报」。</p>
+          </div>
+          <pre id="draft" hidden></pre>
+          <p id="feedback" role="status"></p>
+        </div>
+        <footer>仅供本人复核 · 不会自动发送</footer>
+      </section>
+    </div>
+    <label class="debug"><input id="disconnect" type="checkbox">故障演练 · 生成时断开 MCP 连接</label>
+  </main>
+</body>
+</html>

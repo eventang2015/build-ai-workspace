@@ -31,6 +31,13 @@
 | [lesson-022](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-022.zip) | `7a10c31a1980672c1cc365cbd528d16cae193c15` | 通过 | 一致 | 89 测试、MCP 真实发现与回传、两种断连与跨项目拒绝通过 |
 | [lesson-023](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-023.zip) | `0b4ee5b5e647997cacecca4027374c11abe542ba` | 通过 | 一致 | 93 测试、两版周报、风险查询、澄清及权限检查通过 |
 | [lesson-024](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-024.zip) | `9613a0978ec0975a04da111e5fecd3f2b655720f` | 通过 | 一致 | 94 主测试与 6 框架测试、未装框架时手写入口、双路径真实生成对照通过 |
+| [lesson-025](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-025.zip) | `85b51ea3a6968300c9206391871e9810095f6834` | 通过 | 一致 | 96 主测试与 7 框架测试、26 条流程配对重跑和评分复算通过 |
+
+## [026 在浏览器里演示只读项目助手](../lessons/026/README.md) · lesson-026
+
+- 016、023 → 浏览器与 CLI 共用 runTask，采用固定流程、只读 MCP、来源展示及故障清空。个人项目归档最小工具契约。第四篇手写产品路径不依赖 LangChain。
+- Windows x64 / Node 24.21.0，沿用 006 的 CPU 配置。`npm run pay`、`npm run desk`、`node qa/desk.mjs` 实测两批、版本 D v1、断连与五档布局。[页面](../lessons/026/pay.png)与[失败](../lessons/026/failure.png)。无接口费用，未单测峰值和首令牌。
+- 98 测试通过，模拟回归 2 和 PAY-103。终端 Ctrl+C 后页面和模型端口释放，npm 中断退出 1。真人、8 GB、整机断网和实际剪贴板写入待验。027 引入手选纪要对照。
 
 ## [025 框架到底帮我们省了什么](../lessons/025/README.md) · lesson-025
 

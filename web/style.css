@@ -1,0 +1,68 @@
+* {box-sizing:border-box}
+:root {font:16px/1.6 "Segoe UI","Microsoft YaHei",sans-serif;color:#20263c;background:#f6f7fb;--line:#e3e6ee;--accent:#5140c9}
+body,h1,h2,h3,pre,p {margin:0}
+button,select {font:inherit;color:inherit;cursor:pointer;border:none;background:none}
+button:disabled,select:disabled {cursor:default;opacity:.6}
+:focus-visible {outline:3px solid #7464ef;outline-offset:2px}
+.shell {width:min(1140px,92%);margin:auto}
+header {background:white;border-bottom:1px solid var(--line)}
+.bar,.brand,.intro,form,h2,#list button,.debug,#make {display:flex;align-items:center;gap:12px}
+.bar,.intro,h2 {justify-content:space-between}
+.bar {height:76px}
+.brand {font-size:21px;font-weight:750;letter-spacing:.03em}
+.brand span {font-size:16px;font-weight:500;letter-spacing:.05em;color:#59627c;padding-left:14px;border-left:1px solid var(--line)}
+.local,.warn,.done {display:inline-flex;align-items:center;gap:7px;font-size:14px;border-radius:7px}
+.local,.done {color:#176854}
+.local:before,.done:before,.warn:before {content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.local:before {background:#179772;box-shadow:0 0 0 4px #e3f7ef}
+.intro {margin:48px 0 29px;flex-wrap:wrap}
+h1 {font-weight:650;font-size:34px;line-height:1.25;letter-spacing:.03em}
+p,form label,.debug,#evidence,footer {color:#616982}
+.intro p {margin-top:9px}
+form {flex-wrap:wrap;gap:10px}
+select,#make {height:46px;padding:0 16px;border-radius:9px}
+select {border:1px solid #d2d6e2;background:white}
+#make {color:white;background:var(--accent);font-weight:600;justify-content:center;gap:8px;box-shadow:0 3px 8px #3527b220}
+#make:enabled:hover {background:#4131ab}
+.columns {display:grid;grid-template-columns:minmax(305px, .83fr) 1.5fr;gap:22px}
+section {min-width:0;background:white;border:1px solid var(--line);border-radius:16px;box-shadow:0 3px 8px #1f274307;display:flex;flex-direction:column}
+h2 {padding:20px 24px;border-bottom:1px solid var(--line);font-size:18px;font-weight:650}
+#source {justify-content:flex-start}
+#total {font-size:14px;border-radius:6px;padding:0 8px;background:#f1f2fb;color:#515a7b}
+#list {padding:8px 19px}
+#list button {padding:18px 10px;width:100%;border-bottom:1px solid var(--line);font-weight:600;letter-spacing:.02em}
+#list button:after {content:"›";font:22px/1 sans-serif;color:#828ca5}
+#list button:last-child {border:none}
+#list button[aria-pressed=true],#list button:enabled:hover {background:#f3f2ff;border-radius:8px;color:#493ac2}
+.done,.warn {font-weight:500;margin-left:auto;padding:2px 10px;background:#eaf8f2}
+.warn {color:#993b1f;background:#fff0e7}
+#evidence {margin:auto 22px 22px;background:#f7f8fc;border-radius:10px;padding:18px;min-height:103px;font-size:15px}
+#evidence strong {display:block;color:#2f3551;margin-bottom:6px}
+#copy {padding:0;font-size:14px;color:var(--accent)}
+#copy:disabled {color:#666b7f;opacity:1}
+#paper {padding:24px;display:grid;place-content:center;flex:1;min-height:300px}
+#empty,#feedback {text-align:center}
+#empty h3 {font-size:18px;margin:10px 0 5px}
+#empty p,#feedback,footer,.debug {font-size:14px}
+#draft {font:16px/2 ui-monospace,Consolas,"Microsoft YaHei",sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}
+#draft:not([hidden]) + #feedback {color:#176854;margin-top:28px;text-align:left}
+#feedback.error {color:#a1351f;background:#fff1eb;border-radius:10px;padding:16px}
+footer {border-top:1px solid var(--line);padding:13px 24px}
+.debug {margin:21px 0 42px;gap:7px;width:fit-content;cursor:pointer}
+input {width:16px;height:16px;accent-color:var(--accent)}
+@media(max-width:800px) {
+  .columns {grid-template-columns:1fr}
+  .bar {height:62px}
+  .intro {margin:28px 0 18px;gap:20px}
+  h1 {font-size:28px}
+  h2 {padding:15px 18px}
+  #list button {padding:12px 7px}
+  #evidence {min-height:0;padding:13px;margin:0 18px 18px}
+  #paper {min-height:210px;padding:18px}
+  form {width:100%}
+  form label {width:100%;font-size:14px}
+  select,#make {flex:auto;padding:0 7px;font-size:15px}
+  .brand {gap:7px}
+  .brand span {padding-left:9px}
+  #draft {font-size:15px}
+}
