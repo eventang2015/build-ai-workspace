@@ -1,24 +1,27 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [011 同一问题为什么会有不同答案](lessons/011/README.md)**
+**当前快照 · [012 答案很流畅，事实从哪里来](lessons/012/README.md)**
 
-用固定分数和随机数复现两种选择路径，再比对四次本地 Qwen 输出。
+第 2 篇验收。给 PAY-103 增加四组延期材料，分别判定模型原答、程序接管和可交付内容。
 
-解压完整 ZIP，在含 package.json 的目录使用 [Node.js 24 与 npm](lessons/001/README.md#install)。首次联网安装或按链接准备离线缓存。无需模型和数据库。
+使用 [Node.js 24、npm](lessons/001/README.md#install) 和 [006 的本机 Qwen 资源](lessons/006/README.md)。解压完整项目后，在根目录执行。预置后保留本机回环，端口 18081 需空闲。
 
 ```sh
 npm ci
+npm run models:prepare
+npm run report:why
 npm test
 node lessons/000/check.mjs
-npm run demo -- --model mock
 node lessons/011/decode.ts
-node lessons/010/layer.ts
+npm run demo -- --model mock
+node --test --test-name-pattern=同日 test/evidence.test.ts
 ```
 
-周报回归应交付 2 项、阻塞 PAY-103。贪心写“阻塞。”，采样写“待核”。一步预算会提前停止。缺随机数时检查数组长度。[真实采样](lessons/011/README.md) 选做，需另行预置 006 模型。 若找不到 tsc，请在根目录安装开发依赖。`npm start` 仍默认请求[本机 Qwen](lessons/001/README.md#local)。
+四题业务结论依次为原因未知、原因未知、规则变更、记录冲突。原答可能不同，查看 `.local/why.json`。若全部判为未知，分开查原答和实际传入的材料。最后一条检查把同日发生写成因果时能否被拒绝。模拟周报仍交付 2 和 PAY-103。
 
 ## 选课与下载
 
+- [012 答案很流畅，事实从哪里来](lessons/012/README.md)
 - [011 同一问题为什么会有不同答案](lessons/011/README.md)
 - [010 Transformer 怎样读取前文](lessons/010/README.md)
 - [009 把分数变成权重与加权结果](lessons/009/README.md)

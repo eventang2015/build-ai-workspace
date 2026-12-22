@@ -17,6 +17,13 @@
 | [lesson-008](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-008.zip) | `7c17bbb5b9df04b229c4e8eea3121b8f8bfcbfd0` | 通过 | 一致 | 29 测试、向量反例、分词记录与周报回归通过 |
 | [lesson-009](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-009.zip) | `c86e56793947bde670aeaa6c64ff25fc8111b3fb` | 通过 | 一致 | 32 测试、权重及向量实验和周报回归通过 |
 | [lesson-010](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-010.zip) | `c27a6dc5b2b8d40be1e2f631e38e2aaec7d5b02a` | 通过 | 一致 | 35 测试、因果掩码反例、权重与周报回归通过 |
+| [lesson-011](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-011.zip) | `1e4291b25f4345b59d10ec319739d9461e929281` | 通过 | 一致 | 38 测试、手算路径、四次真实采样与周报回归通过 |
+
+## [012 答案很流畅，事实从哪里来](../lessons/012/README.md) · lesson-012
+
+- 前置 004、010、011。五条主线为推理与依据、同一问题四组材料、原答与接管分开计分、PAY 延期说明、客服反例表。第 2 篇个人练习覆盖缺失与冲突。
+- `npm run report:why` 在 Windows x64、Node 24.21.0、006 默认 CPU 模型上执行 why-v1。真实请求 4 次，付费费用 0。[记录](../lessons/012/observed.json) 含逐条原答和耗时。原答符合 2/4，程序接管两次。45 测试、同日归因反例与模拟周报通过。
+- 局限为预标注的有效材料和固定短语。没有对真实文档验签，未测真人或生产。下一课管理追问的历史边界。
 
 ## [011 同一问题为什么会有不同答案](../lessons/011/README.md) · lesson-011
 
