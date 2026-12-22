@@ -47,6 +47,13 @@
 | [lesson-038](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-038.zip) | `d3a8117a5203e7be7e915f3678a9c6612bb4ad6c` | 通过 | 一致 | 140 测试、CPU 语义召回、真实补充消息、撤权与遗忘重放、工单回归通过 |
 | [lesson-039](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-039.zip) | `080d42779059cb6915fc4a0ce1862d95e31aa34a` | 通过 | 一致 | 145 测试、本地两库三题、未授权零读取和撤权遗忘复查通过，外部服务待验 |
 | [lesson-040](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-040.zip) | `5573680388851fb7fa257fe1c36f1b0d63b19d56` | 通过 | 一致 | 149 测试、四次真实装配、双纪要冲突及撤权、记录复算与工具回归通过 |
+| [lesson-041](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-041.zip) | `c266009cf141488c53d0b5fccde80b24040b6acc` | 通过 | 一致 | 153 测试、真实分词和七次生成、直接超限零调用、切换成员和撤权回归通过 |
+
+## [042 把业务术语变成可以查询的定义](../lessons/042/README.md) · lesson-042
+
+- 前置 022、040。原理分开事件、状态与因果。技术用 SQLite 查询生效和知悉时间。工程测一毫秒边界与回滚。产品给出 T17 证据缺口，个人项目起草事实字典并迁移到门店。
+- Windows x64 / Node 24.21.0，157 测试通过。四次重放依次未核实、v1、v2、v2。补录讨论未写成原因。入门 Mock 完成两项，PAY-103 工具回归 D v1 阻塞。
+- 独立台账仅本地演练，无生成调用，付费 API 费用 0。低配、真人与生产未验。下一课从独立事件表复算首次完成数。
 
 ## [041 预算不足时怎样保住关键证据](../lessons/041/README.md) · lesson-041
 
