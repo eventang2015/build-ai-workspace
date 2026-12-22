@@ -1,7 +1,7 @@
 import 'reflect-metadata'
-import { Body, Controller, Inject, Module, Post, BadRequestException, ForbiddenException,
+import { Body, Controller, Inject, Post, BadRequestException, ForbiddenException,
   ServiceUnavailableException } from '@nestjs/common'
-import { NestFactory } from '@nestjs/core'
+import { listen } from './http.mjs'
 import { InvalidRequest, ReportDenied } from '../src/application.ts'
 
 const reports=Symbol('reports')
@@ -26,21 +26,6 @@ Body()(ReportsController.prototype,'create',0)
 Post()(ReportsController.prototype,'create',Object.getOwnPropertyDescriptor(ReportsController.prototype,'create'))
 Controller('api/reports')(ReportsController)
 
-export async function serve(generate) {
-  class AppModule {}
-  Module({controllers:[ReportsController],providers:[{provide:reports,useValue:generate}]})(AppModule)
-  const app=await NestFactory.create(AppModule,{logger:false,abortOnError:false})
-  let origin
-  app.use((req,res,next)=>{
-    res.setHeader('Cache-Control','no-store')
-    res.setHeader('X-Content-Type-Options','nosniff')
-    if(!origin || 'http://'+req.headers.host!==origin || req.headers.origin!==origin ||
-       !req.is('application/json')) return res.status(403).json({message:'请从本机应用提交 JSON'})
-    next()
-  })
-  try {
-    await app.listen(0,'127.0.0.1')
-    origin=await app.getUrl()
-    return {origin,close:()=>app.close()}
-  } catch(error) {await app.close();throw error}
+export function serve(generate) {
+  return listen([ReportsController],[{provide:reports,useValue:generate}])
 }

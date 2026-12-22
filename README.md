@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [046 把命令行周报提炼成可复用的应用服务](lessons/046/README.md)**
+**当前快照 · [047 在 SQLite 中保存会话、任务和幂等请求](lessons/047/README.md)**
 
-同一个生成函数供 CLI 和本地 NestJS 调用。核对首次完成数、来源版本与资料缺口，并确认越界请求不会触发推理。
+连续提交同一个请求八次，重启服务复查私稿。试着修改参数、换身份，核对服务器什么时候拒绝。
 
 在完整快照根目录用 [Node 24](lessons/001/README.md#install) 安装两份锁文件。先跑固定契约，再按 [006](lessons/006/README.md) 准备本机 CPU Qwen 复验。首次联网及离线缓存步骤见本课。无需旧库、独显或付费接口。
 
@@ -14,16 +14,17 @@ npm test
 npm run demo -- --model mock
 npm run pay -- --ticket PAY-103
 npm run brief -- --list
-npm run reports -- --fixed
 npm run reports:check -- --fixed
+npm run team:check -- --fixed
 npm run models:prepare
-npm run reports:check
+npm run team:check
 ```
 
-预期 REPORTS PASS qwen 12 6 2 6。单独打开 HTTP 入口与手动请求见讲义。
+预期 TASK PASS qwen，1 个任务、1 份私稿、3 次模型调用，重启后仍能取回相同结果。
 
 ## 选课与下载
 
+- [047 在 SQLite 中保存会话、任务和幂等请求](lessons/047/README.md)
 - [046 把命令行周报提炼成可复用的应用服务](lessons/046/README.md)
 - [045 区分查一个问题与汇总全部文档](lessons/045/README.md)
 - [044 为一份周报冻结获准使用的证据快照](lessons/044/README.md)

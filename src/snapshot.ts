@@ -70,7 +70,8 @@ function authorize(db:DatabaseSync,s:Subject,id:string,version:number) {
   return Number(row.revision)
 }
 
-function transaction<T>(db:DatabaseSync,body:()=>T) {
+export function transaction<T>(db:DatabaseSync,body:()=>T) {
+  if(db.isTransaction) return body()
   db.exec('BEGIN IMMEDIATE')
   try {
     const result=body()

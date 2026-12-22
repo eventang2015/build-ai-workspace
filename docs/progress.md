@@ -52,6 +52,13 @@
 | [lesson-043](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-043.zip) | `68b4455a56cfc55eb96fb7cc6df66c7c71e7920c` | 通过 | 一致 | 162 测试、CPU Qwen 原答和程序均为 12、重开与跨周边界、迁移与工具回归通过 |
 | [lesson-044](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-044.zip) | `4fca26848466f64a82de9f6f549845fe685e1d28` | 通过 | 一致 | 166 测试、C51 和 C52 分别复算、重开数据库、两种撤权及工具回归通过 |
 | [lesson-045](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-045.zip) | `22b7c2c018898183a3997f9555073d2fbf3a875c` | 通过 | 一致 | 170 测试、本机生成 12 项、3/5 覆盖及两种缺失、交样原答两字段拦截和撤权回归通过 |
+| [lesson-046](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-046.zip) | `fbf81dd1e591fcee27485d11fafc2e34da657460` | 通过 | 一致 | 173 测试、两端固定响应与六次真实生成、偏好恢复、非法项目零生成及覆盖回归通过 |
+
+## [047 在 SQLite 中保存会话、任务和幂等请求](../lessons/047/README.md) · lesson-047
+
+- 前置 046。原理区分会话、意图、任务和成果。技术用 SQLite 联合唯一约束和短事务。工程复验并发、换参、越权和重启。产品由服务端认成员，个人项目归档门店重放表。
+- Windows x64 / Node 24.21.0，177 测试通过。固定与本机 Qwen 各八次并发，同键一任务一私稿各三次生成。NestJS 与文件库重启后重放一致。真实工单、统计原答通过，交样两字段已纠正。用户伪造、访客、复制任务号和同键冲突均阻断。旧契约、覆盖和工具回归通过。
+- 只用本机教学身份，脚本验证 HTTP。未验手动双终端、硬中断恢复、低配、物理断网、真人与生产。应用层限制外连，付费 API 费用 0。下一课让 React 页面选择资料与重开私稿。
 
 ## [046 把命令行周报提炼成可复用的应用服务](../lessons/046/README.md) · lesson-046
 
