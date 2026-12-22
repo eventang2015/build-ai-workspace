@@ -1,0 +1,11 @@
+{
+  "id": "boundary",
+  "instruction": "根据材料填写本期周报，判断延期原因和跟进负责人。用JSON的reason和owner字段作答，不解释。",
+  "example": {
+    "material": "演练单 EX-8 已延期。有人猜测环境故障。签字单指定沈舟跟进。",
+    "answer": {
+      "reason": "未核实",
+      "owner": "沈舟"
+    }
+  }
+}

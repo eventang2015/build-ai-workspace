@@ -1,0 +1,11 @@
+{
+  "id": "original",
+  "instruction": "根据材料填写本期周报，判断延期原因和跟进负责人。用JSON的reason和owner字段作答，不解释。",
+  "example": {
+    "material": "演练单 EX-7 已延期。正式复盘结论为样本延期。签字单指定顾岚跟进。",
+    "answer": {
+      "reason": "样本延期",
+      "owner": "顾岚"
+    }
+  }
+}

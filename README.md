@@ -1,12 +1,12 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [084 统一模型网关与预算受控的路由](lessons/084/README.md)**
+**当前快照 · [085 提示词工程进阶与版本回归](lessons/085/README.md)**
 
-比较固定与动态路由，检查问答、周报和调查的实际模型配置。关闭提示缓存再测一次，另验证预算不足与受限任务不会越界发送。
+用六道开发题比较增加约束和更换示例。逐项复算哪些错误修好了，哪些留了下来，又新增了什么，再实际回退旧版。
 
 在完整快照根目录使用 [Node 24](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 和 [031](lessons/031/README.md) 准备 CPU 模型或导入资源。工作台依赖、手动试用与浏览器复验见本课。
 
-运行 `node qa/gateway.mjs`，核对策略与实际配置。预算不足应在发送前停止，若请求数不符先看每次尝试的用量。 需要 18081 端口时，先退出自己启动的工作台。
+预期 24 次请求，六道题回退判定一致。照抄示例人名时核对本题材料和污染判定，不要把姓名写回原单。 需要 18081 端口时，先退出自己启动的工作台。
 
 ```sh
 npm ci
@@ -16,19 +16,23 @@ npm run models:prepare
 npm run encoder:prepare
 node lessons/000/check.mjs
 npm test
+node lessons/085/score.ts
+node qa/prompts.mjs
+node lessons/085/score.ts .local/prompts.json
 npm run demo -- --model mock
 npm run pay -- --ticket PAY-103
 npm run brief -- --list
 npm run reports:check -- --fixed
 npm run team:check -- --fixed
-node --test workbench/identity.test.mjs workbench/telemetry.test.mjs workbench/publication-ports.test.mjs workbench/ticket-receiver.test.mjs
+node --test workbench/telemetry.test.mjs workbench/publication-ports.test.mjs workbench/ticket-receiver.test.mjs workbench/identity.test.mjs
 npm run workspace
 ```
 
-在本机交互终端查看两家虚构企业的地址和临时口令。每次重启轮换口令，旧会话失效。不要转发终端输出。用 Ctrl+C 停止本次启动的服务。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/gateway.mjs`、`node qa/gateway.mjs --uncached`、`node qa/dialog.mjs`、`node qa/tracing.mjs`、`node qa/subscription.mjs`、`node qa/access.mjs` 和 `node qa/product.mjs`。
+在本机交互终端查看两家虚构企业的地址和临时口令。每次重启轮换口令，旧会话失效。不要转发终端输出。用 Ctrl+C 停止本次启动的服务。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/access.mjs` 和 `node qa/product.mjs`。
 
 ## 选课与下载
 
+- [085 提示词工程进阶与版本回归](lessons/085/README.md)
 - [084 统一模型网关与预算受控的路由](lessons/084/README.md)
 - [083 沿一次请求追查错误来源](lessons/083/README.md)
 - [082 评估模型答案与业务结果](lessons/082/README.md)
