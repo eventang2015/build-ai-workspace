@@ -1,6 +1,7 @@
 import {useEffect,useState} from 'react'
 
-const label={queued:'排队中',working:'生成中',complete:'已完成',attention:'需检查'}
+const label={queued:'排队中',working:'生成中',complete:'已完成',attention:'需检查',
+  retry:'等待重试',invalid:'参数错误',manual:'待人工接管',cancelled:'已取消',released:'人工恢复'}
 
 export function Readings({delivery,session,request}) {
   const [items,set]=useState([])
@@ -16,7 +17,7 @@ export function Readings({delivery,session,request}) {
         if(!active) return
         set(list)
         fail('')
-        if(list.some(x=>['queued','working'].includes(x.state))) timer=setTimeout(update,450)
+        if(list.some(x=>['queued','working','retry'].includes(x.state))) timer=setTimeout(update,450)
       } catch(e) {
         if(active) {set([]);fail(e.message)}
       }
@@ -24,6 +25,16 @@ export function Readings({delivery,session,request}) {
     update()
     return ()=>{active=false;clearTimeout(timer)}
   },[epoch,session,request])
+  async function cancel(id) {
+    wait(true)
+    show('')
+    fail('')
+    try {
+      await request(session,'readings/'+id+'/cancel',{})
+      show('已取消，原任务不能再次生成。')
+      refresh(x=>x+1)
+    } catch(e) {fail(e.message)} finally {wait(false)}
+  }
   async function submit() {
     wait(true)
     show('')
@@ -46,6 +57,15 @@ export function Readings({delivery,session,request}) {
     {!items.length&&!error&&<p>暂无可见任务</p>}
     {items.map(item=><article key={item.id}>
       <p>任务 {item.id.slice(0,8)} · <b aria-live="polite">{label[item.state]}</b></p>
+      {['queued','working','retry'].includes(item.state)&&
+        <button className="link" disabled={busy} onClick={()=>cancel(item.id)}>取消阅读版</button>}
+      {item.history?.length>0&&<details>
+        <summary>处理记录</summary>
+        <ol>{item.history.map((step,i)=><li key={i}>
+          {step.attempt?'第 '+step.attempt+' 次执行后':'领取前'} · {label[step.event]} · {new Date(step.at).toLocaleTimeString('zh-CN')}
+          {step.due!=null&&' · 最早再等 '+(step.due-step.at)+' 毫秒'}
+        </li>)}</ol>
+      </details>}
       {item.state==='complete'&&<details>
         <summary>打开阅读版</summary>
         <pre>{item.body}</pre>

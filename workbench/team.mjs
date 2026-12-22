@@ -1,3 +1,4 @@
+import { cancelMine } from '../src/reading-failure.ts'
 import { initQueue,enqueue,readings } from '../src/reading-queue.ts'
 import { initLineage,readArtifact } from '../src/lineage.ts'
 import { downloads,initDownloads } from '../src/downloads.ts'
@@ -123,6 +124,13 @@ class TeamController {
     if(req.body?.report===true)
       return respond(()=>report(this.workspace(),bearer(req),req.params.id,req.body,this.team.engine))
     return respond(()=>execute(this.workspace(),bearer(req),req.params.id,req.body))
+  }
+  cancelReading(req) {
+    return respond(()=>{
+      if(!this.team.signIn) throw new ReportDenied()
+      if(!req.body||Object.keys(req.body).length) throw new InvalidRequest('取消不接受代办字段')
+      return cancelMine(this.workspace(),bearer(req),req.params.id)
+    })
   }
   submitReading(req) {
     return respond(()=>{
@@ -273,6 +281,7 @@ Res()(proto,'word',1)
 for(const [name,route] of [['login',Post('login')],['logout',Post('logout')],
   ['investigation',Get('flows/:id/study')],['proposeQuery',Post('flows/:id/plan')],
   ['executeQuery',Post('flows/:id/query')],
+  ['cancelReading',Post('readings/:id/cancel')],
   ['submitReading',Post('readings')],['readings',Get('readings')],
   ['artifact',Get('artifacts/:id')],
   ['document',Get('documents/:id/:version')],

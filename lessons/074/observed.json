@@ -1,0 +1,324 @@
+{
+  "attempts": [
+    {
+      "id": "ecaafc2d-797d-4f9f-aebf-dee7b54c517d",
+      "status": "retry",
+      "attempt": 1,
+      "when": 1797971325008,
+      "mode": "timeout"
+    },
+    {
+      "id": "ecaafc2d-797d-4f9f-aebf-dee7b54c517d",
+      "status": "complete",
+      "attempt": 2,
+      "when": 1797971325803,
+      "mode": "ok"
+    },
+    {
+      "id": "dc7ba04e-f719-409b-83f5-26f000957147",
+      "status": "invalid",
+      "attempt": 1,
+      "when": 1797971326442,
+      "mode": "invalid"
+    },
+    {
+      "id": "a96c69f2-1d79-4ad8-885a-c71184b75389",
+      "status": "retry",
+      "attempt": 1,
+      "when": 1797971327735,
+      "mode": "timeout"
+    },
+    {
+      "id": "a96c69f2-1d79-4ad8-885a-c71184b75389",
+      "status": "retry",
+      "attempt": 2,
+      "when": 1797971328504,
+      "mode": "timeout"
+    },
+    {
+      "id": "a96c69f2-1d79-4ad8-885a-c71184b75389",
+      "status": "manual",
+      "attempt": 3,
+      "when": 1797971329768,
+      "mode": "timeout"
+    },
+    {
+      "id": "d9d97d25-f782-4782-8528-b67df8cdefa2",
+      "status": "stopped",
+      "attempt": 1,
+      "when": 1797971330497,
+      "mode": "hold",
+      "interrupted": true
+    },
+    {
+      "id": "b02146df-6e1a-415d-862c-d75be6ce1f05",
+      "status": "stopped",
+      "attempt": 1,
+      "when": 1797971331778,
+      "mode": "hold",
+      "interrupted": true
+    },
+    {
+      "id": "a96c69f2-1d79-4ad8-885a-c71184b75389",
+      "status": "complete",
+      "attempt": 4,
+      "when": 1797971339551,
+      "mode": "ok"
+    }
+  ],
+  "distribution": [
+    2,
+    1,
+    4,
+    1,
+    1
+  ],
+  "scenarios": [
+    {
+      "handle": "member",
+      "id": "ecaafc2d-797d-4f9f-aebf-dee7b54c517d",
+      "state": "complete",
+      "history": [
+        {
+          "event": "retry",
+          "attempt": 1,
+          "at": 1797971325009,
+          "due": 1797971325509
+        }
+      ],
+      "receipt": "54332d8d-c014-4c0f-82d9-958c8a3ea721"
+    },
+    {
+      "handle": "reader1",
+      "id": "dc7ba04e-f719-409b-83f5-26f000957147",
+      "state": "invalid",
+      "history": [
+        {
+          "event": "invalid",
+          "attempt": 1,
+          "at": 1797971326442,
+          "due": null
+        }
+      ]
+    },
+    {
+      "handle": "reader2",
+      "id": "a96c69f2-1d79-4ad8-885a-c71184b75389",
+      "state": "manual",
+      "history": [
+        {
+          "event": "retry",
+          "attempt": 1,
+          "at": 1797971327736,
+          "due": 1797971328236
+        },
+        {
+          "event": "retry",
+          "attempt": 2,
+          "at": 1797971328505,
+          "due": 1797971329505
+        },
+        {
+          "event": "manual",
+          "attempt": 3,
+          "at": 1797971329768,
+          "due": null
+        }
+      ]
+    },
+    {
+      "handle": "reader3",
+      "id": "d9d97d25-f782-4782-8528-b67df8cdefa2",
+      "state": "cancelled",
+      "history": [
+        {
+          "event": "cancelled",
+          "attempt": 1,
+          "at": 1797971330499,
+          "due": null
+        }
+      ]
+    },
+    {
+      "handle": "reader4",
+      "id": "b02146df-6e1a-415d-862c-d75be6ce1f05",
+      "state": "cancelled",
+      "history": [
+        {
+          "event": "cancelled",
+          "attempt": 1,
+          "at": 1797971332108,
+          "due": null
+        }
+      ]
+    },
+    {
+      "handle": "member",
+      "id": "ecaafc2d-797d-4f9f-aebf-dee7b54c517d",
+      "state": "complete",
+      "history": [
+        {
+          "event": "retry",
+          "attempt": 1,
+          "at": 1797971325009,
+          "due": 1797971325509
+        }
+      ],
+      "receipt": "54332d8d-c014-4c0f-82d9-958c8a3ea721"
+    },
+    {
+      "handle": "reader1",
+      "id": "dc7ba04e-f719-409b-83f5-26f000957147",
+      "state": "invalid",
+      "history": [
+        {
+          "event": "invalid",
+          "attempt": 1,
+          "at": 1797971326442,
+          "due": null
+        }
+      ]
+    },
+    {
+      "handle": "reader2",
+      "id": "a96c69f2-1d79-4ad8-885a-c71184b75389",
+      "state": "manual",
+      "history": [
+        {
+          "event": "retry",
+          "attempt": 1,
+          "at": 1797971327736,
+          "due": 1797971328236
+        },
+        {
+          "event": "retry",
+          "attempt": 2,
+          "at": 1797971328505,
+          "due": 1797971329505
+        },
+        {
+          "event": "manual",
+          "attempt": 3,
+          "at": 1797971329768,
+          "due": null
+        }
+      ]
+    },
+    {
+      "handle": "reader3",
+      "id": "d9d97d25-f782-4782-8528-b67df8cdefa2",
+      "state": "cancelled",
+      "history": [
+        {
+          "event": "cancelled",
+          "attempt": 1,
+          "at": 1797971330499,
+          "due": null
+        }
+      ]
+    },
+    {
+      "handle": "reader4",
+      "id": "b02146df-6e1a-415d-862c-d75be6ce1f05",
+      "state": "cancelled",
+      "history": [
+        {
+          "event": "cancelled",
+          "attempt": 1,
+          "at": 1797971332108,
+          "due": null
+        }
+      ]
+    },
+    {
+      "handle": "member",
+      "id": "ecaafc2d-797d-4f9f-aebf-dee7b54c517d",
+      "state": "complete",
+      "history": [
+        {
+          "event": "retry",
+          "attempt": 1,
+          "at": 1797971325009,
+          "due": 1797971325509
+        }
+      ],
+      "receipt": "54332d8d-c014-4c0f-82d9-958c8a3ea721"
+    },
+    {
+      "handle": "reader1",
+      "id": "dc7ba04e-f719-409b-83f5-26f000957147",
+      "state": "invalid",
+      "history": [
+        {
+          "event": "invalid",
+          "attempt": 1,
+          "at": 1797971326442,
+          "due": null
+        }
+      ]
+    },
+    {
+      "handle": "reader2",
+      "id": "a96c69f2-1d79-4ad8-885a-c71184b75389",
+      "state": "complete",
+      "history": [
+        {
+          "event": "retry",
+          "attempt": 1,
+          "at": 1797971327736,
+          "due": 1797971328236
+        },
+        {
+          "event": "retry",
+          "attempt": 2,
+          "at": 1797971328505,
+          "due": 1797971329505
+        },
+        {
+          "event": "manual",
+          "attempt": 3,
+          "at": 1797971329768,
+          "due": null
+        },
+        {
+          "event": "released",
+          "attempt": 3,
+          "at": 1797971339183,
+          "due": null
+        }
+      ],
+      "receipt": "752672db-3515-42cc-9547-f2e0f5f03557"
+    },
+    {
+      "handle": "reader3",
+      "id": "d9d97d25-f782-4782-8528-b67df8cdefa2",
+      "state": "cancelled",
+      "history": [
+        {
+          "event": "cancelled",
+          "attempt": 1,
+          "at": 1797971330499,
+          "due": null
+        }
+      ]
+    },
+    {
+      "handle": "reader4",
+      "id": "b02146df-6e1a-415d-862c-d75be6ce1f05",
+      "state": "cancelled",
+      "history": [
+        {
+          "event": "cancelled",
+          "attempt": 1,
+          "at": 1797971332108,
+          "due": null
+        }
+      ]
+    }
+  ],
+  "final": [
+    5,
+    2,
+    2
+  ]
+}

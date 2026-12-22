@@ -25,7 +25,16 @@ export function initQueue(db:DatabaseSync) {
         ALTER TABLE reading_runs ADD COLUMN expires INTEGER;`)
       // 老库未结束的执行没有可证的到期时刻，不能当成已经失联。
     }
-    db.exec(`CREATE TABLE IF NOT EXISTS reading_history(
+    db.exec(`CREATE TABLE IF NOT EXISTS reading_controls(
+      job TEXT PRIMARY KEY REFERENCES reading_jobs(id),
+      state TEXT NOT NULL CHECK(state IN ('retry','invalid','manual','cancelled','released')),
+      due INTEGER,actor TEXT NOT NULL,changed INTEGER NOT NULL
+    ) STRICT;
+    CREATE TABLE IF NOT EXISTS reading_decisions(
+      seq INTEGER PRIMARY KEY,job TEXT NOT NULL REFERENCES reading_jobs(id),
+      attempt INTEGER NOT NULL,event TEXT NOT NULL,actor TEXT NOT NULL,at INTEGER NOT NULL,due INTEGER
+    ) STRICT;
+    CREATE TABLE IF NOT EXISTS reading_history(
       job TEXT REFERENCES reading_jobs(id),attempt INTEGER,worker TEXT NOT NULL,started INTEGER NOT NULL,
       beat INTEGER,expires INTEGER,ended INTEGER NOT NULL,reason TEXT NOT NULL,
       PRIMARY KEY(job,attempt)
@@ -40,6 +49,7 @@ export function enqueue(db:DatabaseSync,token:string,request:unknown) {
     const id=submitReading(db,token,request.delivery as string)
     db.prepare(`INSERT INTO reading_queue(job)
       SELECT id FROM reading_jobs WHERE id=? AND state='queued'
+        AND NOT EXISTS(SELECT 1 FROM reading_controls c WHERE c.job=reading_jobs.id)
       ON CONFLICT(job) DO NOTHING`).run(id)
     return {id}
   })
@@ -58,15 +68,19 @@ export function readings(db:DatabaseSync,token:string) {
         throw e
       }
       const run=db.prepare('SELECT error FROM reading_runs WHERE job=?').get(id)
-      return [{...record,state:run?.error?'attention':record.state}]
+      const control=db.prepare('SELECT state,due FROM reading_controls WHERE job=?').get(id)
+      const history=db.prepare('SELECT event,attempt,at,due FROM reading_decisions WHERE job=? ORDER BY seq').all(id)
+      const state=control&&control.state!=='released'?control.state:run?.error?'attention':record.state
+      return [{...record,state,history}]
     })
   })
 }
 
 export function take(db:DatabaseSync,worker:string,duration=leaseMs,clock=Date.now) {
   if(!Number.isSafeInteger(duration)||duration<=0) throw Error('租期无效')
-  if(!db.prepare(`SELECT 1 FROM reading_queue UNION ALL
-      SELECT 1 FROM reading_runs WHERE ended IS NULL AND expires<=? LIMIT 1`).get(clock())) return
+  const probe=clock()
+  if(!db.prepare(`SELECT 1 FROM reading_queue q LEFT JOIN reading_controls c ON q.job=c.job WHERE coalesce(c.due,0)<=? UNION ALL
+      SELECT 1 FROM reading_runs WHERE ended IS NULL AND expires<=? LIMIT 1`).get(probe,probe)) return
   return transaction(db,()=>{
     const now=clock()
     const expired=db.prepare(`SELECT job,worker,attempt FROM reading_runs WHERE ended IS NULL AND expires<=?
@@ -87,14 +101,18 @@ export function take(db:DatabaseSync,worker:string,duration=leaseMs,clock=Date.n
     }
     const busy=db.prepare("SELECT count(*) n FROM reading_runs WHERE ended IS NULL").get()
     if(Number(busy?.n)>=limit) return
-    const next=db.prepare('SELECT job FROM reading_queue ORDER BY seq LIMIT 1').get()
+    const next=db.prepare(`SELECT q.job FROM reading_queue q LEFT JOIN reading_controls c ON q.job=c.job
+      WHERE coalesce(c.due,0)<=? AND (c.state IS NULL OR c.state IN ('retry','released'))
+      ORDER BY q.seq LIMIT 1`).get(now)
     if(!next) return
     const id=String(next.job)
     if(!claimReading(db,id,worker)) throw Error('队列和任务状态不一致')
     db.prepare('DELETE FROM reading_queue WHERE job=?').run(id)
-    db.prepare('INSERT INTO reading_runs(job,worker,started,beat,expires) VALUES(?,?,?,?,?)')
-      .run(id,worker,now,now,now+duration)
-    return {id,worker,attempt:1}
+    const attempt=Number(db.prepare('SELECT coalesce(max(attempt),0)+1 n FROM reading_history WHERE job=?').get(id)?.n)
+    db.prepare("DELETE FROM reading_controls WHERE job=? AND state IN ('retry','released')").run(id)
+    db.prepare('INSERT INTO reading_runs(job,worker,started,beat,expires,attempt) VALUES(?,?,?,?,?,?)')
+      .run(id,worker,now,now,now+duration,attempt)
+    return {id,worker,attempt}
   })
 }
 
