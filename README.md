@@ -1,8 +1,8 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [040 上下文工程如何处理互相矛盾的信息](lessons/040/README.md)**
+**当前快照 · [041 预算不足时怎样保住关键证据](lessons/041/README.md)**
 
-同一份周报里，工单、聊天、纪要和个人偏好各自能决定什么？先读发送前的依据清单，再核对四份真实原答。
+在同一窗口内比较两套请求。原样保留工单、纪要和出处，验证换人、撤权与预算不足。
 
 完整 ZIP 解压后，在根目录使用 [Node.js 24](lessons/001/README.md#install)，按 [006](lessons/006/README.md) 准备本机 Qwen 或导入离线资源。无需旧库、独显或密钥。
 
@@ -13,13 +13,14 @@ node lessons/000/check.mjs
 npm test
 npm run demo -- --model mock
 npm run pay -- --ticket PAY-103
-npm run context
+npm run context:budget
 ```
 
-预期 CONTEXT PASS 4。重复运行时重建内存库。第二轮原答通过 2/4，最终周报保留两份同级冲突依据，标为待核实。
+预期 WINDOW PASS 251 378。最后检查 .local/context-window.json 中发出的消息、错误与交付。超限应停止，不截断引文。
 
 ## 选课与下载
 
+- [041 预算不足时怎样保住关键证据](lessons/041/README.md)
 - [040 上下文工程如何处理互相矛盾的信息](lessons/040/README.md)
 - [039 用同一组记忆对照自研模块与 Hindsight](lessons/039/README.md)
 - [038 让语义记忆召回尊重项目与有效期](lessons/038/README.md)

@@ -46,6 +46,13 @@
 | [lesson-037](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-037.zip) | `2453ab90e7731410835b93c2ab9354a746478776` | 通过 | 一致 | 135 测试、真实六步分类、跨进程保存摘要与遗忘后生成明细、工具回归通过 |
 | [lesson-038](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-038.zip) | `d3a8117a5203e7be7e915f3678a9c6612bb4ad6c` | 通过 | 一致 | 140 测试、CPU 语义召回、真实补充消息、撤权与遗忘重放、工单回归通过 |
 | [lesson-039](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-039.zip) | `080d42779059cb6915fc4a0ce1862d95e31aa34a` | 通过 | 一致 | 145 测试、本地两库三题、未授权零读取和撤权遗忘复查通过，外部服务待验 |
+| [lesson-040](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-040.zip) | `5573680388851fb7fa257fe1c36f1b0d63b19d56` | 通过 | 一致 | 149 测试、四次真实装配、双纪要冲突及撤权、记录复算与工具回归通过 |
+
+## [041 预算不足时怎样保住关键证据](../lessons/041/README.md) · lesson-041
+
+- 前置 017、018、040。原理分开必需和可选输入。技术模板实测、整轮去重和输出预留。工程核对调用次数、换人和撤权。产品保留 PAY 引文，个人项目提交记忆范围和边界反例。
+- 第六篇验收，Windows x64 / Node 24.21.0，153 测试通过。CPU Qwen 的 32 轮直接拼接 2651 词元，未生成。按预算发送 273，责任、期限与编号正确。应用上限 378 时两路都未生成。陈未继承林的摘要或话题。撤权后无旧纪要，模型猜测责任组被拦截。七次生成原答 6 次全字段通过。
+- 应用层限制外连，付费 API 费用 0。物理断网、峰值、低配、真人和生产未验。下一课把术语、生效和知悉时间变成可查询的规则。
 
 ## [040 上下文工程如何处理互相矛盾的信息](../lessons/040/README.md) · lesson-040
 

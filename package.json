@@ -35,6 +35,7 @@
     "reranker:capture": "node lessons/033/capture.ts",
     "rerank": "node lessons/033/run.ts",
     "rag:run": "node lessons/034/run.ts",
+    "context:budget": "node lessons/041/run.ts",
     "context": "node lessons/040/run.ts",
     "banks": "node lessons/039/run.ts",
     "banks:capture": "node lessons/039/hindsight.ts",
