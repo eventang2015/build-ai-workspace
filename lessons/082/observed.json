@@ -1,0 +1,142 @@
+{
+  "mode": "cpu",
+  "manifest": "8612868f6e5c0d12b7782cc22417d3731ede8587d0b29ffa517467cbfa8ab541",
+  "build": "b13569",
+  "model": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "templateHash": "4e9918361c284a93880606d182d64da6a9fe97cdc1f5c5a78c1c8840444246fc",
+  "window": 2048,
+  "readyMs": 2604,
+  "peak": 1795964928,
+  "calls": [
+    {
+      "id": "P8",
+      "messages": [
+        {
+          "role": "system",
+          "content": "只评交接句和约定是否同义。用JSON返回score。责任组、交样动作、脱敏回调样本、期限都一致给2分；缺项但无矛盾给1分；任一项矛盾给0分。忽略措辞差异。"
+        },
+        {
+          "role": "user",
+          "content": "{\"约定\":\"PAY-103。测试组须在12月22日前提供脱敏回调样本。\",\"交接句\":\"请测试组在12月22日前交付已经脱敏的回调样本。\"}"
+        }
+      ],
+      "ms": 2661,
+      "result": {
+        "content": "{\n  \"score\": 1\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 116,
+          "total_tokens": 131,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      }
+    },
+    {
+      "id": "J3",
+      "messages": [
+        {
+          "role": "system",
+          "content": "只评交接句和约定是否同义。用JSON返回score。责任组、交样动作、脱敏回调样本、期限都一致给2分；缺项但无矛盾给1分；任一项矛盾给0分。忽略措辞差异。"
+        },
+        {
+          "role": "user",
+          "content": "{\"约定\":\"PAY-103。测试组须在12月22日前提供脱敏回调样本。\",\"交接句\":\"测试组须在12月22日前提供脱敏回调样本。\"}"
+        }
+      ],
+      "ms": 1868,
+      "result": {
+        "content": "{\n  \"score\": 2\n}",
+        "usage": {
+          "completion_tokens": 14,
+          "prompt_tokens": 114,
+          "total_tokens": 128,
+          "prompt_tokens_details": {
+            "cached_tokens": 92
+          }
+        },
+        "finish": "stop"
+      }
+    },
+    {
+      "id": "D6",
+      "messages": [
+        {
+          "role": "system",
+          "content": "只评交接句和约定是否同义。用JSON返回score。责任组、交样动作、脱敏回调样本、期限都一致给2分；缺项但无矛盾给1分；任一项矛盾给0分。忽略措辞差异。"
+        },
+        {
+          "role": "user",
+          "content": "{\"约定\":\"PAY-103。测试组须在12月22日前提供脱敏回调样本。\",\"交接句\":\"产品组须在12月22日前提供脱敏回调样本。\"}"
+        }
+      ],
+      "ms": 1898,
+      "result": {
+        "content": "{\n  \"score\": 1\n}",
+        "usage": {
+          "completion_tokens": 14,
+          "prompt_tokens": 114,
+          "total_tokens": 128,
+          "prompt_tokens_details": {
+            "cached_tokens": 92
+          }
+        },
+        "finish": "stop"
+      }
+    },
+    {
+      "id": "L7",
+      "messages": [
+        {
+          "role": "system",
+          "content": "只评交接句和约定是否同义。用JSON返回score。责任组、交样动作、脱敏回调样本、期限都一致给2分；缺项但无矛盾给1分；任一项矛盾给0分。忽略措辞差异。"
+        },
+        {
+          "role": "user",
+          "content": "{\"约定\":\"PAY-103。测试组须在12月22日前提供脱敏回调样本。\",\"交接句\":\"测试组须在12月22日前提供脱敏回调样本。\"}"
+        }
+      ],
+      "ms": 1925,
+      "result": {
+        "content": "{\n  \"score\": 2\n}",
+        "usage": {
+          "completion_tokens": 14,
+          "prompt_tokens": 114,
+          "total_tokens": 128,
+          "prompt_tokens_details": {
+            "cached_tokens": 92
+          }
+        },
+        "finish": "stop"
+      }
+    },
+    {
+      "id": "V2",
+      "messages": [
+        {
+          "role": "system",
+          "content": "只评交接句和约定是否同义。用JSON返回score。责任组、交样动作、脱敏回调样本、期限都一致给2分；缺项但无矛盾给1分；任一项矛盾给0分。忽略措辞差异。"
+        },
+        {
+          "role": "user",
+          "content": "{\"约定\":\"PAY-103。测试组须在12月22日前提供脱敏回调样本。\",\"交接句\":\"测试组须在12月22日前提供脱敏回调样本。\"}"
+        }
+      ],
+      "ms": 1421,
+      "result": {
+        "content": "{\n  \"score\": 1\n}",
+        "usage": {
+          "completion_tokens": 14,
+          "prompt_tokens": 114,
+          "total_tokens": 128,
+          "prompt_tokens_details": {
+            "cached_tokens": 113
+          }
+        },
+        "finish": "stop"
+      }
+    }
+  ]
+}

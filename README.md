@@ -1,12 +1,12 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [081 比较 Saga、TCC 与混合发布](lessons/081/README.md)**
+**当前快照 · [082 评估模型答案与业务结果](lessons/082/README.md)**
 
-用同一份 PAY 周报对照 Saga、TCC 和混合发布。暂停流程，亲自请求正文和 Word，再查撤回后留下的两张通知回执。
+先给五份匿名答卷打分，再让本机 Qwen 只评交接句。核对错数、错引、换责任组和同义改写四种变化。
 
 在完整快照根目录使用 [Node 24](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 和 [031](lessons/031/README.md) 准备 CPU 模型或导入资源。工作台依赖、手动试用与浏览器复验见本课。
 
-运行 `node qa/publish.mjs` 比较九轮发布。成功时链接可读，撤回后应为 403。若补偿未完成，先查原回执和最后成功的步骤。 需要 18081 端口时，先退出自己启动的工作台。
+先复算五份答卷，再调用本机裁判。完成数错误时即使交接句得满分也应拦截。若分数不一致，检查原答与快照归属。 需要 18081 端口时，先退出自己启动的工作台。
 
 ```sh
 npm ci
@@ -16,19 +16,23 @@ npm run models:prepare
 npm run encoder:prepare
 node lessons/000/check.mjs
 npm test
+node lessons/082/score.ts
+node qa/grades.mjs
+node lessons/082/score.ts .local/grades.json
 npm run demo -- --model mock
 npm run pay -- --ticket PAY-103
 npm run brief -- --list
 npm run reports:check -- --fixed
 npm run team:check -- --fixed
-node --test workbench/identity.test.mjs workbench/publication-ports.test.mjs workbench/ticket-receiver.test.mjs
+node --test workbench/identity.test.mjs
 npm run workspace
 ```
 
-在本机交互终端查看两家虚构企业的地址和临时口令。每次重启轮换口令，旧会话失效。不要转发终端输出。用 Ctrl+C 停止本次启动的服务。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/publish.mjs`、`node qa/subscription.mjs`、`node qa/followup.mjs`、`node qa/access.mjs` 和 `node qa/product.mjs`。
+在本机交互终端查看两家虚构企业的地址和临时口令。每次重启轮换口令，旧会话失效。不要转发终端输出。用 Ctrl+C 停止本次启动的服务。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/access.mjs` 和 `node qa/product.mjs`。
 
 ## 选课与下载
 
+- [082 评估模型答案与业务结果](lessons/082/README.md)
 - [081 比较 Saga、TCC 与混合发布](lessons/081/README.md)
 - [080 审批后只创建一张跟进工单](lessons/080/README.md)
 - [079 让项目助手按订阅生成周五草稿](lessons/079/README.md)

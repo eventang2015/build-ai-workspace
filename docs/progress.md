@@ -87,6 +87,13 @@
 | [lesson-078](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-078.zip) | `ecd419df24fa24bd8d3b754777f4d73d7e98cc34` | 通过 | 一致 | 254 根测试。分页十次六次拦截，追加后再查为 3。MCP 详情与原数据一致，跨项目被拒，权限和工作台回归通过 |
 | [lesson-079](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-079.zip) | `a146ed17a7ce374c1618bcf953f6cabae8286de9` | 通过 | 一致 | 258 根测试。两人重复投递，退订后只剩一份私稿、一条提醒。跨人读取 404，长期偏好未变，无自动发布 |
 | [lesson-080](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-080.zip) | `94247506aa2159fa483f37ec1365418ae3393cec` | 通过 | 一致 | 262 根测试。换目标 409，重审后 POST 已提交但丢响应，先查 503 再查 200，独立库只一张工单。权限和工作台通过 |
+| [lesson-081](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-081.zip) | `f8aa2552c3c3d168964a3c7933a2e8318f3a3428` | 通过 | 一致 | 262 根测试。九组对照只有 Saga 提前可读，撤回后新旧链接均为 403。订阅、跟进单、权限和工作台回归通过 |
+
+## [082 评估模型答案与业务结果](../lessons/082/README.md) · lesson-082
+
+- 前置 018、045、052。原理是分开判定语义和交付，技术复算工单、纪要和本地模型评分，工程绑定题目与评语。产品保留原审批，个人项目准备盲评样本。两列练习分是固定样本，真人盲评待验。
+- [实测](../lessons/082/observed.json)模型分依次为 1、2、1、2、1，三项分歧。数字改为 3 的答卷即使语义满分也被拦截，另拒绝错引与错责任方。原稿与同义改写通过。
+- 根测试 265 项、分块测试两项、本地身份测试两项、接收端测试两项、发布资源测试两项通过。Edge 145.0.3800.82 在隔离教学库的工作台回归完成两份文档的权限隔离、偏好与遗忘、Word 读回（11,340 字节）。重启后原回执仍只有一张，六位接收人读到同版，访客被拒，恢复未再请求模型。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。下一课追查同一错答在不同阶段的成因。
 
 ## [081 比较 Saga、TCC 与混合发布](../lessons/081/README.md) · lesson-081
 
