@@ -92,6 +92,13 @@
 | [lesson-083](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-083.zip) | `a1d2ac8fa3a2b3d2113e019d276de0bf74e2e4cc` | 通过 | 一致 | 265 根测试。18 段追踪定位检索遗漏与生成后核验失败，独立检查导出字段。队列、受控写入、权限和工作台回归通过 |
 | [lesson-084](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-084.zip) | `040ac99ef3e09dd3a06b6ccbc8def77140c2f8e9` | 通过 | 一致 | 268 根测试。两轮固定与动态配置核对、禁用缓存复验、故障降级与停止、交互问答、调查和周五后台均通过。权限和工作台通过 |
 | [lesson-085](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-085.zip) | `106ca879651619244213d130d10db65c6fd7736e` | 通过 | 一致 | 270 根测试。三版提示逐题评分，回退六题判定恢复。权限与工作台回归通过 |
+| [lesson-086](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-086.zip) | `bc4798734499b55898acf7b4dafee0d44400f1d2` | 通过 | 一致 | 272 根测试。四组三次对照均未答对，检索遗漏与输入丢失按记录区分。权限和工作台通过 |
+
+## [087 为风险分类建立微调前基线](../lessons/087/README.md) · lesson-087
+
+- 前置 003、082、086。原理复算混淆矩阵，技术比较全普、关键词与 Qwen，工程按编号断点续跑。产品从页面任务追查两种未核实的原因和实际配置，个人项目给漏报与误报定价。
+- [实测](../lessons/087/observed.json)十条时拒绝汇总，恢复追加九十条。全普正确率 95% 却漏掉全部五条高风险，关键词漏三条、误报 21 条，Qwen 零漏报、误报 90 条。四条缺证需先补材料，未采用候选。两种同症状故障与网关四类异常复验通过。
+- 根测试 275 项、分块测试两项、本地身份测试两项、接收端测试两项、发布资源测试两项、追踪测试两项通过。Edge 145.0.3800.82 在隔离教学库的工作台回归完成两份文档的权限隔离、偏好与遗忘、Word 读回（11,338 字节）。重启后原回执仍只有一张，六位接收人读到同版，访客被拒，恢复未再请求模型。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。下一课另建 CPU 训练环境，从数字数组开始。
 
 ## [086 用单变量实验定位系统瓶颈](../lessons/086/README.md) · lesson-086
 

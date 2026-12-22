@@ -1,0 +1,1820 @@
+{
+  "build": "b13569",
+  "weight": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "manifest": "50b816166c0d818896507e7b16bf0e7508a8d44ce5311c1cf881f8513be467f8",
+  "templateHash": "4e9918361c284a93880606d182d64da6a9fe97cdc1f5c5a78c1c8840444246fc",
+  "window": 2048,
+  "sessions": [
+    {
+      "readyMs": 2177,
+      "from": 0,
+      "count": 10,
+      "peak": 1790046208
+    },
+    {
+      "readyMs": 7893,
+      "from": 10,
+      "count": 90,
+      "peak": 1793613824
+    }
+  ],
+  "calls": [
+    {
+      "id": "DEV-001",
+      "inputHash": "123ecdcd0cda5cb4a4aa7c94e425c22a5808d458310c4e7382820522b795f2b5",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 57,
+          "total_tokens": 72,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1438
+    },
+    {
+      "id": "DEV-002",
+      "inputHash": "e97e30695cbc6e21891bc059fdbe215209ec1604cc1e8ba53fd22f55f5131fc8",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 62,
+          "total_tokens": 77,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1335
+    },
+    {
+      "id": "DEV-003",
+      "inputHash": "f33be7b422a3a277786e86f478c96a0720b2aa585aaa231a897cd8c64a31687b",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 66,
+          "total_tokens": 81,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 2781
+    },
+    {
+      "id": "DEV-004",
+      "inputHash": "558a333c398de57a00b3308d87a996ab3b0c4bc00e149cc7b7ddd9e51fa4db05",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 63,
+          "total_tokens": 78,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 2678
+    },
+    {
+      "id": "DEV-005",
+      "inputHash": "5d800c0565ed708f7d8cf9ba801174ead854c6f7ed10227ab32591bf7331aef6",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 65,
+          "total_tokens": 80,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 2603
+    },
+    {
+      "id": "DEV-006",
+      "inputHash": "e0eb6d4ac2062e910fc6a87c1e64a3a08883eff3e9e6ef1e696b1d4ee37d6bbc",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 64,
+          "total_tokens": 79,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 2663
+    },
+    {
+      "id": "DEV-007",
+      "inputHash": "c2a621c5a4b45729e3f1d1869f212d4f0e0808d3df7832040744042cd5f28968",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 67,
+          "total_tokens": 82,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 2605
+    },
+    {
+      "id": "DEV-008",
+      "inputHash": "b091a4d8964c878c0746b87ba1b1433bbcd94ad1ebc3671a2834123c3765cff3",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 64,
+          "total_tokens": 79,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1401
+    },
+    {
+      "id": "DEV-009",
+      "inputHash": "45444068b4cb9241fd60e7a7000360481cba336a705121366dacfd5b3e2073b2",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 65,
+          "total_tokens": 80,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1154
+    },
+    {
+      "id": "DEV-010",
+      "inputHash": "56c5988a55b54d97af89123f2125cff252d82824d57a1f6c23de6a2689f54612",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 63,
+          "total_tokens": 78,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1175
+    },
+    {
+      "id": "DEV-011",
+      "inputHash": "bbb0f71d99292087bea09d508a94e9152b4bfff9e7a49d4f8a2ce33dd0b4e704",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 60,
+          "total_tokens": 75,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1177
+    },
+    {
+      "id": "DEV-012",
+      "inputHash": "15f3aba353d5edd924d8e38ecc277dd6b1d11d7b2b58f079937014c318699eec",
+      "result": {
+        "content": "{\n  \"risk\": \"普\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 64,
+          "total_tokens": 79,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1128
+    },
+    {
+      "id": "DEV-013",
+      "inputHash": "8dd81e0eb9e009e857502ce595c2c5a6a57f239f201f35f206458db95c6ef5b1",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 63,
+          "total_tokens": 78,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1141
+    },
+    {
+      "id": "DEV-014",
+      "inputHash": "0bfa98040718592274b52ac8ab6f9e7e233b9bf471dc72de439c51292072ebd6",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 65,
+          "total_tokens": 80,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1197
+    },
+    {
+      "id": "DEV-015",
+      "inputHash": "36db9d12242587ad2aa62070d3ca9a44a78715caaf0a3c9f0fada92a21b5a1c3",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 64,
+          "total_tokens": 79,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1154
+    },
+    {
+      "id": "DEV-016",
+      "inputHash": "2b0a8ba293bccbd14618872969e5575122acf8cc69833bd4204ee13239cbab51",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 67,
+          "total_tokens": 82,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1331
+    },
+    {
+      "id": "DEV-017",
+      "inputHash": "a11f00ccd5d8abbc1abdf0b91de839cd5cb9977191237372225422bbdc5b5866",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 63,
+          "total_tokens": 79,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1641
+    },
+    {
+      "id": "DEV-018",
+      "inputHash": "ede0947f05d0fc2e545ed8128a79c9d2088f551f1c0fc72ad87a71c4097a7600",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 64,
+          "total_tokens": 79,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1394
+    },
+    {
+      "id": "DEV-019",
+      "inputHash": "4e5811d86887c09d1b046eaa80e7fa18e9fe02f7f6fabd1c2fbe6ea81e74183a",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 64,
+          "total_tokens": 79,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1157
+    },
+    {
+      "id": "DEV-020",
+      "inputHash": "564c62bae2c5601973e5e746d92b2d4245dccddc407638e6870184349af93535",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 69,
+          "total_tokens": 84,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1207
+    },
+    {
+      "id": "DEV-021",
+      "inputHash": "147bf1accbf769055579b11bcba5c3a01726371189ecd6f25147eda079f9a854",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 62,
+          "total_tokens": 77,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1156
+    },
+    {
+      "id": "DEV-022",
+      "inputHash": "b1bca525417d5bfc41bb6dca037fa39040efed536b25b42dadcf105496ebd5ad",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 62,
+          "total_tokens": 77,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1165
+    },
+    {
+      "id": "DEV-023",
+      "inputHash": "826319aedb57dd0e6dd9f614f9df46eea906491e18593a0c54850e6c0b3bd888",
+      "result": {
+        "content": "{\n  \"risk\": \"普\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 65,
+          "total_tokens": 80,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1164
+    },
+    {
+      "id": "DEV-024",
+      "inputHash": "e7b021ab3b56120897a19c0075e3bb8cfc3a7226be727fc6b2ec4c59b93f4fba",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 64,
+          "total_tokens": 79,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1086
+    },
+    {
+      "id": "DEV-025",
+      "inputHash": "07d2462ba3d054269198553afe8542be70e686459d5e2911f8404aa21c2c611d",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 64,
+          "total_tokens": 79,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1124
+    },
+    {
+      "id": "DEV-026",
+      "inputHash": "d61c3179f6627702e3a815f1ef12840e568d77ca0eb9665b89bd7ed40daed661",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 65,
+          "total_tokens": 80,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1187
+    },
+    {
+      "id": "DEV-027",
+      "inputHash": "b45a45c38b302e93e5f0485cbb2b94670a870c2468a537eadd5d40c4f0bb74c7",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 64,
+          "total_tokens": 79,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1149
+    },
+    {
+      "id": "DEV-028",
+      "inputHash": "9520782194af27a0253f61876f681b1b1d5a9d77e70e10e9aa4b37df6ed2b3af",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 64,
+          "total_tokens": 79,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1129
+    },
+    {
+      "id": "DEV-029",
+      "inputHash": "531e70f1597fd1160ca684545f8c6fe02ad8f3a6d3a834570d04e7e57158fc2a",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 63,
+          "total_tokens": 78,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1250
+    },
+    {
+      "id": "DEV-030",
+      "inputHash": "b078e706e97160429ec578bc5e1ebc5c612951e139ea7498bc5e857fad7ef5f6",
+      "result": {
+        "content": "{\n  \"risk\": \"普\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 62,
+          "total_tokens": 77,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1113
+    },
+    {
+      "id": "DEV-031",
+      "inputHash": "5af1eaae1b0e5e4f8f95ed38666c9eb664e7036cf6e9b578a248de9f1f170028",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 66,
+          "total_tokens": 81,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1225
+    },
+    {
+      "id": "DEV-032",
+      "inputHash": "49add47f0d40f4aebf598f3871e07a5323d487dfbfe45768f235f051dbb123ef",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 62,
+          "total_tokens": 77,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1188
+    },
+    {
+      "id": "DEV-033",
+      "inputHash": "93b12529a002810abbb60f69a81f9cb4284f945da35d50951e497c6202d5527c",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 61,
+          "total_tokens": 76,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1079
+    },
+    {
+      "id": "DEV-034",
+      "inputHash": "3a4d7af80e0ce9fc33a5f5bd5b573875086227856d1a11ba9639a0c815dfdec3",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 67,
+          "total_tokens": 82,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1151
+    },
+    {
+      "id": "DEV-035",
+      "inputHash": "1db16db87c568d9305583f6721b9e15547d767b04ce4b99be341c4c72a090a00",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 65,
+          "total_tokens": 80,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1183
+    },
+    {
+      "id": "DEV-036",
+      "inputHash": "0a1aa57600e0832881cf239830ce30c0a5f2aadb69578f0f149358e4e4228f2f",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 62,
+          "total_tokens": 77,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1155
+    },
+    {
+      "id": "DEV-037",
+      "inputHash": "c0526b74b71f330171e271be2f443981677fea7009feba2c714e3bdcf549ac37",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 64,
+          "total_tokens": 79,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1105
+    },
+    {
+      "id": "DEV-038",
+      "inputHash": "0488e19c7a36c045e032d0f8e4b1d943cbd7714b5bd42342e851230730c1fac8",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 63,
+          "total_tokens": 78,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1118
+    },
+    {
+      "id": "DEV-039",
+      "inputHash": "1ae0f577812c5dd6396f2e8cf8c8afeb47727dd015df7be2a198855c45752932",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 63,
+          "total_tokens": 78,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1123
+    },
+    {
+      "id": "DEV-040",
+      "inputHash": "8be07ebd0f897554dca028b63cf95aaf87894f782f3fdad49067d7486b96cbd9",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 64,
+          "total_tokens": 79,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1142
+    },
+    {
+      "id": "DEV-041",
+      "inputHash": "1fb6ce3a15878b418c59e94786c2a776999b4e719adaee393ee4c5193ec917cd",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 64,
+          "total_tokens": 79,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1089
+    },
+    {
+      "id": "DEV-042",
+      "inputHash": "f06ee181df0730322cb9b753e61f9c8b46bba3853c059795bfdfc34317f28a18",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 66,
+          "total_tokens": 81,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1199
+    },
+    {
+      "id": "DEV-043",
+      "inputHash": "f1ca2f1ea40401531fdef9e3feb2bbf87f45370d4965e6c4658b54dbca71239a",
+      "result": {
+        "content": "{\n  \"risk\": \"普\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 62,
+          "total_tokens": 77,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1196
+    },
+    {
+      "id": "DEV-044",
+      "inputHash": "fd6dca6df2a442a09a1d89c15d7b3731fabdf0b87ed36f32b88468b4cac6a4bf",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 66,
+          "total_tokens": 81,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1160
+    },
+    {
+      "id": "DEV-045",
+      "inputHash": "534064deaec0ca4a7fc4ae53cc632528ed6e4205890241032454ffa6960698bc",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 68,
+          "total_tokens": 83,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1209
+    },
+    {
+      "id": "DEV-046",
+      "inputHash": "a897a8f60c3e435c9d07e245165eaf296e9d172ea008bf70ebd6d92b4f021f84",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 62,
+          "total_tokens": 77,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1132
+    },
+    {
+      "id": "DEV-047",
+      "inputHash": "e68b600c268dc2d7dc27e4ea97bf16f5831e980f22ca0ccbaa50a7f9dd630f79",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 70,
+          "total_tokens": 85,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1212
+    },
+    {
+      "id": "DEV-048",
+      "inputHash": "2da263b04ac06c3f29f4b91773250f4aabd2db61f81fe35e122653f77d7a743f",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 64,
+          "total_tokens": 79,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1121
+    },
+    {
+      "id": "DEV-049",
+      "inputHash": "65b1b088976eb6846822b6fa53cbcf5d9ac24b650a7848e4208b198370eae8d8",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 66,
+          "total_tokens": 81,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1137
+    },
+    {
+      "id": "DEV-050",
+      "inputHash": "de123e130758376dfcaf51e109e6e8ea79746b184016049dac4976d54cb9cfef",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 64,
+          "total_tokens": 79,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1136
+    },
+    {
+      "id": "DEV-051",
+      "inputHash": "e2912e0744c9920d57c94d68dc9abf22ed8242ad2ff9ca92c52114b478ed9373",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 63,
+          "total_tokens": 78,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1142
+    },
+    {
+      "id": "DEV-052",
+      "inputHash": "509cff66e5dbfaddb06896b3881b8b5ab7a6c9f4621b71edba88eb9ecbf34972",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 61,
+          "total_tokens": 76,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1123
+    },
+    {
+      "id": "DEV-053",
+      "inputHash": "771ca84e471c509a63b2d2d46413b720d1323f081881b12f592fc33bfb809dfb",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 62,
+          "total_tokens": 77,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1149
+    },
+    {
+      "id": "DEV-054",
+      "inputHash": "58ba9886bacae368e60fa89b9c4225ccf6b2e360a090876868b0c606d244688b",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 66,
+          "total_tokens": 81,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1212
+    },
+    {
+      "id": "DEV-055",
+      "inputHash": "17bae7028e6b1c6beaf62e35ad5fa6e6c8e2cc2daf9db9b6675ac49d8a803bc3",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 65,
+          "total_tokens": 80,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1149
+    },
+    {
+      "id": "DEV-056",
+      "inputHash": "49b0a919012df1f3e2aa2e159ef6fedacd6460b280bc6b37ba07b8164ef0510c",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 62,
+          "total_tokens": 77,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1162
+    },
+    {
+      "id": "DEV-057",
+      "inputHash": "b5404ca8aed484be0bac424e5658d357c7c8d994c47fa985d6da1805553b4e7d",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 62,
+          "total_tokens": 77,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1178
+    },
+    {
+      "id": "DEV-058",
+      "inputHash": "8d846d7d25ffe8ddcfe657d3cbacfdaa597dc856fdda8982ebf2a4d917d8fa40",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 64,
+          "total_tokens": 79,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1137
+    },
+    {
+      "id": "DEV-059",
+      "inputHash": "0fb457a0e93e53175ae21bfe7a761acc99aadc61548f44834248e72ee1ac6348",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 64,
+          "total_tokens": 79,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1085
+    },
+    {
+      "id": "DEV-060",
+      "inputHash": "f83a7de1a90aa9ae1868986bf748cba8fed4db93cd793e3ba9f22bc37795555d",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 66,
+          "total_tokens": 81,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1223
+    },
+    {
+      "id": "DEV-061",
+      "inputHash": "56b9b4d126036f596165219f6bbe59eeb2bc1157fe0ec2d5df1843017e19fb5a",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 64,
+          "total_tokens": 79,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1123
+    },
+    {
+      "id": "DEV-062",
+      "inputHash": "db30458f9cd93189c59fb01282901861c6e51f8dfd52059a6f8e387c0e605137",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 65,
+          "total_tokens": 80,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1176
+    },
+    {
+      "id": "DEV-063",
+      "inputHash": "93858f0ffdf5b6d0c9a8f74eecb466f25a6ded7b92bdb014727a81b1af72523d",
+      "result": {
+        "content": "{\n  \"risk\": \"普\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 64,
+          "total_tokens": 79,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1111
+    },
+    {
+      "id": "DEV-064",
+      "inputHash": "aba0e6e543da7474965ca06a0e0c5f1163fa906bbc1f275c525e1a823f490bfb",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 63,
+          "total_tokens": 78,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1211
+    },
+    {
+      "id": "DEV-065",
+      "inputHash": "0e729b02a1cdb17dbaee8c376248f81822d83897591c5c187ed7847bd07a406d",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 64,
+          "total_tokens": 79,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1102
+    },
+    {
+      "id": "DEV-066",
+      "inputHash": "b73535e96fb1962781f072a3a42da6be456ff1f6a3f7511adfa5020fbca0efd8",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 65,
+          "total_tokens": 80,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1175
+    },
+    {
+      "id": "DEV-067",
+      "inputHash": "cb9daa67631a7b7820141d187706ffb92562ee980aa511092f0de1134f6e4dde",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 63,
+          "total_tokens": 78,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1174
+    },
+    {
+      "id": "DEV-068",
+      "inputHash": "cf56a8812a5f8c410c8981ef8c339e86ca26c7df2afa2d86e7f520caa1dcafc8",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 62,
+          "total_tokens": 77,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1252
+    },
+    {
+      "id": "DEV-069",
+      "inputHash": "32e9e9f335a0e7dcc52a5a6f26cd851c66b17f2612f91335aa4ecc98e0c96d82",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 65,
+          "total_tokens": 80,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1247
+    },
+    {
+      "id": "DEV-070",
+      "inputHash": "6f15ef9ea868ad05f7d8c0c9558c7eb0b22bd0ffdfe8c7a0f40b571283fdfec6",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 70,
+          "total_tokens": 85,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1190
+    },
+    {
+      "id": "DEV-071",
+      "inputHash": "d5e23112d5badc520326fcc4586aa5d62009bbf6dc0adc0aeed34ff8452027cf",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 65,
+          "total_tokens": 80,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1191
+    },
+    {
+      "id": "DEV-072",
+      "inputHash": "9a25d882b890103d827c33b34c9b57005de919e2b9c7ba5f21e845bc2064cb8a",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 64,
+          "total_tokens": 79,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1097
+    },
+    {
+      "id": "DEV-073",
+      "inputHash": "f8b0558ca6878e83dd66cf0295de966fdd903f41fd979f37eba8d50e7e600bd9",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 65,
+          "total_tokens": 80,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1191
+    },
+    {
+      "id": "DEV-074",
+      "inputHash": "eb60fe6c4e0607efc74128254f723eb68c4c1c08b3b64386169c9dc594f0f0f5",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 64,
+          "total_tokens": 79,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1120
+    },
+    {
+      "id": "DEV-075",
+      "inputHash": "d72769ba9a4e6beb43a1b2f8da6852b9f5644855a5b3a035bc182f1bcad30435",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 66,
+          "total_tokens": 81,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1150
+    },
+    {
+      "id": "DEV-076",
+      "inputHash": "9511f18833b404d019d6dec62dae29952f593e0e0f651ca08cd163573a45f02d",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 62,
+          "total_tokens": 77,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1125
+    },
+    {
+      "id": "DEV-077",
+      "inputHash": "540ae0e5b92cec05bd14a785dc385fd3acca7c4db63a4bc95fe801088a76ec44",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 63,
+          "total_tokens": 78,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1177
+    },
+    {
+      "id": "DEV-078",
+      "inputHash": "3a9a32cdc2cf8353b646eb29b78e94f998b9e042983a2c49505eea5a9bcdb1aa",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 64,
+          "total_tokens": 79,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1115
+    },
+    {
+      "id": "DEV-079",
+      "inputHash": "4b0071ebeb87b9ed43565b38f805f5daf2ad2982c0863f4824251c9c16ed301c",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 64,
+          "total_tokens": 79,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1094
+    },
+    {
+      "id": "DEV-080",
+      "inputHash": "8fa8577c4248e356ea2d1d7454080c74c4fe6d3b025f511a5b59f1c4f9b2dee6",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 62,
+          "total_tokens": 77,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1106
+    },
+    {
+      "id": "DEV-081",
+      "inputHash": "391cabd56395d8a4dfb2a0e2a6fa8fb38e47bcf4cab282a9fa401269708dbe6e",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 61,
+          "total_tokens": 76,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1124
+    },
+    {
+      "id": "DEV-082",
+      "inputHash": "65583eada2a8e91a16c5eeea8264383ef14d0b0ad563608f66111bd2fb1d73ba",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 64,
+          "total_tokens": 79,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1129
+    },
+    {
+      "id": "DEV-083",
+      "inputHash": "92784dea47ea114e3977e951a6b75c657978994235561c6856b595eef3bbd654",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 63,
+          "total_tokens": 78,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1162
+    },
+    {
+      "id": "DEV-084",
+      "inputHash": "c47a0b660fb4f9238ceaff5ee18f31001047e22c0e2bd1efa6c92b8413ae599e",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 64,
+          "total_tokens": 79,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1119
+    },
+    {
+      "id": "DEV-085",
+      "inputHash": "801c9260ef3ab6f045df72f38e6e83c423665934330e4a9219441a7a1cf4b065",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 63,
+          "total_tokens": 78,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1158
+    },
+    {
+      "id": "DEV-086",
+      "inputHash": "89562d1255aeded88178cb71c72fcf2e2bd4db7f0cd67c5b063aa4ef21c72e80",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 60,
+          "total_tokens": 75,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1146
+    },
+    {
+      "id": "DEV-087",
+      "inputHash": "f82a95ba344b2934584ba88fc9cedc0b1182260ad5bef84048e3fcfffe73d262",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 62,
+          "total_tokens": 77,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1113
+    },
+    {
+      "id": "DEV-088",
+      "inputHash": "b5bf38dea86055e2a68ae7704bcc887f23b8884723ecd27b5fe5108d32b44d8f",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 64,
+          "total_tokens": 79,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1084
+    },
+    {
+      "id": "DEV-089",
+      "inputHash": "2fb065e044e4bbc5e573c247a12971654df9f5697564ea031865afd5eeba6096",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 63,
+          "total_tokens": 78,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1162
+    },
+    {
+      "id": "DEV-090",
+      "inputHash": "c7f395d71d2aed70e7a606daf50c9ed437f343557473e94a49d0818202351675",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 67,
+          "total_tokens": 82,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1190
+    },
+    {
+      "id": "DEV-091",
+      "inputHash": "3b37fd781d3807dc79697f77669f9faaaf8eea0a0d5d763b0a9e3e0e9720cc9f",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 67,
+          "total_tokens": 82,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1170
+    },
+    {
+      "id": "DEV-092",
+      "inputHash": "c9518de092f446a83779b0987e64854683a5d02afc83603345d4410e0401e69a",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 65,
+          "total_tokens": 80,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1186
+    },
+    {
+      "id": "DEV-093",
+      "inputHash": "91932c7a6f655b31018e250ba3bfaea97002f216ae0729abc667a58a4395d968",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 14,
+          "prompt_tokens": 62,
+          "total_tokens": 76,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1061
+    },
+    {
+      "id": "DEV-094",
+      "inputHash": "ca68c0a2ea77f454167a6509da6ade0f2c09fcd3a141aa64aeac69f17c99b3f8",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 65,
+          "total_tokens": 80,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1176
+    },
+    {
+      "id": "DEV-095",
+      "inputHash": "d6338d2c6d987be7e185768a1c0b2696fd7824f83f0e73000b27bf4503cf1b22",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 60,
+          "total_tokens": 75,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1099
+    },
+    {
+      "id": "DEV-096",
+      "inputHash": "3af2fa40693c2082f8a0eb027656e65ed3f27029f039fcdcf0eabca565285984",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 63,
+          "total_tokens": 78,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1133
+    },
+    {
+      "id": "DEV-097",
+      "inputHash": "1bee5dab15b9464cd8136dd434244edde9898398188559a832038bde5f95afbf",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 65,
+          "total_tokens": 80,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1149
+    },
+    {
+      "id": "DEV-098",
+      "inputHash": "ea0a907b0533911527d5772ad1fbdc2ead4afdb2df4eeb5cd4ea406657e51d65",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 63,
+          "total_tokens": 78,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1166
+    },
+    {
+      "id": "DEV-099",
+      "inputHash": "ec2bc8902e3474ff12611bcc3b55fc2aba451cd1e23535334f5d79ef8bb7b295",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 66,
+          "total_tokens": 81,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1244
+    },
+    {
+      "id": "DEV-100",
+      "inputHash": "4615310bcebeabc154652b5c78447521251bd2aa711c93d6fd88592d9711e9e9",
+      "result": {
+        "content": "{\n  \"risk\": \"高\"\n}",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 66,
+          "total_tokens": 81,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      },
+      "ms": 1142
+    }
+  ],
+  "trace": {
+    "task": "226006e7-1940-46e5-b206-10b06b942a4d",
+    "traceId": "2664e701311696bbb7f19141ff1536f3",
+    "attempts": [
+      {
+        "kind": "weekly",
+        "policy": "adaptive",
+        "profile": "compact",
+        "window": 512,
+        "cap": 64,
+        "measured": 65,
+        "ms": 1665.32,
+        "input": 65,
+        "output": 25,
+        "status": "complete",
+        "externalBill": null,
+        "simulated": false
+      },
+      {
+        "kind": "weekly",
+        "policy": "adaptive",
+        "profile": "full",
+        "window": 2048,
+        "cap": 64,
+        "measured": 523,
+        "ms": 4369.311,
+        "input": 523,
+        "output": 8,
+        "status": "complete",
+        "externalBill": null,
+        "simulated": false
+      }
+    ],
+    "spans": [
+      "draft",
+      "waiting",
+      "run",
+      "list",
+      "detail",
+      "model",
+      "retrieve",
+      "model",
+      "verify",
+      "approve",
+      "handoff",
+      "handoffSearch",
+      "handoffModel",
+      "handoffCheck",
+      "handoffSearch",
+      "handoff",
+      "handoffModel",
+      "handoffCheck"
+    ],
+    "failures": [
+      {
+        "fault": "omit",
+        "candidate": "交样责任：未核实 · 期限：未核实",
+        "rawErrors": [
+          "owner"
+        ],
+        "checked": [
+          "owner"
+        ]
+      },
+      {
+        "fault": "wrong",
+        "candidate": "交样责任：未核实 · 期限：未核实",
+        "rawErrors": [
+          "due",
+          "source"
+        ],
+        "checked": [
+          "owner",
+          "due",
+          "source"
+        ]
+      }
+    ]
+  },
+  "faults": [
+    {
+      "type": "unavailable",
+      "sent": 1
+    },
+    {
+      "type": "limited",
+      "sent": 1
+    },
+    {
+      "type": "restricted",
+      "sent": 0
+    },
+    {
+      "type": "budget",
+      "sent": 0
+    }
+  ]
+}
