@@ -510,4 +510,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 补全反序表，运行 `node lessons/076/reverse.mjs`，再查工作台的两次读取。
 
-[讲义](../lessons/076/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/165fd372b4125c17fe368b201d9bbe63e939b16a)　`165fd372b4125c17fe368b201d9bbe63e939b16a`。本地独立归档通过。反序两条消息、两张回执、一次状态写入。撤回后两次原链接请求均被拒绝。 下载待复验 lesson-076-fix1
+[讲义](../lessons/076/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/165fd372b4125c17fe368b201d9bbe63e939b16a)　`165fd372b4125c17fe368b201d9bbe63e939b16a`。本地独立归档通过。反序两条消息、两张回执、一次状态写入。撤回后两次原链接请求均被拒绝。 GitHub ZIP 复验通过，725 个文件与本地归档逐一相同。主线提交 `94fa4e62732e2858d65fe2140806d29abf7dfd7a`。
+
+## [lesson-077-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-077-fix1.zip)　丢响应又无法查询，何时交接
+
+对两条路径运行 `node lessons/077/stop.mjs`，移除可查条件后写出移交单，追加个人记录 077。
+
+[讲义](../lessons/077/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/bd65336c68c245b11ed05efe17e8075173f1520a)　`bd65336c68c245b11ed05efe17e8075173f1520a`。本地独立归档通过。两种实现均匹配本库原回执，撤回后 403。只在决策练习中模拟不可查，未请求外部服务。 下载待复验 lesson-077-fix1

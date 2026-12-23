@@ -154,7 +154,7 @@ npm run workspace
 | 074 | [区分可重试失败、取消和人工接管](lessons/074/README.md) | [下载 074 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-074-fix1.zip) |
 | 075 | [跨天审批恢复与 Temporal 的执行历史](lessons/075/README.md) | [下载 075 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-075-fix1.zip) |
 | 076 | [用事务发件箱补发遗漏的事件](lessons/076/README.md) | [下载 076 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-076-fix1.zip) |
-| 077 | [为同一审批任务选择恢复机制](lessons/077/README.md) | [下载 077 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-077.zip) |
+| 077 | [为同一审批任务选择恢复机制](lessons/077/README.md) | [下载 077 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-077-fix1.zip) |
 | 078 | [把本地查工单工具接到分页服务](lessons/078/README.md) | [下载 078 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-078.zip) |
 | 079 | [让项目助手按订阅生成周五草稿](lessons/079/README.md) | [下载 079 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-079.zip) |
 | 080 | [审批后只创建一张跟进工单](lessons/080/README.md) | [下载 080 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-080-fix1.zip) |

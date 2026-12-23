@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 076 课](../lessons/076/README.md) · 把两条通知和原链接分开计数 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-076-fix1.zip)
+本次更新　[第 077 课](../lessons/077/README.md) · 丢响应又无法查询，何时交接 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-077-fix1.zip)
 
 ## 原始版本历史
 
