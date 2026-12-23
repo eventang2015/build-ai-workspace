@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 023 课](../lessons/023/README.md) · 从一份周报拆出两种工作方法 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-023-fix2.zip)
+本次更新　[第 024 课](../lessons/024/README.md) · 哪一段循环可以交给 LangChain · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-024-fix2.zip)
 
 ## 原始版本历史
 

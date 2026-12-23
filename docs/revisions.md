@@ -558,4 +558,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `node lessons/023/pay.mjs`，对照同一服务上的两份 Skill 与澄清分支。
 
-[讲义](../lessons/023/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/db0de11eef31defaab99dfa63392cc7a106cb1fb)　`db0de11eef31defaab99dfa63392cc7a106cb1fb`。本地独立归档通过。三次实际读取数依次为 2、1、0。 新目录映射与默认文件的散列和工具交集相同，歧义零加载、空授权和回退测试通过，另验本机技能及工具链。 下载待复验 lesson-023-fix2
+[讲义](../lessons/023/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/db0de11eef31defaab99dfa63392cc7a106cb1fb)　`db0de11eef31defaab99dfa63392cc7a106cb1fb`。本地独立归档通过。三次实际读取数依次为 2、1、0。 新目录映射与默认文件的散列和工具交集相同，歧义零加载、空授权和回退测试通过，另验本机技能及工具链。 GitHub ZIP 复验通过，202 个文件与本地归档逐一相同。主线提交 `4276d5a0a761e56512429d093f4c281f64ee0de8`。
+
+## [lesson-024-fix2](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-024-fix2.zip)　哪一段循环可以交给 LangChain
+
+对照上一课的控制台，找出框架替代的调用和仍须保留的业务判断。
+
+[讲义](../lessons/024/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/6b7f083114db8da8e9c08b338abf5cf6acd4c92b)　`6b7f083114db8da8e9c08b338abf5cf6acd4c92b`。本地独立归档通过。核对手写和框架路径。 真实框架与手写回归通过。用宿主结果核对正确转换和漏掉状态更新的错误实现，另验越权零次读取。 下载待复验 lesson-024-fix2
