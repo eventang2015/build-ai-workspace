@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 041 课](../lessons/041/README.md) · 分清上限、最低需求和实际生成次数 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-041-fix1.zip)
+本次更新　[第 043 课](../lessons/043/README.md) · 区分重投、重开和同一任务再次完成 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-043-fix1.zip)
 
 ## 原始版本历史
 

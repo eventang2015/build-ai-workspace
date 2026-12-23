@@ -324,4 +324,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 用 `node lessons/041/limits.mjs` 对照刚好差一格和生成后字段被拒的记录，完成 041 记忆范围存档。
 
-[讲义](../lessons/041/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/e28547119947812ebb3d17400b8e3a410c978c39)　`e28547119947812ebb3d17400b8e3a410c978c39`。本地独立归档通过。分别复算随书和本机记录，核对零调用、撤权后实际生成及交付。随书记录的 owner 错误单独检查。 下载待复验 lesson-041-fix1
+[讲义](../lessons/041/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/e28547119947812ebb3d17400b8e3a410c978c39)　`e28547119947812ebb3d17400b8e3a410c978c39`。本地独立归档通过。分别复算随书和本机记录，核对零调用、撤权后实际生成及交付。随书记录的 owner 错误单独检查。 GitHub ZIP 复验通过，388 个文件与本地归档逐一相同。主线提交 `b049d4421dfcb925a252b7c5565a14691e350963`。
+
+## [lesson-043-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-043-fix1.zip)　区分重投、重开和同一任务再次完成
+
+运行 `node lessons/043/repeat.mjs`，逐行给出排除阶段，再比较入选任务及首次事件。
+
+[讲义](../lessons/043/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/a4903a46dfda181ef579836cbb9e17cb60d4906f)　`a4903a46dfda181ef579836cbb9e17cb60d4906f`。本地独立归档通过。在原 16 行副本补三行和一条独立冲突反例，逐项比对入选的 12 对任务与事件。同号换内容报错。 下载待复验 lesson-043-fix1
