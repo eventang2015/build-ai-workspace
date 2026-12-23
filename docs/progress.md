@@ -1,5 +1,7 @@
 # 课程进度与复现记录
 
+**修订版 `lesson-047-fix1`**　[本课讲义](../lessons/047/README.md)。为原验收入口增加 `--fixed 1` 至 `--fixed 16`。比较一次、八次和十二次提交的状态与任务、私稿、调用数。 原版 `lesson-047` 保留。以下原课记录按当时版本阅读。
+
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
 本页随提交冻结。当课提交号及下载回执在后续提交补记。下表只收录实际复验过的 GitHub ZIP。
