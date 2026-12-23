@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 051 课](../lessons/051/README.md) · 从请求到回执追查受限标记 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-051-fix1.zip)
+本次更新　[第 053 课](../lessons/053/README.md) · 只改一段也可能把责任说反 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-053-fix1.zip)
 
 ## 原始版本历史
 

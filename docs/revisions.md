@@ -372,4 +372,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 完成分享实验后运行 `node lessons/051/markers.mjs`，按调用区间检查模型消息、重建稿及回执，另注入三次泄漏。
 
-[讲义](../lessons/051/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/4adf82fd8c1f9ecfc33be7507b61951263580808)　`4adf82fd8c1f9ecfc33be7507b61951263580808`。本地独立归档通过。实测记录复查十份稿。五份重建的消息、稿件和回执不带受限标记，五份停止未重建。内存注入三处均检出。 下载待复验 lesson-051-fix1
+[讲义](../lessons/051/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/4adf82fd8c1f9ecfc33be7507b61951263580808)　`4adf82fd8c1f9ecfc33be7507b61951263580808`。本地独立归档通过。实测记录复查十份稿。五份重建的消息、稿件和回执不带受限标记，五份停止未重建。内存注入三处均检出。 GitHub ZIP 复验通过，483 个文件与本地归档逐一相同。主线提交 `b38ff18bbdb2feda6d55b6a78f0c115ee49a2657`。
+
+## [lesson-053-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-053-fix1.zip)　只改一段也可能把责任说反
+
+运行 `node lessons/053/meaning.mjs` 让两条候选通过同一结构检查，再按责任人与动作逐项复核。
+
+[讲义](../lessons/053/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/1bb60bb0ac146403608ea540a01c6424746aeee2)　`1bb60bb0ac146403608ea540a01c6424746aeee2`。本地独立归档通过。内存中的两条构造候选都只改 sources，责任颠倒的候选也能通过 rewrite。未将候选提交或计作真人审核。 下载待复验 lesson-053-fix1
