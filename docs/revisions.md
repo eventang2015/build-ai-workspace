@@ -396,4 +396,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `node lessons/056/binding.mjs` 分别更改收件名单和单条引用版本，定位重审范围。
 
-[讲义](../lessons/056/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/dd6360f877d746d9bc62454b2f35049572124cda)　`dd6360f877d746d9bc62454b2f35049572124cda`。本地独立归档通过。两次改动都不能借原审批交付，回执与收件均为零。原内容与原名单作为正对照，只生成一份回执。 下载待复验 lesson-056-fix1
+[讲义](../lessons/056/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/dd6360f877d746d9bc62454b2f35049572124cda)　`dd6360f877d746d9bc62454b2f35049572124cda`。本地独立归档通过。两次改动都不能借原审批交付，回执与收件均为零。原内容与原名单作为正对照，只生成一份回执。 GitHub ZIP 复验通过，527 个文件与本地归档逐一相同。主线提交 `2205c81d0620e9b90716282649ae41a8c1bfd592`。
+
+## [lesson-057-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-057-fix1.zip)　把总节时拆回每个人和每次接管
+
+用 `node lessons/057/people.mjs` 看谁变慢，接回 052 的同伴任务，分开登记到场、自愿复用与质量。
+
+[讲义](../lessons/057/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/d23521c1a38a417db0fe72b93bea3621dd23f55d)　`d23521c1a38a417db0fe72b93bea3621dd23f55d`。本地独立归档通过。复算八对模拟记录，丙慢 350 秒，丁有一次交付错误。第二周期出现次数不作复用意愿，真人效果待验。 下载待复验 lesson-057-fix1
