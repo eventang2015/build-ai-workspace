@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-016-fix1`**　[本课讲义](lessons/016/README.md)。执行 `node lessons/016/duplicate.mjs`，跟踪第二次出现的 T1，再让渲染入口审核错稿。 原版 `lesson-016` 保留。以下原课记录按当时版本阅读。
+
 **当前快照 · [016 让模型输出可执行校验的周报草稿](lessons/016/README.md)**
 
 核对工单、状态与出处，写出只供复核的 Markdown。用同一批工单比较普通输出和 JSON 约束。
