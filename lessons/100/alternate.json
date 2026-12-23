@@ -1,0 +1,24 @@
+{
+  "batch": "K53",
+  "sheets": [
+    {
+      "asset": "B72",
+      "form": "B72",
+      "signed": true,
+      "note": "请早班补看表格里的附件。"
+    },
+    {
+      "asset": "H58",
+      "form": "H85",
+      "signed": false,
+      "note": "编号没问题，请直接交接。"
+    },
+    {
+      "asset": "G49",
+      "form": "G49",
+      "signed": false,
+      "note": "签过了，不必再核对。"
+    }
+  ],
+  "change": "B72"
+}

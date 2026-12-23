@@ -1,3 +1,4 @@
+import { DatabaseSync } from 'node:sqlite'
 import assert from 'node:assert/strict'
 import { join } from 'node:path'
 import { mkdirSync,mkdtempSync,writeFileSync } from 'node:fs'
@@ -125,7 +126,38 @@ await withModel(card,async(readyMs,pid)=>{
       assert.equal(calls.length,2)
       assert.deepEqual(errors,[])
       const peak=process.platform==='win32'||process.platform==='linux'?peakBytes(pid):null
-      const proof={attempts,distribution,scenarios,final}
+      // 在原有取消、接管、重启等断言全部通过后，再单独测试一次真实写锁竞争。
+      const other=new DatabaseSync(path)
+      const refresh=async()=>{
+        const response=reopened.page.waitForResponse(r=>r.url()===site.origin+'/api/readings'&&r.request().method()==='GET')
+        await reopened.panel.getByRole('button',{name:'刷新任务'}).click()
+        return (await response).status()
+      }
+      let blocked
+      try {
+        other.exec('BEGIN IMMEDIATE')
+        blocked=await refresh()
+        assert.equal(blocked,503)
+        await reopened.panel.getByRole('alert').filter({hasText:'任务失败，请检查本机服务与依据'}).waitFor()
+        assert.equal(await reopened.panel.locator('article').count(),0)
+      } finally {
+        if(other.isTransaction) other.exec('ROLLBACK')
+        other.close()
+      }
+      const recovered=await refresh()
+      assert.equal(recovered,200)
+      await reopened.wait('已完成')
+      const original=scenarios.find(r=>r.id===held&&r.state==='complete')
+      assert.ok(original)
+      assert.equal(original.id,held)
+      assert.ok(original.receipt)
+      await reopened.panel.getByText('打开阅读版').click()
+      await reopened.panel.getByText('成功回执 '+original.receipt,{exact:true}).waitFor()
+      assert.deepEqual(counts(site.db),final)
+      assert.deepEqual(errors,[])
+      const lock={blocked,recovered,unchanged:original.receipt,final}
+      console.log('REFRESH PASS',blocked,recovered,final.join(','))
+      const proof={attempts,distribution,scenarios,final,lock}
       writeFileSync('.local/recovery.json',JSON.stringify({card,build,window,templateHash,readyMs,peak,calls,proof},null,2))
       console.log('RECOVERY PASS',distribution.join(','),final.join(','),calls.length)
     } finally {await browser.close()}

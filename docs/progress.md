@@ -105,6 +105,13 @@
 | [lesson-096](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-096.zip) | `cd155eb5e776eaf497cbbe95f04b4d5500b7a92e` | 通过 | 一致 | 284 根测试。两次选操作和报表读回一致，六条越界输入被拒，拒绝后无文件，分析期间未观察到新子进程。权限与工作台通过 |
 | [lesson-097](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-097.zip) | `0c99182b7261b281590eda42e04ecc3ec0628c59` | 通过 | 一致 | 287 根测试。新目录恢复五库七附件，重建 33 条向量，撤权不复活，待审与通知写入各一条。权限与工作台通过 |
 | [lesson-098](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-098.zip) | `b56895973202ddfaf8797d3233aeb221ed9bf741` | 通过 | 一致 | 290 根测试。固定流与三档实测通过，15 次推理原答均错、14 份程序核对交付，超时计量、退出重启与去重通过。权限与工作台通过 |
+| [lesson-099](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-099.zip) | `27963e4c65ffd1bc523dd405172f6439062eb757` | 通过 | 一致 | 首次 GitHub ZIP 的同任务验收通过，独立取消回归出现 database is locked，等待“生成中”超时，未执行网页取消。重新下载相同标签后完整复验通过。293 根测试。同任务 v4 到 v5 仅改第三段，审批与撤权拦截、Word 读回、重启复查、六人同版一张回执、撤回拒读和八组独立回归通过 |
+
+## [100 独立产品交付与现场答辩](../lessons/100/README.md) · lesson-100
+
+- 前置 018、087、099。原理区分公开样例和未见题，技术对照规则与模型，工程复算两版事实和唯一回执。产品复验 PAY 全流程并另做持锁刷新。个人项目交给独立复核人，使用[任务卡](../lessons/100/defense.md)现场出题。
+- [M17](../lessons/100/observed.json)、[K53](../lessons/100/second.json)、[N76](../lessons/100/third.json)三批原答计数 1/6 正确，程序复核数分别从 2 到 1、2 到 3、1 到 0。三次旧版 409，提交后超时，重开查回原号，每库一条，撤权后读写均 403。[PAY](../lessons/100/pay.json)重启无新调用，锁冲突 503 后刷新 200。
+- 根测试 297 项、分块测试两项、本地身份测试两项、接收端测试两项、发布资源测试两项、追踪测试两项通过。Edge 145.0.3800.82 在隔离教学库的工作台回归完成两份文档的权限隔离、偏好与遗忘、Word 读回（11,337 字节）。重启后原回执仍只有一张，六位接收人读到同版，访客被拒，恢复未再请求模型。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。课程样例完成后，个人作品、未见题与真人独立答辩仍待验。全系列复核见[阶段检查](review.md)。
 
 ## [099 验收工作台的五段周报交付](../lessons/099/README.md) · lesson-099
 

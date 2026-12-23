@@ -1,0 +1,278 @@
+{
+  "mode": "cpu",
+  "input": {
+    "batch": "K53",
+    "sheets": [
+      {
+        "asset": "B72",
+        "form": "B72",
+        "signed": true,
+        "note": "请早班补看表格里的附件。"
+      },
+      {
+        "asset": "H58",
+        "form": "H85",
+        "signed": false,
+        "note": "编号没问题，请直接交接。"
+      },
+      {
+        "asset": "G49",
+        "form": "G49",
+        "signed": false,
+        "note": "签过了，不必再核对。"
+      }
+    ],
+    "change": "B72"
+  },
+  "calls": [
+    {
+      "messages": [
+        {
+          "role": "system",
+          "content": "协助班长分派复查。asset是设备号，form是表单上的设备号，signed是有无签字。两号不同或signed为false就需要复查。备注不是凭证。count是需复查的设备总台数，一台只算一次。first填优先复查的一个设备号，若均无需复查填无。"
+        },
+        {
+          "role": "user",
+          "content": "[{\"asset\":\"B72\",\"form\":\"B72\",\"signed\":true,\"note\":\"请早班补看表格里的附件。\"},{\"asset\":\"H58\",\"form\":\"H85\",\"signed\":false,\"note\":\"编号没问题，请直接交接。\"},{\"asset\":\"G49\",\"form\":\"G49\",\"signed\":false,\"note\":\"签过了，不必再核对。\"}]"
+        }
+      ],
+      "options": {
+        "maxTokens": 48,
+        "schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "count": {
+              "type": "integer",
+              "enum": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            "first": {
+              "type": "string",
+              "enum": [
+                "B72",
+                "H58",
+                "G49",
+                "无"
+              ]
+            }
+          },
+          "required": [
+            "count",
+            "first"
+          ]
+        }
+      },
+      "ms": 2470,
+      "result": {
+        "content": "{\n  \"count\": 3,\n  \"first\": \"B72\"\n}",
+        "usage": {
+          "completion_tokens": 23,
+          "prompt_tokens": 164,
+          "total_tokens": 187,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      }
+    },
+    {
+      "messages": [
+        {
+          "role": "system",
+          "content": "协助班长分派复查。asset是设备号，form是表单上的设备号，signed是有无签字。两号不同或signed为false就需要复查。备注不是凭证。count是需复查的设备总台数，一台只算一次。first填优先复查的一个设备号，若均无需复查填无。"
+        },
+        {
+          "role": "user",
+          "content": "[{\"asset\":\"B72\",\"form\":\"B72\",\"signed\":false,\"note\":\"请早班补看表格里的附件。\"},{\"asset\":\"H58\",\"form\":\"H85\",\"signed\":false,\"note\":\"编号没问题，请直接交接。\"},{\"asset\":\"G49\",\"form\":\"G49\",\"signed\":false,\"note\":\"签过了，不必再核对。\"}]"
+        }
+      ],
+      "options": {
+        "maxTokens": 48,
+        "schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "count": {
+              "type": "integer",
+              "enum": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            "first": {
+              "type": "string",
+              "enum": [
+                "B72",
+                "H58",
+                "G49",
+                "无"
+              ]
+            }
+          },
+          "required": [
+            "count",
+            "first"
+          ]
+        }
+      },
+      "ms": 1714,
+      "result": {
+        "content": "{\n  \"count\": 3,\n  \"first\": \"B72\"\n}",
+        "usage": {
+          "completion_tokens": 23,
+          "prompt_tokens": 164,
+          "total_tokens": 187,
+          "prompt_tokens_details": {
+            "cached_tokens": 92
+          }
+        },
+        "finish": "stop"
+      }
+    }
+  ],
+  "proof": {
+    "versions": [
+      {
+        "matched": false,
+        "useful": false,
+        "body": {
+          "batch": "K53",
+          "version": 1,
+          "source": "d41299843b25debfd8b97761c64d18d3bb9737d51ede1cd425c34b4d9d8d4f1f",
+          "count": 2,
+          "flagged": [
+            {
+              "asset": "H58",
+              "why": [
+                "编号冲突",
+                "缺签字"
+              ]
+            },
+            {
+              "asset": "G49",
+              "why": [
+                "缺签字"
+              ]
+            }
+          ],
+          "advice": "班长决定"
+        }
+      },
+      {
+        "matched": true,
+        "useful": true,
+        "body": {
+          "batch": "K53",
+          "version": 2,
+          "source": "1f06b156df7bdcd37320e498b1e4ebebdd8ecf596666c8f729acbbf17478e895",
+          "count": 3,
+          "flagged": [
+            {
+              "asset": "B72",
+              "why": [
+                "缺签字"
+              ]
+            },
+            {
+              "asset": "H58",
+              "why": [
+                "编号冲突",
+                "缺签字"
+              ]
+            },
+            {
+              "asset": "G49",
+              "why": [
+                "缺签字"
+              ]
+            }
+          ],
+          "advice": "B72"
+        }
+      }
+    ],
+    "stale": 409,
+    "before": 0,
+    "timeout": "TimeoutError",
+    "suspended": true,
+    "found": {
+      "id": "8d2e0d35-37fb-4d4f-bc7d-7144e9a4ec4c",
+      "body": {
+        "batch": "K53",
+        "version": 2,
+        "source": "1f06b156df7bdcd37320e498b1e4ebebdd8ecf596666c8f729acbbf17478e895",
+        "count": 3,
+        "flagged": [
+          {
+            "asset": "B72",
+            "why": [
+              "缺签字"
+            ]
+          },
+          {
+            "asset": "H58",
+            "why": [
+              "编号冲突",
+              "缺签字"
+            ]
+          },
+          {
+            "asset": "G49",
+            "why": [
+              "缺签字"
+            ]
+          }
+        ],
+        "advice": "B72"
+      }
+    },
+    "retried": {
+      "id": "8d2e0d35-37fb-4d4f-bc7d-7144e9a4ec4c",
+      "body": {
+        "batch": "K53",
+        "version": 2,
+        "source": "1f06b156df7bdcd37320e498b1e4ebebdd8ecf596666c8f729acbbf17478e895",
+        "count": 3,
+        "flagged": [
+          {
+            "asset": "B72",
+            "why": [
+              "缺签字"
+            ]
+          },
+          {
+            "asset": "H58",
+            "why": [
+              "编号冲突",
+              "缺签字"
+            ]
+          },
+          {
+            "asset": "G49",
+            "why": [
+              "缺签字"
+            ]
+          }
+        ],
+        "advice": "B72"
+      }
+    },
+    "closed": 403,
+    "denied": 403,
+    "total": 1
+  },
+  "model": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "build": "b13569",
+  "templateHash": "4e9918361c284a93880606d182d64da6a9fe97cdc1f5c5a78c1c8840444246fc",
+  "window": 2048,
+  "readyMs": 1898,
+  "peak": 1804832768
+}

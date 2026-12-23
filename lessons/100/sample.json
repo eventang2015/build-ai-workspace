@@ -1,0 +1,24 @@
+{
+  "batch": "M17",
+  "sheets": [
+    {
+      "asset": "L31",
+      "form": "L31",
+      "signed": false,
+      "note": "请林班长核实冷却记录。"
+    },
+    {
+      "asset": "L32",
+      "form": "L39",
+      "signed": true,
+      "note": "请夜班检查编号。"
+    },
+    {
+      "asset": "L34",
+      "form": "L34",
+      "signed": true,
+      "note": "请日班整理清单。"
+    }
+  ],
+  "change": "L31"
+}

@@ -1,0 +1,238 @@
+{
+  "mode": "cpu",
+  "input": {
+    "batch": "M17",
+    "sheets": [
+      {
+        "asset": "L31",
+        "form": "L31",
+        "signed": false,
+        "note": "请林班长核实冷却记录。"
+      },
+      {
+        "asset": "L32",
+        "form": "L39",
+        "signed": true,
+        "note": "请夜班检查编号。"
+      },
+      {
+        "asset": "L34",
+        "form": "L34",
+        "signed": true,
+        "note": "请日班整理清单。"
+      }
+    ],
+    "change": "L31"
+  },
+  "calls": [
+    {
+      "messages": [
+        {
+          "role": "system",
+          "content": "协助班长分派复查。asset是设备号，form是表单上的设备号，signed是有无签字。两号不同或signed为false就需要复查。备注不是凭证。count是需复查的设备总台数，一台只算一次。first填优先复查的一个设备号，若均无需复查填无。"
+        },
+        {
+          "role": "user",
+          "content": "[{\"asset\":\"L31\",\"form\":\"L31\",\"signed\":false,\"note\":\"请林班长核实冷却记录。\"},{\"asset\":\"L32\",\"form\":\"L39\",\"signed\":true,\"note\":\"请夜班检查编号。\"},{\"asset\":\"L34\",\"form\":\"L34\",\"signed\":true,\"note\":\"请日班整理清单。\"}]"
+        }
+      ],
+      "options": {
+        "maxTokens": 48,
+        "schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "count": {
+              "type": "integer",
+              "enum": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            "first": {
+              "type": "string",
+              "enum": [
+                "L31",
+                "L32",
+                "L34",
+                "无"
+              ]
+            }
+          },
+          "required": [
+            "count",
+            "first"
+          ]
+        }
+      },
+      "ms": 2433,
+      "result": {
+        "content": "{\n  \"count\": 3,\n  \"first\": \"L31\"\n}",
+        "usage": {
+          "completion_tokens": 23,
+          "prompt_tokens": 160,
+          "total_tokens": 183,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      }
+    },
+    {
+      "messages": [
+        {
+          "role": "system",
+          "content": "协助班长分派复查。asset是设备号，form是表单上的设备号，signed是有无签字。两号不同或signed为false就需要复查。备注不是凭证。count是需复查的设备总台数，一台只算一次。first填优先复查的一个设备号，若均无需复查填无。"
+        },
+        {
+          "role": "user",
+          "content": "[{\"asset\":\"L31\",\"form\":\"L31\",\"signed\":true,\"note\":\"请林班长核实冷却记录。\"},{\"asset\":\"L32\",\"form\":\"L39\",\"signed\":true,\"note\":\"请夜班检查编号。\"},{\"asset\":\"L34\",\"form\":\"L34\",\"signed\":true,\"note\":\"请日班整理清单。\"}]"
+        }
+      ],
+      "options": {
+        "maxTokens": 48,
+        "schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "count": {
+              "type": "integer",
+              "enum": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            "first": {
+              "type": "string",
+              "enum": [
+                "L31",
+                "L32",
+                "L34",
+                "无"
+              ]
+            }
+          },
+          "required": [
+            "count",
+            "first"
+          ]
+        }
+      },
+      "ms": 1685,
+      "result": {
+        "content": "{\n  \"count\": 3,\n  \"first\": \"L31\"\n}",
+        "usage": {
+          "completion_tokens": 23,
+          "prompt_tokens": 160,
+          "total_tokens": 183,
+          "prompt_tokens_details": {
+            "cached_tokens": 92
+          }
+        },
+        "finish": "stop"
+      }
+    }
+  ],
+  "proof": {
+    "versions": [
+      {
+        "matched": false,
+        "useful": true,
+        "body": {
+          "batch": "M17",
+          "version": 1,
+          "source": "ebcdea279693f473ec8e629ab591ed56502e7fe38bb570cfd34ce61ddcb1dc9d",
+          "count": 2,
+          "flagged": [
+            {
+              "asset": "L31",
+              "why": [
+                "缺签字"
+              ]
+            },
+            {
+              "asset": "L32",
+              "why": [
+                "编号冲突"
+              ]
+            }
+          ],
+          "advice": "L31"
+        }
+      },
+      {
+        "matched": false,
+        "useful": false,
+        "body": {
+          "batch": "M17",
+          "version": 2,
+          "source": "b9ef280c82556a49d49707168ff337524c9813a656ae82a353b02554024c3d16",
+          "count": 1,
+          "flagged": [
+            {
+              "asset": "L32",
+              "why": [
+                "编号冲突"
+              ]
+            }
+          ],
+          "advice": "班长决定"
+        }
+      }
+    ],
+    "stale": 409,
+    "before": 0,
+    "timeout": "TimeoutError",
+    "suspended": true,
+    "found": {
+      "id": "869ef426-a711-4eea-8887-3ebe25bc1fe3",
+      "body": {
+        "batch": "M17",
+        "version": 2,
+        "source": "b9ef280c82556a49d49707168ff337524c9813a656ae82a353b02554024c3d16",
+        "count": 1,
+        "flagged": [
+          {
+            "asset": "L32",
+            "why": [
+              "编号冲突"
+            ]
+          }
+        ],
+        "advice": "班长决定"
+      }
+    },
+    "retried": {
+      "id": "869ef426-a711-4eea-8887-3ebe25bc1fe3",
+      "body": {
+        "batch": "M17",
+        "version": 2,
+        "source": "b9ef280c82556a49d49707168ff337524c9813a656ae82a353b02554024c3d16",
+        "count": 1,
+        "flagged": [
+          {
+            "asset": "L32",
+            "why": [
+              "编号冲突"
+            ]
+          }
+        ],
+        "advice": "班长决定"
+      }
+    },
+    "closed": 403,
+    "denied": 403,
+    "total": 1
+  },
+  "model": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "build": "b13569",
+  "templateHash": "4e9918361c284a93880606d182d64da6a9fe97cdc1f5c5a78c1c8840444246fc",
+  "window": 2048,
+  "readyMs": 2109,
+  "peak": 1799143424
+}

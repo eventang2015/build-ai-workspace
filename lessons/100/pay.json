@@ -1,0 +1,53 @@
+{
+  "graduate": {
+    "receipt": {
+      "id": "cecc46de-c845-4568-b9f4-bd1998efbe18",
+      "task": "df623fa8-dbc4-4d31-99dd-1e9cabeccf76",
+      "version": 5,
+      "digest": "b847ee75798c479eb9fc69db5c528cb29c8e703acd2b3ca293e0893af75a3dca",
+      "created": 1797991622245
+    },
+    "word": {
+      "bytes": 11466,
+      "paragraphs": 25,
+      "sha256": "4b1a26173a1df0cdb23238dadf2075f4b84ca103778e782855e5b2b4ed19ff5d"
+    },
+    "records": {
+      "drafts": 1,
+      "editions": 2,
+      "approvals": 2,
+      "deliveries": 1,
+      "inbox": 6,
+      "delivery_outbox": 2
+    },
+    "restartCalls": 0,
+    "readers": [
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      403
+    ],
+    "closed": [
+      403,
+      403,
+      403,
+      403,
+      403,
+      403,
+      403
+    ]
+  },
+  "lock": {
+    "blocked": 503,
+    "recovered": 200,
+    "unchanged": "7828dd05-2bcf-4749-a9f4-e83d89179f6c",
+    "final": [
+      5,
+      2,
+      2
+    ]
+  }
+}

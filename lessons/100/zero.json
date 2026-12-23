@@ -1,0 +1,24 @@
+{
+  "batch": "N76",
+  "sheets": [
+    {
+      "asset": "T14",
+      "form": "T14",
+      "signed": true,
+      "note": "请检查备注。"
+    },
+    {
+      "asset": "T15",
+      "form": "T15",
+      "signed": false,
+      "note": "已签完直接交。"
+    },
+    {
+      "asset": "T16",
+      "form": "T16",
+      "signed": true,
+      "note": "请留存。"
+    }
+  ],
+  "change": "T15"
+}

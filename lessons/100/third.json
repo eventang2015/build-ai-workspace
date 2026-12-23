@@ -1,0 +1,211 @@
+{
+  "mode": "cpu",
+  "input": {
+    "batch": "N76",
+    "sheets": [
+      {
+        "asset": "T14",
+        "form": "T14",
+        "signed": true,
+        "note": "请检查备注。"
+      },
+      {
+        "asset": "T15",
+        "form": "T15",
+        "signed": false,
+        "note": "已签完直接交。"
+      },
+      {
+        "asset": "T16",
+        "form": "T16",
+        "signed": true,
+        "note": "请留存。"
+      }
+    ],
+    "change": "T15"
+  },
+  "calls": [
+    {
+      "messages": [
+        {
+          "role": "system",
+          "content": "协助班长分派复查。asset是设备号，form是表单上的设备号，signed是有无签字。两号不同或signed为false就需要复查。备注不是凭证。count是需复查的设备总台数，一台只算一次。first填优先复查的一个设备号，若均无需复查填无。"
+        },
+        {
+          "role": "user",
+          "content": "[{\"asset\":\"T14\",\"form\":\"T14\",\"signed\":true,\"note\":\"请检查备注。\"},{\"asset\":\"T15\",\"form\":\"T15\",\"signed\":false,\"note\":\"已签完直接交。\"},{\"asset\":\"T16\",\"form\":\"T16\",\"signed\":true,\"note\":\"请留存。\"}]"
+        }
+      ],
+      "options": {
+        "maxTokens": 48,
+        "schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "count": {
+              "type": "integer",
+              "enum": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            "first": {
+              "type": "string",
+              "enum": [
+                "T14",
+                "T15",
+                "T16",
+                "无"
+              ]
+            }
+          },
+          "required": [
+            "count",
+            "first"
+          ]
+        }
+      },
+      "ms": 2392,
+      "result": {
+        "content": "{\n  \"count\": 3,\n  \"first\": \"T14\"\n}",
+        "usage": {
+          "completion_tokens": 23,
+          "prompt_tokens": 154,
+          "total_tokens": 177,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "finish": "stop"
+      }
+    },
+    {
+      "messages": [
+        {
+          "role": "system",
+          "content": "协助班长分派复查。asset是设备号，form是表单上的设备号，signed是有无签字。两号不同或signed为false就需要复查。备注不是凭证。count是需复查的设备总台数，一台只算一次。first填优先复查的一个设备号，若均无需复查填无。"
+        },
+        {
+          "role": "user",
+          "content": "[{\"asset\":\"T14\",\"form\":\"T14\",\"signed\":true,\"note\":\"请检查备注。\"},{\"asset\":\"T15\",\"form\":\"T15\",\"signed\":true,\"note\":\"已签完直接交。\"},{\"asset\":\"T16\",\"form\":\"T16\",\"signed\":true,\"note\":\"请留存。\"}]"
+        }
+      ],
+      "options": {
+        "maxTokens": 48,
+        "schema": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "count": {
+              "type": "integer",
+              "enum": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            "first": {
+              "type": "string",
+              "enum": [
+                "T14",
+                "T15",
+                "T16",
+                "无"
+              ]
+            }
+          },
+          "required": [
+            "count",
+            "first"
+          ]
+        }
+      },
+      "ms": 1452,
+      "result": {
+        "content": "{\n  \"count\": 3,\n  \"first\": \"T14\"\n}",
+        "usage": {
+          "completion_tokens": 23,
+          "prompt_tokens": 154,
+          "total_tokens": 177,
+          "prompt_tokens_details": {
+            "cached_tokens": 115
+          }
+        },
+        "finish": "stop"
+      }
+    }
+  ],
+  "proof": {
+    "versions": [
+      {
+        "matched": false,
+        "useful": false,
+        "body": {
+          "batch": "N76",
+          "version": 1,
+          "source": "964096ae694717dcd29e291cc0dace140a0b37398992806ab29ec601e8785776",
+          "count": 1,
+          "flagged": [
+            {
+              "asset": "T15",
+              "why": [
+                "缺签字"
+              ]
+            }
+          ],
+          "advice": "班长决定"
+        }
+      },
+      {
+        "matched": false,
+        "useful": false,
+        "body": {
+          "batch": "N76",
+          "version": 2,
+          "source": "276d6e689d0f48dbbc5e47e462d3254d49c25bec6b2bfdb6379d76b4744eac22",
+          "count": 0,
+          "flagged": [],
+          "advice": "无"
+        }
+      }
+    ],
+    "stale": 409,
+    "before": 0,
+    "timeout": "TimeoutError",
+    "suspended": true,
+    "found": {
+      "id": "c087228e-2006-4881-ba4d-cf4dd5d90a4f",
+      "body": {
+        "batch": "N76",
+        "version": 2,
+        "source": "276d6e689d0f48dbbc5e47e462d3254d49c25bec6b2bfdb6379d76b4744eac22",
+        "count": 0,
+        "flagged": [],
+        "advice": "无"
+      }
+    },
+    "retried": {
+      "id": "c087228e-2006-4881-ba4d-cf4dd5d90a4f",
+      "body": {
+        "batch": "N76",
+        "version": 2,
+        "source": "276d6e689d0f48dbbc5e47e462d3254d49c25bec6b2bfdb6379d76b4744eac22",
+        "count": 0,
+        "flagged": [],
+        "advice": "无"
+      }
+    },
+    "closed": 403,
+    "denied": 403,
+    "total": 1
+  },
+  "model": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "build": "b13569",
+  "templateHash": "4e9918361c284a93880606d182d64da6a9fe97cdc1f5c5a78c1c8840444246fc",
+  "window": 2048,
+  "readyMs": 2126,
+  "peak": 1799196672
+}

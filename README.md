@@ -1,34 +1,77 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [099 验收工作台的五段周报交付](lessons/099/README.md)**
+这套课写给有编程经验、第一次做 AI 产品的开发者。用 16 篇、100 节正课，把三张工单上的命令行脚本做成能核对证据、审核和撤回周报的 PAY 工作台。默认用本机 CPU、Qwen、SQLite 和 sqlite-vec，无需独显或付费 API。
 
-同一任务从 v4/C51 到 v5/C52。用两个窗口制造冲突，补入上周 9 项，只改第三段，再复核、导出、分享、重启查单和撤回。
+**当前快照 · [100 独立产品交付与现场答辩](lessons/100/README.md)**
 
-在完整快照根目录使用 [Node 24](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 和 [031](lessons/031/README.md) 准备 CPU 模型或导入资源。工作台依赖、手动试用与浏览器复验见本课。
+用三批虚构单据复核设备交接，修改事实、制造超时、核对重试并撤权。工具与示例可独立运行。学员的自选作品和现场答辩单独验收。
 
-运行 `node qa/graduate.mjs`，完成一次五段周报的生成、风险调查、修订、复核、交付和撤回。遇到 409，请读最新版本和补数进度。 需要 18081 端口时，先退出自己启动的工作台。
+第一次来请先读 [000 导读](lessons/000/README.md)。各课用对应标签的完整 ZIP，旧课以当时的代码和运行说明为准。全系列的逐课结果与限制见[进度和下载](docs/progress.md)与[十二次阶段检查](docs/review.md)。
+
+本课示例使用 [Node 24](lessons/001/README.md#install)。从新目录执行。先按 [006](lessons/006/README.md) 准备 CPU 运行器和 Qwen 或导入已校验缓存。离线使用时保留回环，18081 端口留给本次脚本。
 
 ```sh
 npm ci
+node lessons/000/check.mjs
+node lessons/100/check.ts
+node --test test/defense.test.ts
+npm run models:prepare
+node qa/defense.mjs
+node lessons/100/check.ts lessons/100/sample.json .local/defense.json
+node qa/defense.mjs --alternate
+node lessons/100/check.ts lessons/100/alternate.json .local/alternate.json
+node qa/defense.mjs lessons/100/zero.json
+npm test
+```
+
+预期三次 DEFENSE PASS。遇到旧单 409 和接收端提交后的 TimeoutError，按原编号查询应只有一行。读写撤权后均应为 403。超时发生在写入前或查不到回执时不能算通过。换自己的匿名输入与复核条件见[现场任务卡](lessons/100/defense.md)。
+
+[PAY 五段周报](lessons/099/README.md)单独验收。准备好 [031 本地编码资源](lessons/031/README.md) 和 Edge 后运行以下命令。
+
+```sh
 npm ci --prefix workbench --registry=https://registry.npmjs.org --ignore-scripts
 npm ci --prefix encoder --ignore-scripts
-npm run models:prepare
+npm ci --prefix qa --ignore-scripts
 npm run encoder:prepare
-node lessons/000/check.mjs
-npm test
-npm run demo -- --model mock
-npm run pay -- --ticket PAY-103
-npm run brief -- --list
-npm run reports:check -- --fixed
-npm run team:check -- --fixed
-node --test workbench/identity.test.mjs workbench/telemetry.test.mjs workbench/publication-ports.test.mjs workbench/ticket-receiver.test.mjs
+node qa/graduate.mjs
+node qa/recovery.mjs
+node qa/access.mjs
+node qa/product.mjs
 npm run workspace
 ```
 
-在本机交互终端查看两家虚构企业的地址和临时口令。每次重启轮换口令，旧会话失效。不要转发终端输出。用 Ctrl+C 停止本次启动的服务。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/graduate.mjs`、`node qa/revoke.mjs`、`node qa/subscription.mjs`、`node qa/recovery.mjs`、`node qa/followup.mjs`、`node qa/outbox.mjs`、`node qa/rollout.mjs`、`node qa/access.mjs` 和 `node qa/product.mjs`。
+`qa/recovery.mjs` 最后会故意制造一次数据库锁冲突。看到 `database is locked` 后还须核对 `REFRESH PASS 503 200 5,2,2` 和 `RECOVERY PASS`。其他步骤的锁冲突应单独排查。
+
+在终端查看本次教学账号与口令，不要转发。按 Ctrl+C 停止本次工作台。完成示例仍需由另一人独立验收你的产品。
+
+## 从哪里开始
+
+第一次学习先读 [000 导读](lessons/000/README.md)，然后按顺序跟做。想先了解产品，可依次体验 001 的命令行、026 的只读助手、052 的团队试用和 099 的完整交付。每次用该课的完整 ZIP。不要对照旧讲义运行最新版命令。
+
+| 篇 | 入口与终点 | 你要亲手验证的变化 |
+|---:|---|---|
+| 01 | [001](lessons/001/README.md)–[006](lessons/006/README.md) | 从三张工单到本机 Qwen，区分规则、预测与生成 |
+| 02 | [007](lessons/007/README.md)–[012](lessons/012/README.md) | 拆开分词、向量、注意力与逐步生成 |
+| 03 | [013](lessons/013/README.md)–[018](lessons/018/README.md) | 复算原答、预算与拦截，启动自己的产品 |
+| 04 | [019](lessons/019/README.md)–[026](lessons/026/README.md) | 先手写工具循环，再对照框架，从浏览器查到同一张教学工单 |
+| 05 | [027](lessons/027/README.md)–[035](lessons/035/README.md) | 找回能支持结论的原句，评估检索与重排 |
+| 06 | [036](lessons/036/README.md)–[041](lessons/041/README.md) | 检查写入、撤销与遗忘后实际送给模型的内容 |
+| 07 | [042](lessons/042/README.md)–[045](lessons/045/README.md) | 重算首次完成、证据快照和覆盖率 |
+| 08 | [046](lessons/046/README.md)–[052](lessons/052/README.md) | 在工作台选资料、生成、导出 Word 并交给六个人 |
+| 09 | [053](lessons/053/README.md)–[057](lessons/057/README.md) | 局部修改保留人工文字，冲突时重新复核 |
+| 10 | [058](lessons/058/README.md)–[064](lessons/064/README.md) | 恢复调查与审批，对照固定流程、单 Agent 和多 Agent |
+| 11 | [065](lessons/065/README.md)–[070](lessons/070/README.md) | 用不同账号检查撤权、旧链接与派生内容 |
+| 12 | [071](lessons/071/README.md)–[077](lessons/077/README.md) | 让执行者停止、接管与重投，检查重复副作用 |
+| 13 | [078](lessons/078/README.md)–[081](lessons/081/README.md) | 订阅、审批后创建工单、发布与撤回 |
+| 14 | [082](lessons/082/README.md)–[087](lessons/087/README.md) | 从错误追到证据和模型配置，复算少数类漏报 |
+| 15 | [088](lessons/088/README.md)–[095](lessons/095/README.md) | 在独立 CPU 环境训练小模型，评估、装卸与回滚 |
+| 16 | [096](lessons/096/README.md)–[100](lessons/100/README.md) | 恢复带数据的旧版，验收 PAY，换领域独立答辩 |
+
+自 [018 立项](lessons/018/project.md) 起持续积累同一作品的失败样本、决策、测试和运行记录，最后交给[独立复核人](lessons/100/defense.md)。
 
 ## 选课与下载
 
+- [100 独立产品交付与现场答辩](lessons/100/README.md)
 - [099 验收工作台的五段周报交付](lessons/099/README.md)
 - [098 容量、成本与故障恢复演练](lessons/098/README.md)
 - [097 从干净环境部署并恢复工作台](lessons/097/README.md)
@@ -129,10 +172,4 @@ npm run workspace
 - [002 规则、机器学习和生成模型各能做什么](lessons/002/README.md)
 - [001 三张工单与第一份 AI 周报](lessons/001/README.md)
 - [000 导读](lessons/000/README.md) · [样本](lessons/000/pay.json) · [进度与已复验下载](docs/progress.md)
-- 在 [GitHub Tags](https://github.com/eventang2015/build-ai-workspace/tags) 找 `lesson-NNN`，选 ZIP 获得该课完整项目。只拷讲义文件夹会丢失共用代码。`main` 随写作推进，重现实验请选对应标签。
-
-## 学习路线（规划）
-
-先跑通 001–006 的本机命令行周报，再学模型如何生成文字、怎样核对证据。018 开始自选项目。026 做出只读助手，045 能核算业务口径，052 用浏览器交付周报。接着加入多人协作、权限和任务恢复，测量错误并尝试调优。099 验 PAY 工作台，100 由他人在陌生数据上验你的独立作品。
-
-默认逐课引入 TypeScript、本地 Qwen、SQLite 和 sqlite-vec。核心路径面向普通 CPU，无需独显或付费接口。实际能力见各课记录。
+- 在 [GitHub Tags](https://github.com/eventang2015/build-ai-workspace/tags) 找 `lesson-NNN`，选 ZIP 获得该课完整项目。只拷讲义文件夹会丢失共用代码。重现实验请选对应标签。
