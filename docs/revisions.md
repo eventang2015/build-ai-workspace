@@ -276,4 +276,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 用 `node lessons/033/missing.mjs` 给同一组候选做减法，再把故障定位到召回、重排或证据检查。
 
-[讲义](../lessons/033/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/d36333797f04b26dad5cc70bbf36f509e32abca5)　`d36333797f04b26dad5cc70bbf36f509e32abca5`。本地独立归档通过。BGE 重建候选，单删约定后仍有有效编号命中、历史约定可读，可用答案降到零，规则与原记录复算回归。 下载待复验 lesson-033-fix1
+[讲义](../lessons/033/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/d36333797f04b26dad5cc70bbf36f509e32abca5)　`d36333797f04b26dad5cc70bbf36f509e32abca5`。本地独立归档通过。BGE 重建候选，单删约定后仍有有效编号命中、历史约定可读，可用答案降到零，规则与原记录复算回归。 GitHub ZIP 复验通过，314 个文件与本地归档逐一相同。主线提交 `4c7f51546e06109afbbbc231fb0808ffdb600349`。
+
+## [lesson-034-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-034-fix1.zip)　两种平均召回率各替谁计分
+
+先按问题、再按应找到的片段手算。运行 `node lessons/034/average.mjs` 对照，单列无依据题。
+
+[讲义](../lessons/034/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/82e36ed61f2c4c8e7d88771fce96a5f026060a89)　`82e36ed61f2c4c8e7d88771fce96a5f026060a89`。本地独立归档通过。两题的平均召回分别为 2/3 和 1/2，空标注不参与两种计算。保留四法的原答与程序复算。 下载待复验 lesson-034-fix1

@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 033 课](../lessons/033/README.md) · 拿走一行后，第一名还能回答吗 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-033-fix1.zip)
+本次更新　[第 034 课](../lessons/034/README.md) · 两种平均召回率各替谁计分 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-034-fix1.zip)
 
 ## 原始版本历史
 
