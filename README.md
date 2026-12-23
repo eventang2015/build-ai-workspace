@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-048-fix1`**　[本课讲义](lessons/048/README.md)。`node lessons/048/compare.ts` 在同一份隔离样本上比较 035 与 048，分别核单选、双选和空选择。 原版 `lesson-048` 保留。以下原课记录按当时版本阅读。
+
 **当前快照 · [048 从只读页面到可以选资料的 React 工作台](lessons/048/README.md)**
 
 选择教学成员林，上传 [release.md](lessons/048/release.md)，只勾选这一份，生成周报并重开私稿。只用虚构资料。
