@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-085-fix1`**　[本课讲义](lessons/085/README.md)。在看结果前冻结代价，用 `node lessons/085/loss.mjs` 对调两个错误的严重度，再检查全组。 [初版提交](https://github.com/eventang2015/build-ai-workspace/commit/106ca879651619244213d130d10db65c6fd7736e)。原课记录按当时版本阅读，最新包请从[选课页](https://github.com/eventang2015/build-ai-workspace#选课与下载)获取。
+
 **当前快照 · [085 提示词工程进阶与版本回归](lessons/085/README.md)**
 
 用六道开发题比较增加约束和更换示例。逐项复算哪些错误修好了，哪些留了下来，又新增了什么，再实际回退旧版。
