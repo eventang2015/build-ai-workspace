@@ -516,4 +516,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 对两条路径运行 `node lessons/077/stop.mjs`，移除可查条件后写出移交单，追加个人记录 077。
 
-[讲义](../lessons/077/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/bd65336c68c245b11ed05efe17e8075173f1520a)　`bd65336c68c245b11ed05efe17e8075173f1520a`。本地独立归档通过。两种实现均匹配本库原回执，撤回后 403。只在决策练习中模拟不可查，未请求外部服务。 下载待复验 lesson-077-fix1
+[讲义](../lessons/077/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/bd65336c68c245b11ed05efe17e8075173f1520a)　`bd65336c68c245b11ed05efe17e8075173f1520a`。本地独立归档通过。两种实现均匹配本库原回执，撤回后 403。只在决策练习中模拟不可查，未请求外部服务。 GitHub ZIP 复验通过，734 个文件与本地归档逐一相同。主线提交 `c1998b4e70a994080d26afe669091650985da103`。
+
+## [lesson-078-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-078-fix1.zip)　画出分页工具缺少的身份映射
+
+运行 `node lessons/078/scope.mjs` 核对三种拒绝，设计跨成员验收。
+
+[讲义](../lessons/078/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/4cd447d66ab70325820e9a1d8b4e0e1b376d6400)　`4cd447d66ab70325820e9a1d8b4e0e1b376d6400`。本地独立归档通过。跨项目 denied、受限编号 empty、无效服务凭据 403 且未取页。未验证真实企业成员与服务身份映射。 下载待复验 lesson-078-fix1

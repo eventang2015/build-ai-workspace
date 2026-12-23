@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 077 课](../lessons/077/README.md) · 丢响应又无法查询，何时交接 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-077-fix1.zip)
+本次更新　[第 078 课](../lessons/078/README.md) · 画出分页工具缺少的身份映射 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-078-fix1.zip)
 
 ## 原始版本历史
 
