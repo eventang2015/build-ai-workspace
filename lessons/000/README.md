@@ -21,7 +21,15 @@
 会读数组、函数、JSON（用文本表示对象和数组的数据格式）即可跟做。后面会用到 HTTP 请求与测试。Git 的标签给某次提交取固定名字，下载标签 ZIP 就能在没有 Git 的机器上运行那一版。
 
 1. 先执行 `node -v`，应为 v24.x。缺少时从 [Node.js 24.21.0 发行目录](https://nodejs.org/dist/v24.21.0/) 选择对应平台包，保留随包 LICENSE。Windows x64 可下载 `node-v24.21.0-win-x64.zip`，用 PowerShell 执行 `Get-FileHash .\node-v24.21.0-win-x64.zip -Algorithm SHA256`，逐位对照同目录 `SHASUMS256.txt` 的同名行。校验通过后可复制到离线机解压，把含 node.exe 的目录临时加入当前终端 PATH。无需安装后台服务。
-2. 打开完整课程 ZIP 的解压目录，能同时看到根 README 和 lessons。执行下面的命令。没有网络请求，没有模型缓存或数据库。
+2. 从[按课号下载表](https://github.com/eventang2015/build-ai-workspace#选课与下载)选 000，只解压这一个完整 ZIP。进入能同时看到 README.md 和 lessons 的目录。全程不需要 Git。下面的命令没有网络请求，不使用模型或数据库。
+
+### 先用 30 秒认清手里的版本
+
+把终端和文件管理器并排放好。先不执行命令，回答三个问题。
+
+1. 在根 README 开头看“当前快照”和修订标签。**这份包是哪一课？** 如果在别的课也找到了 lessons/000，能凭这个子目录判断快照版本吗？
+2. 假设你已经进入 lessons/000，再从那里执行下面的命令，Node 会去找哪条路径？在 PowerShell 用 `Get-Location` 打印位置，用 `Test-Path ./lessons/000/check.mjs` 验证，回到返回 True 的根目录。
+3. 写三行实验记录，每行留出“我改了什么、预计结果、真实退出码、证据原文”。第一次不改，第二次在副本里故意破坏一个反例，第三次还原。现在先完成第一行。
 
 ```sh
 node lessons/000/check.mjs
@@ -53,6 +61,8 @@ const done = tickets.filter(t => t.status === '已完成').map(t => t.id)
 断言是把期望写成可执行条件。`assert.equal(3, 2)` 会抛错。外层 `assert.throws` 专门检查这次失败是否按预期发生，连哪个数字错了也检查。内层拒绝答案，外层测试通过。人先给出两个已完成编号，避免筛选条件写反后程序仍给自己打满分。
 
 **亲手破坏一次。** 在副本中只把 `() => checkCount(3)` 改成 `() => checkCount(2)`。现在没有异常可捕获，应看到 `Missing expected exception`，退出码 1。恢复后再跑。若出现 `编号重复` 或 `未知状态`，检查输入。若出现 `ERR_MODULE_NOT_FOUND` 或找不到入口，先查当前目录和文件名。JSON 解析失败时检查双引号和末尾逗号。
+
+**交接给同伴**　只给对方课号、相对路径、改动的一行和三次退出码。对方能从自己的下载包复现这次失败吗？如果他只把控制台前两行发回来，哪一项证据还不够？[核对记录](answer.md)
 
 ## 下一课读代码用的 TypeScript 速查
 

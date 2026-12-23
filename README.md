@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-022-fix1`**　[本课讲义](lessons/022/README.md)。先运行 `node lessons/022/pair.mjs`，配对一次只读调用，再比较停 HTTP 和停 MCP 后的记录。 原版 `lesson-022` 保留。以下原课记录按当时版本阅读。
+
 **当前快照 · [022 让 Agent 通过 MCP 发现工具](lessons/022/README.md)**
 
 用真实标准输入输出连接工具子进程，从工单 HTTP 接口查询 PAY-103，再做两次断连检查。
