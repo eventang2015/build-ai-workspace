@@ -167,7 +167,7 @@ npm run workspace
 | 087 | [为风险分类建立微调前基线](lessons/087/README.md) | [下载 087 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-087-fix1.zip) |
 | 088 | [从 TypeScript 数组到 Python 张量](lessons/088/README.md) | [下载 088 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-088-fix1.zip) |
 | 089 | [用一个小分类器跑通训练循环](lessons/089/README.md) | [下载 089 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-089-fix1.zip) |
-| 090 | [按业务事件切分数据并防止泄漏](lessons/090/README.md) | [下载 090 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-090.zip) |
+| 090 | [按业务事件切分数据并防止泄漏](lessons/090/README.md) | [下载 090 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-090-fix1.zip) |
 | 091 | [监督微调的输入与训练目标](lessons/091/README.md) | [下载 091 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-091-fix1.zip) |
 | 092 | [用 LoRA 完成参数高效微调](lessons/092/README.md) | [下载 092 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-092-fix1.zip) |
 | 093 | [保存和装卸模型适配器](lessons/093/README.md) | [下载 093 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-093.zip) |

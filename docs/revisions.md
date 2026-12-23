@@ -630,4 +630,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 给 DEV-045 同时填混淆矩阵与 082 证据栏，运行 `node lessons/087/price.mjs`，再换损失比。
 
-[讲义](../lessons/087/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/413907b0b3b6612206821d5398091278dfc98106)　`413907b0b3b6612206821d5398091278dfc98106`。本地独立归档通过。全量与缺证口径分开复算，按三种漏报代价排序。个人记录承接 081 至 095。 下载待复验 lesson-087-fix1
+[讲义](../lessons/087/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/413907b0b3b6612206821d5398091278dfc98106)　`413907b0b3b6612206821d5398091278dfc98106`。本地独立归档通过。全量与缺证口径分开复算，按三种漏报代价排序。个人记录承接 081 至 095。 GitHub ZIP 复验通过，838 个文件与本地归档逐一相同。主线提交 `7079a743d60428ecb94667e571a68cad2bd77b54`。
+
+## [lesson-090-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-090-fix1.zip)　换号改写还能被拦住吗
+
+运行 `python -m lessons.090.alias` 比较同号、换号近似、换号转述三种分组。
+
+[讲义](../lessons/090/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/b7d446a89d2abff7406e7b0baa3c610941d00b75)　`b7d446a89d2abff7406e7b0baa3c610941d00b75`。本地独立归档通过。同号跨组与规范化近重复均被拦截。换号转述漏检，仍需上游关联复查。未改变原清单。 下载待复验 lesson-090-fix1

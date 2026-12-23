@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 087 课](../lessons/087/README.md) · 判对的高风险是否有依据 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-087-fix1.zip)
+本次更新　[第 090 课](../lessons/090/README.md) · 换号改写还能被拦住吗 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-090-fix1.zip)
 
 ## 原始版本历史
 
