@@ -86,7 +86,7 @@ npm run workspace
 | 006 | [让同一份脚本连接本地推理服务](lessons/006/README.md) | [下载 006 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-006-fix1.zip) |
 | 007 | [一个工单编号会占多少 Token](lessons/007/README.md) | [下载 007 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-007-fix1.zip) |
 | 008 | [从编号查表到向量相似度](lessons/008/README.md) | [下载 008 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-008-fix1.zip) |
-| 009 | [把分数变成权重与加权结果](lessons/009/README.md) | [下载 009 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-009.zip) |
+| 009 | [把分数变成权重与加权结果](lessons/009/README.md) | [下载 009 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-009-fix1.zip) |
 | 010 | [Transformer 怎样读取前文](lessons/010/README.md) | [下载 010 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-010-fix1.zip) |
 | 011 | [同一问题为什么会有不同答案](lessons/011/README.md) | [下载 011 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-011.zip) |
 | 012 | [答案很流畅，事实从哪里来](lessons/012/README.md) | [下载 012 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-012.zip) |

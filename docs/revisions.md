@@ -144,4 +144,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `node lessons/008/swap.ts`。用单侧交换作反例，区分向量的相对方向和人赋予坐标的含义。
 
-[讲义](../lessons/008/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/6c899f47a641b980dbf37b9f3bebf2952a4cd9a8)　`6c899f47a641b980dbf37b9f3bebf2952a4cd9a8`。本地独立归档通过。核对客户例题的点积与余弦，双侧换列排名不变，单侧换列反转。原有向量与分词回归通过。 下载待复验 lesson-008-fix1
+[讲义](../lessons/008/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/6c899f47a641b980dbf37b9f3bebf2952a4cd9a8)　`6c899f47a641b980dbf37b9f3bebf2952a4cd9a8`。本地独立归档通过。核对客户例题的点积与余弦，双侧换列排名不变，单侧换列反转。原有向量与分词回归通过。 GitHub ZIP 复验通过，68 个文件与本地归档逐一相同。主线提交 `36f4d309ac619288d084a9f120349d752006a6a7`。
+
+## [lesson-009-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-009-fix1.zip)　交换两个值，分清分数和被取回的信息
+
+运行 `node lessons/009/exchange.ts`，固定分数再交换值，最后把分数和值成对重排。
+
+[讲义](../lessons/009/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/b02ab346fea9215c4b4fdaae3d83b1261b126c41)　`b02ab346fea9215c4b4fdaae3d83b1261b126c41`。本地独立归档通过。复核不变的权重、改变的向量与成对重排结果，另验原有屏蔽和向量实验。 下载待复验 lesson-009-fix1
