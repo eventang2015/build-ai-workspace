@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 003 课](../lessons/003/README.md) · 先封存再评分，改阈值另给两张单 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-003-fix1.zip)
+本次更新　[第 004 课](../lessons/004/README.md) · 比较错单数和平方损失对小扰动的反应 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-004-fix1.zip)
 
 ## 原始版本历史
 

@@ -114,4 +114,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 从 `node lessons/003/lock.ts first` 开始，先对四单封存预测，调参后另用两单比较。两轮分开报告。
 
-[讲义](../lessons/003/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/f439380f68fc83311b5a855b786c21eb78322992)　`f439380f68fc83311b5a855b786c21eb78322992`。本地独立归档通过。实测两轮封存、评分、重复写入拒绝和旧实验去除完成日期前后的一致性。 下载待复验 lesson-003-fix1
+[讲义](../lessons/003/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/f439380f68fc83311b5a855b786c21eb78322992)　`f439380f68fc83311b5a855b786c21eb78322992`。本地独立归档通过。实测两轮封存、评分、重复写入拒绝和旧实验去除完成日期前后的一致性。 GitHub ZIP 复验通过，34 个文件与本地归档逐一相同。主线提交 `fe207a0e524dbce20de66d0aff304f2edb25e6b4`。
+
+## [lesson-004-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-004-fix1.zip)　比较错单数和平方损失对小扰动的反应
+
+运行 `node lessons/004/contrast.ts`，用同一组权重同时观察两种指标，解释哪一种能指导下一步。
+
+[讲义](../lessons/004/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/7258e672c47b71604ae76667b2089911219d3e5d)　`7258e672c47b71604ae76667b2089911219d3e5d`。本地独立归档通过。三点损失与错批数、容差边界和原有训练验证曲线复测通过。 下载待复验 lesson-004-fix1
