@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 000 课](../lessons/000/README.md) · 把第一条命令变成一次可以复现的自测 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-000-fix1.zip)
+本次更新　[第 002 课](../lessons/002/README.md) · 让模板和本机模型解释同一个判断 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-002-fix1.zip)
 
 ## 原始版本历史
 

@@ -102,4 +102,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 先认准当前快照和运行根目录。仅需 Node 24，试着使正反测试从成功变为失败，再恢复。
 
-[讲义](../lessons/000/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/202baeb2fe76bb3d90b2ffb07cd12eeef8b2f73c)　`202baeb2fe76bb3d90b2ffb07cd12eeef8b2f73c`。本地独立归档通过。新目录无依赖运行成功。只在临时副本改动反例，实际退出码依次为 0、1、0。 下载待复验 lesson-000-fix1
+[讲义](../lessons/000/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/202baeb2fe76bb3d90b2ffb07cd12eeef8b2f73c)　`202baeb2fe76bb3d90b2ffb07cd12eeef8b2f73c`。本地独立归档通过。新目录无依赖运行成功。只在临时副本改动反例，实际退出码依次为 0、1、0。 GitHub ZIP 复验通过，9 个文件与本地归档逐一相同。主线提交 `386277cc7d74a5385b4bd4d8ddafde34c49bbaf4`。
+
+## [lesson-002-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-002-fix1.zip)　让模板和本机模型解释同一个判断
+
+先跑 `node lessons/002/explain.ts` 观察固定句子和错例。按 006 准备本机服务后加 --qwen，比对生成候选与程序采用的正文。
+
+[讲义](../lessons/002/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/c2ae01748ea805661c61dabddd1a759bb79d3896)　`c2ae01748ea805661c61dabddd1a759bb79d3896`。本地独立归档通过。三张卡、截止边界和拒绝路径通过。借用本机 CPU 服务分别运行模板、故意越界的候选与实际 Qwen 生成，后两者均不改变事实判断。 下载待复验 lesson-002-fix1
