@@ -19,9 +19,35 @@ $env:PYTHONUTF8 = '1'
 $env:PYTHONDONTWRITEBYTECODE = '1'
 $py = (Resolve-Path .local/learn/Scripts/python.exe).Path
 node lessons/088/array.ts
+& $py -m lessons.088.lists
+```
+
+### 先只写普通列表
+
+第一次读 Python，先打开 [lists.py](lists.py)。`& $py` 是 PowerShell 调用指定解释器，`-m` 从当前课件根目录寻找模块。`lessons.088.lists` 对应 lessons/088/lists.py。看到找不到 lessons 时，先确认当前层能看见 training 和 lessons 两个目录。
+
+先读 read_rows。Python 的 `for row in rows:` 靠缩进确定循环体，`row["ids"]` 取字典中的数组。`[0] * 3` 得到三个零，两个列表用加号拼接。读到 `pad` 时遮住下半屏，先补两行循环，再比较输出。
+
+```python
+width = max(len(row) for row in rows)
+padded = []
+for row in rows:
+    padded.append(row + [0] * (width - len(row)))
+```
+
+请在纸上填两行 `[4,2]`、`[8,2,6]`。右补后第一行应为 `[4,2,0]`。依次问每个位置是不是非零，再数真值。按行得到 [2,3]，按列得到 [2,2,1]。前者告诉你每条长度，后者表示每个位置还剩几条样本。试把两行顺序对调，预测哪组计数会换位。最后在 DEV 两行中找出第一处只有一条样本有效的位置。
+
+### 再对照张量
+
+在 PowerShell 继续执行。第一行会重算列表，才导入 PyTorch。包括补齐的零在内，每个元素都必须吻合。先猜维度再运行，尤其注意求和时**指定的轴会被消去**。
+
+```powershell
+& $py -m lessons.088.lists --compare
 & $py -m training.batch
 & $py -m unittest discover -s lessons/088 -v
 ```
+
+维度从 0 开始数。对 [2,15] 沿 dim=0 求和，把两行同列的数相加，留下 [15]，前七列为 2，后八列为 1。沿 dim=1 求和则留下 [2]，值为 7 和 15。两次计数加总都为 22，所以只核对总数无法发现轴写反了。可把 lists.py 中核对行长度的 dim=1 暂改成 0，确认“每行有效长度不符”，再复原。
 
 沿 [batch.py](../../training/batch.py) 读。`first_two` 用字典的 setdefault 保留已有编号。`assemble` 把每条 Python 列表转成 PyTorch 张量。张量可以视为有形状、元素类型和所在设备的多维数据。每一维的长度组成形状。这里每个输入先是一维，分别有 7 和 15 个元素。打印的 `before [[7], [15]]` 把两行原始形状分别列出。`torch.long` 是 64 位整数，适合存编号。编号 20 没有比编号 2 大十倍的语义。
 
@@ -106,6 +132,10 @@ Windows x64、i5-10400、32 GB、Node 24.21.0。使用 llama.cpp b13569 和 Qwen
 
 **排错**　找不到 torch 先检查 `$py` 是否指向本课的独立环境。若得到 15 行 2 列，先核对 batch_first，再检查沿哪一维求和。有效对数算成 21 时，逐位检查短行最后一个真实字符是否被要求预测填充。
 
-**个人项目**　取两条长度为 3 和 5 的虚构记录。画出右填充、有效掩码、移位目标。试一次把首行中间的词改成填充，说明程序应拒绝哪一种输入。[参考答案](answer.md)
+## 从自己的错误记录做一批输入
+
+从[同一项目](../../docs/portfolio.md)的 087 基线挑两条长度不同、可以公开的虚构文本。其中一条保留上次误判的关键线索。自己选编号规则并写下最长行、每条有效长度和预计目标数。把两行正整数列表写入 .local/my-ids.json，保留 0 给填充。运行 `& $py -m lessons.088.lists --compare .local/my-ids.json` 后，逐列圈出第一处人数减少的位置。用一处误填的 0 验证程序会拒绝，然后换回原始值。
+
+保存原题号、编号表、列表和张量对照、一次失败记录。若你缩短批次长度，哪条决定分类的线索会丢失？在进入下一课更新参数前先回答。产品即使不打算训练，也可以用这组输入检查截断风险。[独立短例](answer.md)
 
 下一课用有效的编号做一次真实更新，打印梯度，与学习率为零的结果对照。

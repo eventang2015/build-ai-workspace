@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-098-fix1`**　[本课讲义](lessons/098/README.md)。运行 `node lessons/098/direct.mjs`，把 12 项正常查询按相同键、负载与交付结果配对。 [初版提交](https://github.com/eventang2015/build-ai-workspace/commit/b56895973202ddfaf8797d3233aeb221ed9bf741)。原课记录按当时版本阅读，最新包请从[选课页](https://github.com/eventang2015/build-ai-workspace#选课与下载)获取。
+
 **当前快照 · [098 容量、成本与故障恢复演练](lessons/098/README.md)**
 
 在单槽 CPU 上按 1、2、4 个任务分组提交，测量排队和首字。让一次流读取超时，再让执行者写入后退出，按唯一回执复算消耗。
