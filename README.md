@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-088-fix1`**　[本课讲义](lessons/088/README.md)。先运行 `& $py -m lessons.088.lists`，预测两个方向的计数，再加 --compare 验证。支持传入自选项目的两行编号。 原版 `lesson-088` 保留。以下原课记录按当时版本阅读。
+
 **当前快照 · [088 从 TypeScript 数组到 Python 张量](lessons/088/README.md)**
 
 从两张长短不同的交接单开始，在 TypeScript 与 Python 中逐字对号。给短行补齐空位，再用掩码标出可以计分的下一词。
