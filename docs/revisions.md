@@ -570,4 +570,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 先提出两个可能被推翻的解释，再反转运行顺序并加一个工具。
 
-[讲义](../lessons/025/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/ff55f56df0e46a29554b3b3aa5052f9a1dbc7aa9)　`ff55f56df0e46a29554b3b3aa5052f9a1dbc7aa9`。本地独立归档通过。对照两种写法的代价。 对照随课与本机运行记录，分开热身、固定输入和实际推理，检查正式四对的次序、差值与均值。 下载待复验 lesson-025-fix2
+[讲义](../lessons/025/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/ff55f56df0e46a29554b3b3aa5052f9a1dbc7aa9)　`ff55f56df0e46a29554b3b3aa5052f9a1dbc7aa9`。本地独立归档通过。对照两种写法的代价。 对照随课与本机运行记录，分开热身、固定输入和实际推理，检查正式四对的次序、差值与均值。 GitHub ZIP 复验通过，224 个文件与本地归档逐一相同。主线提交 `154095b6c191bfa6cad755fe086c4aec1c6cce25`。
+
+## [lesson-026-fix2](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-026-fix2.zip)　让命令行和网页查同一张单
+
+先运行 `npm run pay -- --ticket PAY-103`。跟进同一个 runTask，看页面为何选用固定流程。
+
+[讲义](../lessons/026/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/2d872ebd45088246f9aa79d2102009c5eeb5f99c)　`2d872ebd45088246f9aa79d2102009c5eeb5f99c`。本地独立归档通过。命令行与页面核对 PAY-103。 本机 Qwen 命令行与 Edge 复验来源、切换及断连后的旧稿清空。档案顺序和错误归档拒绝测试通过。首次真人操作待验。 下载待复验 lesson-026-fix2

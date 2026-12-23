@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 025 课](../lessons/025/README.md) · 要不要把原来的循环换掉 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-025-fix2.zip)
+本次更新　[第 026 课](../lessons/026/README.md) · 让命令行和网页查同一张单 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-026-fix2.zip)
 
 ## 原始版本历史
 
