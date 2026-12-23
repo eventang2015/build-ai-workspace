@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-049-fix1`**　[本课讲义](lessons/049/README.md)。运行 `node lessons/049/twice.mjs` 逐段喂字节，分清词元、网络分块、SSE 事件与业务状态。 原版 `lesson-049` 保留。以下原课记录按当时版本阅读。
+
 **当前快照 · [049 用 SSE 观察周报生成并处理断线取消](lessons/049/README.md)**
 
 选择林和 retention.md，在生成过程中断开进度再连接，另做一次关页与一次取消，核对私稿数。

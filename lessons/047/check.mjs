@@ -11,7 +11,7 @@ import { fixed } from '../046/sample.mjs'
 import { startTeam } from '../../workbench/team.mjs'
 
 mkdirSync('.local',{recursive:true})
-async function check(engine) {
+async function check(engine,concurrency=8) {
   const path=join(mkdtempSync('.local/replay-'),'team.sqlite')
   const calls=[]
   const measured={mode:engine.mode,invoke:async(messages,options)=>{
@@ -46,7 +46,7 @@ async function check(engine) {
     assert.equal((await post(g)).status,403)
     assert.equal((await post(b,{...input,user:'林'})).status,400)
     assert.equal(calls.length,0)
-    const batch=await Promise.all(Array.from({length:8},()=>post()))
+    const batch=await Promise.all(Array.from({length:concurrency},()=>post()))
     for(const r of batch) assert.equal(r.status,201,JSON.stringify(r.data))
     const ids=new Set(batch.map(r=>r.data.id))
     assert.equal(ids.size,1)
@@ -82,8 +82,11 @@ async function check(engine) {
 }
 
 const args=process.argv.slice(2)
-if(args.length && args.join(' ')!=='--fixed') throw Error('仅支持 --fixed')
-const contract=await check(fixed)
+if (args.length && (args[0]!=='--fixed' || args.length>2 ||
+    (args.length===2 && !/^(?:[1-9]|1[0-6])$/.test(args[1])))) {
+  throw Error('可用 --fixed 或 --fixed 1 到 16 的整数')
+}
+const contract=await check(fixed,args.length===2?Number(args[1]):8)
 if(!args.length) {
   const card=selectModel()
   await withModel(card,async(readyMs,pid)=>{
