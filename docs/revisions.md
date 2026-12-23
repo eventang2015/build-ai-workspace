@@ -156,4 +156,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 先运行 `node lessons/011/frames.mjs`，把保存的原答重新分段，再拿本机实测记录重做。
 
-[讲义](../lessons/011/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/25ab5e1a066acfab36d578d20260820b48d86eb1)　`25ab5e1a066acfab36d578d20260820b48d86eb1`。本地独立归档通过。真实生成四次。以随课和本次记录分别重组同一句，覆盖分段变化、截断标识和末尾信息缺失。 下载待复验 lesson-011-fix1
+[讲义](../lessons/011/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/25ab5e1a066acfab36d578d20260820b48d86eb1)　`25ab5e1a066acfab36d578d20260820b48d86eb1`。本地独立归档通过。真实生成四次。以随课和本次记录分别重组同一句，覆盖分段变化、截断标识和末尾信息缺失。 GitHub ZIP 复验通过，85 个文件与本地归档逐一相同。主线提交 `320a7358612423bc216958dac3f438afe73e1922`。
+
+## [lesson-012-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-012-fix1.zip)　把同义表达和无依据的因果判断分开复核
+
+运行 `node lessons/012/phrases.ts`，先看相同的拒绝结果，再逐句说明缺的是格式还是依据。
+
+[讲义](../lessons/012/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/924196d29b226f18c27569a2a50785a2ff4313ef)　`924196d29b226f18c27569a2a50785a2ff4313ef`。本地独立归档通过。本机四题回归及 D、R 三句注入对照通过。程序只检查封闭短语，语义判断另做。 下载待复验 lesson-012-fix1

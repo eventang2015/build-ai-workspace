@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 011 课](../lessons/011/README.md) · 把服务结束信号与收到的片段数分开 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-011-fix1.zip)
+本次更新　[第 012 课](../lessons/012/README.md) · 把同义表达和无依据的因果判断分开复核 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-012-fix1.zip)
 
 ## 原始版本历史
 
