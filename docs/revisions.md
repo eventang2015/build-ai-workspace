@@ -582,4 +582,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 保留上课的私稿，手选一句原文补进输入，从查询的边界推到 RAG。
 
-[讲义](../lessons/027/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/d6918fbdab213f82417a0fc0b2741fdaa8459e70)　`d6918fbdab213f82417a0fc0b2741fdaa8459e70`。本地独立归档通过。工单详情不含交样责任。M1 能支持承诺，M2 与无依据不能。 原有三组本机推理及命令行通过。新增 M3 用本机 Qwen 推理，另以部分答案反例核实当前整句匹配边界。 下载待复验 lesson-027-fix2
+[讲义](../lessons/027/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/d6918fbdab213f82417a0fc0b2741fdaa8459e70)　`d6918fbdab213f82417a0fc0b2741fdaa8459e70`。本地独立归档通过。工单详情不含交样责任。M1 能支持承诺，M2 与无依据不能。 原有三组本机推理及命令行通过。新增 M3 用本机 Qwen 推理，另以部分答案反例核实当前整句匹配边界。 GitHub ZIP 复验通过，248 个文件与本地归档逐一相同。主线提交 `c4bd449996346ac95afd053a4910c844e0387931`。
+
+## [lesson-079-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-079-fix1.zip)　同一毫秒的两地订阅
+
+用 `node lessons/079/calendar.mjs` 调用真实 windowFor，分开算周期、任务和提醒。
+
+[讲义](../lessons/079/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/e2a52bdc89221f2a93636115f6619a19231bc027)　`e2a52bdc89221f2a93636115f6619a19231bc027`。本地独立归档通过。上海 09:05 命中、10:00 不命中，双会话实测两任务一提醒、批准与交付均为零。常驻调度待验。 下载待复验 lesson-079-fix1
