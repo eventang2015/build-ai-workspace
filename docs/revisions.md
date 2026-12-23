@@ -342,4 +342,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 用 `node lessons/045/denominator.mjs` 先减小检索上限，再用获准的文字版重新处理一份待处理资料。完成个人事实字典。
 
-[讲义](../lessons/045/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/569176f8192e666a3ac5a696e759f5dc70521da0)　`569176f8192e666a3ac5a696e759f5dc70521da0`。本地独立归档通过。真实解析本机样本，前三改前一仍为 3/5，登记虚构的可读替代版后为 4/5。没有执行 OCR。 下载待复验 lesson-045-fix1
+[讲义](../lessons/045/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/569176f8192e666a3ac5a696e759f5dc70521da0)　`569176f8192e666a3ac5a696e759f5dc70521da0`。本地独立归档通过。真实解析本机样本，前三改前一仍为 3/5，登记虚构的可读替代版后为 4/5。没有执行 OCR。 GitHub ZIP 复验通过，418 个文件与本地归档逐一相同。主线提交 `959a777b22f86012c3ba72f8a8e35d9d703193a3`。
+
+## [lesson-046-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-046-fix1.zip)　两个入口相同，还要与事件明细相符
+
+运行 `node lessons/046/source.mjs` 用 043 原始投递独立点数，再把 NOW 的读取授权从 v1 换到 v2。
+
+[讲义](../lessons/046/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/59c2a4396fb086d31f7fb501c385fd0ceab29418)　`59c2a4396fb086d31f7fb501c385fd0ceab29418`。本地独立归档通过。命令行与 HTTP 固定响应均对上原始 12 个任务。只有 v2 授权时两路拒绝 C51，新增生成调用为零。 下载待复验 lesson-046-fix1

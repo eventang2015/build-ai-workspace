@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 045 课](../lessons/045/README.md) · 分别改变候选数与可读资料数 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-045-fix1.zip)
+本次更新　[第 046 课](../lessons/046/README.md) · 两个入口相同，还要与事件明细相符 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-046-fix1.zip)
 
 ## 原始版本历史
 
