@@ -564,4 +564,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 对照上一课的控制台，找出框架替代的调用和仍须保留的业务判断。
 
-[讲义](../lessons/024/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/6b7f083114db8da8e9c08b338abf5cf6acd4c92b)　`6b7f083114db8da8e9c08b338abf5cf6acd4c92b`。本地独立归档通过。核对手写和框架路径。 真实框架与手写回归通过。用宿主结果核对正确转换和漏掉状态更新的错误实现，另验越权零次读取。 下载待复验 lesson-024-fix2
+[讲义](../lessons/024/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/6b7f083114db8da8e9c08b338abf5cf6acd4c92b)　`6b7f083114db8da8e9c08b338abf5cf6acd4c92b`。本地独立归档通过。核对手写和框架路径。 真实框架与手写回归通过。用宿主结果核对正确转换和漏掉状态更新的错误实现，另验越权零次读取。 GitHub ZIP 复验通过，215 个文件与本地归档逐一相同。主线提交 `f76860500557ee0f0fa0d990e2271021bc3dff1a`。
+
+## [lesson-025-fix2](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-025-fix2.zip)　要不要把原来的循环换掉
+
+先提出两个可能被推翻的解释，再反转运行顺序并加一个工具。
+
+[讲义](../lessons/025/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/ff55f56df0e46a29554b3b3aa5052f9a1dbc7aa9)　`ff55f56df0e46a29554b3b3aa5052f9a1dbc7aa9`。本地独立归档通过。对照两种写法的代价。 对照随课与本机运行记录，分开热身、固定输入和实际推理，检查正式四对的次序、差值与均值。 下载待复验 lesson-025-fix2

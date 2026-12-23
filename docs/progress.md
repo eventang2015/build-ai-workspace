@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 024 课](../lessons/024/README.md) · 哪一段循环可以交给 LangChain · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-024-fix2.zip)
+本次更新　[第 025 课](../lessons/025/README.md) · 要不要把原来的循环换掉 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-025-fix2.zip)
 
 ## 原始版本历史
 
