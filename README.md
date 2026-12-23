@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-024-fix1`**　[本课讲义](lessons/024/README.md)。遮住 invoke 的结尾，写 `.local/bridge.mjs`，再运行 `node lessons/024/bridge.mjs --mine`。手写与框架仍走相同的越界验收。 原版 `lesson-024` 保留。以下原课记录按当时版本阅读。
+
 **当前快照 · [024 用 LangChain JS 实现同一个助手](lessons/024/README.md)**
 
 保留独立手写入口，在 framework 子目录对照同一套 PAY 工具、模型与验收。
