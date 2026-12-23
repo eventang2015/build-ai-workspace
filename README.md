@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-014-fix1`**　[本课讲义](lessons/014/README.md)。先用 `node lessons/014/grade.ts` 重评历史四答，再加 .local/prompts.json 固定同一规则比较实跑结果。 原版 `lesson-014` 保留。以下原课记录按当时版本阅读。
+
 **当前快照 · [014 把业务需求写成可测试的提示](lessons/014/README.md)**
 
 比较两版提示，看看误导文字能不能改掉工单统计。
