@@ -546,4 +546,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `node lessons/021/pay.mjs`。只允许列表，再恢复详情权限，分清 Harness 和其中的执行控制。
 
-[讲义](../lessons/021/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/55f3059192d9c08b9a474713d8e5abef272d6dcb)　`55f3059192d9c08b9a474713d8e5abef272d6dcb`。本地独立归档通过。只给列表时拒绝详情，独立正常任务交付同一私稿。 实际等待总时限并释放迟到工具，核对已开始一次、后续零次。另跑本机取消、正常调用及循环回归。 下载待复验 lesson-021-fix2
+[讲义](../lessons/021/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/55f3059192d9c08b9a474713d8e5abef272d6dcb)　`55f3059192d9c08b9a474713d8e5abef272d6dcb`。本地独立归档通过。只给列表时拒绝详情，独立正常任务交付同一私稿。 实际等待总时限并释放迟到工具，核对已开始一次、后续零次。另跑本机取消、正常调用及循环回归。 GitHub ZIP 复验通过，180 个文件与本地归档逐一相同。主线提交 `b2cbc073fd23a26eb9235412b59ebce94e3d8bc6`。
+
+## [lesson-022-fix2](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-022-fix2.zip)　工单已有接口，为什么还要 MCP
+
+运行 `node lessons/022/pay.mjs`。只换读取函数，逐段看谁在跟谁说话。
+
+[讲义](../lessons/022/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/94ed281061112cef6c4f56106e996173729c9524)　`94ed281061112cef6c4f56106e996173729c9524`。本地独立归档通过。本机周报通过工具服务读列表和详情，保留 D v1。 回环 HTTP、实际 MCP 子进程分别断开，核对一次成功、一次错误回包和一次未进入连接的读取。本机模型两条访问路径回归通过。 下载待复验 lesson-022-fix2

@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 021 课](../lessons/021/README.md) · 让执行规则跟着整次任务走 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-021-fix2.zip)
+本次更新　[第 022 课](../lessons/022/README.md) · 工单已有接口，为什么还要 MCP · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-022-fix2.zip)
 
 ## 原始版本历史
 
