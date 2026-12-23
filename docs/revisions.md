@@ -258,4 +258,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 用 `node lessons/029/offset.mjs` 对照 UTF-8 字节、Unicode 码点和 JavaScript 下标，验证回读的是哪一段。
 
-[讲义](../lessons/029/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/2087d9d355ee310727023da0822e43473b26b847)　`2087d9d355ee310727023da0822e43473b26b847`。本地独立归档通过。实际切片核对两类错位与正确回读，复测切段、重叠与按页查找。 下载待复验 lesson-029-fix1
+[讲义](../lessons/029/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/2087d9d355ee310727023da0822e43473b26b847)　`2087d9d355ee310727023da0822e43473b26b847`。本地独立归档通过。实际切片核对两类错位与正确回读，复测切段、重叠与按页查找。 GitHub ZIP 复验通过，263 个文件与本地归档逐一相同。主线提交 `7f7540c1bc15a5560098c030de8a24cc98bcc468`。
+
+## [lesson-030-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-030-fix1.zip)　拆开词频与长度，各做一次排序预测
+
+运行 `node lessons/030/ablate.mjs`。先控制总长度，再固定出现次数，最后把排名与证据强度区分开。
+
+[讲义](../lessons/030/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/2a54e2c34f42d002057304013499920eee7dce31)　`2a54e2c34f42d002057304013499920eee7dce31`。本地独立归档通过。实际调用 BM25 索引检验等长和等频两组排序，复跑原始检索与 PAY 周报。 下载待复验 lesson-030-fix1

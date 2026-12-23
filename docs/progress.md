@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 029 课](../lessons/029/README.md) · 在引文前放一个表情，用三种下标回切 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-029-fix1.zip)
+本次更新　[第 030 课](../lessons/030/README.md) · 拆开词频与长度，各做一次排序预测 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-030-fix1.zip)
 
 ## 原始版本历史
 

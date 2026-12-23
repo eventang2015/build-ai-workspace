@@ -107,7 +107,7 @@ npm run workspace
 | 027 | [先用一段纪要回答谁负责交样](lessons/027/README.md) | [下载 027 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-027-fix1.zip) |
 | 028 | [让需求文档与会议纪要带着出处入库](lessons/028/README.md) | [下载 028 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-028-fix1.zip) |
 | 029 | [段落切在哪里会改变引用质量](lessons/029/README.md) | [下载 029 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-029-fix1.zip) |
-| 030 | [用 BM25 替代手工挑选证据](lessons/030/README.md) | [下载 030 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-030.zip) |
+| 030 | [用 BM25 替代手工挑选证据](lessons/030/README.md) | [下载 030 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-030-fix1.zip) |
 | 031 | [用 BGE 与 sqlite-vec 找回不同措辞的资料](lessons/031/README.md) | [下载 031 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-031-fix1.zip) |
 | 032 | [用 Hybrid Search 融合关键词和向量排名](lessons/032/README.md) | [下载 032 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-032.zip) |
 | 033 | [用 Rerank 比较规则排序与模型评分](lessons/033/README.md) | [下载 033 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-033.zip) |
