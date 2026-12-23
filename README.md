@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-072-fix1`**　[本课讲义](lessons/072/README.md)。PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界，再传入 .local/queue.json 比较实测。个人项目先验重投再决定并发。 原版 `lesson-072` 保留。以下原课记录按当时版本阅读。
+
 **当前快照 · [072 从本地队列理解 Redis 与 BullMQ 的分工](lessons/072/README.md)**
 
 在收件箱重复申请一份个人阅读版。跟着三个浏览器观察两个执行进程如何排队，在它们退出后逐一查回执。
