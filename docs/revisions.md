@@ -174,4 +174,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 先用 `node lessons/014/grade.ts` 重评历史四答，再加 .local/prompts.json 固定同一规则比较实跑结果。
 
-[讲义](../lessons/014/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/e4516af7d5e88e5e13e3358472d62174293e82d9)　`e4516af7d5e88e5e13e3358472d62174293e82d9`。本地独立归档通过。复算保留的旧判定与当前规则，核对漏检的 3 和 Z9，另跑本机两组配对生成并验证输入一致。 下载待复验 lesson-014-fix1
+[讲义](../lessons/014/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/e4516af7d5e88e5e13e3358472d62174293e82d9)　`e4516af7d5e88e5e13e3358472d62174293e82d9`。本地独立归档通过。复算保留的旧判定与当前规则，核对漏检的 3 和 Z9，另跑本机两组配对生成并验证输入一致。 GitHub ZIP 复验通过，107 个文件与本地归档逐一相同。主线提交 `09abbb60e313d7244f75eb6b4b4a209b3ee05875`。
+
+## [lesson-015-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-015-fix1.zip)　分别统计哪些回答接触过示例，再用新标识挑战
+
+先写下能排除什么，再跑 `node lessons/015/marker.ts`，仅替换示例标识，用新旧检测方法对照。
+
+[讲义](../lessons/015/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/e4ee4499c9ee8851114a2d0900f663c32d48b7e5)　`e4ee4499c9ee8851114a2d0900f663c32d48b7e5`。本地独立归档通过。复核五答及保留集隔离。本机另跑同一输入和新标识的配对请求，注入标识检查漏检。未做真人盲测。 下载待复验 lesson-015-fix1
