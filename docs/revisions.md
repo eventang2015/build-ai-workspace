@@ -600,4 +600,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 先按讲义安装 framework 目录的依赖，再用 `node lessons/082/compare.mjs` 练习核对题面、独立给分与裁决依据，另留两题给真人。
 
-[讲义](../lessons/082/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/2ec7102994e00247f3c2adc24de89e33e5d0394e)　`2ec7102994e00247f3c2adc24de89e33e5d0394e`。本地独立归档通过。固定练习能找出 P8 分歧并拒绝缺理由与错题面。真实同伴独评待验。 下载待复验 lesson-082-fix1
+[讲义](../lessons/082/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/2ec7102994e00247f3c2adc24de89e33e5d0394e)　`2ec7102994e00247f3c2adc24de89e33e5d0394e`。本地独立归档通过。固定练习能找出 P8 分歧并拒绝缺理由与错题面。真实同伴独评待验。 GitHub ZIP 复验通过，792 个文件与本地归档逐一相同。主线提交 `b6ae5f503f3df86645106456fef82bf1fe03272b`。
+
+## [lesson-083-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-083-fix1.zip)　遮住故障名诊断两条时间线
+
+运行 `node lessons/083/strip.mjs`，只凭三段摘要给出下一步检查，再运行 --check 对照。
+
+[讲义](../lessons/083/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/b9e6c913a3341c4252ec60f6224a7245c56dde36)　`b9e6c913a3341c4252ec60f6224a7245c56dde36`。本地独立归档通过。两组同症状能从交接记录区分调查起点，删除模型段后为 incomplete。真人定位待验。 下载待复验 lesson-083-fix1

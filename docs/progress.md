@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 082 课](../lessons/082/README.md) · 在揭晓前保留两份独立评分 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-082-fix1.zip)
+本次更新　[第 083 课](../lessons/083/README.md) · 遮住故障名诊断两条时间线 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-083-fix1.zip)
 
 ## 原始版本历史
 
