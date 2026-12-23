@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 055 课](../lessons/055/README.md) · 冲突后保留两种意见，再交新版复核 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-055-fix1.zip)
+本次更新　[第 056 课](../lessons/056/README.md) · 内容没变，为什么原确认不能通用 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-056-fix1.zip)
 
 ## 原始版本历史
 

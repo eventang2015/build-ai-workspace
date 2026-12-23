@@ -390,4 +390,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 使用 `node lessons/055/merge.mjs` 验证冲突、人工合并、旧锚点和新转交。
 
-[讲义](../lessons/055/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/fff39db6afeeec718e558b8842ea39b05007b224)　`fff39db6afeeec718e558b8842ea39b05007b224`。本地独立归档通过。固定输入下 v4 双方编辑，过期提交被拒，v5 上合并形成 v6，复核人重新打开 v6，旧链接仍是 v4。 下载待复验 lesson-055-fix1
+[讲义](../lessons/055/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/fff39db6afeeec718e558b8842ea39b05007b224)　`fff39db6afeeec718e558b8842ea39b05007b224`。本地独立归档通过。固定输入下 v4 双方编辑，过期提交被拒，v5 上合并形成 v6，复核人重新打开 v6，旧链接仍是 v4。 GitHub ZIP 复验通过，519 个文件与本地归档逐一相同。主线提交 `d5b8ca2c3ecaf67e8569613c9f02d4318403df50`。
+
+## [lesson-056-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-056-fix1.zip)　内容没变，为什么原确认不能通用
+
+运行 `node lessons/056/binding.mjs` 分别更改收件名单和单条引用版本，定位重审范围。
+
+[讲义](../lessons/056/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/dd6360f877d746d9bc62454b2f35049572124cda)　`dd6360f877d746d9bc62454b2f35049572124cda`。本地独立归档通过。两次改动都不能借原审批交付，回执与收件均为零。原内容与原名单作为正对照，只生成一份回执。 下载待复验 lesson-056-fix1
