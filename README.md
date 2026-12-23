@@ -139,7 +139,7 @@ npm run workspace
 | 059 | [用 LangGraph 重组补证流程](lessons/059/README.md) | [下载 059 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-059-fix1.zip) |
 | 060 | [让审批在进程重启后继续](lessons/060/README.md) | [下载 060 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-060-fix1.zip) |
 | 061 | [处理退回重做与过期审批](lessons/061/README.md) | [下载 061 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-061-fix1.zip) |
-| 062 | [让 Agent 先提交延期调查计划](lessons/062/README.md) | [下载 062 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-062.zip) |
+| 062 | [让 Agent 先提交延期调查计划](lessons/062/README.md) | [下载 062 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-062-fix1.zip) |
 | 063 | [拆分风险分析与数据核对任务](lessons/063/README.md) | [下载 063 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-063.zip) |
 | 064 | [比较固定流程、单 Agent 和多 Agent](lessons/064/README.md) | [下载 064 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-064.zip) |
 | 065 | [把模拟用户换成可验证的登录身份](lessons/065/README.md) | [下载 065 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-065.zip) |

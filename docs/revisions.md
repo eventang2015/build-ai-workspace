@@ -420,4 +420,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `node lessons/061/ledger.mjs`，仅从业务库核对退回、补证、重试和批准，区别操作结果与页面状态。
 
-[讲义](../lessons/061/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/c3f555369e471ba4ee8c770b4c2de0b41eb460f4)　`c3f555369e471ba4ee8c770b4c2de0b41eb460f4`。本地独立归档通过。实际业务表留下四条事件、两版、一项批准、零交付。固定回答实验与 Edge 三进程回归、图扩展分列。 下载待复验 lesson-061-fix1
+[讲义](../lessons/061/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/c3f555369e471ba4ee8c770b4c2de0b41eb460f4)　`c3f555369e471ba4ee8c770b4c2de0b41eb460f4`。本地独立归档通过。实际业务表留下四条事件、两版、一项批准、零交付。固定回答实验与 Edge 三进程回归、图扩展分列。 GitHub ZIP 复验通过，572 个文件与本地归档逐一相同。主线提交 `66b351e23e11d83a1c6212c18b8d0320faf84845`。
+
+## [lesson-062-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-062-fix1.zip)　从超时反查未进入步骤表的用量
+
+运行 `node lessons/062/bill.mjs` 合计调试提议，再用实际调查记录核对生成、授权查询和用量。
+
+[讲义](../lessons/062/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/8528599e5fc1297cc700886887f615dc640abd38)　`8528599e5fc1297cc700886887f615dc640abd38`。本地独立归档通过。四条调试记录复算 480 个词元，其中拒绝的一次为 123。实际调查另验四次调用、两次读取和已接受的规划用量。 下载待复验 lesson-062-fix1

@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 061 课](../lessons/061/README.md) · 不用图框架也能还原一次审核 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-061-fix1.zip)
+本次更新　[第 062 课](../lessons/062/README.md) · 从超时反查未进入步骤表的用量 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-062-fix1.zip)
 
 ## 原始版本历史
 
