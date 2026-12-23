@@ -594,4 +594,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 先运行 `node lessons/081/blind.mjs`，再加 `--reveal` 核对九次暂停记录。
 
-[讲义](../lessons/081/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/45f4bae3f19987397a7fd1d415eeb69e62e8d45d)　`45f4bae3f19987397a7fd1d415eeb69e62e8d45d`。本地独立归档通过。确认权限前不许读有两种候选，其中一种登记了通知预留。未证明真实容量保证。核对撤回后双入口 403。 下载待复验 lesson-081-fix1
+[讲义](../lessons/081/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/45f4bae3f19987397a7fd1d415eeb69e62e8d45d)　`45f4bae3f19987397a7fd1d415eeb69e62e8d45d`。本地独立归档通过。确认权限前不许读有两种候选，其中一种登记了通知预留。未证明真实容量保证。核对撤回后双入口 403。 GitHub ZIP 复验通过，782 个文件与本地归档逐一相同。主线提交 `032eddc46536876adb8fc940df984b6b789ee696`。
+
+## [lesson-082-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-082-fix1.zip)　在揭晓前保留两份独立评分
+
+先按讲义安装 framework 目录的依赖，再用 `node lessons/082/compare.mjs` 练习核对题面、独立给分与裁决依据，另留两题给真人。
+
+[讲义](../lessons/082/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/2ec7102994e00247f3c2adc24de89e33e5d0394e)　`2ec7102994e00247f3c2adc24de89e33e5d0394e`。本地独立归档通过。固定练习能找出 P8 分歧并拒绝缺理由与错题面。真实同伴独评待验。 下载待复验 lesson-082-fix1
