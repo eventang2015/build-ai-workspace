@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 019 课](../lessons/019/README.md) · 用同一组参数比较正文和原生工具调用 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-019-fix1.zip)
+本次更新　[第 020 课](../lessons/020/README.md) · 删去一次观察，区分未查、无待查项和仍缺详情 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-020-fix1.zip)
 
 ## 原始版本历史
 

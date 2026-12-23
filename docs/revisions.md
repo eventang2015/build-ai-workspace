@@ -198,4 +198,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 执行 `node lessons/019/envelope.mjs`。把同一个动作放在两个位置，先猜会走到几次业务读取。
 
-[讲义](../lessons/019/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/d85630d5ab1bea83490a484ecd8fd26043f41c0a)　`d85630d5ab1bea83490a484ecd8fd26043f41c0a`。本地独立归档通过。本机两种协议回归。固定信封实验复用真实查询函数，检查原生模式只给正文与跨项目申请均零读取。 下载待复验 lesson-019-fix1
+[讲义](../lessons/019/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/d85630d5ab1bea83490a484ecd8fd26043f41c0a)　`d85630d5ab1bea83490a484ecd8fd26043f41c0a`。本地独立归档通过。本机两种协议回归。固定信封实验复用真实查询函数，检查原生模式只给正文与跨项目申请均零读取。 GitHub ZIP 复验通过，157 个文件与本地归档逐一相同。主线提交 `f69bc0ec31c3676c1dcd943de84e2953acd12100`。
+
+## [lesson-020-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-020-fix1.zip)　删去一次观察，区分未查、无待查项和仍缺详情
+
+执行 `node lessons/020/gap.mjs`。遮住下一步，先据已拿到的业务结果恢复状态，再验证错误停止。
+
+[讲义](../lessons/020/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/f6a91a7958b549cb6abf2275b05e4ade3893efaf)　`f6a91a7958b549cb6abf2275b05e4ade3893efaf`。本地独立归档通过。本机固定和模型路径、删观察反例、空列表停止以及完整私稿核对通过。 下载待复验 lesson-020-fix1
