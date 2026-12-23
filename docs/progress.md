@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 015 课](../lessons/015/README.md) · 分别统计哪些回答接触过示例，再用新标识挑战 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-015-fix1.zip)
+本次更新　[第 016 课](../lessons/016/README.md) · 总数不变时用来源逐条销账 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-016-fix1.zip)
 
 ## 原始版本历史
 

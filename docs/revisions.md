@@ -180,4 +180,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 先写下能排除什么，再跑 `node lessons/015/marker.ts`，仅替换示例标识，用新旧检测方法对照。
 
-[讲义](../lessons/015/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/e4ee4499c9ee8851114a2d0900f663c32d48b7e5)　`e4ee4499c9ee8851114a2d0900f663c32d48b7e5`。本地独立归档通过。复核五答及保留集隔离。本机另跑同一输入和新标识的配对请求，注入标识检查漏检。未做真人盲测。 下载待复验 lesson-015-fix1
+[讲义](../lessons/015/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/e4ee4499c9ee8851114a2d0900f663c32d48b7e5)　`e4ee4499c9ee8851114a2d0900f663c32d48b7e5`。本地独立归档通过。复核五答及保留集隔离。本机另跑同一输入和新标识的配对请求，注入标识检查漏检。未做真人盲测。 GitHub ZIP 复验通过，116 个文件与本地归档逐一相同。主线提交 `b8f2a927dd2e77e13d0bcd0624a5acaa4ef9a97b`。
+
+## [lesson-016-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-016-fix1.zip)　总数不变时用来源逐条销账
+
+执行 `node lessons/016/duplicate.mjs`，跟踪第二次出现的 T1，再让渲染入口审核错稿。
+
+[讲义](../lessons/016/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/e3b0931fe4fbd0c283cea3c1d81889b6afcc76bf)　`e3b0931fe4fbd0c283cea3c1d81889b6afcc76bf`。本地独立归档通过。实测原稿合法、复制明细与遗漏明细分层拒绝、渲染退出 1，另验本机模型和旧草稿测试。 下载待复验 lesson-016-fix1
