@@ -522,4 +522,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `node lessons/078/scope.mjs` 核对三种拒绝，设计跨成员验收。
 
-[讲义](../lessons/078/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/4cd447d66ab70325820e9a1d8b4e0e1b376d6400)　`4cd447d66ab70325820e9a1d8b4e0e1b376d6400`。本地独立归档通过。跨项目 denied、受限编号 empty、无效服务凭据 403 且未取页。未验证真实企业成员与服务身份映射。 下载待复验 lesson-078-fix1
+[讲义](../lessons/078/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/4cd447d66ab70325820e9a1d8b4e0e1b376d6400)　`4cd447d66ab70325820e9a1d8b4e0e1b376d6400`。本地独立归档通过。跨项目 denied、受限编号 empty、无效服务凭据 403 且未取页。未验证真实企业成员与服务身份映射。 GitHub ZIP 复验通过，745 个文件与本地归档逐一相同。主线提交 `f5104c738165b45f2d6a57ab70634aef72cbb660`。
+
+## [lesson-000-fix2](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-000-fix2.zip)　从终端里的一行结果开始追问
+
+做完起点自测，沿着 PAY-103 看每次多问一句，程序要多做哪件事。
+
+[讲义](../lessons/000/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/6a7f82b887b71fb8df9d3b62d9b9dd15c98a2624)　`6a7f82b887b71fb8df9d3b62d9b9dd15c98a2624`。本地独立归档通过。用三张单复核导读中的第一行。 新目录无依赖运行成功。只在临时副本改动反例，实际退出码依次为 0、1、0。 下载待复验 lesson-000-fix2

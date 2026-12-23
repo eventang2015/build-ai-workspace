@@ -77,7 +77,7 @@ npm run workspace
 
 | 课号 | 讲义 | 完整工程 |
 |---|---|---|
-| 000 | [导读与起点自测](lessons/000/README.md) | [下载 000 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-000-fix1.zip) |
+| 000 | [导读与起点自测](lessons/000/README.md) | [下载 000 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-000-fix2.zip) |
 | 001 | [三张工单与第一份 AI 周报](lessons/001/README.md) | [下载 001 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-001-fix1.zip) |
 | 002 | [规则、机器学习和生成模型各能做什么](lessons/002/README.md) | [下载 002 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-002-fix1.zip) |
 | 003 | [从历史工单学一个风险分类器](lessons/003/README.md) | [下载 003 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-003-fix1.zip) |

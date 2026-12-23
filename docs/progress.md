@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 078 课](../lessons/078/README.md) · 画出分页工具缺少的身份映射 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-078-fix1.zip)
+本次更新　[第 000 课](../lessons/000/README.md) · 从终端里的一行结果开始追问 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-000-fix2.zip)
 
 ## 原始版本历史
 
