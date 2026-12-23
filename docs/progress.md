@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 024 课](../lessons/024/README.md) · 补上从业务结果到框架消息的一步 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-024-fix1.zip)
+本次更新　[第 025 课](../lessons/025/README.md) · 在看均值前，先标四次配对差值的方向 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-025-fix1.zip)
 
 ## 原始版本历史
 

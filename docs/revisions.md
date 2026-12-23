@@ -228,4 +228,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 遮住 invoke 的结尾，写 `.local/bridge.mjs`，再运行 `node lessons/024/bridge.mjs --mine`。手写与框架仍走相同的越界验收。
 
-[讲义](../lessons/024/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/09bac71361b303b48b39ec535396c6968b9a6cdf)　`09bac71361b303b48b39ec535396c6968b9a6cdf`。本地独立归档通过。真实框架与手写回归通过。用宿主结果核对正确转换和漏掉状态更新的错误实现，另验越权零次读取。 下载待复验 lesson-024-fix1
+[讲义](../lessons/024/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/09bac71361b303b48b39ec535396c6968b9a6cdf)　`09bac71361b303b48b39ec535396c6968b9a6cdf`。本地独立归档通过。真实框架与手写回归通过。用宿主结果核对正确转换和漏掉状态更新的错误实现，另验越权零次读取。 GitHub ZIP 复验通过，210 个文件与本地归档逐一相同。主线提交 `e5e716afa25e164f6f06462331fe3f4c1d4e46ff`。
+
+## [lesson-025-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-025-fix1.zip)　在看均值前，先标四次配对差值的方向
+
+先用 `node lessons/025/pairs.mjs` 查看同一输入的两次计时，手填差值符号，最后加 --show。
+
+[讲义](../lessons/025/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/db4e8c8d6cd891a36e910d93c2b091c576ed2ddc)　`db4e8c8d6cd891a36e910d93c2b091c576ed2ddc`。本地独立归档通过。对照随课与本机运行记录，分开热身、固定输入和实际推理，检查正式四对的次序、差值与均值。 下载待复验 lesson-025-fix1
