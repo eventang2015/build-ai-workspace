@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 049 课](../lessons/049/README.md) · 两次断线后从完整事件继续 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-049-fix1.zip)
+本次更新　[第 050 课](../lessons/050/README.md) · 只拿 Word 文件，能追回哪一条风险 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-050-fix1.zip)
 
 ## 原始版本历史
 

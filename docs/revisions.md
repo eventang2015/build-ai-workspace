@@ -360,4 +360,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `node lessons/049/twice.mjs` 逐段喂字节，分清词元、网络分块、SSE 事件与业务状态。
 
-[讲义](../lessons/049/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/928b431d79a969729bece7294bfb7d5caac9f9d3)　`928b431d79a969729bece7294bfb7d5caac9f9d3`。本地独立归档通过。在真实客户端解析器注入两次截断与重复，游标 0、1、3，界面回调依次 1–6。Edge 与数据库另按本课路径回归。 下载待复验 lesson-049-fix1
+[讲义](../lessons/049/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/928b431d79a969729bece7294bfb7d5caac9f9d3)　`928b431d79a969729bece7294bfb7d5caac9f9d3`。本地独立归档通过。在真实客户端解析器注入两次截断与重复，游标 0、1、3，界面回调依次 1–6。Edge 与数据库另按本课路径回归。 GitHub ZIP 复验通过，461 个文件与本地归档逐一相同。主线提交 `7892f05251cd585310a6b1c664fb7d9d896a90ba`。
+
+## [lesson-050-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-050-fix1.zip)　只拿 Word 文件，能追回哪一条风险
+
+先用办公软件追 T17，再用 `node lessons/050/trace.mjs` 回读示例中的文字与凭证。记录来源缺口及显示问题。
+
+[讲义](../lessons/050/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/3285e5beae8b1540e37a63dcc36f294cb6e17040)　`3285e5beae8b1540e37a63dcc36f294cb6e17040`。本地独立归档通过。程序读回配套 DOCX 的 v4、C51、风险和 T17-E1 v1，再与字典比对。办公软件实读和真人寻证留待实测。 下载待复验 lesson-050-fix1
