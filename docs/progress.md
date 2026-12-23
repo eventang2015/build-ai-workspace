@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 094 课](../lessons/094/README.md) · 新误报和误报净增分别算 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-094-fix1.zip)
+本次更新　[第 095 课](../lessons/095/README.md) · 按任务核对前台后台实际回滚 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-095-fix1.zip)
 
 ## 原始版本历史
 

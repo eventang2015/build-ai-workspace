@@ -648,4 +648,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 先封存新题规则，运行 `node lessons/094/pairs.mjs`，同基座逐项追新增误报和旧任务退化。
 
-[讲义](../lessons/094/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/756b9a832652c48822e50f4a2022c9b6330f9a09)　`756b9a832652c48822e50f4a2022c9b6330f9a09`。本地独立归档通过。独立复算微型模型一组与 Qwen 两组，列出新误报编号、净增、旧任务单位及采用决定。外部未见题待验。 下载待复验 lesson-094-fix1
+[讲义](../lessons/094/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/756b9a832652c48822e50f4a2022c9b6330f9a09)　`756b9a832652c48822e50f4a2022c9b6330f9a09`。本地独立归档通过。独立复算微型模型一组与 Qwen 两组，列出新误报编号、净增、旧任务单位及采用决定。外部未见题待验。 GitHub ZIP 复验通过，897 个文件与本地归档逐一相同。主线提交 `2856d13e826d6617d2ab8c758d820071bc0cdf2e`。
+
+## [lesson-095-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-095-fix1.zip)　按任务核对前台后台实际回滚
+
+在 rollout 后执行 `node lessons/095/receipt.mjs`，用登记表、进程记录与真实请求核对两条路径。
+
+[讲义](../lessons/095/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/53916ba660196aa52b527e42e718ba19f4c5280f)　`53916ba660196aa52b527e42e718ba19f4c5280f`。本地独立归档通过。页面与订阅两项恢复任务分别匹配两次 pay-a 发送记录。未把未采用的 B 或微型适配器算入交付。 下载待复验 lesson-095-fix1
