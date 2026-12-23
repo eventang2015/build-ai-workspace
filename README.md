@@ -152,7 +152,7 @@ npm run workspace
 | 072 | [从本地队列理解 Redis 与 BullMQ 的分工](lessons/072/README.md) | [下载 072 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-072-fix1.zip) |
 | 073 | [让失联任务安全转交给新执行者](lessons/073/README.md) | [下载 073 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-073-fix1.zip) |
 | 074 | [区分可重试失败、取消和人工接管](lessons/074/README.md) | [下载 074 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-074-fix1.zip) |
-| 075 | [跨天审批恢复与 Temporal 的执行历史](lessons/075/README.md) | [下载 075 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-075.zip) |
+| 075 | [跨天审批恢复与 Temporal 的执行历史](lessons/075/README.md) | [下载 075 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-075-fix1.zip) |
 | 076 | [用事务发件箱补发遗漏的事件](lessons/076/README.md) | [下载 076 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-076.zip) |
 | 077 | [为同一审批任务选择恢复机制](lessons/077/README.md) | [下载 077 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-077.zip) |
 | 078 | [把本地查工单工具接到分页服务](lessons/078/README.md) | [下载 078 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-078.zip) |

@@ -498,4 +498,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 先判两张匿名记录，再用 `node lessons/074/judge.mjs` 复查五个任务的调用数、回执和停止条件。
 
-[讲义](../lessons/074/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/d0c7c93d087301d37b14f076553c21a12274940c)　`d0c7c93d087301d37b14f076553c21a12274940c`。本地独立归档通过。两份历史摘录分别判定。五项恢复记录按业务号独立计数，工具共 9 次，2 张回执。复算与实际演练分列。 下载待复验 lesson-074-fix1
+[讲义](../lessons/074/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/d0c7c93d087301d37b14f076553c21a12274940c)　`d0c7c93d087301d37b14f076553c21a12274940c`。本地独立归档通过。两份历史摘录分别判定。五项恢复记录按业务号独立计数，工具共 9 次，2 张回执。复算与实际演练分列。 GitHub ZIP 复验通过，705 个文件与本地归档逐一相同。主线提交 `b111f7cbba62c8d55d3b327bd7852b4e5892b524`。
+
+## [lesson-075-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-075-fix1.zip)　逐行判断能恢复什么
+
+按信号、活动开始和活动完成切开节选，运行 `node lessons/075/cuts.mjs`，再用自己的两次进程记录复算。
+
+[讲义](../lessons/075/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/f2f8ea3f37a3e3929151cee6dd8bd76fa0f20818)　`f2f8ea3f37a3e3929151cee6dd8bd76fa0f20818`。本地独立归档通过。两次 current 信号只有一个活动结果。PAY 恢复零次推理，旧版冲突，新版一张批准一张交付。未运行 Temporal。 下载待复验 lesson-075-fix1

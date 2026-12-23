@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 074 课](../lessons/074/README.md) · 把故障证据和业务结果分两列判 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-074-fix1.zip)
+本次更新　[第 075 课](../lessons/075/README.md) · 逐行判断能恢复什么 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-075-fix1.zip)
 
 ## 原始版本历史
 
