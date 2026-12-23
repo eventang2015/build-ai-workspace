@@ -348,4 +348,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `node lessons/046/source.mjs` 用 043 原始投递独立点数，再把 NOW 的读取授权从 v1 换到 v2。
 
-[讲义](../lessons/046/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/59c2a4396fb086d31f7fb501c385fd0ceab29418)　`59c2a4396fb086d31f7fb501c385fd0ceab29418`。本地独立归档通过。命令行与 HTTP 固定响应均对上原始 12 个任务。只有 v2 授权时两路拒绝 C51，新增生成调用为零。 下载待复验 lesson-046-fix1
+[讲义](../lessons/046/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/59c2a4396fb086d31f7fb501c385fd0ceab29418)　`59c2a4396fb086d31f7fb501c385fd0ceab29418`。本地独立归档通过。命令行与 HTTP 固定响应均对上原始 12 个任务。只有 v2 授权时两路拒绝 C51，新增生成调用为零。 GitHub ZIP 复验通过，429 个文件与本地归档逐一相同。主线提交 `a49ccf079a92aefbd4cb278727175b06531ccb57`。
+
+## [lesson-047-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-047-fix1.zip)　改变同时提交数，核对重启前后实际写入
+
+为原验收入口增加 `--fixed 1` 至 `--fixed 16`。比较一次、八次和十二次提交的状态与任务、私稿、调用数。
+
+[讲义](../lessons/047/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/3d85cb24bc29d624ceaee4150c447c312b764197)　`3d85cb24bc29d624ceaee4150c447c312b764197`。本地独立归档通过。固定响应分别用 1、8、12 个请求，逐轮独立库重启，任务与私稿各一，调用三次。真实模型路径保留默认八次。 下载待复验 lesson-047-fix1
