@@ -117,7 +117,7 @@ npm run workspace
 | 037 | [从自然语言提取并更新可撤销的偏好](lessons/037/README.md) | [下载 037 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-037-fix1.zip) |
 | 038 | [让语义记忆召回尊重项目与有效期](lessons/038/README.md) | [下载 038 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-038-fix1.zip) |
 | 039 | [用同一组记忆对照自研模块与 Hindsight](lessons/039/README.md) | [下载 039 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-039-fix1.zip) |
-| 040 | [上下文工程如何处理互相矛盾的信息](lessons/040/README.md) | [下载 040 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-040.zip) |
+| 040 | [上下文工程如何处理互相矛盾的信息](lessons/040/README.md) | [下载 040 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-040-fix1.zip) |
 | 041 | [预算不足时怎样保住关键证据](lessons/041/README.md) | [下载 041 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-041.zip) |
 | 042 | [把业务术语变成可以查询的定义](lessons/042/README.md) | [下载 042 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-042-fix1.zip) |
 | 043 | [从十六条事件复算本周首次完成数](lessons/043/README.md) | [下载 043 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-043.zip) |

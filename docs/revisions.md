@@ -312,4 +312,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 用 `node lessons/039/evidence.mjs` 查 Q2 的首项、采用项和撤权后的重放，给性能与归纳结论标明证据。
 
-[讲义](../lessons/039/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/bfa130ed97bc5421abe9d52ec16aae101e6d3719)　`bfa130ed97bc5421abe9d52ec16aae101e6d3719`。本地独立归档通过。本机查 Q2，旧 D1 靠前、采用 D2，撤权后旧榜采用零。外部实测缺失时显示待验，不把缺失记成零分。 下载待复验 lesson-039-fix1
+[讲义](../lessons/039/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/bfa130ed97bc5421abe9d52ec16aae101e6d3719)　`bfa130ed97bc5421abe9d52ec16aae101e6d3719`。本地独立归档通过。本机查 Q2，旧 D1 靠前、采用 D2，撤权后旧榜采用零。外部实测缺失时显示待验，不把缺失记成零分。 GitHub ZIP 复验通过，370 个文件与本地归档逐一相同。主线提交 `0af102e4a660ad58f8e8657dc13dbb01c60255c0`。
+
+## [lesson-040-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-040-fix1.zip)　交换两份冲突纪要进入模型的顺序
+
+运行 `node lessons/040/swap.mjs`，逐条核对原答、拦截字段、两条脚注和临时详略。
+
+[讲义](../lessons/040/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/3ac2029044a300f22ecc6950a9ad19b1a46d9667)　`3ac2029044a300f22ecc6950a9ad19b1a46d9667`。本地独立归档通过。本机 Qwen 两次实际收到相反的材料次序，程序均保留待核实和两条来源，当次明细未改长期摘要。 下载待复验 lesson-040-fix1
