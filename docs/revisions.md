@@ -6,4 +6,9 @@
 
 先合上实现，按请求与响应契约写调用。用 `node lessons/001/practice.ts --reference` 对照自己的 `--mine`，再查缺字段、服务错误与合规错数。
 
-[讲义](../lessons/001/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/b0aa3035198d77b8ba4d7dc5cc1ec99ca74b6350)　`b0aa3035198d77b8ba4d7dc5cc1ec99ca74b6350`。本地独立归档通过。验收覆盖 000、自测和类型检查、模拟正反例、换单、客服、停机、手写调用与错误候选。未在本课重跑模型。 下载待复验 lesson-001-fix1
+[讲义](../lessons/001/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/b0aa3035198d77b8ba4d7dc5cc1ec99ca74b6350)　`b0aa3035198d77b8ba4d7dc5cc1ec99ca74b6350`。本地独立归档通过。验收覆盖 000、自测和类型检查、模拟正反例、换单、客服、停机、手写调用与错误候选。未在本课重跑模型。 GitHub ZIP 复验通过，22 个文件与本地归档逐一相同。主线提交 `346adaea6bbcaaf74561d07814c504f3074e6fa9`。
+## [lesson-010-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-010-fix1.zip)　分两轮手算注意力和候选概率
+
+先跑 `node lessons/010/axes.ts position`，再跑 `node lessons/010/axes.ts word`。追加一个未来位置，让两组数等长，判断各自下标。
+
+[讲义](../lessons/010/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/88a3f8853ec35264dd28e0bb21f4264075b5f933)　`88a3f8853ec35264dd28e0bb21f4264075b5f933`。本地独立归档通过。验证手算、屏蔽与去掉屏蔽、词表不变、第四行变化、客服迁移和三单回归。数值来自教学层。 下载待复验 lesson-010-fix1
