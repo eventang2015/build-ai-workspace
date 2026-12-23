@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-025-fix2`**　[本课讲义](lessons/025/README.md)。先提出两个可能被推翻的解释，再反转运行顺序并加一个工具。 [初版提交](https://github.com/eventang2015/build-ai-workspace/commit/85b51ea3a6968300c9206391871e9810095f6834)。原课记录按当时版本阅读，最新包请从[选课页](https://github.com/eventang2015/build-ai-workspace#选课与下载)获取。
+
 **当前快照 · [025 框架到底帮我们省了什么](lessons/025/README.md)**
 
 交替运行手写和框架流程，复算配对时延和交付结果。
