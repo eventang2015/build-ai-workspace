@@ -23,4 +23,10 @@
 
 先测人工向量和 SQLite，再测 BGE，建库后执行 `node lessons/031/trace.ts`。用 029 的片段编号核对名次、撤回和回滚。
 
-[讲义](../lessons/031/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/adb3d5f4572a08ad39ab9d9da7a269614a88ade4)　`adb3d5f4572a08ad39ab9d9da7a269614a88ade4`。本地独立归档通过。本机 BGE 编码新问题，复查原文、前五命中与失权，回归 BM25 及三单。命中率不能由两个示例外推。 本地归档 112 项根测试通过。两次新问法的目标排名分别为 2 和 30，撤回后均不可查。 下载待复验 lesson-031-fix1
+[讲义](../lessons/031/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/adb3d5f4572a08ad39ab9d9da7a269614a88ade4)　`adb3d5f4572a08ad39ab9d9da7a269614a88ade4`。本地独立归档通过。本机 BGE 编码新问题，复查原文、前五命中与失权，回归 BM25 及三单。命中率不能由两个示例外推。 本地归档 112 项根测试通过。两次新问法的目标排名分别为 2 和 30，撤回后均不可查。 GitHub ZIP 复验通过，263 个文件与本地归档逐一相同。主线提交 `583f08e7756e31d2047223b6d7d6c8ee70bd3e43`。
+
+## [lesson-042-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-042-fix1.zip)　把三单、任务和时间线放在一张图里
+
+用 `node lessons/042/join.ts` 复现只按项目连接的计数错误，再用两个知悉时点复查 T17。
+
+[讲义](../lessons/042/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/06d67ec78bbe4c6fbf70e726f238739d3ef43f0f)　`06d67ec78bbe4c6fbf70e726f238739d3ef43f0f`。本地独立归档通过。验证错误连接放大计数、独立复算、补录前后规则版本与延期原因边界。 下载待复验 lesson-042-fix1
