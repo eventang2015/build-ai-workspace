@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-079-fix1`**　[本课讲义](lessons/079/README.md)。用 `node lessons/079/calendar.mjs` 调用真实 windowFor，分开算周期、任务和提醒。 [初版提交](https://github.com/eventang2015/build-ai-workspace/commit/a146ed17a7ce374c1618bcf953f6cabae8286de9)。原课记录按当时版本阅读，最新包请从[选课页](https://github.com/eventang2015/build-ai-workspace#选课与下载)获取。
+
 **当前快照 · [079 让项目助手按订阅生成周五草稿](lessons/079/README.md)**
 
 让两个成员按各自的时区和触发条件订阅周五私稿。重复投递同一事件，再让一人在排队时退订，核对私稿和个人提醒的归属。
