@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 020 课](../lessons/020/README.md) · 拿掉写死的工单号，谁来决定下一步 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-020-fix2.zip)
+本次更新　[第 021 课](../lessons/021/README.md) · 让执行规则跟着整次任务走 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-021-fix2.zip)
 
 ## 原始版本历史
 

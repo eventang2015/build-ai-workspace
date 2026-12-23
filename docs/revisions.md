@@ -540,4 +540,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 跑 `node lessons/020/pay.mjs`，对照固定分支和 Agent Loop。
 
-[讲义](../lessons/020/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/781f9666ffd8a7066590074d23605a646fd9fe27)　`781f9666ffd8a7066590074d23605a646fd9fe27`。本地独立归档通过。三单私稿一致，固定分支与模型决策分别请求 1、4 次。 本机固定和模型路径、删观察反例、空列表停止以及完整私稿核对通过。 下载待复验 lesson-020-fix2
+[讲义](../lessons/020/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/781f9666ffd8a7066590074d23605a646fd9fe27)　`781f9666ffd8a7066590074d23605a646fd9fe27`。本地独立归档通过。三单私稿一致，固定分支与模型决策分别请求 1、4 次。 本机固定和模型路径、删观察反例、空列表停止以及完整私稿核对通过。 GitHub ZIP 复验通过，170 个文件与本地归档逐一相同。主线提交 `40329e36a08e809fc7c8da908cb50846ea2519f1`。
+
+## [lesson-021-fix2](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-021-fix2.zip)　让执行规则跟着整次任务走
+
+运行 `node lessons/021/pay.mjs`。只允许列表，再恢复详情权限，分清 Harness 和其中的执行控制。
+
+[讲义](../lessons/021/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/55f3059192d9c08b9a474713d8e5abef272d6dcb)　`55f3059192d9c08b9a474713d8e5abef272d6dcb`。本地独立归档通过。只给列表时拒绝详情，独立正常任务交付同一私稿。 实际等待总时限并释放迟到工具，核对已开始一次、后续零次。另跑本机取消、正常调用及循环回归。 下载待复验 lesson-021-fix2
