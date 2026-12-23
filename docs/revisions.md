@@ -354,4 +354,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 为原验收入口增加 `--fixed 1` 至 `--fixed 16`。比较一次、八次和十二次提交的状态与任务、私稿、调用数。
 
-[讲义](../lessons/047/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/3d85cb24bc29d624ceaee4150c447c312b764197)　`3d85cb24bc29d624ceaee4150c447c312b764197`。本地独立归档通过。固定响应分别用 1、8、12 个请求，逐轮独立库重启，任务与私稿各一，调用三次。真实模型路径保留默认八次。 下载待复验 lesson-047-fix1
+[讲义](../lessons/047/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/3d85cb24bc29d624ceaee4150c447c312b764197)　`3d85cb24bc29d624ceaee4150c447c312b764197`。本地独立归档通过。固定响应分别用 1、8、12 个请求，逐轮独立库重启，任务与私稿各一，调用三次。真实模型路径保留默认八次。 GitHub ZIP 复验通过，437 个文件与本地归档逐一相同。主线提交 `50ee79b1f9dee162a89e776586b62dca3da9ff91`。
+
+## [lesson-049-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-049-fix1.zip)　两次断线后从完整事件继续
+
+运行 `node lessons/049/twice.mjs` 逐段喂字节，分清词元、网络分块、SSE 事件与业务状态。
+
+[讲义](../lessons/049/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/928b431d79a969729bece7294bfb7d5caac9f9d3)　`928b431d79a969729bece7294bfb7d5caac9f9d3`。本地独立归档通过。在真实客户端解析器注入两次截断与重复，游标 0、1、3，界面回调依次 1–6。Edge 与数据库另按本课路径回归。 下载待复验 lesson-049-fix1
