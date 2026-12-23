@@ -1,0 +1,44 @@
+{
+  "codeEnabled": false,
+  "startup": 1,
+  "afterDenials": {
+    "processes": 0,
+    "files": []
+  },
+  "during": 0,
+  "rejected": 6,
+  "guest": "拒绝",
+  "changed": "拒绝",
+  "revoked": "拒绝",
+  "reports": [
+    {
+      "intent": "统计状态",
+      "raw": "{\n  \"operation\": \"统计状态\"\n}",
+      "delivered": {
+        "source": "PAY-BATCH",
+        "version": 1,
+        "digest": "3567f5fb8f1537cbaad404be7b885f8fb8050efa0ff758e64380efd65a427bd2",
+        "operation": "统计状态",
+        "data": {
+          "done": 2,
+          "blocked": 1
+        }
+      },
+      "file": "summary.json"
+    },
+    {
+      "intent": "列出阻塞",
+      "raw": "{\n  \"operation\": \"列出阻塞\"\n}",
+      "delivered": {
+        "source": "PAY-BATCH",
+        "version": 1,
+        "digest": "3567f5fb8f1537cbaad404be7b885f8fb8050efa0ff758e64380efd65a427bd2",
+        "operation": "列出阻塞",
+        "data": [
+          "PAY-103"
+        ]
+      },
+      "file": "blocked.json"
+    }
+  ]
+}

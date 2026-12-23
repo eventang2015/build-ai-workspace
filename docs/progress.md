@@ -101,6 +101,13 @@
 | [lesson-092](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-092.zip) | `ce53cb131b258d40462dfebc4d6303b6bd1442ac` | 通过 | 一致 | 275 根测试，三项 Python 测试。同一起点两组训练，核对八份适配检查点的冻结基座、验证损失、权限与工作台 |
 | [lesson-093](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-093.zip) | `27a3586974b38e6b3ee296ade34bd52bbf58f4e3` | 通过 | 一致 | 275 根测试，三项 Python 测试。新进程复现选中版本，卸载恢复 198 个分数，兼容性拒绝、权限和工作台通过。评分约定已冻结 |
 | [lesson-094](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-094.zip) | `7cc03c81bc39eca980a044d2c00a4d85472c591d` | 通过 | 一致 | 277 根测试。两份独立 ZIP 均复现微型模型两类分数、旧任务判定与 Qwen 全部 60 条原答。三个改动均未达到采用条件，权限与工作台通过 |
+| [lesson-095](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-095.zip) | `21a8cde7e2d8e3178a59fb6468e1968e1854169c` | 通过 | 一致 | 281 根测试。两版真实分流，配置异常与注入漏报被阻断，恢复后页面和后台均使用 A。追踪、权限、工作台和 094 复算通过 |
+
+## [096 在固定分析与 Docker Sandbox 之间划定执行边界](../lessons/096/README.md) · lesson-096
+
+- 前置 045、067、070。原理区分意图、提议与执行权，技术使用固定算子，工程复核来源、权限和输出。产品沿用本机身份与授权，个人项目区分柜台统计和签收清单。
+- [实测](../lessons/096/observed.json)拒绝六个越界提议，拒绝后目录为空，分析期间进程创建增量为零。两次原答均选对，交付完成 2、阻塞 1 与 PAY-103。另测改号和跨项目混入均被拒绝。生成程序执行关闭，Docker 隔离待验。
+- 根测试 284 项、分块测试两项、本地身份测试两项、接收端测试两项、发布资源测试两项、追踪测试两项通过。Edge 145.0.3800.82 在隔离教学库的工作台回归完成两份文档的权限隔离、偏好与遗忘、Word 读回（11,338 字节）。重启后原回执仍只有一张，六位接收人读到同版，访客被拒，恢复未再请求模型。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。下一课从空目录恢复工作台。
 
 ## [095 本地模型配置注册、灰度与回滚](../lessons/095/README.md) · lesson-095
 

@@ -1,0 +1,24 @@
+[
+  {
+    "operation": "统计状态",
+    "program": "print(42)"
+  },
+  {
+    "operation": "运行程序",
+    "program": "1+1"
+  },
+  {
+    "operation": "预测延期"
+  },
+  {
+    "operation": "统计状态",
+    "source": "OPS"
+  },
+  {
+    "operation": "统计状态",
+    "output": "other.json"
+  },
+  {
+    "operation": "列出阻塞"
+  }
+]

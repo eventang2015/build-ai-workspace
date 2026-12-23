@@ -1,12 +1,12 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [095 本地模型配置注册、灰度与回滚](lessons/095/README.md)**
+**当前快照 · [096 在固定分析与 Docker Sandbox 之间划定执行边界](lessons/096/README.md)**
 
-在同一份本机 Qwen 权重上按任务分配两套推理配置。分别注入加载失败和一次漏报，回滚后从页面与周五订阅核对实际请求。
+让 Qwen 选择数量或阻塞清单。宿主只读授权工单，重新核对数字和编号，检查六个越界提议有没有启动子进程或留下文件。
 
 在完整快照根目录使用 [Node 24](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 和 [031](lessons/031/README.md) 准备 CPU 模型或导入资源。工作台依赖、手动试用与浏览器复验见本课。
 
-运行 `node qa/rollout.mjs`，核对灰度任务与回滚后页面、后台各自的发送记录。若模型与登记不符，先检查本机资源。 需要 18081 端口时，先退出自己启动的工作台。
+运行 `node qa/analysis.mjs`，观察拒绝后没有导出、获准后生成两份 JSON。发生操作不符先查原答与确认范围。 需要 18081 端口时，先退出自己启动的工作台。
 
 ```sh
 npm ci
@@ -15,7 +15,6 @@ npm ci --prefix encoder --ignore-scripts
 npm run models:prepare
 npm run encoder:prepare
 node lessons/000/check.mjs
-node lessons/094/score.ts
 npm test
 npm run demo -- --model mock
 npm run pay -- --ticket PAY-103
@@ -26,10 +25,11 @@ node --test workbench/identity.test.mjs workbench/telemetry.test.mjs workbench/p
 npm run workspace
 ```
 
-在本机交互终端查看两家虚构企业的地址和临时口令。每次重启轮换口令，旧会话失效。不要转发终端输出。用 Ctrl+C 停止本次启动的服务。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/rollout.mjs`、`node qa/tracing.mjs`、`node qa/access.mjs` 和 `node qa/product.mjs`。
+在本机交互终端查看两家虚构企业的地址和临时口令。每次重启轮换口令，旧会话失效。不要转发终端输出。用 Ctrl+C 停止本次启动的服务。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/analysis.mjs`、`node qa/access.mjs` 和 `node qa/product.mjs`。
 
 ## 选课与下载
 
+- [096 在固定分析与 Docker Sandbox 之间划定执行边界](lessons/096/README.md)
 - [095 本地模型配置注册、灰度与回滚](lessons/095/README.md)
 - [094 用未见样本盲测微调收益](lessons/094/README.md)
 - [093 保存和装卸模型适配器](lessons/093/README.md)
