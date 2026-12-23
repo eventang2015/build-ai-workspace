@@ -432,4 +432,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `node lessons/063/clock.mjs`，从随书记录还原四个角色的调用次序，移去审核意见再判一条错稿。
 
-[讲义](../lessons/063/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/035ad8cc58255d4af6568aba5017b641b64f288e)　`035ad8cc58255d4af6568aba5017b641b64f288e`。本地独立归档通过。核对两包四项出处和四次调用的累计用量。两个负例均过不了独立字段核对，程序复算和本机采集分开验。 下载待复验 lesson-063-fix1
+[讲义](../lessons/063/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/035ad8cc58255d4af6568aba5017b641b64f288e)　`035ad8cc58255d4af6568aba5017b641b64f288e`。本地独立归档通过。核对两包四项出处和四次调用的累计用量。两个负例均过不了独立字段核对，程序复算和本机采集分开验。 GitHub ZIP 复验通过，595 个文件与本地归档逐一相同。主线提交 `f1de1fa61b2a174d068c12525ea2ced12a9fe712`。
+
+## [lesson-064-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-064-fix1.zip)　固定规则后再换一份材料比较路线
+
+运行 `node lessons/064/transfer.mjs` 另测三条路线对变化任务数的响应。将配对证据和取舍归档到 064。
+
+[讲义](../lessons/064/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/83cc39b6920a51200038bc1ab62d88c389c0b131)　`83cc39b6920a51200038bc1ab62d88c389c0b131`。本地独立归档通过。在本机 Qwen 上重算一份合成变体并逐路运行。核对原答、词元、请求数和错误交付，新增样本不并入原排名。 下载待复验 lesson-064-fix1

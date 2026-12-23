@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 063 课](../lessons/063/README.md) · 从 C51 原件追到单槽的四次生成 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-063-fix1.zip)
+本次更新　[第 064 课](../lessons/064/README.md) · 固定规则后再换一份材料比较路线 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-064-fix1.zip)
 
 ## 原始版本历史
 
