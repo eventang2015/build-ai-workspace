@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-029-fix1`**　[本课讲义](lessons/029/README.md)。用 `node lessons/029/offset.mjs` 对照 UTF-8 字节、Unicode 码点和 JavaScript 下标，验证回读的是哪一段。 原版 `lesson-029` 保留。以下原课记录按当时版本阅读。
+
 **当前快照 · [029 段落切在哪里会改变引用质量](lessons/029/README.md)**
 
 从同一份交接单找出责任和日期，比较定长、重叠和按标题切分。
