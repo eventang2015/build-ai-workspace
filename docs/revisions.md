@@ -306,4 +306,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 用 `node lessons/038/crowd.mjs` 比较先截断和先限范围，确认当前身份的合法结果没有被挤掉。
 
-[讲义](../lessons/038/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/02964b5ea76becf512010294008372e6763f49a1)　`02964b5ea76becf512010294008372e6763f49a1`。本地独立归档通过。新实验用构造向量和实际 sqlite-vec，错误对照漏掉两项，按范围取回两项，过期后仅剩一项。实际 BGE 查询另测。 下载待复验 lesson-038-fix1
+[讲义](../lessons/038/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/02964b5ea76becf512010294008372e6763f49a1)　`02964b5ea76becf512010294008372e6763f49a1`。本地独立归档通过。新实验用构造向量和实际 sqlite-vec，错误对照漏掉两项，按范围取回两项，过期后仅剩一项。实际 BGE 查询另测。 GitHub ZIP 复验通过，361 个文件与本地归档逐一相同。主线提交 `8e4dfae37a8f4bdd3e1fed53c071f7e89faf8173`。
+
+## [lesson-039-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-039-fix1.zip)　逐条区分本机证据和外部待验项
+
+用 `node lessons/039/evidence.mjs` 查 Q2 的首项、采用项和撤权后的重放，给性能与归纳结论标明证据。
+
+[讲义](../lessons/039/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/bfa130ed97bc5421abe9d52ec16aae101e6d3719)　`bfa130ed97bc5421abe9d52ec16aae101e6d3719`。本地独立归档通过。本机查 Q2，旧 D1 靠前、采用 D2，撤权后旧榜采用零。外部实测缺失时显示待验，不把缺失记成零分。 下载待复验 lesson-039-fix1
