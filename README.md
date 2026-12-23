@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-094-fix1`**　[本课讲义](lessons/094/README.md)。先封存新题规则，运行 `node lessons/094/pairs.mjs`，同基座逐项追新增误报和旧任务退化。 [初版提交](https://github.com/eventang2015/build-ai-workspace/commit/7cc03c81bc39eca980a044d2c00a4d85472c591d)。原课记录按当时版本阅读，最新包请从[选课页](https://github.com/eventang2015/build-ai-workspace#选课与下载)获取。
+
 **当前快照 · [094 用未见样本盲测微调收益](lessons/094/README.md)**
 
 用冻结的 16 个交接事件做配对评估。分别检验微型模型的适配器、Qwen 的提示修改和补取证据，逐项检查旧任务是否退步。
