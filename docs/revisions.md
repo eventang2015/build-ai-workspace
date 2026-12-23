@@ -150,4 +150,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `node lessons/009/exchange.ts`，固定分数再交换值，最后把分数和值成对重排。
 
-[讲义](../lessons/009/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/b02ab346fea9215c4b4fdaae3d83b1261b126c41)　`b02ab346fea9215c4b4fdaae3d83b1261b126c41`。本地独立归档通过。复核不变的权重、改变的向量与成对重排结果，另验原有屏蔽和向量实验。 下载待复验 lesson-009-fix1
+[讲义](../lessons/009/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/b02ab346fea9215c4b4fdaae3d83b1261b126c41)　`b02ab346fea9215c4b4fdaae3d83b1261b126c41`。本地独立归档通过。复核不变的权重、改变的向量与成对重排结果，另验原有屏蔽和向量实验。 GitHub ZIP 复验通过，73 个文件与本地归档逐一相同。主线提交 `e62a26b730b9f70e7dbfa0cd87e55f1ff2d13833`。
+
+## [lesson-011-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-011-fix1.zip)　把服务结束信号与收到的片段数分开
+
+先运行 `node lessons/011/frames.mjs`，把保存的原答重新分段，再拿本机实测记录重做。
+
+[讲义](../lessons/011/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/25ab5e1a066acfab36d578d20260820b48d86eb1)　`25ab5e1a066acfab36d578d20260820b48d86eb1`。本地独立归档通过。真实生成四次。以随课和本次记录分别重组同一句，覆盖分段变化、截断标识和末尾信息缺失。 下载待复验 lesson-011-fix1

@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 009 课](../lessons/009/README.md) · 交换两个值，分清分数和被取回的信息 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-009-fix1.zip)
+本次更新　[第 011 课](../lessons/011/README.md) · 把服务结束信号与收到的片段数分开 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-011-fix1.zip)
 
 ## 原始版本历史
 
