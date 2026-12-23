@@ -264,4 +264,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `node lessons/030/ablate.mjs`。先控制总长度，再固定出现次数，最后把排名与证据强度区分开。
 
-[讲义](../lessons/030/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/2a54e2c34f42d002057304013499920eee7dce31)　`2a54e2c34f42d002057304013499920eee7dce31`。本地独立归档通过。实际调用 BM25 索引检验等长和等频两组排序，复跑原始检索与 PAY 周报。 下载待复验 lesson-030-fix1
+[讲义](../lessons/030/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/2a54e2c34f42d002057304013499920eee7dce31)　`2a54e2c34f42d002057304013499920eee7dce31`。本地独立归档通过。实际调用 BM25 索引检验等长和等频两组排序，复跑原始检索与 PAY 周报。 GitHub ZIP 复验通过，273 个文件与本地归档逐一相同。主线提交 `4f72321460aa18e1b5f8ac8552aace3f185fd495`。
+
+## [lesson-032-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-032-fix1.zip)　只缩短一张榜，追踪缺席候选去了哪里
+
+用 `node lessons/032/depth.mjs` 检查一路少一条时，首位与候选集合为什么不一定一起变化。
+
+[讲义](../lessons/032/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/431b87e089314d2118dd3af4673cc7605a33ed0d)　`431b87e089314d2118dd3af4673cc7605a33ed0d`。本地独立归档通过。用融合函数复算一个换首位、一个集合缩小的反例，另验实际 BGE、关键词和权限回归。 下载待复验 lesson-032-fix1
