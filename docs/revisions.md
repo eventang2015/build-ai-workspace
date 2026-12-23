@@ -234,4 +234,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 先用 `node lessons/025/pairs.mjs` 查看同一输入的两次计时，手填差值符号，最后加 --show。
 
-[讲义](../lessons/025/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/db4e8c8d6cd891a36e910d93c2b091c576ed2ddc)　`db4e8c8d6cd891a36e910d93c2b091c576ed2ddc`。本地独立归档通过。对照随课与本机运行记录，分开热身、固定输入和实际推理，检查正式四对的次序、差值与均值。 下载待复验 lesson-025-fix1
+[讲义](../lessons/025/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/db4e8c8d6cd891a36e910d93c2b091c576ed2ddc)　`db4e8c8d6cd891a36e910d93c2b091c576ed2ddc`。本地独立归档通过。对照随课与本机运行记录，分开热身、固定输入和实际推理，检查正式四对的次序、差值与均值。 GitHub ZIP 复验通过，219 个文件与本地归档逐一相同。主线提交 `403df9bd814387e100b853765d3630bd981427e4`。
+
+## [lesson-026-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-026-fix1.zip)　用无提示任务检验来源与旧稿，归档第一次只读契约
+
+交给同伴一张任务卡，自己查观察表。用 018 的原题做常规、越界、断连三次操作，026 追加首份项目迭代。
+
+[讲义](../lessons/026/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/dfba574c03ff81bbef7d7fe2137f290977150157)　`dfba574c03ff81bbef7d7fe2137f290977150157`。本地独立归档通过。本机 Qwen 命令行与 Edge 复验来源、切换及断连后的旧稿清空。档案顺序和错误归档拒绝测试通过。首次真人操作待验。 下载待复验 lesson-026-fix1
