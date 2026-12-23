@@ -163,7 +163,7 @@ npm run workspace
 | 083 | [沿一次请求追查错误来源](lessons/083/README.md) | [下载 083 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-083-fix1.zip) |
 | 084 | [统一模型网关与预算受控的路由](lessons/084/README.md) | [下载 084 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-084-fix1.zip) |
 | 085 | [提示词工程进阶与版本回归](lessons/085/README.md) | [下载 085 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-085-fix1.zip) |
-| 086 | [用单变量实验定位系统瓶颈](lessons/086/README.md) | [下载 086 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-086.zip) |
+| 086 | [用单变量实验定位系统瓶颈](lessons/086/README.md) | [下载 086 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-086-fix1.zip) |
 | 087 | [为风险分类建立微调前基线](lessons/087/README.md) | [下载 087 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-087.zip) |
 | 088 | [从 TypeScript 数组到 Python 张量](lessons/088/README.md) | [下载 088 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-088-fix1.zip) |
 | 089 | [用一个小分类器跑通训练循环](lessons/089/README.md) | [下载 089 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-089-fix1.zip) |

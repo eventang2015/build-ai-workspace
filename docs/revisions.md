@@ -618,4 +618,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 在看结果前冻结代价，用 `node lessons/085/loss.mjs` 对调两个错误的严重度，再检查全组。
 
-[讲义](../lessons/085/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/29491371cd22d285ee2bddf39e05a21107ad20d3)　`29491371cd22d285ee2bddf39e05a21107ad20d3`。本地独立归档通过。复算两题严重度交换与六题回退一致性，不以局部收益放行无依据负责人。 下载待复验 lesson-085-fix1
+[讲义](../lessons/085/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/29491371cd22d285ee2bddf39e05a21107ad20d3)　`29491371cd22d285ee2bddf39e05a21107ad20d3`。本地独立归档通过。复算两题严重度交换与六题回退一致性，不以局部收益放行无依据负责人。 GitHub ZIP 复验通过，823 个文件与本地归档逐一相同。主线提交 `e67905f59add191c8dbc3d1ac2a6fa646e585c93`。
+
+## [lesson-086-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-086-fix1.zip)　先定位证据在哪一步消失
+
+运行 `node lessons/086/columns.mjs`，仅看候选与送入两列，写明下一题推翻假设的条件。
+
+[讲义](../lessons/086/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/950ae30834584e031905d0179d6fff96a582bb8e)　`950ae30834584e031905d0179d6fff96a582bb8e`。本地独立归档通过。对三组种子分别定位检索和装入缺失。目标已送入时不凭两列认定生成错误。新题干扰实验待做。 下载待复验 lesson-086-fix1
