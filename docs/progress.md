@@ -1,5 +1,7 @@
 # 课程进度与复现记录
 
+**修订版 `lesson-063-fix1`**　[本课讲义](../lessons/063/README.md)。运行 `node lessons/063/clock.mjs`，从随书记录还原四个角色的调用次序，移去审核意见再判一条错稿。 原版 `lesson-063` 保留。以下原课记录按当时版本阅读。
+
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
 本页随提交冻结。当课提交号及下载回执在后续提交补记。下表只收录实际复验过的 GitHub ZIP。
