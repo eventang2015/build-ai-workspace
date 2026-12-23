@@ -492,4 +492,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 用 `node lessons/073/proof.mjs` 分开检查停报与退出证据、到期和换序号。缺失退出记录要单独判失败。
 
-[讲义](../lessons/073/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/1f0d6655d8b73ce87e8cad95059106057b7439ad)　`1f0d6655d8b73ce87e8cad95059106057b7439ad`。本地独立归档通过。逐项复算随书和本机两条轨迹，去掉退出记录的副本被拒。真实子进程实验另核成果和回执唯一性。 下载待复验 lesson-073-fix1
+[讲义](../lessons/073/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/1f0d6655d8b73ce87e8cad95059106057b7439ad)　`1f0d6655d8b73ce87e8cad95059106057b7439ad`。本地独立归档通过。逐项复算随书和本机两条轨迹，去掉退出记录的副本被拒。真实子进程实验另核成果和回执唯一性。 GitHub ZIP 复验通过，695 个文件与本地归档逐一相同。主线提交 `d96b3165a18d92d57138106a780aa9aa69682fad`。
+
+## [lesson-074-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-074-fix1.zip)　把故障证据和业务结果分两列判
+
+先判两张匿名记录，再用 `node lessons/074/judge.mjs` 复查五个任务的调用数、回执和停止条件。
+
+[讲义](../lessons/074/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/d0c7c93d087301d37b14f076553c21a12274940c)　`d0c7c93d087301d37b14f076553c21a12274940c`。本地独立归档通过。两份历史摘录分别判定。五项恢复记录按业务号独立计数，工具共 9 次，2 张回执。复算与实际演练分列。 下载待复验 lesson-074-fix1
