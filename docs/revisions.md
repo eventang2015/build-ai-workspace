@@ -318,4 +318,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `node lessons/040/swap.mjs`，逐条核对原答、拦截字段、两条脚注和临时详略。
 
-[讲义](../lessons/040/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/3ac2029044a300f22ecc6950a9ad19b1a46d9667)　`3ac2029044a300f22ecc6950a9ad19b1a46d9667`。本地独立归档通过。本机 Qwen 两次实际收到相反的材料次序，程序均保留待核实和两条来源，当次明细未改长期摘要。 下载待复验 lesson-040-fix1
+[讲义](../lessons/040/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/3ac2029044a300f22ecc6950a9ad19b1a46d9667)　`3ac2029044a300f22ecc6950a9ad19b1a46d9667`。本地独立归档通过。本机 Qwen 两次实际收到相反的材料次序，程序均保留待核实和两条来源，当次明细未改长期摘要。 GitHub ZIP 复验通过，381 个文件与本地归档逐一相同。主线提交 `d1c59bb7192f94c44e6c4e0fa2a9e6544941a50d`。
+
+## [lesson-041-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-041-fix1.zip)　分清上限、最低需求和实际生成次数
+
+用 `node lessons/041/limits.mjs` 对照刚好差一格和生成后字段被拒的记录，完成 041 记忆范围存档。
+
+[讲义](../lessons/041/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/e28547119947812ebb3d17400b8e3a410c978c39)　`e28547119947812ebb3d17400b8e3a410c978c39`。本地独立归档通过。分别复算随书和本机记录，核对零调用、撤权后实际生成及交付。随书记录的 owner 错误单独检查。 下载待复验 lesson-041-fix1

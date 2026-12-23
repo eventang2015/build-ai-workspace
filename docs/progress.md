@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 040 课](../lessons/040/README.md) · 交换两份冲突纪要进入模型的顺序 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-040-fix1.zip)
+本次更新　[第 041 课](../lessons/041/README.md) · 分清上限、最低需求和实际生成次数 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-041-fix1.zip)
 
 ## 原始版本历史
 
