@@ -606,4 +606,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `node lessons/083/strip.mjs`，只凭三段摘要给出下一步检查，再运行 --check 对照。
 
-[讲义](../lessons/083/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/b9e6c913a3341c4252ec60f6224a7245c56dde36)　`b9e6c913a3341c4252ec60f6224a7245c56dde36`。本地独立归档通过。两组同症状能从交接记录区分调查起点，删除模型段后为 incomplete。真人定位待验。 下载待复验 lesson-083-fix1
+[讲义](../lessons/083/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/b9e6c913a3341c4252ec60f6224a7245c56dde36)　`b9e6c913a3341c4252ec60f6224a7245c56dde36`。本地独立归档通过。两组同症状能从交接记录区分调查起点，删除模型段后为 incomplete。真人定位待验。 GitHub ZIP 复验通过，803 个文件与本地归档逐一相同。主线提交 `8146956f2169ab9eeb6242804f125f2febda9722`。
+
+## [lesson-084-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-084-fix1.zip)　从一次未发的请求核到实耗
+
+用 `node lessons/084/ledger.mjs` 沿同一问答核对两次尝试、复用输入与用量。
+
+[讲义](../lessons/084/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/26f2c8f1e1c02e531220f678524c5cdc6809d189)　`26f2c8f1e1c02e531220f678524c5cdc6809d189`。本地独立归档通过。不可用组首次未发，第二次完成。尝试数、实际调用和缓存输入分别核对，无外部账单。 下载待复验 lesson-084-fix1
