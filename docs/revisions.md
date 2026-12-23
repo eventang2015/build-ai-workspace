@@ -480,4 +480,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 先跑 `node lessons/071/line.mjs` 看两次领取的交集和回滚。选做迁移对照，用导出副本少一条授权复核。
 
-[讲义](../lessons/071/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/fc139a878aeebc864ee2df2360f98be2f269fed6)　`fc139a878aeebc864ee2df2360f98be2f269fed6`。本地独立归档通过。复算随书与本机竞争。内存里仅删除一项授权，向量字节不变仍被判不一致。目标数据库待验。 下载待复验 lesson-071-fix1
+[讲义](../lessons/071/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/fc139a878aeebc864ee2df2360f98be2f269fed6)　`fc139a878aeebc864ee2df2360f98be2f269fed6`。本地独立归档通过。复算随书与本机竞争。内存里仅删除一项授权，向量字节不变仍被判不一致。目标数据库待验。 首次 GitHub ZIP 复验在父进程放行时出现 `database is locked`。重新下载复跑通过，独立读锁实验仍能复现。主线提交 `3692009ab0273a4ea8192ef94cdc299930d25352`。学员请用 [071 完整包](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-071-fix2.zip)。
+
+## [lesson-071-fix2](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-071-fix2.zip)　父进程用空事务放行，复查读锁与业务提交
+
+保留竞争和授权练习。运行 `node --test lessons/071/gate.test.mjs`，观察读者尚未离开时谁能开始写事务。
+
+[讲义](../lessons/071/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/54382f58adba1ecf9fd418a5ac8e45de5d0cd9dc)　`54382f58adba1ecf9fd418a5ac8e45de5d0cd9dc`。本地独立归档通过。读事务保持期间，旧放行方式可复现 SQLite 错误码 5。回滚父进程的空事务后用例通过。两进程竞争仍只允许一个胜者，恢复后只有一份成果和一张回执。 下载待复验 lesson-071-fix2
