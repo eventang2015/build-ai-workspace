@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-071-fix2`**　[本课讲义](lessons/071/README.md)。保留竞争和授权练习。运行 `node --test lessons/071/gate.test.mjs`，观察读者尚未离开时谁能开始写事务。 原版 `lesson-071` 保留。以下原课记录按当时版本阅读。
+
 **当前快照 · [071 从 SQLite 并发领取到 PostgreSQL 迁移对照](lessons/071/README.md)**
 
 让两个进程争取同一份个人阅读版，故意在成果与回执之间中断，重启再查。另导出授权与向量，独立验算迁移基线。
