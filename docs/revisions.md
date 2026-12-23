@@ -252,4 +252,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 执行 `node lessons/028/order.mjs`。用四条页面记录在内存 SQLite 验证两种查询顺序。
 
-[讲义](../lessons/028/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/84ef46d1516b2fc3621c876335d51c173b9ceaea)　`84ef46d1516b2fc3621c876335d51c173b9ceaea`。本地独立归档通过。真实导入、读取、重复导入、OCR 练习和新旧查询对照通过。空白更正后正式查询不返回旧承诺。 下载待复验 lesson-028-fix1
+[讲义](../lessons/028/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/84ef46d1516b2fc3621c876335d51c173b9ceaea)　`84ef46d1516b2fc3621c876335d51c173b9ceaea`。本地独立归档通过。真实导入、读取、重复导入、OCR 练习和新旧查询对照通过。空白更正后正式查询不返回旧承诺。 GitHub ZIP 复验通过，256 个文件与本地归档逐一相同。主线提交 `4d9134349b56d7e54a8a699667c70c8e0414ecec`。
+
+## [lesson-029-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-029-fix1.zip)　在引文前放一个表情，用三种下标回切
+
+用 `node lessons/029/offset.mjs` 对照 UTF-8 字节、Unicode 码点和 JavaScript 下标，验证回读的是哪一段。
+
+[讲义](../lessons/029/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/2087d9d355ee310727023da0822e43473b26b847)　`2087d9d355ee310727023da0822e43473b26b847`。本地独立归档通过。实际切片核对两类错位与正确回读，复测切段、重叠与按页查找。 下载待复验 lesson-029-fix1
