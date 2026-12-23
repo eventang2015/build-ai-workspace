@@ -1,5 +1,7 @@
 # 课程进度与复现记录
 
+**修订版 `lesson-089-fix1`**　[本课讲义](../lessons/089/README.md)。从 004 的左右试探出发。`& $py -m lessons.089.slope` 分别核算分数和权重对损失的影响，再与自动求导比较。 原版 `lesson-089` 保留。以下原课记录按当时版本阅读。
+
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
 本页随提交冻结。当课提交号及下载回执在后续提交补记。下表只收录实际复验过的 GitHub ZIP。
