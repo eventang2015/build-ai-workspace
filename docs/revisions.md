@@ -408,4 +408,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `node lessons/058/retry.mjs`，对照同号原请求、同号换动作、新号旧版和新号当前版。
 
-[讲义](../lessons/058/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/7bfb7d74531a1dbb94f0553107d6aec8db60de73)　`7bfb7d74531a1dbb94f0553107d6aec8db60de73`。本地独立归档通过。固定输入走真实状态转移，补证只写一次，重试复用原结果，分别检出编号冲突、版本过期和非法转移。 下载待复验 lesson-058-fix1
+[讲义](../lessons/058/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/7bfb7d74531a1dbb94f0553107d6aec8db60de73)　`7bfb7d74531a1dbb94f0553107d6aec8db60de73`。本地独立归档通过。固定输入走真实状态转移，补证只写一次，重试复用原结果，分别检出编号冲突、版本过期和非法转移。 GitHub ZIP 复验通过，543 个文件与本地归档逐一相同。主线提交 `9e366121a28ea7b322b2997dea6f0b06a57afac5`。
+
+## [lesson-060-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-060-fix1.zip)　乱序检查点只能按完整标识配对
+
+运行 `node lessons/060/match.mjs` 复算乱序表，再换成本机退出重启的记录，分开核对线程与业务决定。
+
+[讲义](../lessons/060/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/df2fec6eb1c338c5608ad2d1ccfbc1856c183027)　`df2fec6eb1c338c5608ad2d1ccfbc1856c183027`。本地独立归档通过。两份记录均按完整标识配对，第一份批准、第二份不动，错项目拒绝。另验实际进程重启。 下载待复验 lesson-060-fix1
