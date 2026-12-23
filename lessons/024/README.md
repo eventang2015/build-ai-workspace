@@ -18,6 +18,15 @@ npm test --prefix framework
 
 前三条在框架未安装时就能跑。准备 [006](../006/README.md) 的运行器和模型后，手写路径还可单独跑 `npm run skills`。框架实验使用根目录的 TypeScript 和 Node 类型。两套依赖都预置过后可以给两条 ci 加 --offline 复装。若报 ENOTCACHED，需要先在联网环境按原锁文件备齐 npm 缓存，模型资源另行准备。
 
+## 先自己补一次转换
+
+暂时不要打开 agent.ts。在项目根目录建 .local/bridge.mjs。写一个同步函数 `export function bridge(state,result,observe,Stopped)`。输入是当前状态与 [019](../019/README.md) 的完整调度结果。第三个参数是应用的观察函数，返回空值表示已把数据登记到 state，返回原因字符串意味着流程要停止。第四个参数是表示停止的错误类。请按以下契约写出函数体。
+
+- 先用观察函数消费结果。成功时返回能被 JSON.parse 还原为整个 result 的字符串。只保留 data 会漏掉哪个编号？
+- 若不允许继续，抛出 `new Stopped(原因)`。不要把故障消息伪装成正常观察。
+
+运行 `node lessons/024/bridge.mjs --mine`。通过后再用 --reference 看[对照实验](bridge.mjs)并找出 agent.ts 内会调用它所对应逻辑的位置。再去掉更新状态的那一步，试试即使能解析字符串，宿主还知道应该查哪张单吗？预期检测“列表没有进入状态”。最后恢复实现，执行 `node --test --test-name-pattern=越权 framework/framework.test.ts`。数清两条路径的底层调用，必须都是零。转换函数本身只测交界处，框架集成以原应用测试为准。
+
 ## 把手写的一轮映射到框架
 
 从 [agent.ts](../../framework/agent.ts) 的 frameworkWeekly 开始读。LangChain JS 的 [createAgent](https://docs.langchain.com/oss/javascript/langchain/agents) 组织模型与工具之间的往返。[中间件](https://docs.langchain.com/oss/javascript/langchain/middleware/custom)允许在调用前后插入自己的检查。先读下面的表，再去找每个函数。
@@ -67,4 +76,4 @@ Windows x64，Node 24.21.0，沿用 006 的 1.5B Q4_K_M、b13569、4 线程、20
 
 在 framework 那一行找 steps，依次为 model 1、tool listTickets、model 2、tool getTicket、model 3。逐项对照 modelCalls，看最后一个节点如何包含 finish 和最终统计两次请求。这次框架版用时更短，但它后跑，可能复用已经计算过的输入。下一课交替执行，并把固定响应单独拿出来测。
 
-**迁移与验收。** 关闭框架实验进程，单独运行手写入口。再向两条路径注入越界项目，核对实际业务读取次数。给个人项目画出模型、工具、执行边界的对应位置。[自查](answer.md)
+**迁移与验收。** 关闭框架实验进程，单独运行手写入口。再向两条路径注入越界项目，核对实际业务读取次数。沿用[个人项目](../../docs/portfolio.md)在 023 留下的方法，给同一只读动作画出模型、工具、执行边界的对应位置。标出拿走框架后哪些校验仍要自己保留。[自查](answer.md)
