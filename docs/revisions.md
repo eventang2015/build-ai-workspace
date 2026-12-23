@@ -60,4 +60,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 用 `node lessons/080/readonly.mjs` 查一份旧单并拒绝三次越界提议。个人项目根据原有承诺选择只读或受控写入。
 
-[讲义](../lessons/080/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/ed6fea213a15d0333b804ca2f8225412b60b7733)　`ed6fea213a15d0333b804ca2f8225412b60b7733`。本地独立归档通过。在独立库和本机回环接收端验证一次 GET、零次 POST，注入同号同参 POST 能被识别。PAY 丢响应、权限与工作台回归通过。 下载待复验 lesson-080-fix1
+[讲义](../lessons/080/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/ed6fea213a15d0333b804ca2f8225412b60b7733)　`ed6fea213a15d0333b804ca2f8225412b60b7733`。本地独立归档通过。在独立库和本机回环接收端验证一次 GET、零次 POST，注入同号同参 POST 能被识别。PAY 丢响应、权限与工作台回归通过。 GitHub ZIP 复验通过，693 个文件与本地归档逐一相同。主线提交 `1dd4982b5b88224587c5c72e646959078944e07b`。
+
+## [lesson-088-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-088-fix1.zip)　先用纯 Python 列表填充，再逐位比对张量
+
+先运行 `& $py -m lessons.088.lists`，预测两个方向的计数，再加 --compare 验证。支持传入自选项目的两行编号。
+
+[讲义](../lessons/088/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/334ba285db574dff56ade2d7f922c6de569affe8)　`334ba285db574dff56ade2d7f922c6de569affe8`。本地独立归档通过。独立 CPU 环境通过列表、张量、相邻目标对照及错误掩码测试，自选格式可读，预填零被拒绝。权限和工作台回归通过。 下载待复验 lesson-088-fix1
