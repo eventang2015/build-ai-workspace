@@ -636,4 +636,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `python -m lessons.090.alias` 比较同号、换号近似、换号转述三种分组。
 
-[讲义](../lessons/090/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/b7d446a89d2abff7406e7b0baa3c610941d00b75)　`b7d446a89d2abff7406e7b0baa3c610941d00b75`。本地独立归档通过。同号跨组与规范化近重复均被拦截。换号转述漏检，仍需上游关联复查。未改变原清单。 下载待复验 lesson-090-fix1
+[讲义](../lessons/090/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/b7d446a89d2abff7406e7b0baa3c610941d00b75)　`b7d446a89d2abff7406e7b0baa3c610941d00b75`。本地独立归档通过。同号跨组与规范化近重复均被拦截。换号转述漏检，仍需上游关联复查。未改变原清单。 GitHub ZIP 复验通过，867 个文件与本地归档逐一相同。主线提交 `4372dc95214ea17f85a922ecbeb79167f82a1b96`。
+
+## [lesson-093-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-093-fix1.zip)　矩阵形状没变，为什么拒绝装载
+
+在 restart 后运行 `python -m lessons.093.swap`，只给清单不给参数文件，定位校验先后。
+
+[讲义](../lessons/093/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/4a0e0b26b5f71b219d5998ac1667c99408509bd4)　`4a0e0b26b5f71b219d5998ac1667c99408509bd4`。本地独立归档通过。词表等长换位在读取权重前被拒，原模型未改。比较装卸的二分类分数和完整向量摘要。 下载待复验 lesson-093-fix1

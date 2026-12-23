@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 090 课](../lessons/090/README.md) · 换号改写还能被拦住吗 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-090-fix1.zip)
+本次更新　[第 093 课](../lessons/093/README.md) · 矩阵形状没变，为什么拒绝装载 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-093-fix1.zip)
 
 ## 原始版本历史
 
