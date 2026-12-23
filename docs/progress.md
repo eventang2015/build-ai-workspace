@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 084 课](../lessons/084/README.md) · 从一次未发的请求核到实耗 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-084-fix1.zip)
+本次更新　[第 085 课](../lessons/085/README.md) · 修好一题又错一题，回退吗 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-085-fix1.zip)
 
 ## 原始版本历史
 

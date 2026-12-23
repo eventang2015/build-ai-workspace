@@ -612,4 +612,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 用 `node lessons/084/ledger.mjs` 沿同一问答核对两次尝试、复用输入与用量。
 
-[讲义](../lessons/084/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/26f2c8f1e1c02e531220f678524c5cdc6809d189)　`26f2c8f1e1c02e531220f678524c5cdc6809d189`。本地独立归档通过。不可用组首次未发，第二次完成。尝试数、实际调用和缓存输入分别核对，无外部账单。 下载待复验 lesson-084-fix1
+[讲义](../lessons/084/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/26f2c8f1e1c02e531220f678524c5cdc6809d189)　`26f2c8f1e1c02e531220f678524c5cdc6809d189`。本地独立归档通过。不可用组首次未发，第二次完成。尝试数、实际调用和缓存输入分别核对，无外部账单。 GitHub ZIP 复验通过，812 个文件与本地归档逐一相同。主线提交 `a30e0d9fc016702cadc2832b5bb43ef20be96689`。
+
+## [lesson-085-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-085-fix1.zip)　修好一题又错一题，回退吗
+
+在看结果前冻结代价，用 `node lessons/085/loss.mjs` 对调两个错误的严重度，再检查全组。
+
+[讲义](../lessons/085/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/29491371cd22d285ee2bddf39e05a21107ad20d3)　`29491371cd22d285ee2bddf39e05a21107ad20d3`。本地独立归档通过。复算两题严重度交换与六题回退一致性，不以局部收益放行无依据负责人。 下载待复验 lesson-085-fix1
