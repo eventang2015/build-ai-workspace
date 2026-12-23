@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 097 课](../lessons/097/README.md) · 沿三条时间线恢复，先查撤权 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-097-fix1.zip)
+本次更新　[第 098 课](../lessons/098/README.md) · 让同一批查询绕开模型再跑一次 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-098-fix1.zip)
 
 ## 原始版本历史
 

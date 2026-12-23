@@ -666,4 +666,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 用 `node lessons/097/clocks.mjs` 核对两次停止、一次恢复与非重叠耗时。
 
-[讲义](../lessons/097/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/68b983b3cbdcfc43c057b54f09e8fff93ced6698)　`68b983b3cbdcfc43c057b54f09e8fff93ced6698`。本地独立归档通过。缺失与过期授权均停止。补齐后周两次 403、陈两次 200，原通知仍只写一次。 下载待复验 lesson-097-fix1
+[讲义](../lessons/097/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/68b983b3cbdcfc43c057b54f09e8fff93ced6698)　`68b983b3cbdcfc43c057b54f09e8fff93ced6698`。本地独立归档通过。缺失与过期授权均停止。补齐后周两次 403、陈两次 200，原通知仍只写一次。 GitHub ZIP 复验通过，922 个文件与本地归档逐一相同。主线提交 `ba52fda5ec7a7f46d604e5f893bf06e6ef24699b`。
+
+## [lesson-098-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-098-fix1.zip)　让同一批查询绕开模型再跑一次
+
+运行 `node lessons/098/direct.mjs`，把 12 项正常查询按相同键、负载与交付结果配对。
+
+[讲义](../lessons/098/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/d977340912a0db5b9b4b2aec30833fbfe1b47600)　`d977340912a0db5b9b4b2aec30833fbfe1b47600`。本地独立归档通过。直接统计单独建库落盘，三档各四份与核准回执一致，推理 token 为零。另保留原模型故障实验。 下载待复验 lesson-098-fix1
