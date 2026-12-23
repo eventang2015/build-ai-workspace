@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-018-fix1`**　[本课讲义](lessons/018/README.md)。用 [个人项目档案](https://github.com/eventang2015/build-ai-workspace/blob/lesson-018-fix1/docs/portfolio.md) 从 018 保存起点。`node --test lessons/018/portfolio.test.ts` 测试拒绝覆盖、跳篇、换题和丢记录。 原版 `lesson-018` 保留。以下原课记录按当时版本阅读。
+
 **当前快照 · [018 建立会随课程长大的评测集](lessons/018/README.md)**
 
 复算两版提示的配对结果，检查固定错数，再为自己的第二个产品立项。
