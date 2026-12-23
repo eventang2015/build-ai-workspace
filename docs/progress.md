@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 050 课](../lessons/050/README.md) · 只拿 Word 文件，能追回哪一条风险 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-050-fix1.zip)
+本次更新　[第 051 课](../lessons/051/README.md) · 从请求到回执追查受限标记 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-051-fix1.zip)
 
 ## 原始版本历史
 

@@ -366,4 +366,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 先用办公软件追 T17，再用 `node lessons/050/trace.mjs` 回读示例中的文字与凭证。记录来源缺口及显示问题。
 
-[讲义](../lessons/050/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/3285e5beae8b1540e37a63dcc36f294cb6e17040)　`3285e5beae8b1540e37a63dcc36f294cb6e17040`。本地独立归档通过。程序读回配套 DOCX 的 v4、C51、风险和 T17-E1 v1，再与字典比对。办公软件实读和真人寻证留待实测。 下载待复验 lesson-050-fix1
+[讲义](../lessons/050/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/3285e5beae8b1540e37a63dcc36f294cb6e17040)　`3285e5beae8b1540e37a63dcc36f294cb6e17040`。本地独立归档通过。程序读回配套 DOCX 的 v4、C51、风险和 T17-E1 v1，再与字典比对。办公软件实读和真人寻证留待实测。 GitHub ZIP 复验通过，472 个文件与本地归档逐一相同。主线提交 `7749a88e470fa6c316d78cdc17e4627f6cdd9943`。
+
+## [lesson-051-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-051-fix1.zip)　从请求到回执追查受限标记
+
+完成分享实验后运行 `node lessons/051/markers.mjs`，按调用区间检查模型消息、重建稿及回执，另注入三次泄漏。
+
+[讲义](../lessons/051/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/4adf82fd8c1f9ecfc33be7507b61951263580808)　`4adf82fd8c1f9ecfc33be7507b61951263580808`。本地独立归档通过。实测记录复查十份稿。五份重建的消息、稿件和回执不带受限标记，五份停止未重建。内存注入三处均检出。 下载待复验 lesson-051-fix1

@@ -128,7 +128,7 @@ npm run workspace
 | 048 | [从只读页面到可以选资料的 React 工作台](lessons/048/README.md) | [下载 048 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-048-fix1.zip) |
 | 049 | [用 SSE 观察周报生成并处理断线取消](lessons/049/README.md) | [下载 049 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-049-fix1.zip) |
 | 050 | [冻结五段私稿并从同一版本导出 Word](lessons/050/README.md) | [下载 050 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-050-fix1.zip) |
-| 051 | [按接收人的共同权限重建分享版本](lessons/051/README.md) | [下载 051 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-051.zip) |
+| 051 | [按接收人的共同权限重建分享版本](lessons/051/README.md) | [下载 051 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-051-fix1.zip) |
 | 052 | [在干净环境启动并验收周报工作台](lessons/052/README.md) | [下载 052 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-052-fix1.zip) |
 | 053 | [只修改指定段落并保留人工修订](lessons/053/README.md) | [下载 053 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-053.zip) |
 | 054 | [一项事实从十二更正到十五会影响哪里](lessons/054/README.md) | [下载 054 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-054.zip) |
