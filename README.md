@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-100-fix2`**　[本课讲义](lessons/100/README.md)。先运行 `node lessons/000/check.mjs` 和 `node lessons/019/pay.mjs`。对照最终入口，再用 018 的原题解释一项可省略的组件，最后由复核人另出未见题。 [初版提交](https://github.com/eventang2015/build-ai-workspace/commit/a49aaa7ed0dc9f509160a9672a07a0b47277632e)。原课记录按当时版本阅读，最新包请从[选课页](https://github.com/eventang2015/build-ai-workspace#选课与下载)获取。
+
 这套课写给有编程经验、第一次做 AI 产品的开发者。用 16 篇、100 节正课，把三张工单上的命令行脚本做成能核对证据、审核和撤回周报的 PAY 工作台。默认用本机 CPU、Qwen、SQLite 和 sqlite-vec，无需独显或付费 API。
 
 **当前快照 · [100 独立产品交付与现场答辩](lessons/100/README.md)**
