@@ -192,4 +192,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 先跑预算边界，再执行 `node lessons/017/lost.mjs`。读取实际超限记录，另用回环连接复现请求到达后断开。
 
-[讲义](../lessons/017/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/1a1a951373ead1c61110af3729d8c37982ecb10f)　`1a1a951373ead1c61110af3729d8c37982ecb10f`。本地独立归档通过。本机窗口、上下文裁剪与会话回归，回环故障实测请求已到达但无响应。单列已知的零次生成和用量未知。 下载待复验 lesson-017-fix1
+[讲义](../lessons/017/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/1a1a951373ead1c61110af3729d8c37982ecb10f)　`1a1a951373ead1c61110af3729d8c37982ecb10f`。本地独立归档通过。本机窗口、上下文裁剪与会话回归，回环故障实测请求已到达但无响应。单列已知的零次生成和用量未知。 GitHub ZIP 复验通过，133 个文件与本地归档逐一相同。主线提交 `23511687f90053769802adecc0e8ecab84809fb2`。
+
+## [lesson-019-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-019-fix1.zip)　用同一组参数比较正文和原生工具调用
+
+执行 `node lessons/019/envelope.mjs`。把同一个动作放在两个位置，先猜会走到几次业务读取。
+
+[讲义](../lessons/019/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/d85630d5ab1bea83490a484ecd8fd26043f41c0a)　`d85630d5ab1bea83490a484ecd8fd26043f41c0a`。本地独立归档通过。本机两种协议回归。固定信封实验复用真实查询函数，检查原生模式只给正文与跨项目申请均零读取。 下载待复验 lesson-019-fix1

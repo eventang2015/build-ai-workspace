@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 017 课](../lessons/017/README.md) · 把零次生成和已发送却没拿到用量分开 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-017-fix1.zip)
+本次更新　[第 019 课](../lessons/019/README.md) · 用同一组参数比较正文和原生工具调用 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-019-fix1.zip)
 
 ## 原始版本历史
 
