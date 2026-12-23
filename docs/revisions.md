@@ -552,4 +552,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `node lessons/022/pay.mjs`。只换读取函数，逐段看谁在跟谁说话。
 
-[讲义](../lessons/022/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/94ed281061112cef6c4f56106e996173729c9524)　`94ed281061112cef6c4f56106e996173729c9524`。本地独立归档通过。本机周报通过工具服务读列表和详情，保留 D v1。 回环 HTTP、实际 MCP 子进程分别断开，核对一次成功、一次错误回包和一次未进入连接的读取。本机模型两条访问路径回归通过。 下载待复验 lesson-022-fix2
+[讲义](../lessons/022/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/94ed281061112cef6c4f56106e996173729c9524)　`94ed281061112cef6c4f56106e996173729c9524`。本地独立归档通过。本机周报通过工具服务读列表和详情，保留 D v1。 回环 HTTP、实际 MCP 子进程分别断开，核对一次成功、一次错误回包和一次未进入连接的读取。本机模型两条访问路径回归通过。 GitHub ZIP 复验通过，190 个文件与本地归档逐一相同。主线提交 `c4b16befd6f0db116305619485265aa269214e94`。
+
+## [lesson-023-fix2](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-023-fix2.zip)　从一份周报拆出两种工作方法
+
+运行 `node lessons/023/pay.mjs`，对照同一服务上的两份 Skill 与澄清分支。
+
+[讲义](../lessons/023/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/db0de11eef31defaab99dfa63392cc7a106cb1fb)　`db0de11eef31defaab99dfa63392cc7a106cb1fb`。本地独立归档通过。三次实际读取数依次为 2、1、0。 新目录映射与默认文件的散列和工具交集相同，歧义零加载、空授权和回退测试通过，另验本机技能及工具链。 下载待复验 lesson-023-fix2
