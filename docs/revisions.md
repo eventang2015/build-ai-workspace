@@ -78,4 +78,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 用 `& $py -m lessons.091.masks` 观察正文输出和输入嵌入两处梯度，换未来字、给空位错标，再重建微型基座做监督训练。
 
-[讲义](../lessons/091/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/41b3c55530c0402e9dc6ae42bb107c02194b4dd3)　`41b3c55530c0402e9dc6ae42bb107c02194b4dd3`。本地独立归档通过。CPU 逐位梯度检查、未来字替换、错误计分反例、微型基座训练与检查点重载通过，另跑权限与工作台回归。 下载待复验 lesson-091-fix1
+[讲义](../lessons/091/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/41b3c55530c0402e9dc6ae42bb107c02194b4dd3)　`41b3c55530c0402e9dc6ae42bb107c02194b4dd3`。本地独立归档通过。CPU 逐位梯度检查、未来字替换、错误计分反例、微型基座训练与检查点重载通过，另跑权限与工作台回归。 GitHub ZIP 复验通过，788 个文件与本地归档逐一相同。主线提交 `36a0b17edd0970114a471bd3f93f85eff684f857`。
+
+## [lesson-092-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-092-fix1.zip)　沿链式法则跟踪适配器的两次更新
+
+执行 training.lora 后，用 `& $py -m lessons.092.twosteps` 比较正常与双零初始化，分开记录冻结、零梯度与参数变化。
+
+[讲义](../lessons/092/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/4261c4f83cc53310e134f5d773f36e23b3585e46)　`4261c4f83cc53310e134f5d773f36e23b3585e46`。本地独立归档通过。本机 CPU 全量与低秩监督训练、head 和 value 两步重放、双零反例、基座冻结核对及工作台回归通过。 下载待复验 lesson-092-fix1
