@@ -300,4 +300,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 用 `node lessons/037/race.mjs` 切换先确认的窗口，观察过时确认被拒，核对重启值。
 
-[讲义](../lessons/037/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/6c94c7d69e7475492fd81f26c27bf7310f76c35b)　`6c94c7d69e7475492fd81f26c27bf7310f76c35b`。本地独立归档通过。两条相反次序都只保存首个确认，旧候选不能重用，独立 Node 进程读回相同 id 和详略。候选为固定输入。 下载待复验 lesson-037-fix1
+[讲义](../lessons/037/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/6c94c7d69e7475492fd81f26c27bf7310f76c35b)　`6c94c7d69e7475492fd81f26c27bf7310f76c35b`。本地独立归档通过。两条相反次序都只保存首个确认，旧候选不能重用，独立 Node 进程读回相同 id 和详略。候选为固定输入。 GitHub ZIP 复验通过，352 个文件与本地归档逐一相同。主线提交 `40aeb9e3288815c298bd8eae9e591603ff4fdda5`。
+
+## [lesson-038-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-038-fix1.zip)　让三个更近的候选争两个位置
+
+用 `node lessons/038/crowd.mjs` 比较先截断和先限范围，确认当前身份的合法结果没有被挤掉。
+
+[讲义](../lessons/038/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/02964b5ea76becf512010294008372e6763f49a1)　`02964b5ea76becf512010294008372e6763f49a1`。本地独立归档通过。新实验用构造向量和实际 sqlite-vec，错误对照漏掉两项，按范围取回两项，过期后仅剩一项。实际 BGE 查询另测。 下载待复验 lesson-038-fix1
