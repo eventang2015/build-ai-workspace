@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-032-fix1`**　[本课讲义](lessons/032/README.md)。用 `node lessons/032/depth.mjs` 检查一路少一条时，首位与候选集合为什么不一定一起变化。 原版 `lesson-032` 保留。以下原课记录按当时版本阅读。
+
 **当前快照 · [032 用 Hybrid Search 融合关键词和向量排名](lessons/032/README.md)**
 
 在同一批获准片段上同时核对两个排名，以及融合是否真的找对了资料。
