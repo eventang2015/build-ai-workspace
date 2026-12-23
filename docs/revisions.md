@@ -126,4 +126,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 用 `node lessons/005/budget.ts 800000000` 给两份文件分别做判断。没有实测的格子保留空值，006 再回填。
 
-[讲义](../lessons/005/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/465aef1c4579982f8c6d892eec023636817f3ccc)　`465aef1c4579982f8c6d892eec023636817f3ccc`。本地独立归档通过。两个预算下按清单真实字节数试算，验证刚好放下与少一字节的边界。这里只验选型逻辑。 下载待复验 lesson-005-fix1
+[讲义](../lessons/005/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/465aef1c4579982f8c6d892eec023636817f3ccc)　`465aef1c4579982f8c6d892eec023636817f3ccc`。本地独立归档通过。两个预算下按清单真实字节数试算，验证刚好放下与少一字节的边界。这里只验选型逻辑。 GitHub ZIP 复验通过，45 个文件与本地归档逐一相同。主线提交 `1b6872a4c7d48d6c36253542df9b5c9c86515ad7`。
+
+## [lesson-006-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-006-fix1.zip)　从资源摘要到首次原答，分三次定位故障
+
+依次看 doctor、`node lessons/006/probe.ts` 和 npm start。实测后把本机窗口、推理峰值填回 005，最后再比较第二个型号。
+
+[讲义](../lessons/006/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/161fc96393f057cc8196e4f9bbd7bcd7a14e9da1)　`161fc96393f057cc8196e4f9bbd7bcd7a14e9da1`。本地独立归档通过。CPU 默认与小型号分别完成换单、超时和停机实验，默认服务健康与窗口实测，复跑早期练习本机生成，核对同文件预算。 下载待复验 lesson-006-fix1
