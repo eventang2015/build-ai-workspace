@@ -384,4 +384,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 完成更正后运行 `node lessons/054/branches.mjs`，按实验库、版号、快照与来源核对五组分支。
 
-[讲义](../lessons/054/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/014351388a3ee77dd80d1c93bf9b00dd7704ce6a)　`014351388a3ee77dd80d1c93bf9b00dd7704ce6a`。本地独立归档通过。复查实际补录与措辞对照记录。补录版 15、对照版 12，来源与变化区块各自对应，原稿未改。 下载待复验 lesson-054-fix1
+[讲义](../lessons/054/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/014351388a3ee77dd80d1c93bf9b00dd7704ce6a)　`014351388a3ee77dd80d1c93bf9b00dd7704ce6a`。本地独立归档通过。复查实际补录与措辞对照记录。补录版 15、对照版 12，来源与变化区块各自对应，原稿未改。 GitHub ZIP 复验通过，511 个文件与本地归档逐一相同。主线提交 `b925fe36f6f47afdf17d35c683d89572895789a9`。
+
+## [lesson-055-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-055-fix1.zip)　冲突后保留两种意见，再交新版复核
+
+使用 `node lessons/055/merge.mjs` 验证冲突、人工合并、旧锚点和新转交。
+
+[讲义](../lessons/055/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/fff39db6afeeec718e558b8842ea39b05007b224)　`fff39db6afeeec718e558b8842ea39b05007b224`。本地独立归档通过。固定输入下 v4 双方编辑，过期提交被拒，v5 上合并形成 v6，复核人重新打开 v6，旧链接仍是 v4。 下载待复验 lesson-055-fix1

@@ -132,7 +132,7 @@ npm run workspace
 | 052 | [在干净环境启动并验收周报工作台](lessons/052/README.md) | [下载 052 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-052-fix1.zip) |
 | 053 | [只修改指定段落并保留人工修订](lessons/053/README.md) | [下载 053 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-053-fix1.zip) |
 | 054 | [一项事实从十二更正到十五会影响哪里](lessons/054/README.md) | [下载 054 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-054-fix1.zip) |
-| 055 | [把评论和复核任务交给已有权限的同事](lessons/055/README.md) | [下载 055 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-055.zip) |
+| 055 | [把评论和复核任务交给已有权限的同事](lessons/055/README.md) | [下载 055 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-055-fix1.zip) |
 | 056 | [让审核只对确认过的版本和受众生效](lessons/056/README.md) | [下载 056 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-056.zip) |
 | 057 | [这套工作台到底为谁节省了时间](lessons/057/README.md) | [下载 057 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-057.zip) |
 | 058 | [用状态机管理周报审核](lessons/058/README.md) | [下载 058 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-058.zip) |
