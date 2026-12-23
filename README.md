@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-019-fix2`**　[本课讲义](lessons/019/README.md)。先跑 `node lessons/019/pay.mjs`。保留真实读取，把填请求交给模型。 [初版提交](https://github.com/eventang2015/build-ai-workspace/commit/e38d7fca564fda89d83542a2692dabead1d2e9c0)。原课记录按当时版本阅读，最新包请从[选课页](https://github.com/eventang2015/build-ai-workspace#选课与下载)获取。
+
 **当前快照 · [019 让模型申请调用第一个业务工具](lessons/019/README.md)**
 
 让本机模型在列表和详情之间选择。应用层动作与原生调用共用一套授权检查。
