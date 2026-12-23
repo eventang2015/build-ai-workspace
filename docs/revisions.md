@@ -120,4 +120,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `node lessons/004/contrast.ts`，用同一组权重同时观察两种指标，解释哪一种能指导下一步。
 
-[讲义](../lessons/004/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/7258e672c47b71604ae76667b2089911219d3e5d)　`7258e672c47b71604ae76667b2089911219d3e5d`。本地独立归档通过。三点损失与错批数、容差边界和原有训练验证曲线复测通过。 下载待复验 lesson-004-fix1
+[讲义](../lessons/004/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/7258e672c47b71604ae76667b2089911219d3e5d)　`7258e672c47b71604ae76667b2089911219d3e5d`。本地独立归档通过。三点损失与错批数、容差边界和原有训练验证曲线复测通过。 GitHub ZIP 复验通过，39 个文件与本地归档逐一相同。主线提交 `13baf53c103ab840241718bf52f1e5ee4e45d4f5`。
+
+## [lesson-005-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-005-fix1.zip)　写下淘汰条件，给运行窗口与峰值留空
+
+用 `node lessons/005/budget.ts 800000000` 给两份文件分别做判断。没有实测的格子保留空值，006 再回填。
+
+[讲义](../lessons/005/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/465aef1c4579982f8c6d892eec023636817f3ccc)　`465aef1c4579982f8c6d892eec023636817f3ccc`。本地独立归档通过。两个预算下按清单真实字节数试算，验证刚好放下与少一字节的边界。这里只验选型逻辑。 下载待复验 lesson-005-fix1

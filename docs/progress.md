@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 004 课](../lessons/004/README.md) · 比较错单数和平方损失对小扰动的反应 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-004-fix1.zip)
+本次更新　[第 005 课](../lessons/005/README.md) · 写下淘汰条件，给运行窗口与峰值留空 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-005-fix1.zip)
 
 ## 原始版本历史
 
