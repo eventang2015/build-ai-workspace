@@ -624,4 +624,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `node lessons/086/columns.mjs`，仅看候选与送入两列，写明下一题推翻假设的条件。
 
-[讲义](../lessons/086/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/950ae30834584e031905d0179d6fff96a582bb8e)　`950ae30834584e031905d0179d6fff96a582bb8e`。本地独立归档通过。对三组种子分别定位检索和装入缺失。目标已送入时不凭两列认定生成错误。新题干扰实验待做。 下载待复验 lesson-086-fix1
+[讲义](../lessons/086/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/950ae30834584e031905d0179d6fff96a582bb8e)　`950ae30834584e031905d0179d6fff96a582bb8e`。本地独立归档通过。对三组种子分别定位检索和装入缺失。目标已送入时不凭两列认定生成错误。新题干扰实验待做。 GitHub ZIP 复验通过，830 个文件与本地归档逐一相同。主线提交 `6e832a31877c2b4d49c5d9e59b719d4431f6e7f6`。
+
+## [lesson-087-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-087-fix1.zip)　判对的高风险是否有依据
+
+给 DEV-045 同时填混淆矩阵与 082 证据栏，运行 `node lessons/087/price.mjs`，再换损失比。
+
+[讲义](../lessons/087/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/413907b0b3b6612206821d5398091278dfc98106)　`413907b0b3b6612206821d5398091278dfc98106`。本地独立归档通过。全量与缺证口径分开复算，按三种漏报代价排序。个人记录承接 081 至 095。 下载待复验 lesson-087-fix1
