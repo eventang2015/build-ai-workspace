@@ -31,3 +31,9 @@
 用 `node lessons/042/join.ts` 复现只按项目连接的计数错误，再用两个知悉时点复查 T17。
 
 [讲义](../lessons/042/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/06d67ec78bbe4c6fbf70e726f238739d3ef43f0f)　`06d67ec78bbe4c6fbf70e726f238739d3ef43f0f`。本地独立归档通过。验证错误连接放大计数、独立复算、补录前后规则版本与延期原因边界。 GitHub ZIP 复验通过，356 个文件与本地归档逐一相同。主线提交 `905496c9f049a1836ebb4fcd7eb1121bdf508acc`。
+
+## [lesson-048-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-048-fix1.zip)　跟踪选材状态并用同一问题比较两条检索路径
+
+`node lessons/048/compare.ts` 在同一份隔离样本上比较 035 与 048，分别核单选、双选和空选择。
+
+[讲义](../lessons/048/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/8ac4edcc51aa43f6e2c03cf03b22fc53b408b1bd)　`8ac4edcc51aa43f6e2c03cf03b22fc53b408b1bd`。本地独立归档通过。BGE 同题复查，移除选材范围后确认断言能检出错误。工作台重跑上传、授权、浏览器与推理。 下载待复验 lesson-048-fix1

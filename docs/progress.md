@@ -4,6 +4,8 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
+本次更新　[第 048 课](../lessons/048/README.md) · 跟踪选材状态并用同一问题比较两条检索路径 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-048-fix1.zip)
+
 ## 原始版本历史
 
 000 导读和 001–100 正课共 101 份完整快照。下表只收录实际复验过的 GitHub ZIP。参阅[十二个阶段的证据与限制](review.md)和[归档清单](archives.json)。单课标签内的进度页随提交冻结，当课提交号与下载复验在后续提交补记。
