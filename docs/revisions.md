@@ -42,4 +42,10 @@
 
 只交给新手一页任务卡。用 `node lessons/052/trial.ts` 查看空表，再用 `node --test lessons/052/trial.test.ts` 验统计边界。
 
-[讲义](../lessons/052/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/dabdb6587ad547c1fe50b0bba7a67f39e6c69947)　`dabdb6587ad547c1fe50b0bba7a67f39e6c69947`。本地独立归档通过。本机工作台、分享与脚本回归，含受助者、退出、重复及关键错误注入的统计自测。未组织真人试用。 下载待复验 lesson-052-fix1
+[讲义](../lessons/052/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/dabdb6587ad547c1fe50b0bba7a67f39e6c69947)　`dabdb6587ad547c1fe50b0bba7a67f39e6c69947`。本地独立归档通过。本机工作台、分享与脚本回归，含受助者、退出、重复及关键错误注入的统计自测。未组织真人试用。 GitHub ZIP 复验通过，450 个文件与本地归档逐一相同。主线提交 `e5bbf53d586af0785210133e547c40cbdfc7b1a1`。
+
+## [lesson-059-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-059-fix1.zip)　用三组独立预期检验停止条件，个人项目开放选型
+
+先跟 PAY 比较手写与图，再跑 `node lessons/059/audit.mjs`，用独立预期查六条轨迹。个人项目可以只交一种实现。
+
+[讲义](../lessons/059/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/a6ee66e866a947ec5c9d96644c18d6d57d83b906)　`a6ee66e866a947ec5c9d96644c18d6d57d83b906`。本地独立归档通过。本机模型补证、独立图测试和工作台回归通过。复核六条轨迹，识别两条人为追加的越界记录和一次故意写反的路由。 下载待复验 lesson-059-fix1
