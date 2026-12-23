@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-031-fix1`**　[本课讲义](lessons/031/README.md)。先测人工向量和 SQLite，再测 BGE，建库后执行 `node lessons/031/trace.ts`。用 029 的片段编号核对名次、撤回和回滚。 原版 `lesson-031` 保留。以下原课记录按当时版本阅读。
+
 **当前快照 · [031 用 BGE 与 sqlite-vec 找回不同措辞的资料](lessons/031/README.md)**
 
 本机 CPU 给新问题编码，在获准候选里按余弦距离找到原文，检查相邻工单号干扰。
