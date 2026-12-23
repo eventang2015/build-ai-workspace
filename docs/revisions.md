@@ -11,4 +11,10 @@
 
 先跑 `node lessons/010/axes.ts position`，再跑 `node lessons/010/axes.ts word`。追加一个未来位置，让两组数等长，判断各自下标。
 
-[讲义](../lessons/010/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/88a3f8853ec35264dd28e0bb21f4264075b5f933)　`88a3f8853ec35264dd28e0bb21f4264075b5f933`。本地独立归档通过。验证手算、屏蔽与去掉屏蔽、词表不变、第四行变化、客服迁移和三单回归。数值来自教学层。 下载待复验 lesson-010-fix1
+[讲义](../lessons/010/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/88a3f8853ec35264dd28e0bb21f4264075b5f933)　`88a3f8853ec35264dd28e0bb21f4264075b5f933`。本地独立归档通过。验证手算、屏蔽与去掉屏蔽、词表不变、第四行变化、客服迁移和三单回归。数值来自教学层。 GitHub ZIP 复验通过，68 个文件与本地归档逐一相同。主线提交 `3c11e9d808130e726a2e405529cd0adbe33dbd99`。
+
+## [lesson-018-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-018-fix1.zip)　让同一项目逐篇留下可复核的证据
+
+用 [个人项目档案](https://github.com/eventang2015/build-ai-workspace/blob/lesson-018-fix1/docs/portfolio.md) 从 018 保存起点。`node --test lessons/018/portfolio.test.ts` 测试拒绝覆盖、跳篇、换题和丢记录。
+
+[讲义](../lessons/018/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/64f5da510cafe2b6f19b94173105a8f2df038982)　`64f5da510cafe2b6f19b94173105a8f2df038982`。本地独立归档通过。本机 Qwen 评测、复算、维修样例与跨目录档案验证。文件检查不证明学员立项或答辩通过。 下载待复验 lesson-018-fix1

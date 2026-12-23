@@ -1,6 +1,6 @@
 # 课程进度与复现记录
 
-**[推荐下载修订版](revisions.md)**　保留原标签。已修订课程优先选 `lesson-NNN-fix1`，其余课程沿用原版。　最近修订 [010](../lessons/010/README.md)。
+**[推荐下载修订版](revisions.md)**　保留原标签。已修订课程优先选 `lesson-NNN-fix1`，其余课程沿用原版。　最近修订 [018](../lessons/018/README.md)。
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
