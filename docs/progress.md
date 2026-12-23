@@ -1,5 +1,7 @@
 # 课程进度与复现记录
 
+**修订版 `lesson-000-fix2`**　[本课讲义](../lessons/000/README.md)。做完起点自测，沿着 PAY-103 看每次多问一句，程序要多做哪件事。 [初版提交](https://github.com/eventang2015/build-ai-workspace/commit/f3a8587d61e3327f7d28503b15789f834e4bfbd9)。原课记录按当时版本阅读，最新包请从[选课页](https://github.com/eventang2015/build-ai-workspace#选课与下载)获取。
+
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
 本页随提交冻结。当课提交号及下载回执在后续提交补记。下表只收录实际复验过的 GitHub ZIP。

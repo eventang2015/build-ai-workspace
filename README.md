@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-000-fix2`**　[本课讲义](lessons/000/README.md)。做完起点自测，沿着 PAY-103 看每次多问一句，程序要多做哪件事。 [初版提交](https://github.com/eventang2015/build-ai-workspace/commit/f3a8587d61e3327f7d28503b15789f834e4bfbd9)。原课记录按当时版本阅读，最新包请从[选课页](https://github.com/eventang2015/build-ai-workspace#选课与下载)获取。
+
 **当前快照 · [000 导读与起点自测](lessons/000/README.md)**
 
 周五下班前，PAY 项目负责人想知道完成了几项，还有哪张工单需要协调。你将从核对这两个事实开始，逐步写出能查资料、修订、审批和交付周报的工作台。适合会一门语言、刚开始学 AI 的开发者。
