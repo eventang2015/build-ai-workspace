@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-096-fix1`**　[本课讲义](lessons/096/README.md)。用 `node lessons/096/bound.mjs` 分开核对拒绝、产物和观察范围，明确未验证的隔离结论。 [初版提交](https://github.com/eventang2015/build-ai-workspace/commit/cd155eb5e776eaf497cbbe95f04b4d5500b7a92e)。原课记录按当时版本阅读，最新包请从[选课页](https://github.com/eventang2015/build-ai-workspace#选课与下载)获取。
+
 **当前快照 · [096 在固定分析与 Docker Sandbox 之间划定执行边界](lessons/096/README.md)**
 
 让 Qwen 选择数量或阻塞清单。宿主只读授权工单，重新核对数字和编号，检查六个越界提议有没有启动子进程或留下文件。
