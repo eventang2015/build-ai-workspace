@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-024-fix2`**　[本课讲义](lessons/024/README.md)。对照上一课的控制台，找出框架替代的调用和仍须保留的业务判断。 [初版提交](https://github.com/eventang2015/build-ai-workspace/commit/9613a0978ec0975a04da111e5fecd3f2b655720f)。原课记录按当时版本阅读，最新包请从[选课页](https://github.com/eventang2015/build-ai-workspace#选课与下载)获取。
+
 **当前快照 · [024 用 LangChain JS 实现同一个助手](lessons/024/README.md)**
 
 保留独立手写入口，在 framework 子目录对照同一套 PAY 工具、模型与验收。
