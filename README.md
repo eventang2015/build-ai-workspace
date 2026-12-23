@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-083-fix1`**　[本课讲义](lessons/083/README.md)。运行 `node lessons/083/strip.mjs`，只凭三段摘要给出下一步检查，再运行 --check 对照。 [初版提交](https://github.com/eventang2015/build-ai-workspace/commit/a1d2ac8fa3a2b3d2113e019d276de0bf74e2e4cc)。原课记录按当时版本阅读，最新包请从[选课页](https://github.com/eventang2015/build-ai-workspace#选课与下载)获取。
+
 **当前快照 · [083 沿一次请求追查错误来源](lessons/083/README.md)**
 
 在同一份 PAY 周报的处理记录中查看排队、工具、模型与审批。从两句相同的“未核实”追查问题第一次出现的位置。
