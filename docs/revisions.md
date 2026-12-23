@@ -72,4 +72,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 从 004 的左右试探出发。`& $py -m lessons.089.slope` 分别核算分数和权重对损失的影响，再与自动求导比较。
 
-[讲义](../lessons/089/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/1a20a16550fe8f924816635e32b6e1ffd7bd8e4a)　`1a20a16550fe8f924816635e32b6e1ffd7bd8e4a`。本地独立归档通过。在初值 0、0.4 运行差分、手推和自动梯度对照，另验学习率 0.3 与 0 的训练、下一词预测及工作台回归。 下载待复验 lesson-089-fix1
+[讲义](../lessons/089/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/1a20a16550fe8f924816635e32b6e1ffd7bd8e4a)　`1a20a16550fe8f924816635e32b6e1ffd7bd8e4a`。本地独立归档通过。在初值 0、0.4 运行差分、手推和自动梯度对照，另验学习率 0.3 与 0 的训练、下一词预测及工作台回归。 GitHub ZIP 复验通过，771 个文件与本地归档逐一相同。主线提交 `5498d64224bb8aa70a0d1918f48b770690b14f5e`。
+
+## [lesson-091-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-091-fix1.zip)　把可见范围、填充与计分画在同一条短记录上
+
+用 `& $py -m lessons.091.masks` 观察正文输出和输入嵌入两处梯度，换未来字、给空位错标，再重建微型基座做监督训练。
+
+[讲义](../lessons/091/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/41b3c55530c0402e9dc6ae42bb107c02194b4dd3)　`41b3c55530c0402e9dc6ae42bb107c02194b4dd3`。本地独立归档通过。CPU 逐位梯度检查、未来字替换、错误计分反例、微型基座训练与检查点重载通过，另跑权限与工作台回归。 下载待复验 lesson-091-fix1
