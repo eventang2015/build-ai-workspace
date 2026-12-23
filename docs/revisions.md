@@ -138,4 +138,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `node lessons/007/history.ts`，对照两次模板渲染、分词长度和真实服务用量。
 
-[讲义](../lessons/007/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/6d62c28e1b591a506263f6e2009d9b8623af5cd2)　`6d62c28e1b591a506263f6e2009d9b8623af5cd2`。本地独立归档通过。本机 Qwen 对照空历史和无历史两种输入，核对模板与服务计数。另验原六组样本、超时及停机。 下载待复验 lesson-007-fix1
+[讲义](../lessons/007/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/6d62c28e1b591a506263f6e2009d9b8623af5cd2)　`6d62c28e1b591a506263f6e2009d9b8623af5cd2`。本地独立归档通过。本机 Qwen 对照空历史和无历史两种输入，核对模板与服务计数。另验原六组样本、超时及停机。 GitHub ZIP 复验通过，63 个文件与本地归档逐一相同。主线提交 `edc0620f301b392e50555a212151ea95d68796ae`。
+
+## [lesson-008-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-008-fix1.zip)　同时交换查询与候选的两列，比较排序
+
+运行 `node lessons/008/swap.ts`。用单侧交换作反例，区分向量的相对方向和人赋予坐标的含义。
+
+[讲义](../lessons/008/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/6c899f47a641b980dbf37b9f3bebf2952a4cd9a8)　`6c899f47a641b980dbf37b9f3bebf2952a4cd9a8`。本地独立归档通过。核对客户例题的点积与余弦，双侧换列排名不变，单侧换列反转。原有向量与分词回归通过。 下载待复验 lesson-008-fix1
