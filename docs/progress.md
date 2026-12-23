@@ -2,7 +2,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本页随提交冻结。当课提交号及下载回执在后续提交补记。下表只收录实际复验过的 GitHub ZIP。
+000 导读和 001–100 正课共 101 份完整快照。下表只收录实际复验过的 GitHub ZIP。参阅[十二个阶段的证据与限制](review.md)和[归档清单](archives.json)。单课标签内的进度页随提交冻结，当课提交号与下载复验在后续提交补记。
 
 | 标签与下载 | 提交 | 本地归档 | 远端提交与标签 | 下载复验 |
 |---|---|---|---|---|
@@ -106,6 +106,7 @@
 | [lesson-097](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-097.zip) | `0c99182b7261b281590eda42e04ecc3ec0628c59` | 通过 | 一致 | 287 根测试。新目录恢复五库七附件，重建 33 条向量，撤权不复活，待审与通知写入各一条。权限与工作台通过 |
 | [lesson-098](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-098.zip) | `b56895973202ddfaf8797d3233aeb221ed9bf741` | 通过 | 一致 | 290 根测试。固定流与三档实测通过，15 次推理原答均错、14 份程序核对交付，超时计量、退出重启与去重通过。权限与工作台通过 |
 | [lesson-099](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-099.zip) | `27963e4c65ffd1bc523dd405172f6439062eb757` | 通过 | 一致 | 首次 GitHub ZIP 的同任务验收通过，独立取消回归出现 database is locked，等待“生成中”超时，未执行网页取消。重新下载相同标签后完整复验通过。293 根测试。同任务 v4 到 v5 仅改第三段，审批与撤权拦截、Word 读回、重启复查、六人同版一张回执、撤回拒读和八组独立回归通过 |
+| [lesson-100](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-100.zip) | `a49aaa7ed0dc9f509160a9672a07a0b47277632e` | 通过 | 一致 | 297 根测试。M17、K53 和 N76 各两次真实推理与记录复算，改签、旧版拒收、写入超时重试和撤权通过。PAY 交付、权限、取消、持锁刷新和工作台复验通过。独立个人答辩待验 |
 
 ## [100 独立产品交付与现场答辩](../lessons/100/README.md) · lesson-100
 
