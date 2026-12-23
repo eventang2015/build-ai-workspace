@@ -1,0 +1,71 @@
+{
+  "python": "3.11.9",
+  "ms": 10279.382,
+  "peakBytes": 293646336,
+  "results": {
+    "exporter": 4136,
+    "manifest": {
+      "id": "pay-risk-1",
+      "contract": {
+        "base": "dcf07835972d488ebd565029e6d506e9e507225f7585a9bc8a3e7dec59dd2995",
+        "vocab": "5256cb62d8692cc1bc543027a8bf0cd7c89e5ee330df3c94fd046b71c8767824",
+        "architecture": "tiny-single-head-v1",
+        "torch": "2.14.1+cpu",
+        "width": 32,
+        "window": 64,
+        "template": "user-chars-assistant-risk-v1",
+        "labels": [
+          5,
+          6
+        ],
+        "rank": 4,
+        "alpha": 8,
+        "layers": [
+          "query",
+          "value",
+          "head"
+        ]
+      },
+      "step": 48,
+      "weights": "a537680e97d0c38b9db1729fd550a3f8bbce46bd230cfa66e1e0f28980cc4e41",
+      "bytes": 8253,
+      "fileHash": "e86d091a6d42b5dbcc421a4e125784ce3a382f17f2f89072608bfe58fcb2f54a"
+    },
+    "input": "9599c1ade0e3c5cc912b4734f46e03ec95371a7d05813b7575326c78dd8d9bca",
+    "reference": "c686e5cfa318fc4d6f461c0e8b724b103eb7ceefe260c4551acf69b5bc645d0d",
+    "selected": "27530c1fad8799e9b077cd032a0b628bde52d6bbdb20df65c084da6388d42fd8",
+    "worker": 37880,
+    "id": "pay-risk-1",
+    "event": "V-1",
+    "base": {
+      "model": "dcf07835972d488ebd565029e6d506e9e507225f7585a9bc8a3e7dec59dd2995",
+      "top": 45,
+      "scores": [
+        -2.727369785308838,
+        -2.552109718322754
+      ],
+      "label": "高",
+      "all": "89648fc5de1cf63fae9664735213bd22ef6e86873790cba7a082893d185df3f4"
+    },
+    "enabled": {
+      "model": "27530c1fad8799e9b077cd032a0b628bde52d6bbdb20df65c084da6388d42fd8",
+      "top": 6,
+      "scores": [
+        5.36140775680542,
+        5.7835845947265625
+      ],
+      "label": "高",
+      "all": "c686e5cfa318fc4d6f461c0e8b724b103eb7ceefe260c4551acf69b5bc645d0d"
+    },
+    "removed": {
+      "model": "dcf07835972d488ebd565029e6d506e9e507225f7585a9bc8a3e7dec59dd2995",
+      "top": 45,
+      "scores": [
+        -2.727369785308838,
+        -2.552109718322754
+      ],
+      "label": "高",
+      "all": "89648fc5de1cf63fae9664735213bd22ef6e86873790cba7a082893d185df3f4"
+    }
+  }
+}

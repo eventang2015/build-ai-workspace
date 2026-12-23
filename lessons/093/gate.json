@@ -1,0 +1,54 @@
+{
+  "id": "pay-blind-1",
+  "events": "c9508daea4dca70deb06d0ea113847d31d4c7e99be6a044bfbbb750a4dd685b3",
+  "vocab": "5256cb62d8692cc1bc543027a8bf0cd7c89e5ee330df3c94fd046b71c8767824",
+  "unit": "一个交接事件",
+  "cost": {
+    "miss": 8,
+    "falseAlarm": 1
+  },
+  "rules": {
+    "fewerMisses": true,
+    "lowerCost": true,
+    "maxAddedFalseAlarms": 1,
+    "maxInvalid": 0,
+    "maxUnsupported": 0,
+    "maxNewOldTaskErrors": 0
+  },
+  "tiny": {
+    "methods": [
+      "base",
+      "adapter"
+    ],
+    "selection": "每 6 步验证，8 个检查点中验证损失最低的最早一步",
+    "decision": "只比较普通与高风险两个词元分数，平局选普通。另报全词表第一名不是标签的次数。",
+    "old": "十二句玩具语料的非填充下一项，逐位置核对原本正确而现在错的数量"
+  },
+  "qwen": {
+    "model": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "methods": [
+      "short",
+      "clear",
+      "lookup"
+    ],
+    "short": "只按当前资料判交接风险。已到期未交写高，否则普。无法判断写缺。输出 JSON。",
+    "clear": "只按当前资料判交接风险。以双方确认的最新期限为准。今天或以前到期并且仍未交，写高。已交或期限仍在未来，写普。只有标题、无法确认时写缺，禁止猜测。输出 JSON。",
+    "retrieval": "序号为偶数的最终事件只给标题，lookup 才从本地交接簿按事件编号取回全文。旧任务无新增依据。",
+    "old": [
+      "DEV-007",
+      "DEV-017",
+      "DEV-024",
+      "DEV-045"
+    ],
+    "temperature": 0,
+    "maxTokens": 32,
+    "format": {
+      "risk": [
+        "高",
+        "普",
+        "缺"
+      ]
+    }
+  },
+  "classification": "高风险未明确判高均算漏报。普通判高算误报。缺证时高和普都是无据结论，缺只算谨慎拒答。缺证时有据完成率为零，旧任务按是否做出应有决策计错。"
+}

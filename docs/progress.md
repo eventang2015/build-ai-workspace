@@ -98,6 +98,13 @@
 | [lesson-089](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-089.zip) | `d813f98da6194816dd248c827e702edc309e1907` | 通过 | 一致 | 275 根测试，三项 Python 测试。两种学习率复算、检查集异错与下一词预测、权限和工作台通过 |
 | [lesson-090](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-090.zip) | `543b1d16c920329bde709bb62afc02f556489298` | 通过 | 一致 | 275 根测试，五项 Python 测试。三组事件交集为零，词表重建和错误拒绝、权限与工作台通过。最终组未评分 |
 | [lesson-091](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-091.zip) | `6cd75b053f687e7c01d91db65e782209815b2fb9` | 通过 | 一致 | 275 根测试，三项 Python 测试。微型基座重建、完整监督更新、验证选点与参数复核、权限和工作台通过 |
+| [lesson-092](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-092.zip) | `ce53cb131b258d40462dfebc4d6303b6bd1442ac` | 通过 | 一致 | 275 根测试，三项 Python 测试。同一起点两组训练，核对八份适配检查点的冻结基座、验证损失、权限与工作台 |
+
+## [093 保存和装卸模型适配器](../lessons/093/README.md) · lesson-093
+
+- 前置 016、092。原理区分二选一与全词表输出，技术导出适配器并在新进程装卸，工程核对兼容清单及选中点。产品不加载微型适配器，个人项目设计同形异义的反例。
+- [实测](../lessons/093/observed.json)适配器 8,253 字节，二选一均为高，全词表第一名为图、高、图。启用匹配 092，卸载完全恢复。三项 Python 测试通过。[最终判断规则](../lessons/093/gate.json)已登记，最终事件尚未参与评分。
+- 根测试 275 项、分块测试两项、本地身份测试两项、接收端测试两项、发布资源测试两项、追踪测试两项通过。Edge 145.0.3800.82 在隔离教学库的工作台回归完成两份文档的权限隔离、偏好与遗忘、Word 读回（11,339 字节）。重启后原回执仍只有一张，六位接收人读到同版，访客被拒，恢复未再请求模型。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。下一课按登记规则分别核对微型模型与 Qwen。
 
 ## [092 用 LoRA 完成参数高效微调](../lessons/092/README.md) · lesson-092
 
