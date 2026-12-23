@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-006-fix1`**　[本课讲义](lessons/006/README.md)。依次看 doctor、`node lessons/006/probe.ts` 和 npm start。实测后把本机窗口、推理峰值填回 005，最后再比较第二个型号。 原版 `lesson-006` 保留。以下原课记录按当时版本阅读。
+
 **当前快照 · [006 让同一份脚本连接本地推理服务](lessons/006/README.md)**
 
 第 1 篇的命令行周报已接入真实 Qwen。比较模型自行统计与程序先统计的两份结果，亲手停一次服务。[查看 CPU 实测和原答](lessons/006/results.md)。
