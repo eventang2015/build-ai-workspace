@@ -2,12 +2,26 @@ import { DatabaseSync } from 'node:sqlite'
 import { fork } from 'node:child_process'
 import assert from 'node:assert/strict'
 
+// 这条连接只控制同时起跑，从不写业务数据。
+export function holdStart(path) {
+  const db=new DatabaseSync(path)
+  try {
+    db.exec('BEGIN IMMEDIATE')
+    return {
+      release(){ db.exec('ROLLBACK') },
+      close(){ db.close() }
+    }
+  } catch(error) {
+    db.close()
+    throw error
+  }
+}
+
 export async function compete(path,id,workers,mode) {
   const pool=[]
-  const gate=mode==='race'?new DatabaseSync(path):null
+  const gate=mode==='race'?holdStart(path):null
   let ready=0,trying=0,timer
   try {
-    gate?.exec('BEGIN IMMEDIATE')
     const result=await Promise.all(workers.map(name=>new Promise((resolve,reject)=>{
       const child=fork(new URL('./runner.mjs',import.meta.url),[path,id,name,mode],{timeout:30000})
       pool.push(child)
@@ -17,7 +31,7 @@ export async function compete(path,id,workers,mode) {
         if(m.ready&&++ready===workers.length) for(const c of pool) c.send('go')
         if(gate&&m.trying&&++trying===workers.length) {
           timer=setTimeout(()=>{
-            try {gate.exec('COMMIT')} catch(e){reject(e)}
+            try {gate.release()} catch(e){reject(e)}
           },80)
         }
         if(m.data) data=m.data
