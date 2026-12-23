@@ -1,5 +1,7 @@
 # 课程进度与复现记录
 
+**修订版 `lesson-080-fix1`**　[本课讲义](../lessons/080/README.md)。用 `node lessons/080/readonly.mjs` 查一份旧单并拒绝三次越界提议。个人项目根据原有承诺选择只读或受控写入。 原版 `lesson-080` 保留。以下原课记录按当时版本阅读。
+
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
 本页随提交冻结。当课提交号及下载回执在后续提交补记。下表只收录实际复验过的 GitHub ZIP。
