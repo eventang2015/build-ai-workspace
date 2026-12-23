@@ -168,4 +168,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 执行 `node lessons/013/inspect.mjs` 看两份请求和会话键。先定位越界，再加 --check 验证。
 
-[讲义](../lessons/013/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/8cac26220e2ce37752f2c106c1631082db43a14e)　`8cac26220e2ce37752f2c106c1631082db43a14e`。本地独立归档通过。本机五次对话、原因核查及会话测试通过。用实际请求在内存中重放错误选键，核对污染发生在生成之前。 下载待复验 lesson-013-fix1
+[讲义](../lessons/013/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/8cac26220e2ce37752f2c106c1631082db43a14e)　`8cac26220e2ce37752f2c106c1631082db43a14e`。本地独立归档通过。本机五次对话、原因核查及会话测试通过。用实际请求在内存中重放错误选键，核对污染发生在生成之前。 GitHub ZIP 复验通过，99 个文件与本地归档逐一相同。主线提交 `3cb62d8765ab6e98dbbeef32ef14452481a596d0`。
+
+## [lesson-014-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-014-fix1.zip)　固定四份原答，分别测评分变化和提示差异
+
+先用 `node lessons/014/grade.ts` 重评历史四答，再加 .local/prompts.json 固定同一规则比较实跑结果。
+
+[讲义](../lessons/014/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/e4516af7d5e88e5e13e3358472d62174293e82d9)　`e4516af7d5e88e5e13e3358472d62174293e82d9`。本地独立归档通过。复算保留的旧判定与当前规则，核对漏检的 3 和 Z9，另跑本机两组配对生成并验证输入一致。 下载待复验 lesson-014-fix1

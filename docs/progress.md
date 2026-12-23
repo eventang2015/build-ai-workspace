@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 013 课](../lessons/013/README.md) · 遮住两次回答，只读请求定位串话 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-013-fix1.zip)
+本次更新　[第 014 课](../lessons/014/README.md) · 固定四份原答，分别测评分变化和提示差异 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-014-fix1.zip)
 
 ## 原始版本历史
 
