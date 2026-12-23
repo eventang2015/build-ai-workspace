@@ -94,7 +94,7 @@ npm run workspace
 | 014 | [把业务需求写成可测试的提示](lessons/014/README.md) | [下载 014 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-014-fix1.zip) |
 | 015 | [用示例教会格式，也要防止照抄](lessons/015/README.md) | [下载 015 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-015-fix1.zip) |
 | 016 | [让模型输出可执行校验的周报草稿](lessons/016/README.md) | [下载 016 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-016-fix1.zip) |
-| 017 | [一轮对话能放多少资料、花多少钱](lessons/017/README.md) | [下载 017 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-017.zip) |
+| 017 | [一轮对话能放多少资料、花多少钱](lessons/017/README.md) | [下载 017 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-017-fix1.zip) |
 | 018 | [建立会随课程长大的评测集](lessons/018/README.md) | [下载 018 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-018-fix1.zip) |
 | 019 | [让模型申请调用第一个业务工具](lessons/019/README.md) | [下载 019 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-019.zip) |
 | 020 | [从一次调用走到 Agent Loop](lessons/020/README.md) | [下载 020 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-020.zip) |

@@ -186,4 +186,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 执行 `node lessons/016/duplicate.mjs`，跟踪第二次出现的 T1，再让渲染入口审核错稿。
 
-[讲义](../lessons/016/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/e3b0931fe4fbd0c283cea3c1d81889b6afcc76bf)　`e3b0931fe4fbd0c283cea3c1d81889b6afcc76bf`。本地独立归档通过。实测原稿合法、复制明细与遗漏明细分层拒绝、渲染退出 1，另验本机模型和旧草稿测试。 下载待复验 lesson-016-fix1
+[讲义](../lessons/016/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/e3b0931fe4fbd0c283cea3c1d81889b6afcc76bf)　`e3b0931fe4fbd0c283cea3c1d81889b6afcc76bf`。本地独立归档通过。实测原稿合法、复制明细与遗漏明细分层拒绝、渲染退出 1，另验本机模型和旧草稿测试。 GitHub ZIP 复验通过，125 个文件与本地归档逐一相同。主线提交 `783158975ef3bc4251ac2c1eb5b886225d40729c`。
+
+## [lesson-017-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-017-fix1.zip)　把零次生成和已发送却没拿到用量分开
+
+先跑预算边界，再执行 `node lessons/017/lost.mjs`。读取实际超限记录，另用回环连接复现请求到达后断开。
+
+[讲义](../lessons/017/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/1a1a951373ead1c61110af3729d8c37982ecb10f)　`1a1a951373ead1c61110af3729d8c37982ecb10f`。本地独立归档通过。本机窗口、上下文裁剪与会话回归，回环故障实测请求已到达但无响应。单列已知的零次生成和用量未知。 下载待复验 lesson-017-fix1
