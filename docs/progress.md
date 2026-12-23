@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 048 课](../lessons/048/README.md) · 跟踪选材状态并用同一问题比较两条检索路径 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-048-fix1.zip)
+本次更新　[第 052 课](../lessons/052/README.md) · 把无指导任务卡和观察者记录分开 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-052-fix1.zip)
 
 ## 原始版本历史
 

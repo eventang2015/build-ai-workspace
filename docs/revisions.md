@@ -36,4 +36,10 @@
 
 `node lessons/048/compare.ts` 在同一份隔离样本上比较 035 与 048，分别核单选、双选和空选择。
 
-[讲义](../lessons/048/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/8ac4edcc51aa43f6e2c03cf03b22fc53b408b1bd)　`8ac4edcc51aa43f6e2c03cf03b22fc53b408b1bd`。本地独立归档通过。BGE 同题复查，移除选材范围后确认断言能检出错误。工作台重跑上传、授权、浏览器与推理。 下载待复验 lesson-048-fix1
+[讲义](../lessons/048/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/8ac4edcc51aa43f6e2c03cf03b22fc53b408b1bd)　`8ac4edcc51aa43f6e2c03cf03b22fc53b408b1bd`。本地独立归档通过。BGE 同题复查，移除选材范围后确认断言能检出错误。工作台重跑上传、授权、浏览器与推理。 GitHub ZIP 复验通过，408 个文件与本地归档逐一相同。主线提交 `6b78166ef53d11dc7d0bd9f3f62d31b39064bb7b`。
+
+## [lesson-052-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-052-fix1.zip)　把无指导任务卡和观察者记录分开
+
+只交给新手一页任务卡。用 `node lessons/052/trial.ts` 查看空表，再用 `node --test lessons/052/trial.test.ts` 验统计边界。
+
+[讲义](../lessons/052/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/dabdb6587ad547c1fe50b0bba7a67f39e6c69947)　`dabdb6587ad547c1fe50b0bba7a67f39e6c69947`。本地独立归档通过。本机工作台、分享与脚本回归，含受助者、退出、重复及关键错误注入的统计自测。未组织真人试用。 下载待复验 lesson-052-fix1
