@@ -32,48 +32,48 @@ export function policyVersion(db:DatabaseSync) {
   return rev
 }
 
-type Ticket={task:string,digest:string,revision:number,session:string,request:string}
+type Ticket={task:string,version:number,digest:string,revision:number,session:string,request:string}
 export function downloads(db:DatabaseSync) {
   const cache=new Map<string,{revision:number,digest:string}>()
   let hits=0,stale=0
 
-  function check(token:string,task:string) {
+  function check(token:string,task:string,version:number) {
     const {user}=member(db,token,'PAY')
     const revision=policyVersion(db)
-    const key=JSON.stringify([user,task])
+    const key=JSON.stringify([user,task,version])
     const hint=cache.get(key)
     if(hint) {
       hits++
       if(hint.revision!==revision) stale++
       else return hint
     }
-    requireAccess(db,user,task,4,'export')
-    const {digest}=openEdition(db,token,task,4,true)
+    requireAccess(db,user,task,version,'export')
+    const {digest}=openEdition(db,token,task,version,true)
     const item={revision,digest}
     if(cache.size>=128&&!hint) cache.delete(cache.keys().next().value!)
     cache.set(key,item)
     return item
   }
 
-  function begin(token:string,task:string,key?:string):Ticket {
+  function begin(token:string,task:string,key?:string,version=4):Ticket {
     const request=key??randomUUID()
     if(!/^[a-zA-Z0-9_-]{1,80}$/.test(request)) throw new InvalidRequest('下载编号格式错误')
     return transaction(db,()=>{
       const session=sessionDigest(token)
-      const {revision,digest}=check(token,task)
+      const {revision,digest}=check(token,task,version)
       const prior=db.prepare('SELECT task,digest,revision FROM download_requests WHERE session=? AND request=?')
         .get(session,request)
       if(prior) {
         if(task!==prior.task||digest!==prior.digest||revision!==prior.revision) throw new ReportDenied()
       } else db.prepare('INSERT INTO download_requests VALUES(?,?,?,?,?)').run(session,request,task,digest,revision)
-      return {task,digest,revision,session,request}
+      return {task,version,digest,revision,session,request}
     })
   }
 
   function send(token:string,ticket:Ticket,write:()=>void) {
     transaction(db,()=>{
       if(sessionDigest(token)!==ticket.session||policyVersion(db)!==ticket.revision) throw new ReportDenied()
-      const current=openEdition(db,token,ticket.task,4,true)
+      const current=openEdition(db,token,ticket.task,ticket.version,true)
       if(current.digest!==ticket.digest) throw new ReportDenied()
       // 在同一写锁内同步交给响应对象。不要在检查和交付之间等待。
       write()

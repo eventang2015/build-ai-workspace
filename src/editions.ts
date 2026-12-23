@@ -47,6 +47,13 @@ function statement(text:string,source:{id:string,version:number},locator:string)
 // 将引文编号分配给具体出处，正文里的序号和附录按同一顺序生成。
 export function preview(item:Edition) {
   const refs=new Map<string,number>()
+  if(item.snapshot==='C52') {
+    // 保留原有引文编号。新增上期依据排在附录末尾。
+    for(const section of item.sections) for(const {ref} of section.facts) {
+      const key=ref.id+' v'+ref.version+' · '+ref.locator
+      if(ref.id!=='PREV'&&!refs.has(key)) refs.set(key,refs.size+1)
+    }
+  }
   const blocks=item.sections.map(section=>({
     title:section.title,
     lines:section.facts.map(({text,ref})=>{

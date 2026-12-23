@@ -1,5 +1,18 @@
+import {Comparison,Recall} from './comparison.jsx'
 import { Publication } from './publication.jsx'
 import {useState} from 'react'
+
+function download(run,session,path,name) {
+  return run('正在生成并核对文件',async()=>{
+    const response=await fetch('/api/'+path+'/word',{headers:{Authorization:'Bearer '+session.token,'X-Download-Id':crypto.randomUUID()}})
+    if(!response.ok) throw Error((await response.json()).message)
+    const a=document.createElement('a')
+    a.href=URL.createObjectURL(await response.blob())
+    a.download=name
+    a.click()
+    setTimeout(()=>URL.revokeObjectURL(a.href),30000)
+  })
+}
 
 export function Edition({draft,busy,run,api,session,replaceDraft}) {
   const [record,setRecord]=useState(draft.frozen)
@@ -8,15 +21,6 @@ export function Edition({draft,busy,run,api,session,replaceDraft}) {
   const [plan,planText]=useState('')
   const path='tasks/'+draft.taskId+'/v4'
   const freeze=()=>run('正在冻结',async()=>setRecord(await api(path,{note,...(risk?{risk}:{}),...(plan?{plan}:{})})))
-  const download=()=>run('正在生成并核对文件',async()=>{
-    const response=await fetch('/api/'+path+'/word',{headers:{Authorization:'Bearer '+session.token,'X-Download-Id':crypto.randomUUID()}})
-    if(!response.ok) throw Error((await response.json()).message)
-    const a=document.createElement('a')
-    a.href=URL.createObjectURL(await response.blob())
-    a.download='PAY-'+draft.draftId.slice(0,8)+'-v4.docx'
-    a.click()
-    setTimeout(()=>URL.revokeObjectURL(a.href),30000)
-  })
   if(!record) return <section className="freeze">
     <h2>准备冻结 v4</h2>
     <p>冻结后正文和引文只读。下周计划会标注为建议。</p>
@@ -34,7 +38,7 @@ export function Edition({draft,busy,run,api,session,replaceDraft}) {
       <div className="actions">
         {session.user==='林'&&<a href={'#flow/'+draft.taskId}>审核流程</a>}
         <a href={'#thread/'+draft.taskId+'/4'}>评论与转交 v4</a>
-        {allowed?<button className="primary" onClick={download} disabled={!!busy}>导出 Word</button>:
+        {allowed?<button className="primary" onClick={()=>download(run,session,path,'PAY-'+draft.draftId.slice(0,8)+'-v4.docx')} disabled={!!busy}>导出 Word</button>:
         <small>当前身份可预览，无导出权限</small>}</div>
     </Contents>
     <Wording {...{busy,run,api,record,session,replaceDraft}}/>
@@ -55,7 +59,7 @@ export function Contents({view,digest,label,children,riskAction}) {
   </section>
 }
 
-function Share({busy,run,api,path,digest,replaceDraft,version}) {
+function Share({busy,run,api,path,digest,replaceDraft,version,paired}) {
   const [plan,review]=useState()
   const inspect=()=>run('核对权限',async()=>review(await api(path+'/audience')))
   const rebuild=()=>run('按共同权限重建',async()=>{
@@ -82,6 +86,7 @@ function Share({busy,run,api,path,digest,replaceDraft,version}) {
         <p>请核对五段内容和来源说明，确认不含额外的受限信息。</p>
         <button className="primary" onClick={confirm} disabled={!!busy}>确认向六人交付</button></>}
       {plan.receipt&&<p role="status">交付回执 · 查看当前权限　<a href={'#receive/'+plan.receipt}>{plan.receipt}</a></p>}
+      {paired&&plan.receipt&&<Recall key={plan.receipt} {...{api,run,busy,plan,review,digest}}/>}
       {document.documentElement.dataset.tenant&&plan.receipt&&version===4&&
         <Publication key={plan.receipt} {...{api,busy,run,digest}} delivery={plan.receipt}/>}
     </>}
@@ -92,6 +97,8 @@ function Wording({busy,run,api,record,session,replaceDraft}) {
   const [current,store]=useState(record)
   const [proposal,show]=useState()
   const path='tasks/'+current.item.task
+  const author=document.documentElement.dataset.tenant&&session.user==='林'
+  const paired=author&&current.item.version===5&&current.item.snapshot==='C52'
   const latest=()=>run('读取新版本',async()=>{
     show(null)
     store(await api(path+'/latest'))
@@ -121,10 +128,15 @@ function Wording({busy,run,api,record,session,replaceDraft}) {
         </div>
       </>}
     </section>
+    {author&&current.item.version===4&&current.item.snapshot==='C51'&&
+      current.item.sections.some(s=>s.facts.some(f=>f.ref.id==='MIN'))&&
+      <Comparison {...{api,path,busy,run}} base={current.digest} save={value=>{show(null);store(value)}}/>}
     {current.item.version>4&&<Contents {...current} label="修订后私稿">
       <a href={'#thread/'+current.item.task+'/'+current.item.version}>评论与转交 v{current.item.version}</a>
+      {paired&&current.allowed&&<div className="actions"><button className="primary" disabled={!!busy}
+        onClick={()=>download(run,session,'threads/'+current.item.task+'/5','PAY-v5.docx')}>导出 v5 Word</button></div>}
     </Contents>}
-    {session.user==='林'&&<Share key={current.digest} {...{busy,run,api,replaceDraft}}
+    {session.user==='林'&&<Share key={current.digest} {...{paired,busy,run,api,replaceDraft}}
       path={current.item.version===4?path+'/v4':'threads/'+current.item.task+'/'+current.item.version}
       digest={current.digest} version={current.item.version}/>}
   </>

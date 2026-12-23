@@ -1,3 +1,4 @@
+import { initComparison,investigate,comparison,retract } from '../src/comparison.ts'
 import { gateway } from '../src/gateway.ts'
 import { traceBook } from './telemetry.mjs'
 import { publisher } from './publication.mjs'
@@ -104,16 +105,38 @@ class TeamController {
   edition(req) {
     return respond(()=>openEdition(this.workspace(),bearer(req),req.params.id,4))
   }
+  compare(req) {
+    return respond(()=>{
+      if(!this.team.signIn) throw new ReportDenied()
+      return comparison(this.workspace(),bearer(req),req.params.id,req.body)
+    })
+  }
+  riskReview(req) {
+    return respond(()=>{
+      if(!this.team.signIn) throw new ReportDenied()
+      if(!req.body||Object.keys(req.body).join()!=='base'||typeof req.body.base!=='string')
+        throw new InvalidRequest('请指定原稿')
+      return investigate(this.workspace(),bearer(req),req.params.id,req.body.base,this.team.engine)
+    })
+  }
+  retract(req) {
+    return respond(()=>{
+      if(!this.team.signIn) throw new ReportDenied()
+      return retract(this.workspace(),bearer(req),req.params.id,req.body)
+    })
+  }
   word(req,res) {
     return respond(async()=>{
       const token=bearer(req),task=req.params.id
       const policy=this.team.policy
-      const ticket=policy?.begin(token,task,req.headers['x-download-id'])
-      const bytes=await exportWord(this.workspace(),token,task,4)
+      const version=req.params.version===undefined?4:5
+      if(version===5&&(!policy||req.params.version!=='5')) throw new ReportDenied()
+      const ticket=policy?.begin(token,task,req.headers['x-download-id'],version)
+      const bytes=await exportWord(this.workspace(),token,task,version)
       const write=()=>{
         res.setHeader('Cache-Control','no-store')
         res.setHeader('Content-Type','application/vnd.openxmlformats-officedocument.wordprocessingml.document')
-        res.setHeader('Content-Disposition','attachment; filename="PAY-v4.docx"')
+        res.setHeader('Content-Disposition','attachment; filename="PAY-v'+version+'.docx"')
         res.send(bytes)
       }
       if(!policy) {write();return}
@@ -380,12 +403,14 @@ for(const [name,route] of [['login',Post('login')],['logout',Post('logout')],
   ['latest',Get('tasks/:id/latest')],
   ['review',Get(['tasks/:id/v4/audience','threads/:id/:version/audience'])],['rebuild',Post('tasks/:id/v4/rebuild')],
   ['deliver',Post(['tasks/:id/v4/deliver','threads/:id/:version/deliver'])],['inbox',Get('deliveries')],['receive',Get('deliveries/:id')],
-  ['freeze',Post('tasks/:id/v4')],['edition',Get('tasks/:id/v4')],['word',Get('tasks/:id/v4/word')],
+  ['freeze',Post('tasks/:id/v4')],['edition',Get('tasks/:id/v4')],['word',Get(['tasks/:id/v4/word','threads/:id/:version/word'])],
   ['start',Post('jobs')],['events',Get('jobs/:id/events')],['cancel',Post('jobs/:id/cancel')],
   ['create',Post('tasks')],['read',Get('tasks/:id')],
   ['timeline',Get('tasks/:id/trace')],
   ['publication',Get('deliveries/:id/publication')],['publish',Post('deliveries/:id/publication')],
   ['copy',Get('copies/:id')],['copyWord',Get('copies/:id/word')],
+  ['compare',Post('tasks/:id/comparison')],['riskReview',Post('tasks/:id/risk-review')],
+  ['retract',Post('deliveries/:id/retract')],
   ['followup',All('flows/:id/followup')],
   ['subscription',Get('subscription')],['subscribe',Post('subscription')],['friday',Post('subscription/replay')],
   ['home',Get('projects/:project')],['file',Get('projects/:project/files/:id')],
@@ -412,6 +437,7 @@ export async function startTeam(path,engine,options={}) {
     }
     if(tenant) {
       initAccess(db)
+      initComparison(db)
       initDownloads(db)
       initLineage(db)
       initQueue(db)

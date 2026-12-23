@@ -77,7 +77,7 @@ function plan(db:DatabaseSync,token:string,task:string,version=4) {
     .get(frozen.item.project,frozen.item.author)
   const policy=classify(db,frozen.item)
   if(!recipients.every(user=>permits(db,user,task,version,'read'))) policy.action='stop'
-  if(!consistent(db,frozen.item) || (replacement && frozen.item.snapshot==='C51')) policy.action='stop'
+  if(!consistent(db,frozen.item) || (replacement && ['C51','C52'].includes(frozen.item.snapshot))) policy.action='stop'
   if(version!==currentVersion(db,task) || (version!==4 && policy.action==='rebuild')) policy.action='stop'
   const approval=policy.action==='confirm'?effective(db,frozen.item,frozen.digest):null
   return {...policy,digest:frozen.digest,approval}
@@ -88,7 +88,8 @@ export function inspect(db:DatabaseSync,token:string,task:string,version=4) {
     const decision=plan(db,token,task,version)
     const receipt=db.prepare('SELECT id FROM deliveries WHERE task=? AND version=? AND audience=?')
       .get(task,version,JSON.stringify(recipients))
-    return {...decision,receipt:receipt?.id??null}
+    const withdrawn=receipt&&db.prepare('SELECT 1 FROM delivery_links WHERE delivery=? AND revision=2').get(receipt.id)
+    return {...decision,receipt:receipt?.id??null,...(withdrawn?{withdrawn:true}:{})}
   })
 }
 

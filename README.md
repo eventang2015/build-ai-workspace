@@ -1,12 +1,12 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [098 容量、成本与故障恢复演练](lessons/098/README.md)**
+**当前快照 · [099 验收工作台的五段周报交付](lessons/099/README.md)**
 
-在单槽 CPU 上按 1、2、4 个任务分组提交，测量排队和首字。让一次流读取超时，再让执行者写入后退出，按唯一回执复算消耗。
+同一任务从 v4/C51 到 v5/C52。用两个窗口制造冲突，补入上周 9 项，只改第三段，再复核、导出、分享、重启查单和撤回。
 
 在完整快照根目录使用 [Node 24](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 和 [031](lessons/031/README.md) 准备 CPU 模型或导入资源。工作台依赖、手动试用与浏览器复验见本课。
 
-运行 `node qa/capacity.mjs`，比较同一批任务在三种并发下的排队和生成时间，预期 15 次推理、14 份交付。流中断时不能把未知用量记零。 需要 18081 端口时，先退出自己启动的工作台。
+运行 `node qa/graduate.mjs`，完成一次五段周报的生成、风险调查、修订、复核、交付和撤回。遇到 409，请读最新版本和补数进度。 需要 18081 端口时，先退出自己启动的工作台。
 
 ```sh
 npm ci
@@ -14,7 +14,6 @@ npm ci --prefix workbench --registry=https://registry.npmjs.org --ignore-scripts
 npm ci --prefix encoder --ignore-scripts
 npm run models:prepare
 npm run encoder:prepare
-node lessons/098/check.mjs
 node lessons/000/check.mjs
 npm test
 npm run demo -- --model mock
@@ -26,10 +25,11 @@ node --test workbench/identity.test.mjs workbench/telemetry.test.mjs workbench/p
 npm run workspace
 ```
 
-在本机交互终端查看两家虚构企业的地址和临时口令。每次重启轮换口令，旧会话失效。不要转发终端输出。用 Ctrl+C 停止本次启动的服务。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/capacity.mjs`、`node qa/access.mjs` 和 `node qa/product.mjs`。
+在本机交互终端查看两家虚构企业的地址和临时口令。每次重启轮换口令，旧会话失效。不要转发终端输出。用 Ctrl+C 停止本次启动的服务。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/graduate.mjs`、`node qa/revoke.mjs`、`node qa/subscription.mjs`、`node qa/recovery.mjs`、`node qa/followup.mjs`、`node qa/outbox.mjs`、`node qa/rollout.mjs`、`node qa/access.mjs` 和 `node qa/product.mjs`。
 
 ## 选课与下载
 
+- [099 验收工作台的五段周报交付](lessons/099/README.md)
 - [098 容量、成本与故障恢复演练](lessons/098/README.md)
 - [097 从干净环境部署并恢复工作台](lessons/097/README.md)
 - [096 在固定分析与 Docker Sandbox 之间划定执行边界](lessons/096/README.md)

@@ -12,12 +12,28 @@ function expected(db:DatabaseSync,item:Edition) {
   return weeklyFacts(snapshot.current,snapshot.sources[0])
 }
 
+export function comparisonFact(db:DatabaseSync,item:Edition) {
+  const view=openSnapshot(db,{user:item.author,project:item.project},'C52')
+  const {current,previous,change}=view
+  if(view.parent!=='C51'||!previous||change===undefined) throw new InvalidRequest('缺少可比的上期')
+  const prev=view.sources[4]
+  if(prev.id!=='PREV'||prev.version!==1) throw new InvalidRequest('上期来源不符')
+  const delta=change===0?'持平':(change>0?'增加 ':'减少 ')+Math.abs(change)+' 项'
+  return {text:'本期 '+current.count+' 项，上期 '+previous.count+' 项，'+delta+'。',
+    ref:{id:prev.id,version:prev.version,locator:'C52 · '+previous.definition+' · '+
+      previous.included.map(r=>r.task+'/'+r.event).join('、')}}
+}
+
 export function consistent(db:DatabaseSync,item:Edition) {
   const pair=expected(db,item)
   const group=blocks(item)
   for(const k of ['summary','completed'] as const) {
     const section=group.get(k)
     if(!section || typeof section!=='object' || !('facts' in section)) return false
+    if(k==='completed'&&item.snapshot==='C52') {
+      if(!isDeepStrictEqual(section.facts,[pair.completed,comparisonFact(db,item)])) return false
+      continue
+    }
     if(isDeepStrictEqual(section.facts,[pair[k]])) continue
     // 兼容 050 至 053 的第三段，旧版只列任务，仍须严格相等并核对事件定位。
     if(k==='completed' && item.snapshot==='C51' && isDeepStrictEqual(section.facts,[
