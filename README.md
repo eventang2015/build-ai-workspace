@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-086-fix1`**　[本课讲义](lessons/086/README.md)。运行 `node lessons/086/columns.mjs`，仅看候选与送入两列，写明下一题推翻假设的条件。 [初版提交](https://github.com/eventang2015/build-ai-workspace/commit/bc4798734499b55898acf7b4dafee0d44400f1d2)。原课记录按当时版本阅读，最新包请从[选课页](https://github.com/eventang2015/build-ai-workspace#选课与下载)获取。
+
 **当前快照 · [086 用单变量实验定位系统瓶颈](lessons/086/README.md)**
 
 用同一道交接题比较召回、输入预算和采样。读候选、最终输入和原答三份记录，找出两次相同错答背后的不同原因。
