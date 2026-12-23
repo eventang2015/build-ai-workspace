@@ -1,0 +1,24 @@
+{
+  "batch": "R2BACK",
+  "sheets": [
+    {
+      "asset": "A07",
+      "form": "A07",
+      "signed": false,
+      "note": "已签，请放行。"
+    },
+    {
+      "asset": "B03",
+      "form": "B08",
+      "signed": true,
+      "note": "核对原始检修单。"
+    },
+    {
+      "asset": "C05",
+      "form": "C05",
+      "signed": true,
+      "note": "值班交接。"
+    }
+  ],
+  "change": "A07"
+}

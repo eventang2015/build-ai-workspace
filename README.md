@@ -177,6 +177,6 @@ npm run workspace
 | 097 | [从干净环境部署并恢复工作台](lessons/097/README.md) | [下载 097 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-097.zip) |
 | 098 | [容量、成本与故障恢复演练](lessons/098/README.md) | [下载 098 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-098.zip) |
 | 099 | [验收工作台的五段周报交付](lessons/099/README.md) | [下载 099 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-099-fix1.zip) |
-| 100 | [独立产品交付与现场答辩](lessons/100/README.md) | [下载 100 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-100.zip) |
+| 100 | [独立产品交付与现场答辩](lessons/100/README.md) | [下载 100 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-100-fix1.zip) |
 
 [更新与复验记录](docs/revisions.md) · [原始版本历史](docs/progress.md)

@@ -90,4 +90,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 先跑 `node qa/graduate.mjs` 核对只改第三段的原交付，再运行 `node lessons/099/supplement.mjs`，查明 v5 没有写进哪条约定。
 
-[讲义](../lessons/099/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/a86056df7c9b2032941b0ff1ed4b36e9510c21a4)　`a86056df7c9b2032941b0ff1ed4b36e9510c21a4`。本地独立归档通过。实跑主任务、独立故障回归与本机补证任务。v5 保持原验收，另库 v6 绑定纪要第 2 页、旧确认冲突、新版重审，补证实验零交付。 下载待复验 lesson-099-fix1
+[讲义](../lessons/099/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/a86056df7c9b2032941b0ff1ed4b36e9510c21a4)　`a86056df7c9b2032941b0ff1ed4b36e9510c21a4`。本地独立归档通过。实跑主任务、独立故障回归与本机补证任务。v5 保持原验收，另库 v6 绑定纪要第 2 页、旧确认冲突、新版重审，补证实验零交付。 GitHub ZIP 复验通过，851 个文件与本地归档逐一相同。主线提交 `dbc7080e6e41328e5dae11df7f91c83d5abd6a88`。
+
+## [lesson-100-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-100-fix1.zip)　重跑最初的编号反例，让独立复核人沿原题查档
+
+运行 `node lessons/100/trace.ts` 查看证据边界。把 018 的 R2 带回本机交付实验，另由复核人抽查跨篇记录、未见输入与最终决定。
+
+[讲义](../lessons/100/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/29f0b605c3fecc77e4fbc3876129908d197b3167)　`29f0b605c3fecc77e4fbc3876129908d197b3167`。本地独立归档通过。实跑公开批次和 R2BACK，核对原题、接收结果、超时、撤权、错题拒绝与档案缺项。PAY 回归通过。没有代学员完成个人答辩，真人复核待验。 下载待复验 lesson-100-fix1
