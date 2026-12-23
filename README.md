@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-082-fix1`**　[本课讲义](lessons/082/README.md)。先按讲义安装 framework 目录的依赖，再用 `node lessons/082/compare.mjs` 练习核对题面、独立给分与裁决依据，另留两题给真人。 [初版提交](https://github.com/eventang2015/build-ai-workspace/commit/ef047ad7ed31cd12842dee8838d929ce0352ff56)。原课记录按当时版本阅读，最新包请从[选课页](https://github.com/eventang2015/build-ai-workspace#选课与下载)获取。
+
 **当前快照 · [082 评估模型答案与业务结果](lessons/082/README.md)**
 
 先给五份匿名答卷打分，再让本机 Qwen 只评交接句。核对错数、错引、换责任组和同义改写四种变化。
