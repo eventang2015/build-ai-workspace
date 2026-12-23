@@ -456,4 +456,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `node lessons/067/contrast.mjs`，在同一条合成材料上只换候选，联查读次数、原文引文和追踪。
 
-[讲义](../lessons/067/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/f20c0608c66262466e83e2598520319fd5650e68)　`f20c0608c66262466e83e2598520319fd5650e68`。本地独立归档通过。固定三组提议，两个合法路径各实调一次内存读取，越界路径零读取。追踪限定结果码。真实 Qwen 和 Word 另验。 下载待复验 lesson-067-fix1
+[讲义](../lessons/067/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/f20c0608c66262466e83e2598520319fd5650e68)　`f20c0608c66262466e83e2598520319fd5650e68`。本地独立归档通过。固定三组提议，两个合法路径各实调一次内存读取，越界路径零读取。追踪限定结果码。真实 Qwen 和 Word 另验。 GitHub ZIP 复验通过，636 个文件与本地归档逐一相同。主线提交 `9937a6cb7913abe5318f98297b94ad26e8ef561f`。
+
+## [lesson-068-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-068-fix1.zip)　撤销林的许可，陈的在途下载受影响吗
+
+用 `node lessons/068/other.mjs` 在同一库交错两人的导出请求。核对撤权对象和无关对象的旧编号及新编号。
+
+[讲义](../lessons/068/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/8562be1d7810908e6cb2c5755053a5763708df2e)　`8562be1d7810908e6cb2c5755053a5763708df2e`。本地独立归档通过。两份独立私稿在发送前共用一个权限时钟。旧编号全部停止，其中无关成员误拒一次，新编号按实际权限恢复。 下载待复验 lesson-068-fix1

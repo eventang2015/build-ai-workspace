@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 067 课](../lessons/067/README.md) · 没有提议越界和提出后被拒，各能证明什么 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-067-fix1.zip)
+本次更新　[第 068 课](../lessons/068/README.md) · 撤销林的许可，陈的在途下载受影响吗 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-068-fix1.zip)
 
 ## 原始版本历史
 

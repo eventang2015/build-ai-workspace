@@ -145,7 +145,7 @@ npm run workspace
 | 065 | [把模拟用户换成可验证的登录身份](lessons/065/README.md) | [下载 065 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-065-fix1.zip) |
 | 066 | [计算谁能读、审或导出周报](lessons/066/README.md) | [下载 066 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-066-fix1.zip) |
 | 067 | [阻断资料中的伪指令与越权调用](lessons/067/README.md) | [下载 067 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-067-fix1.zip) |
-| 068 | [撤权后立即拒绝旧请求](lessons/068/README.md) | [下载 068 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-068.zip) |
+| 068 | [撤权后立即拒绝旧请求](lessons/068/README.md) | [下载 068 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-068-fix1.zip) |
 | 069 | [沿数据血缘收回失效的会议纪要](lessons/069/README.md) | [下载 069 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-069.zip) |
 | 070 | [只收回一名成员的资料权限](lessons/070/README.md) | [下载 070 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-070.zip) |
 | 071 | [从 SQLite 并发领取到 PostgreSQL 迁移对照](lessons/071/README.md) | [下载 071 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-071.zip) |
