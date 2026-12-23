@@ -1,5 +1,7 @@
 # 课程进度与复现记录
 
+**修订版 `lesson-004-fix1`**　[本课讲义](../lessons/004/README.md)。运行 `node lessons/004/contrast.ts`，用同一组权重同时观察两种指标，解释哪一种能指导下一步。 原版 `lesson-004` 保留。以下原课记录按当时版本阅读。
+
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
 本页随提交冻结。当课提交号及下载回执在后续提交补记。下表只收录实际复验过的 GitHub ZIP。
