@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-093-fix1`**　[本课讲义](lessons/093/README.md)。在 restart 后运行 `python -m lessons.093.swap`，只给清单不给参数文件，定位校验先后。 [初版提交](https://github.com/eventang2015/build-ai-workspace/commit/27a3586974b38e6b3ee296ade34bd52bbf58f4e3)。原课记录按当时版本阅读，最新包请从[选课页](https://github.com/eventang2015/build-ai-workspace#选课与下载)获取。
+
 **当前快照 · [093 保存和装卸模型适配器](lessons/093/README.md)**
 
 单独保存六张低秩矩阵。在新进程核对兼容性、启用与卸载结果，比较两种解码方式，并在最终评测前登记采用条件。
