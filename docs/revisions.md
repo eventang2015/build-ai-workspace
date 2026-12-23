@@ -210,4 +210,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `node lessons/021/late.mjs`，在宿主超时后才让工具返回，分开核对已开始读取和后续读取。
 
-[讲义](../lessons/021/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/35172e74b9f0ae7c7c724c0e6052b6cd8b1a5c07)　`35172e74b9f0ae7c7c724c0e6052b6cd8b1a5c07`。本地独立归档通过。实际等待总时限并释放迟到工具，核对已开始一次、后续零次。另跑本机取消、正常调用及循环回归。 下载待复验 lesson-021-fix1
+[讲义](../lessons/021/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/35172e74b9f0ae7c7c724c0e6052b6cd8b1a5c07)　`35172e74b9f0ae7c7c724c0e6052b6cd8b1a5c07`。本地独立归档通过。实际等待总时限并释放迟到工具，核对已开始一次、后续零次。另跑本机取消、正常调用及循环回归。 GitHub ZIP 复验通过，177 个文件与本地归档逐一相同。主线提交 `73fca6e7450a85144268dd72a0ce0fc550982f39`。
+
+## [lesson-022-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-022-fix1.zip)　从最后一次成功的往返定位两段断连
+
+先运行 `node lessons/022/pair.mjs`，配对一次只读调用，再比较停 HTTP 和停 MCP 后的记录。
+
+[讲义](../lessons/022/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/a580fc75822d7b5e4be0f00c835486b41d1c9587)　`a580fc75822d7b5e4be0f00c835486b41d1c9587`。本地独立归档通过。回环 HTTP、实际 MCP 子进程分别断开，核对一次成功、一次错误回包和一次未进入连接的读取。本机模型两条访问路径回归通过。 下载待复验 lesson-022-fix1

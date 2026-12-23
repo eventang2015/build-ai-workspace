@@ -99,7 +99,7 @@ npm run workspace
 | 019 | [让模型申请调用第一个业务工具](lessons/019/README.md) | [下载 019 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-019-fix1.zip) |
 | 020 | [从一次调用走到 Agent Loop](lessons/020/README.md) | [下载 020 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-020-fix1.zip) |
 | 021 | [把执行边界放进 Harness](lessons/021/README.md) | [下载 021 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-021-fix1.zip) |
-| 022 | [让 Agent 通过 MCP 发现工具](lessons/022/README.md) | [下载 022 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-022.zip) |
+| 022 | [让 Agent 通过 MCP 发现工具](lessons/022/README.md) | [下载 022 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-022-fix1.zip) |
 | 023 | [把周报工作方法提炼成 Skill](lessons/023/README.md) | [下载 023 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-023.zip) |
 | 024 | [用 LangChain JS 实现同一个助手](lessons/024/README.md) | [下载 024 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-024.zip) |
 | 025 | [框架到底帮我们省了什么](lessons/025/README.md) | [下载 025 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-025.zip) |
