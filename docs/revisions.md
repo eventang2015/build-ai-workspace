@@ -414,4 +414,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `node lessons/060/match.mjs` 复算乱序表，再换成本机退出重启的记录，分开核对线程与业务决定。
 
-[讲义](../lessons/060/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/df2fec6eb1c338c5608ad2d1ccfbc1856c183027)　`df2fec6eb1c338c5608ad2d1ccfbc1856c183027`。本地独立归档通过。两份记录均按完整标识配对，第一份批准、第二份不动，错项目拒绝。另验实际进程重启。 下载待复验 lesson-060-fix1
+[讲义](../lessons/060/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/df2fec6eb1c338c5608ad2d1ccfbc1856c183027)　`df2fec6eb1c338c5608ad2d1ccfbc1856c183027`。本地独立归档通过。两份记录均按完整标识配对，第一份批准、第二份不动，错项目拒绝。另验实际进程重启。 GitHub ZIP 复验通过，563 个文件与本地归档逐一相同。主线提交 `a61738e5bf877b116b4a8abc088c175d866cbfc8`。
+
+## [lesson-061-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-061-fix1.zip)　不用图框架也能还原一次审核
+
+运行 `node lessons/061/ledger.mjs`，仅从业务库核对退回、补证、重试和批准，区别操作结果与页面状态。
+
+[讲义](../lessons/061/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/c3f555369e471ba4ee8c770b4c2de0b41eb460f4)　`c3f555369e471ba4ee8c770b4c2de0b41eb460f4`。本地独立归档通过。实际业务表留下四条事件、两版、一项批准、零交付。固定回答实验与 Edge 三进程回归、图扩展分列。 下载待复验 lesson-061-fix1
