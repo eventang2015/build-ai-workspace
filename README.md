@@ -1,17 +1,17 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [091 监督微调的输入与训练目标](lessons/091/README.md)**
+**当前快照 · [092 用 LoRA 完成参数高效微调](lessons/092/README.md)**
 
-在 CPU 上重建单层因果模型，训练它读完交接材料再预测风险标签。验证损失决定保留哪个文件，重载后检查参数是否真的变了。
+从同一个微型基座出发，用相同的批次和目标分别完成全参数与低秩微调。检查冻结参数、验证损失、训练时间和文件大小。
 
-先使用 [Windows x64、Python 3.11 与 CPU 包](training/README.md) 建立独立环境。预期看到 SFT PASS，损失只算答案位置。测试故意截去答案并要求拒绝。若重载结果不符，核对训练数据和词表摘要。 以下命令从完整快照根目录运行。
+先使用 [Windows x64、Python 3.11 与 CPU 包](training/README.md) 建立独立环境。预期 LORA PASS。冻结原模型，只训练 1,432 个参数。测试会故意改写一处冻结权重，校验应拒绝。若两组起点不同，先检查重载的基座和数据顺序。 以下命令从完整快照根目录运行。
 
 ```powershell
 $env:PYTHONUTF8 = '1'
 $env:PYTHONDONTWRITEBYTECODE = '1'
 $py = (Resolve-Path .local/learn/Scripts/python.exe).Path
-& $py -m training.sft
-& $py -m unittest discover -s lessons/091 -v
+& $py -m training.lora
+& $py -m unittest discover -s lessons/092 -v
 ```
 
 结束 Python 实验后再启动工作台。在完整快照根目录使用 [Node 24](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 和 [031](lessons/031/README.md) 准备 CPU 模型或导入资源。工作台依赖、手动试用与浏览器复验见本课。
@@ -37,6 +37,7 @@ npm run workspace
 
 ## 选课与下载
 
+- [092 用 LoRA 完成参数高效微调](lessons/092/README.md)
 - [091 监督微调的输入与训练目标](lessons/091/README.md)
 - [090 按业务事件切分数据并防止泄漏](lessons/090/README.md)
 - [089 用一个小分类器跑通训练循环](lessons/089/README.md)

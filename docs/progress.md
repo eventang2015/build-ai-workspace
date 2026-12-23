@@ -97,6 +97,13 @@
 | [lesson-088](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-088.zip) | `2017a86fdd7d0eadc38878c68437c6f6404491dd` | 通过 | 一致 | 275 根测试，四项 Python 测试。独立 CPU 环境安装、两种语言编号、掩码拒绝与工作台通过 |
 | [lesson-089](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-089.zip) | `d813f98da6194816dd248c827e702edc309e1907` | 通过 | 一致 | 275 根测试，三项 Python 测试。两种学习率复算、检查集异错与下一词预测、权限和工作台通过 |
 | [lesson-090](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-090.zip) | `543b1d16c920329bde709bb62afc02f556489298` | 通过 | 一致 | 275 根测试，五项 Python 测试。三组事件交集为零，词表重建和错误拒绝、权限与工作台通过。最终组未评分 |
+| [lesson-091](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-091.zip) | `6cd75b053f687e7c01d91db65e782209815b2fb9` | 通过 | 一致 | 275 根测试，三项 Python 测试。微型基座重建、完整监督更新、验证选点与参数复核、权限和工作台通过 |
+
+## [092 用 LoRA 完成参数高效微调](../lessons/092/README.md) · lesson-092
+
+- 前置 089、091。原理手算秩一更新，技术给查询、值和输出投影加低秩矩阵，工程核对八个检查点的冻结参数。产品继续使用原 Qwen，个人项目按秩估算参数量。
+- [实测](../lessons/092/observed.json)两个实验各训练 48 步。全参数组选第 42 步，验证损失约 0.704195。低秩组只训练 1,432 / 23,838，选第 48 步，验证损失约 0.738369。六张矩阵均有更新，原基座未变，三项 Python 测试通过。未测 Qwen 微调与 QLoRA。
+- 根测试 275 项、分块测试两项、本地身份测试两项、接收端测试两项、发布资源测试两项、追踪测试两项通过。Edge 145.0.3800.82 在隔离教学库的工作台回归完成两份文档的权限隔离、偏好与遗忘、Word 读回（11,339 字节）。重启后原回执仍只有一张，六位接收人读到同版，访客被拒，恢复未再请求模型。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。下一课单独导出、装入和卸载适配器。
 
 ## [091 监督微调的输入与训练目标](../lessons/091/README.md) · lesson-091
 
