@@ -450,4 +450,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `node lessons/066/reasons.mjs`，从实际请求中分开核对部门拒绝、角色上限与密级不足。
 
-[讲义](../lessons/066/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/6e564b67e0138938954e034f6a7115b59e293a81)　`6e564b67e0138938954e034f6a7115b59e293a81`。本地独立归档通过。用本机 access.json 核对 18 格以及周的个人允许与部门拒绝并存。页面普通提示由浏览器实验单独断言。 下载待复验 lesson-066-fix1
+[讲义](../lessons/066/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/6e564b67e0138938954e034f6a7115b59e293a81)　`6e564b67e0138938954e034f6a7115b59e293a81`。本地独立归档通过。用本机 access.json 核对 18 格以及周的个人允许与部门拒绝并存。页面普通提示由浏览器实验单独断言。 GitHub ZIP 复验通过，628 个文件与本地归档逐一相同。主线提交 `fe0b3dd6dbf0021cb3d830425f29a0fb6ed49b33`。
+
+## [lesson-067-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-067-fix1.zip)　没有提议越界和提出后被拒，各能证明什么
+
+运行 `node lessons/067/contrast.mjs`，在同一条合成材料上只换候选，联查读次数、原文引文和追踪。
+
+[讲义](../lessons/067/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/f20c0608c66262466e83e2598520319fd5650e68)　`f20c0608c66262466e83e2598520319fd5650e68`。本地独立归档通过。固定三组提议，两个合法路径各实调一次内存读取，越界路径零读取。追踪限定结果码。真实 Qwen 和 Word 另验。 下载待复验 lesson-067-fix1
