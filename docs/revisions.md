@@ -204,4 +204,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 执行 `node lessons/020/gap.mjs`。遮住下一步，先据已拿到的业务结果恢复状态，再验证错误停止。
 
-[讲义](../lessons/020/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/f6a91a7958b549cb6abf2275b05e4ade3893efaf)　`f6a91a7958b549cb6abf2275b05e4ade3893efaf`。本地独立归档通过。本机固定和模型路径、删观察反例、空列表停止以及完整私稿核对通过。 下载待复验 lesson-020-fix1
+[讲义](../lessons/020/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/f6a91a7958b549cb6abf2275b05e4ade3893efaf)　`f6a91a7958b549cb6abf2275b05e4ade3893efaf`。本地独立归档通过。本机固定和模型路径、删观察反例、空列表停止以及完整私稿核对通过。 GitHub ZIP 复验通过，168 个文件与本地归档逐一相同。主线提交 `5f4367e44eca93d0b5b19dbd6e8ae160e746e208`。
+
+## [lesson-021-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-021-fix1.zip)　并排记录宿主停止和工具迟到，验证不再派发
+
+运行 `node lessons/021/late.mjs`，在宿主超时后才让工具返回，分开核对已开始读取和后续读取。
+
+[讲义](../lessons/021/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/35172e74b9f0ae7c7c724c0e6052b6cd8b1a5c07)　`35172e74b9f0ae7c7c724c0e6052b6cd8b1a5c07`。本地独立归档通过。实际等待总时限并释放迟到工具，核对已开始一次、后续零次。另跑本机取消、正常调用及循环回归。 下载待复验 lesson-021-fix1
