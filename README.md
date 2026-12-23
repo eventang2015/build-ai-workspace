@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-099-fix1`**　[本课讲义](lessons/099/README.md)。先跑 `node qa/graduate.mjs` 核对只改第三段的原交付，再运行 `node lessons/099/supplement.mjs`，查明 v5 没有写进哪条约定。 原版 `lesson-099` 保留。以下原课记录按当时版本阅读。
+
 **当前快照 · [099 验收工作台的五段周报交付](lessons/099/README.md)**
 
 同一任务从 v4/C51 到 v5/C52。用两个窗口制造冲突，补入上周 9 项，只改第三段，再复核、导出、分享、重启查单和撤回。
