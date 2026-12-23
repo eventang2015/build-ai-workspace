@@ -654,4 +654,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 在 rollout 后执行 `node lessons/095/receipt.mjs`，用登记表、进程记录与真实请求核对两条路径。
 
-[讲义](../lessons/095/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/53916ba660196aa52b527e42e718ba19f4c5280f)　`53916ba660196aa52b527e42e718ba19f4c5280f`。本地独立归档通过。页面与订阅两项恢复任务分别匹配两次 pay-a 发送记录。未把未采用的 B 或微型适配器算入交付。 下载待复验 lesson-095-fix1
+[讲义](../lessons/095/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/53916ba660196aa52b527e42e718ba19f4c5280f)　`53916ba660196aa52b527e42e718ba19f4c5280f`。本地独立归档通过。页面与订阅两项恢复任务分别匹配两次 pay-a 发送记录。未把未采用的 B 或微型适配器算入交付。 GitHub ZIP 复验通过，905 个文件与本地归档逐一相同。主线提交 `f648595c0c7ddf2f3b9d35a183b8439115f1377d`。
+
+## [lesson-096-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-096-fix1.zip)　允许汇总不等于允许明细
+
+用 `node lessons/096/bound.mjs` 分开核对拒绝、产物和观察范围，明确未验证的隔离结论。
+
+[讲义](../lessons/096/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/c79603c08c6809701ba901177b3e445cff7d38c6)　`c79603c08c6809701ba901177b3e445cff7d38c6`。本地独立归档通过。六种无效提议被拒，拒绝后无导出，成功结果与原三单一致。未执行任意代码或 Docker 沙箱。 下载待复验 lesson-096-fix1
