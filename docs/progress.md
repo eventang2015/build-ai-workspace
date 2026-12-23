@@ -1,5 +1,7 @@
 # 课程进度与复现记录
 
+**修订版 `lesson-100-fix1`**　[本课讲义](../lessons/100/README.md)。运行 `node lessons/100/trace.ts` 查看证据边界。把 018 的 R2 带回本机交付实验，另由复核人抽查跨篇记录、未见输入与最终决定。 原版 `lesson-100` 保留。以下原课记录按当时版本阅读。
+
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
 本页随提交冻结。当课提交号及下载回执在后续提交补记。下表只收录实际复验过的 GitHub ZIP。
