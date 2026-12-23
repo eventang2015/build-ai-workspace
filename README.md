@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-095-fix1`**　[本课讲义](lessons/095/README.md)。在 rollout 后执行 `node lessons/095/receipt.mjs`，用登记表、进程记录与真实请求核对两条路径。 [初版提交](https://github.com/eventang2015/build-ai-workspace/commit/21a8cde7e2d8e3178a59fb6468e1968e1854169c)。原课记录按当时版本阅读，最新包请从[选课页](https://github.com/eventang2015/build-ai-workspace#选课与下载)获取。
+
 **当前快照 · [095 本地模型配置注册、灰度与回滚](lessons/095/README.md)**
 
 在同一份本机 Qwen 权重上按任务分配两套推理配置。分别注入加载失败和一次漏报，回滚后从页面与周五订阅核对实际请求。
