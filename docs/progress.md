@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 035 课](../lessons/035/README.md) · 只换一个字，为什么命中后仍没有脚注 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-035-fix1.zip)
+本次更新　[第 036 课](../lessons/036/README.md) · 把段落顺序与纪要权限分开试 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-036-fix1.zip)
 
 ## 原始版本历史
 

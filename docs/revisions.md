@@ -288,4 +288,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 用 `node lessons/035/wording.mjs` 追踪同一来源两版原文、模型输入与最终引用。把跟踪题正式记入 035。
 
-[讲义](../lessons/035/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/38d389c48d8d4743991567939c2fc2d22ea137fe)　`38d389c48d8d4743991567939c2fc2d22ea137fe`。本地独立归档通过。内存库两版均命中，须在版交付 M1，应在版被句式检查挡下。调用本机 Qwen 并分列原答，撤权与页面回归另验。 下载待复验 lesson-035-fix1
+[讲义](../lessons/035/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/38d389c48d8d4743991567939c2fc2d22ea137fe)　`38d389c48d8d4743991567939c2fc2d22ea137fe`。本地独立归档通过。内存库两版均命中，须在版交付 M1，应在版被句式检查挡下。调用本机 Qwen 并分列原答，撤权与页面回归另验。 GitHub ZIP 复验通过，334 个文件与本地归档逐一相同。主线提交 `bbc6cf038b09a3f052e59211bcf59f1fa1f2bb90`。
+
+## [lesson-036-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-036-fix1.zip)　把段落顺序与纪要权限分开试
+
+运行 `node lessons/036/grid.mjs`，沿横向检查证据，沿纵向检查段序，复用 035 的跟踪题。
+
+[讲义](../lessons/036/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/abd44a530c400e1eac0b47980b9fcc2bf526b517)　`abd44a530c400e1eac0b47980b9fcc2bf526b517`。本地独立归档通过。用录制原答和真实查库、撤权、排版验证四种组合。模型命令和程序对照分开验。 下载待复验 lesson-036-fix1

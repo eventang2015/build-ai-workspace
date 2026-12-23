@@ -113,7 +113,7 @@ npm run workspace
 | 033 | [用 Rerank 比较规则排序与模型评分](lessons/033/README.md) | [下载 033 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-033-fix1.zip) |
 | 034 | [给检索和生成分别打分](lessons/034/README.md) | [下载 034 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-034-fix1.zip) |
 | 035 | [文档更正或撤权后旧索引还能用吗](lessons/035/README.md) | [下载 035 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-035-fix1.zip) |
-| 036 | [区分当前对话、长期偏好和项目事实](lessons/036/README.md) | [下载 036 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-036.zip) |
+| 036 | [区分当前对话、长期偏好和项目事实](lessons/036/README.md) | [下载 036 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-036-fix1.zip) |
 | 037 | [从自然语言提取并更新可撤销的偏好](lessons/037/README.md) | [下载 037 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-037.zip) |
 | 038 | [让语义记忆召回尊重项目与有效期](lessons/038/README.md) | [下载 038 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-038.zip) |
 | 039 | [用同一组记忆对照自研模块与 Hindsight](lessons/039/README.md) | [下载 039 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-039.zip) |
