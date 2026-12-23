@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-034-fix1`**　[本课讲义](lessons/034/README.md)。先按问题、再按应找到的片段手算。运行 `node lessons/034/average.mjs` 对照，单列无依据题。 原版 `lesson-034` 保留。以下原课记录按当时版本阅读。
+
 **当前快照 · [034 给检索和生成分别打分](lessons/034/README.md)**
 
 四张榜单，同一批问题。即使找齐依据，Qwen 仍可能在拒答的同时猜出审批人。解压完整 ZIP 后，先用 `npm ci` 和 `npm run rag:score` 复算 16 份原答。
