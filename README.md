@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-097-fix1`**　[本课讲义](lessons/097/README.md)。用 `node lessons/097/clocks.mjs` 核对两次停止、一次恢复与非重叠耗时。 [初版提交](https://github.com/eventang2015/build-ai-workspace/commit/0c99182b7261b281590eda42e04ecc3ec0628c59)。原课记录按当时版本阅读，最新包请从[选课页](https://github.com/eventang2015/build-ai-workspace#选课与下载)获取。
+
 **当前快照 · [097 从干净环境部署并恢复工作台](lessons/097/README.md)**
 
 从空库造出一份已交付周报和一份待审周报。备份后撤销一人的许可，恢复到新目录，重建向量，查回原任务和回执。
