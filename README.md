@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-027-fix2`**　[本课讲义](lessons/027/README.md)。保留上课的私稿，手选一句原文补进输入，从查询的边界推到 RAG。 [初版提交](https://github.com/eventang2015/build-ai-workspace/commit/d6eb1d04ec7cd8130600dcf500609b92c4497555)。原课记录按当时版本阅读，最新包请从[选课页](https://github.com/eventang2015/build-ai-workspace#选课与下载)获取。
+
 **当前快照 · [027 先用一段纪要回答谁负责交样](lessons/027/README.md)**
 
 固定已核周报，只替换纪要原文。分开核对交样责任、期限和引文。
