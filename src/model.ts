@@ -10,7 +10,8 @@ export async function chat(messages: Message[], timeoutMs = 60_000, send = fetch
   return (await complete(messages, {}, timeoutMs, send)).content
 }
 
-export async function complete(messages: Message[], options: { maxTokens?: number, schema?: object, signal?: AbortSignal },
+export async function complete(messages: Message[], options: { maxTokens?: number, schema?: object, signal?: AbortSignal,
+  sample?: {temperature:number,seed:number,cachePrompt?:boolean} },
   timeoutMs = 60_000, send = fetch) {
   try {
     const response = await send(endpoint, {
@@ -18,7 +19,9 @@ export async function complete(messages: Message[], options: { maxTokens?: numbe
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         model: 'qwen-local', messages,
-        temperature: 0, max_tokens: options.maxTokens ?? 128,
+        temperature: options.sample?.temperature ?? 0, seed: options.sample?.seed,
+        cache_prompt: options.sample?.cachePrompt,
+        max_tokens: options.maxTokens ?? 128,
         response_format: options.schema && {
           type: 'json_schema', json_schema: { name: 'draft', strict: true, schema: options.schema }
         }

@@ -423,10 +423,15 @@ export async function startTeam(path,engine,options={}) {
     if(tenant) book=traceBook(engine.mode)
     if(book&&engine.mode==='qwen') {
       const send=engine.invoke
-      engine={...engine,route:(task,kind,check)=>gateway({
-        kind,scope:kind==='weekly'?'team':'restricted',
-        policy:options.routing??'adaptive',tokens:4096,attempts:2
-      },check,{send,record:event=>book.attempt(task,event)}).invoke}
+      engine={...engine,route:(task,kind,check)=>{
+        const demand={
+          kind,scope:kind==='weekly'?'team':'restricted',
+          policy:options.routing??'adaptive',tokens:4096,attempts:2
+        }
+        const controls={send,record:event=>book.attempt(task,event)}
+        return (options.rollout?options.rollout.route(task,demand,check,controls):
+          gateway(demand,check,controls)).invoke
+      }}
     }
     const submit=taskService(db,engine,encode,book?.dispatch)
     const connections=new Set()

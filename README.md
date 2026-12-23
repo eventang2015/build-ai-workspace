@@ -1,49 +1,36 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [094 用未见样本盲测微调收益](lessons/094/README.md)**
+**当前快照 · [095 本地模型配置注册、灰度与回滚](lessons/095/README.md)**
 
-用冻结的 16 个交接事件做配对评估。分别检验微型模型的适配器、Qwen 的提示修改和补取证据，逐项检查旧任务是否退步。
+在同一份本机 Qwen 权重上按任务分配两套推理配置。分别注入加载失败和一次漏报，回滚后从页面与周五订阅核对实际请求。
 
-先使用 [Windows x64、Python 3.11 与 CPU 包](training/README.md) 建立独立环境。本课将揭开最终组。首次评估前先阅读讲义中的冻结约定。预期 BLIND PASS 60 3 2。若数据变化，应停止并核对 090 清单。 以下命令从完整快照根目录运行。
+在完整快照根目录使用 [Node 24](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 和 [031](lessons/031/README.md) 准备 CPU 模型或导入资源。工作台依赖、手动试用与浏览器复验见本课。
 
-```powershell
-$env:PYTHONUTF8 = '1'
-$env:PYTHONDONTWRITEBYTECODE = '1'
-$py = (Resolve-Path .local/learn/Scripts/python.exe).Path
-& $py -m training.lora
-& $py -m training.restart
-$env:PAY_SCORE_FINAL='1'
-& $py -m training.blind
-```
+运行 `node qa/rollout.mjs`，核对灰度任务与回滚后页面、后台各自的发送记录。若模型与登记不符，先检查本机资源。 需要 18081 端口时，先退出自己启动的工作台。
 
-在同一 PowerShell 中继续，保留本次的 PAY_SCORE_FINAL 变量。结束 Python 实验后再启动工作台。在完整快照根目录使用 [Node 24](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 和 [031](lessons/031/README.md) 准备 CPU 模型或导入资源。工作台依赖、手动试用与浏览器复验见本课。
-
-```powershell
+```sh
 npm ci
 npm ci --prefix workbench --registry=https://registry.npmjs.org --ignore-scripts
 npm ci --prefix encoder --ignore-scripts
 npm run models:prepare
 npm run encoder:prepare
-node --test test/blind.test.ts
-node qa/blind.mjs
-node lessons/094/score.ts --local
-node lessons/094/score.ts
-Remove-Item Env:PAY_SCORE_FINAL
 node lessons/000/check.mjs
+node lessons/094/score.ts
 npm test
 npm run demo -- --model mock
 npm run pay -- --ticket PAY-103
 npm run brief -- --list
 npm run reports:check -- --fixed
 npm run team:check -- --fixed
-node --test workbench/telemetry.test.mjs workbench/publication-ports.test.mjs workbench/ticket-receiver.test.mjs workbench/identity.test.mjs
+node --test workbench/identity.test.mjs workbench/telemetry.test.mjs workbench/publication-ports.test.mjs workbench/ticket-receiver.test.mjs
 npm run workspace
 ```
 
-在本机交互终端查看两家虚构企业的地址和临时口令。每次重启轮换口令，旧会话失效。不要转发终端输出。用 Ctrl+C 停止本次启动的服务。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/access.mjs` 和 `node qa/product.mjs`。
+在本机交互终端查看两家虚构企业的地址和临时口令。每次重启轮换口令，旧会话失效。不要转发终端输出。用 Ctrl+C 停止本次启动的服务。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/rollout.mjs`、`node qa/tracing.mjs`、`node qa/access.mjs` 和 `node qa/product.mjs`。
 
 ## 选课与下载
 
+- [095 本地模型配置注册、灰度与回滚](lessons/095/README.md)
 - [094 用未见样本盲测微调收益](lessons/094/README.md)
 - [093 保存和装卸模型适配器](lessons/093/README.md)
 - [092 用 LoRA 完成参数高效微调](lessons/092/README.md)

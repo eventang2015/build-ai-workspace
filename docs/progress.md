@@ -100,6 +100,13 @@
 | [lesson-091](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-091.zip) | `6cd75b053f687e7c01d91db65e782209815b2fb9` | 通过 | 一致 | 275 根测试，三项 Python 测试。微型基座重建、完整监督更新、验证选点与参数复核、权限和工作台通过 |
 | [lesson-092](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-092.zip) | `ce53cb131b258d40462dfebc4d6303b6bd1442ac` | 通过 | 一致 | 275 根测试，三项 Python 测试。同一起点两组训练，核对八份适配检查点的冻结基座、验证损失、权限与工作台 |
 | [lesson-093](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-093.zip) | `27a3586974b38e6b3ee296ade34bd52bbf58f4e3` | 通过 | 一致 | 275 根测试，三项 Python 测试。新进程复现选中版本，卸载恢复 198 个分数，兼容性拒绝、权限和工作台通过。评分约定已冻结 |
+| [lesson-094](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-094.zip) | `7cc03c81bc39eca980a044d2c00a4d85472c591d` | 通过 | 一致 | 277 根测试。两份独立 ZIP 均复现微型模型两类分数、旧任务判定与 Qwen 全部 60 条原答。三个改动均未达到采用条件，权限与工作台通过 |
+
+## [095 本地模型配置注册、灰度与回滚](../lessons/095/README.md) · lesson-095
+
+- 前置 084、087。原理区分权重、模板与推理配置，技术按任务分流，工程检查扩大条件与回滚。产品复验页面私稿、后台订阅和错误追踪，个人项目写出微调采用决定。
+- [实测](../lessons/095/observed.json)四条高风险开发题两版均无漏报，注入的一次漏报阻止扩大。切回后前台、后台各两次请求都用 pay-a，私稿均读回 12。独立复验两种同症状故障，复算 094 的三项决定均不采用。未做生产灰度。
+- 根测试 281 项、分块测试两项、本地身份测试两项、接收端测试两项、发布资源测试两项、追踪测试两项通过。Edge 145.0.3800.82 在隔离教学库的工作台回归完成两份文档的权限隔离、偏好与遗忘、Word 读回（11,343 字节）。重启后原回执仍只有一张，六位接收人读到同版，访客被拒，恢复未再请求模型。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。下一课限制可执行的工单分析操作。
 
 ## [094 用未见样本盲测微调收益](../lessons/094/README.md) · lesson-094
 

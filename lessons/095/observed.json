@@ -1,0 +1,527 @@
+{
+  "pairs": [
+    {
+      "id": "DEV-007",
+      "a": true,
+      "b": true
+    },
+    {
+      "id": "DEV-024",
+      "a": true,
+      "b": true
+    },
+    {
+      "id": "DEV-047",
+      "a": true,
+      "b": true
+    },
+    {
+      "id": "DEV-070",
+      "a": true,
+      "b": true
+    }
+  ],
+  "actual": {
+    "stableMissed": 0,
+    "missed": 0,
+    "pass": true
+  },
+  "injected": [
+    {
+      "id": "DEV-007",
+      "a": true,
+      "b": false
+    },
+    {
+      "id": "DEV-024",
+      "a": true,
+      "b": true
+    },
+    {
+      "id": "DEV-047",
+      "a": true,
+      "b": true
+    },
+    {
+      "id": "DEV-070",
+      "a": true,
+      "b": true
+    }
+  ],
+  "stop": {
+    "stableMissed": 0,
+    "missed": 1,
+    "pass": false
+  },
+  "mode": "stable",
+  "events": [
+    {
+      "mode": "blocked",
+      "reason": "配置加载失败"
+    },
+    {
+      "mode": "stable",
+      "reason": "切回稳定版"
+    },
+    {
+      "mode": "canary",
+      "reason": "按任务编号分流"
+    },
+    {
+      "mode": "blocked",
+      "reason": "漏报超限"
+    },
+    {
+      "mode": "stable",
+      "reason": "切回稳定版"
+    }
+  ],
+  "requests": [
+    {
+      "task": "DEV-007-0",
+      "slot": 63,
+      "version": "pay-a",
+      "model": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "template": "4e9918361c284a93880606d182d64da6a9fe97cdc1f5c5a78c1c8840444246fc",
+      "window": 2048,
+      "temperature": 0,
+      "seed": 95,
+      "prompt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "input": "c2a621c5a4b45729e3f1d1869f212d4f0e0808d3df7832040744042cd5f28968"
+    },
+    {
+      "task": "DEV-007-3",
+      "slot": 8,
+      "version": "pay-b",
+      "model": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "template": "4e9918361c284a93880606d182d64da6a9fe97cdc1f5c5a78c1c8840444246fc",
+      "window": 2048,
+      "temperature": 0.3,
+      "seed": 95,
+      "prompt": "e2ce79a7cd1bd1aa57082e375a65149304b55d629d6d07b905f4b380e61ffd21",
+      "input": "f3a8261a4a1bd2cbf0e61aeb13f34eb98f272055c495478c4c6aeba624c76738"
+    },
+    {
+      "task": "DEV-024-0",
+      "slot": 60,
+      "version": "pay-a",
+      "model": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "template": "4e9918361c284a93880606d182d64da6a9fe97cdc1f5c5a78c1c8840444246fc",
+      "window": 2048,
+      "temperature": 0,
+      "seed": 95,
+      "prompt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "input": "e7b021ab3b56120897a19c0075e3bb8cfc3a7226be727fc6b2ec4c59b93f4fba"
+    },
+    {
+      "task": "DEV-024-8",
+      "slot": 9,
+      "version": "pay-b",
+      "model": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "template": "4e9918361c284a93880606d182d64da6a9fe97cdc1f5c5a78c1c8840444246fc",
+      "window": 2048,
+      "temperature": 0.3,
+      "seed": 95,
+      "prompt": "e2ce79a7cd1bd1aa57082e375a65149304b55d629d6d07b905f4b380e61ffd21",
+      "input": "6586271a252e389ac9869b58a642b41ff8a1d8b15be7e5a0a8d315f4f631b6b4"
+    },
+    {
+      "task": "DEV-047-0",
+      "slot": 30,
+      "version": "pay-a",
+      "model": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "template": "4e9918361c284a93880606d182d64da6a9fe97cdc1f5c5a78c1c8840444246fc",
+      "window": 2048,
+      "temperature": 0,
+      "seed": 95,
+      "prompt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "input": "e68b600c268dc2d7dc27e4ea97bf16f5831e980f22ca0ccbaa50a7f9dd630f79"
+    },
+    {
+      "task": "DEV-047-6",
+      "slot": 8,
+      "version": "pay-b",
+      "model": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "template": "4e9918361c284a93880606d182d64da6a9fe97cdc1f5c5a78c1c8840444246fc",
+      "window": 2048,
+      "temperature": 0.3,
+      "seed": 95,
+      "prompt": "e2ce79a7cd1bd1aa57082e375a65149304b55d629d6d07b905f4b380e61ffd21",
+      "input": "d2e05ad9de315c119bb5e196061b125808dcbf40340a92f318bf9c723d75075c"
+    },
+    {
+      "task": "DEV-070-0",
+      "slot": 98,
+      "version": "pay-a",
+      "model": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "template": "4e9918361c284a93880606d182d64da6a9fe97cdc1f5c5a78c1c8840444246fc",
+      "window": 2048,
+      "temperature": 0,
+      "seed": 95,
+      "prompt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "input": "6f15ef9ea868ad05f7d8c0c9558c7eb0b22bd0ffdfe8c7a0f40b571283fdfec6"
+    },
+    {
+      "task": "DEV-070-2",
+      "slot": 24,
+      "version": "pay-b",
+      "model": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "template": "4e9918361c284a93880606d182d64da6a9fe97cdc1f5c5a78c1c8840444246fc",
+      "window": 2048,
+      "temperature": 0.3,
+      "seed": 95,
+      "prompt": "e2ce79a7cd1bd1aa57082e375a65149304b55d629d6d07b905f4b380e61ffd21",
+      "input": "cc7c9a89bf9f175b9a8ce2d006b351f22dda9f762a03f494e5117ac698339a42"
+    },
+    {
+      "task": "73eca764-1bd4-4135-9015-2148c7770c27",
+      "slot": 9,
+      "version": "pay-a",
+      "model": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "template": "4e9918361c284a93880606d182d64da6a9fe97cdc1f5c5a78c1c8840444246fc",
+      "window": 2048,
+      "temperature": 0,
+      "seed": 95,
+      "prompt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "input": "a7fa7c0e14027eb5a9a1a9cc5838f560fb64381cc2f1a243fff29c0b2f738ca1"
+    },
+    {
+      "task": "73eca764-1bd4-4135-9015-2148c7770c27",
+      "slot": 9,
+      "version": "pay-a",
+      "model": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "template": "4e9918361c284a93880606d182d64da6a9fe97cdc1f5c5a78c1c8840444246fc",
+      "window": 2048,
+      "temperature": 0,
+      "seed": 95,
+      "prompt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "input": "724aa3d2959fa25f83bd2b2e9a1ba1382cc2c8f094ee365ac2a6b5a7285d76d7"
+    },
+    {
+      "task": "ec88209f-c8fb-44aa-99fa-a6aac35b6ed8",
+      "slot": 32,
+      "version": "pay-a",
+      "model": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "template": "4e9918361c284a93880606d182d64da6a9fe97cdc1f5c5a78c1c8840444246fc",
+      "window": 2048,
+      "temperature": 0,
+      "seed": 95,
+      "prompt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "input": "a7fa7c0e14027eb5a9a1a9cc5838f560fb64381cc2f1a243fff29c0b2f738ca1"
+    },
+    {
+      "task": "ec88209f-c8fb-44aa-99fa-a6aac35b6ed8",
+      "slot": 32,
+      "version": "pay-a",
+      "model": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "template": "4e9918361c284a93880606d182d64da6a9fe97cdc1f5c5a78c1c8840444246fc",
+      "window": 2048,
+      "temperature": 0,
+      "seed": 95,
+      "prompt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "input": "724aa3d2959fa25f83bd2b2e9a1ba1382cc2c8f094ee365ac2a6b5a7285d76d7"
+    }
+  ],
+  "wire": [
+    {
+      "index": 0,
+      "task": "DEV-007-0",
+      "version": "pay-a",
+      "input": "c2a621c5a4b45729e3f1d1869f212d4f0e0808d3df7832040744042cd5f28968",
+      "temperature": 0,
+      "seed": 95,
+      "cachePrompt": false,
+      "max": 32,
+      "alias": "qwen-local"
+    },
+    {
+      "index": 1,
+      "task": "DEV-007-3",
+      "version": "pay-b",
+      "input": "f3a8261a4a1bd2cbf0e61aeb13f34eb98f272055c495478c4c6aeba624c76738",
+      "temperature": 0.3,
+      "seed": 95,
+      "cachePrompt": false,
+      "max": 32,
+      "alias": "qwen-local"
+    },
+    {
+      "index": 2,
+      "task": "DEV-024-0",
+      "version": "pay-a",
+      "input": "e7b021ab3b56120897a19c0075e3bb8cfc3a7226be727fc6b2ec4c59b93f4fba",
+      "temperature": 0,
+      "seed": 95,
+      "cachePrompt": false,
+      "max": 32,
+      "alias": "qwen-local"
+    },
+    {
+      "index": 3,
+      "task": "DEV-024-8",
+      "version": "pay-b",
+      "input": "6586271a252e389ac9869b58a642b41ff8a1d8b15be7e5a0a8d315f4f631b6b4",
+      "temperature": 0.3,
+      "seed": 95,
+      "cachePrompt": false,
+      "max": 32,
+      "alias": "qwen-local"
+    },
+    {
+      "index": 4,
+      "task": "DEV-047-0",
+      "version": "pay-a",
+      "input": "e68b600c268dc2d7dc27e4ea97bf16f5831e980f22ca0ccbaa50a7f9dd630f79",
+      "temperature": 0,
+      "seed": 95,
+      "cachePrompt": false,
+      "max": 32,
+      "alias": "qwen-local"
+    },
+    {
+      "index": 5,
+      "task": "DEV-047-6",
+      "version": "pay-b",
+      "input": "d2e05ad9de315c119bb5e196061b125808dcbf40340a92f318bf9c723d75075c",
+      "temperature": 0.3,
+      "seed": 95,
+      "cachePrompt": false,
+      "max": 32,
+      "alias": "qwen-local"
+    },
+    {
+      "index": 6,
+      "task": "DEV-070-0",
+      "version": "pay-a",
+      "input": "6f15ef9ea868ad05f7d8c0c9558c7eb0b22bd0ffdfe8c7a0f40b571283fdfec6",
+      "temperature": 0,
+      "seed": 95,
+      "cachePrompt": false,
+      "max": 32,
+      "alias": "qwen-local"
+    },
+    {
+      "index": 7,
+      "task": "DEV-070-2",
+      "version": "pay-b",
+      "input": "cc7c9a89bf9f175b9a8ce2d006b351f22dda9f762a03f494e5117ac698339a42",
+      "temperature": 0.3,
+      "seed": 95,
+      "cachePrompt": false,
+      "max": 32,
+      "alias": "qwen-local"
+    },
+    {
+      "index": 8,
+      "task": "73eca764-1bd4-4135-9015-2148c7770c27",
+      "version": "pay-a",
+      "input": "a7fa7c0e14027eb5a9a1a9cc5838f560fb64381cc2f1a243fff29c0b2f738ca1",
+      "temperature": 0,
+      "seed": 95,
+      "cachePrompt": false,
+      "max": 64,
+      "alias": "qwen-local"
+    },
+    {
+      "index": 9,
+      "task": "73eca764-1bd4-4135-9015-2148c7770c27",
+      "version": "pay-a",
+      "input": "724aa3d2959fa25f83bd2b2e9a1ba1382cc2c8f094ee365ac2a6b5a7285d76d7",
+      "temperature": 0,
+      "seed": 95,
+      "cachePrompt": false,
+      "max": 64,
+      "alias": "qwen-local"
+    },
+    {
+      "index": 10,
+      "task": "ec88209f-c8fb-44aa-99fa-a6aac35b6ed8",
+      "version": "pay-a",
+      "input": "a7fa7c0e14027eb5a9a1a9cc5838f560fb64381cc2f1a243fff29c0b2f738ca1",
+      "temperature": 0,
+      "seed": 95,
+      "cachePrompt": false,
+      "max": 64,
+      "alias": "qwen-local"
+    },
+    {
+      "index": 11,
+      "task": "ec88209f-c8fb-44aa-99fa-a6aac35b6ed8",
+      "version": "pay-a",
+      "input": "724aa3d2959fa25f83bd2b2e9a1ba1382cc2c8f094ee365ac2a6b5a7285d76d7",
+      "temperature": 0,
+      "seed": 95,
+      "cachePrompt": false,
+      "max": 64,
+      "alias": "qwen-local"
+    }
+  ],
+  "recovered": [
+    {
+      "task": "73eca764-1bd4-4135-9015-2148c7770c27",
+      "path": "page",
+      "count": 12,
+      "attempts": [
+        {
+          "kind": "weekly",
+          "policy": "adaptive",
+          "profile": "compact",
+          "window": 512,
+          "cap": 64,
+          "measured": 65,
+          "ms": 1674.805,
+          "input": 65,
+          "output": 25,
+          "status": "complete",
+          "externalBill": null,
+          "simulated": false
+        },
+        {
+          "kind": "weekly",
+          "policy": "adaptive",
+          "profile": "full",
+          "window": 2048,
+          "cap": 64,
+          "measured": 523,
+          "ms": 4715.998,
+          "input": 523,
+          "output": 8,
+          "status": "complete",
+          "externalBill": null,
+          "simulated": false
+        }
+      ]
+    },
+    {
+      "task": "ec88209f-c8fb-44aa-99fa-a6aac35b6ed8",
+      "path": "friday",
+      "count": 12,
+      "attempts": [
+        {
+          "kind": "weekly",
+          "policy": "adaptive",
+          "profile": "compact",
+          "window": 512,
+          "cap": 64,
+          "measured": 65,
+          "ms": 1622.919,
+          "input": 65,
+          "output": 25,
+          "status": "complete",
+          "externalBill": null,
+          "simulated": false
+        },
+        {
+          "kind": "weekly",
+          "policy": "adaptive",
+          "profile": "full",
+          "window": 2048,
+          "cap": 64,
+          "measured": 523,
+          "ms": 4313.75,
+          "input": 523,
+          "output": 8,
+          "status": "complete",
+          "externalBill": null,
+          "simulated": false
+        }
+      ]
+    }
+  ],
+  "originals": [
+    "{\n  \"risk\": \"高\"\n}",
+    "{\n  \"risk\": \"高\"\n}",
+    "{\n  \"risk\": \"高\"\n}",
+    "{\n  \"risk\": \"高\"\n}",
+    "{\n  \"risk\": \"高\"\n}",
+    "{\n  \"risk\": \"高\"\n}",
+    "{\n  \"risk\": \"高\"\n}",
+    "{\n  \"risk\": \"高\"\n}",
+    "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-103\"]\n}",
+    "本周首次完成12项。",
+    "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-103\"]\n}",
+    "本周首次完成12项。"
+  ],
+  "trace": {
+    "task": "69f0ba79-683e-46c8-932b-d36ecd47bb2c",
+    "attempts": [
+      {
+        "kind": "weekly",
+        "policy": "adaptive",
+        "profile": "compact",
+        "window": 512,
+        "cap": 64,
+        "measured": 65,
+        "ms": 1744.078,
+        "input": 65,
+        "output": 25,
+        "status": "complete",
+        "externalBill": null,
+        "simulated": false
+      },
+      {
+        "kind": "weekly",
+        "policy": "adaptive",
+        "profile": "full",
+        "window": 2048,
+        "cap": 64,
+        "measured": 523,
+        "ms": 4450.664,
+        "input": 523,
+        "output": 8,
+        "status": "complete",
+        "externalBill": null,
+        "simulated": false
+      }
+    ],
+    "spans": [
+      "waiting",
+      "draft",
+      "run",
+      "list",
+      "detail",
+      "model",
+      "retrieve",
+      "model",
+      "verify",
+      "approve",
+      "handoff",
+      "handoffSearch",
+      "handoffModel",
+      "handoffCheck",
+      "handoffSearch",
+      "handoff",
+      "handoffModel",
+      "handoffCheck"
+    ],
+    "failures": [
+      {
+        "fault": "omit",
+        "candidate": "交样责任：未核实 · 期限：未核实",
+        "rawErrors": [
+          "owner"
+        ],
+        "checked": [
+          "owner"
+        ]
+      },
+      {
+        "fault": "wrong",
+        "candidate": "交样责任：未核实 · 期限：未核实",
+        "rawErrors": [
+          "due",
+          "source"
+        ],
+        "checked": [
+          "owner",
+          "due",
+          "source"
+        ]
+      }
+    ],
+    "groups": [
+      "retrieval",
+      "generation"
+    ]
+  }
+}

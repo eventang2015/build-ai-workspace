@@ -1,0 +1,26 @@
+{
+  "model": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "template": "4e9918361c284a93880606d182d64da6a9fe97cdc1f5c5a78c1c8840444246fc",
+  "window": 2048,
+  "percent": 25,
+  "high": [
+    "DEV-007",
+    "DEV-024",
+    "DEV-047",
+    "DEV-070"
+  ],
+  "maxMissed": 0,
+  "maxIncrease": 0,
+  "stable": {
+    "version": "pay-a",
+    "prefix": "",
+    "temperature": 0,
+    "seed": 95
+  },
+  "candidate": {
+    "version": "pay-b",
+    "prefix": "逐项核实依据。保留指定的输出格式。",
+    "temperature": 0.3,
+    "seed": 95
+  }
+}
