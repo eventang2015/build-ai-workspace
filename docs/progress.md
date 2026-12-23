@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 026 课](../lessons/026/README.md) · 用无提示任务检验来源与旧稿，归档第一次只读契约 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-026-fix1.zip)
+本次更新　[第 027 课](../lessons/027/README.md) · 只有责任组没有日期时，逐字段判定证据 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-027-fix1.zip)
 
 ## 原始版本历史
 

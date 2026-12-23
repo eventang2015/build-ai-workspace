@@ -104,7 +104,7 @@ npm run workspace
 | 024 | [用 LangChain JS 实现同一个助手](lessons/024/README.md) | [下载 024 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-024-fix1.zip) |
 | 025 | [框架到底帮我们省了什么](lessons/025/README.md) | [下载 025 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-025-fix1.zip) |
 | 026 | [在浏览器里演示只读项目助手](lessons/026/README.md) | [下载 026 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-026-fix1.zip) |
-| 027 | [先用一段纪要回答谁负责交样](lessons/027/README.md) | [下载 027 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-027.zip) |
+| 027 | [先用一段纪要回答谁负责交样](lessons/027/README.md) | [下载 027 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-027-fix1.zip) |
 | 028 | [让需求文档与会议纪要带着出处入库](lessons/028/README.md) | [下载 028 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-028.zip) |
 | 029 | [段落切在哪里会改变引用质量](lessons/029/README.md) | [下载 029 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-029.zip) |
 | 030 | [用 BM25 替代手工挑选证据](lessons/030/README.md) | [下载 030 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-030.zip) |

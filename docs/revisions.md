@@ -240,4 +240,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 交给同伴一张任务卡，自己查观察表。用 018 的原题做常规、越界、断连三次操作，026 追加首份项目迭代。
 
-[讲义](../lessons/026/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/dfba574c03ff81bbef7d7fe2137f290977150157)　`dfba574c03ff81bbef7d7fe2137f290977150157`。本地独立归档通过。本机 Qwen 命令行与 Edge 复验来源、切换及断连后的旧稿清空。档案顺序和错误归档拒绝测试通过。首次真人操作待验。 下载待复验 lesson-026-fix1
+[讲义](../lessons/026/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/dfba574c03ff81bbef7d7fe2137f290977150157)　`dfba574c03ff81bbef7d7fe2137f290977150157`。本地独立归档通过。本机 Qwen 命令行与 Edge 复验来源、切换及断连后的旧稿清空。档案顺序和错误归档拒绝测试通过。首次真人操作待验。 GitHub ZIP 复验通过，235 个文件与本地归档逐一相同。主线提交 `c21e9170127449ea7d21d09dca4957760a3fc2ba`。
+
+## [lesson-027-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-027-fix1.zip)　只有责任组没有日期时，逐字段判定证据
+
+在生成周报后运行 `node lessons/027/partial.mjs`，对照原文能证明的责任和当前程序实际交付的字段。
+
+[讲义](../lessons/027/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/c60747649afabf80d6b5443a8f2cde9e38133066)　`c60747649afabf80d6b5443a8f2cde9e38133066`。本地独立归档通过。原有三组本机推理及命令行通过。新增 M3 用本机 Qwen 推理，另以部分答案反例核实当前整句匹配边界。 下载待复验 lesson-027-fix1
