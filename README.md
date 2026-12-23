@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-090-fix1`**　[本课讲义](lessons/090/README.md)。运行 `python -m lessons.090.alias` 比较同号、换号近似、换号转述三种分组。 [初版提交](https://github.com/eventang2015/build-ai-workspace/commit/543b1d16c920329bde709bb62afc02f556489298)。原课记录按当时版本阅读，最新包请从[选课页](https://github.com/eventang2015/build-ai-workspace#选课与下载)获取。
+
 **当前快照 · [090 按业务事件切分数据并防止泄漏](lessons/090/README.md)**
 
 把同一交接事件的工单和纪要放在同一组。核查标注、许可、近重复与三组事件交集，冻结训练词表和最终留出集。
