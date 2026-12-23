@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-081-fix1`**　[本课讲义](lessons/081/README.md)。先运行 `node lessons/081/blind.mjs`，再加 `--reveal` 核对九次暂停记录。 [初版提交](https://github.com/eventang2015/build-ai-workspace/commit/f8aa2552c3c3d168964a3c7933a2e8318f3a3428)。原课记录按当时版本阅读，最新包请从[选课页](https://github.com/eventang2015/build-ai-workspace#选课与下载)获取。
+
 **当前快照 · [081 比较 Saga、TCC 与混合发布](lessons/081/README.md)**
 
 用同一份 PAY 周报对照 Saga、TCC 和混合发布。暂停流程，亲自请求正文和 Word，再查撤回后留下的两张通知回执。
