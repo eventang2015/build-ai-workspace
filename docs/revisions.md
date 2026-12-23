@@ -576,4 +576,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 先运行 `npm run pay -- --ticket PAY-103`。跟进同一个 runTask，看页面为何选用固定流程。
 
-[讲义](../lessons/026/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/2d872ebd45088246f9aa79d2102009c5eeb5f99c)　`2d872ebd45088246f9aa79d2102009c5eeb5f99c`。本地独立归档通过。命令行与页面核对 PAY-103。 本机 Qwen 命令行与 Edge 复验来源、切换及断连后的旧稿清空。档案顺序和错误归档拒绝测试通过。首次真人操作待验。 下载待复验 lesson-026-fix2
+[讲义](../lessons/026/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/2d872ebd45088246f9aa79d2102009c5eeb5f99c)　`2d872ebd45088246f9aa79d2102009c5eeb5f99c`。本地独立归档通过。命令行与页面核对 PAY-103。 本机 Qwen 命令行与 Edge 复验来源、切换及断连后的旧稿清空。档案顺序和错误归档拒绝测试通过。首次真人操作待验。 GitHub ZIP 复验通过，240 个文件与本地归档逐一相同。主线提交 `1013b62c232241d2ca5b4715fdd03facff1cce4f`。
+
+## [lesson-027-fix2](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-027-fix2.zip)　工单里没有的事，到纪要里找
+
+保留上课的私稿，手选一句原文补进输入，从查询的边界推到 RAG。
+
+[讲义](../lessons/027/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/d6918fbdab213f82417a0fc0b2741fdaa8459e70)　`d6918fbdab213f82417a0fc0b2741fdaa8459e70`。本地独立归档通过。工单详情不含交样责任。M1 能支持承诺，M2 与无依据不能。 原有三组本机推理及命令行通过。新增 M3 用本机 Qwen 推理，另以部分答案反例核实当前整句匹配边界。 下载待复验 lesson-027-fix2

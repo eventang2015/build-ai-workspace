@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 026 课](../lessons/026/README.md) · 让命令行和网页查同一张单 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-026-fix2.zip)
+本次更新　[第 027 课](../lessons/027/README.md) · 工单里没有的事，到纪要里找 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-027-fix2.zip)
 
 ## 原始版本历史
 
