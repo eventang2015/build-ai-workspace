@@ -330,4 +330,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `node lessons/043/repeat.mjs`，逐行给出排除阶段，再比较入选任务及首次事件。
 
-[讲义](../lessons/043/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/a4903a46dfda181ef579836cbb9e17cb60d4906f)　`a4903a46dfda181ef579836cbb9e17cb60d4906f`。本地独立归档通过。在原 16 行副本补三行和一条独立冲突反例，逐项比对入选的 12 对任务与事件。同号换内容报错。 下载待复验 lesson-043-fix1
+[讲义](../lessons/043/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/a4903a46dfda181ef579836cbb9e17cb60d4906f)　`a4903a46dfda181ef579836cbb9e17cb60d4906f`。本地独立归档通过。在原 16 行副本补三行和一条独立冲突反例，逐项比对入选的 12 对任务与事件。同号换内容报错。 GitHub ZIP 复验通过，403 个文件与本地归档逐一相同。主线提交 `48337996044b2c202ca10971154f6011baaf8b70`。
+
+## [lesson-044-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-044-fix1.zip)　先查 C51 权限，再给完整引文留位置
+
+运行 `node lessons/044/pack.mjs`，用 041 的装配逻辑区分额度不足与撤权。可选 --local 量本机词元。
+
+[讲义](../lessons/044/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/face2276e31e9623bb199939e274f8ef363a1df2)　`face2276e31e9623bb199939e274f8ef363a1df2`。本地独立归档通过。对固定字符计数和本机 Qwen 模板分词分别验证少一格停止、恰好放下与撤权后不计数。未调用生成。 下载待复验 lesson-044-fix1

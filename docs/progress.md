@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 043 课](../lessons/043/README.md) · 区分重投、重开和同一任务再次完成 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-043-fix1.zip)
+本次更新　[第 044 课](../lessons/044/README.md) · 先查 C51 权限，再给完整引文留位置 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-044-fix1.zip)
 
 ## 原始版本历史
 
