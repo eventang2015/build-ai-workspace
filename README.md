@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-020-fix2`**　[本课讲义](lessons/020/README.md)。跑 `node lessons/020/pay.mjs`，对照固定分支和 Agent Loop。 [初版提交](https://github.com/eventang2015/build-ai-workspace/commit/c9f639dc98147d081dfe76d3c0977050f5ef6c57)。原课记录按当时版本阅读，最新包请从[选课页](https://github.com/eventang2015/build-ai-workspace#选课与下载)获取。
+
 **当前快照 · [020 从一次调用走到 Agent Loop](lessons/020/README.md)**
 
 用本周三单和无阻塞批次比较固定流程与模型循环。检查每轮查询、停止与最终私稿。
