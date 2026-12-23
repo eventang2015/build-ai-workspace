@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-052-fix1`**　[本课讲义](lessons/052/README.md)。只交给新手一页任务卡。用 `node lessons/052/trial.ts` 查看空表，再用 `node --test lessons/052/trial.test.ts` 验统计边界。 原版 `lesson-052` 保留。以下原课记录按当时版本阅读。
+
 **当前快照 · [052 在干净环境启动并验收周报工作台](lessons/052/README.md)**
 
 第八篇交付检查。用两份虚构资料走完本机生成、查引文、遗忘偏好、冻结与 Word 导出、六人交付、重启复查和访客拒绝。

@@ -1,5 +1,7 @@
 # 课程进度与复现记录
 
+**修订版 `lesson-052-fix1`**　[本课讲义](../lessons/052/README.md)。只交给新手一页任务卡。用 `node lessons/052/trial.ts` 查看空表，再用 `node --test lessons/052/trial.test.ts` 验统计边界。 原版 `lesson-052` 保留。以下原课记录按当时版本阅读。
+
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
 本页随提交冻结。当课提交号及下载回执在后续提交补记。下表只收录实际复验过的 GitHub ZIP。
