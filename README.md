@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-021-fix2`**　[本课讲义](lessons/021/README.md)。运行 `node lessons/021/pay.mjs`。只允许列表，再恢复详情权限，分清 Harness 和其中的执行控制。 [初版提交](https://github.com/eventang2015/build-ai-workspace/commit/d2d8ad02764181f493cad9094b1bde7c85157a03)。原课记录按当时版本阅读，最新包请从[选课页](https://github.com/eventang2015/build-ai-workspace#选课与下载)获取。
+
 **当前快照 · [021 把执行边界放进 Harness](lessons/021/README.md)**
 
 统一限制轮数、权限、时间和重试。用七组注入与一次真实取消验证停止行为。
