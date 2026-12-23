@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 070 课](../lessons/070/README.md) · 把原本无权、应撤回和误拒分开数 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-070-fix1.zip)
+本次更新　[第 071 课](../lessons/071/README.md) · 领取竞争是必做，迁移另核授权 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-071-fix1.zip)
 
 ## 原始版本历史
 

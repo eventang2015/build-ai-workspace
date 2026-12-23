@@ -474,4 +474,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 先判周的八个节点，运行 `node lessons/070/labels.mjs` 按身份和阶段核对差异，归档 070。
 
-[讲义](../lessons/070/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/4182b9f84572bde6e8650ad46e9e672cc27cc0bc)　`4182b9f84572bde6e8650ad46e9e672cc27cc0bc`。本地独立归档通过。随书及本机数据分列六个应撤和两个原无权。全局方法误拒 14，按人方法误拒 0。两轮原始矩阵复算通过。 下载待复验 lesson-070-fix1
+[讲义](../lessons/070/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/4182b9f84572bde6e8650ad46e9e672cc27cc0bc)　`4182b9f84572bde6e8650ad46e9e672cc27cc0bc`。本地独立归档通过。随书及本机数据分列六个应撤和两个原无权。全局方法误拒 14，按人方法误拒 0。两轮原始矩阵复算通过。 GitHub ZIP 复验通过，661 个文件与本地归档逐一相同。主线提交 `67d9325c72a0cd5b273a60b1c8bfecb403068b0c`。
+
+## [lesson-071-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-071-fix1.zip)　领取竞争是必做，迁移另核授权
+
+先跑 `node lessons/071/line.mjs` 看两次领取的交集和回滚。选做迁移对照，用导出副本少一条授权复核。
+
+[讲义](../lessons/071/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/fc139a878aeebc864ee2df2360f98be2f269fed6)　`fc139a878aeebc864ee2df2360f98be2f269fed6`。本地独立归档通过。复算随书与本机竞争。内存里仅删除一项授权，向量字节不变仍被判不一致。目标数据库待验。 下载待复验 lesson-071-fix1
