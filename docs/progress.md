@@ -1,5 +1,7 @@
 # 课程进度与复现记录
 
+**修订版 `lesson-035-fix1`**　[本课讲义](../lessons/035/README.md)。用 `node lessons/035/wording.mjs` 追踪同一来源两版原文、模型输入与最终引用。把跟踪题正式记入 035。 原版 `lesson-035` 保留。以下原课记录按当时版本阅读。
+
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
 本页随提交冻结。当课提交号及下载回执在后续提交补记。下表只收录实际复验过的 GitHub ZIP。
