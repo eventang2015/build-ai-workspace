@@ -336,4 +336,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `node lessons/044/pack.mjs`，用 041 的装配逻辑区分额度不足与撤权。可选 --local 量本机词元。
 
-[讲义](../lessons/044/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/face2276e31e9623bb199939e274f8ef363a1df2)　`face2276e31e9623bb199939e274f8ef363a1df2`。本地独立归档通过。对固定字符计数和本机 Qwen 模板分词分别验证少一格停止、恰好放下与撤权后不计数。未调用生成。 下载待复验 lesson-044-fix1
+[讲义](../lessons/044/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/face2276e31e9623bb199939e274f8ef363a1df2)　`face2276e31e9623bb199939e274f8ef363a1df2`。本地独立归档通过。对固定字符计数和本机 Qwen 模板分词分别验证少一格停止、恰好放下与撤权后不计数。未调用生成。 GitHub ZIP 复验通过，411 个文件与本地归档逐一相同。主线提交 `6e62a586e994f0b7306d2f44dba41c42ff89dc0f`。
+
+## [lesson-045-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-045-fix1.zip)　分别改变候选数与可读资料数
+
+用 `node lessons/045/denominator.mjs` 先减小检索上限，再用获准的文字版重新处理一份待处理资料。完成个人事实字典。
+
+[讲义](../lessons/045/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/569176f8192e666a3ac5a696e759f5dc70521da0)　`569176f8192e666a3ac5a696e759f5dc70521da0`。本地独立归档通过。真实解析本机样本，前三改前一仍为 3/5，登记虚构的可读替代版后为 4/5。没有执行 OCR。 下载待复验 lesson-045-fix1

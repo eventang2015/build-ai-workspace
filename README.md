@@ -122,7 +122,7 @@ npm run workspace
 | 042 | [把业务术语变成可以查询的定义](lessons/042/README.md) | [下载 042 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-042-fix1.zip) |
 | 043 | [从十六条事件复算本周首次完成数](lessons/043/README.md) | [下载 043 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-043-fix1.zip) |
 | 044 | [为一份周报冻结获准使用的证据快照](lessons/044/README.md) | [下载 044 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-044-fix1.zip) |
-| 045 | [区分查一个问题与汇总全部文档](lessons/045/README.md) | [下载 045 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-045.zip) |
+| 045 | [区分查一个问题与汇总全部文档](lessons/045/README.md) | [下载 045 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-045-fix1.zip) |
 | 046 | [把命令行周报提炼成可复用的应用服务](lessons/046/README.md) | [下载 046 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-046.zip) |
 | 047 | [在 SQLite 中保存会话、任务和幂等请求](lessons/047/README.md) | [下载 047 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-047.zip) |
 | 048 | [从只读页面到可以选资料的 React 工作台](lessons/048/README.md) | [下载 048 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-048-fix1.zip) |
