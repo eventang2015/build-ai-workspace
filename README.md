@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-023-fix2`**　[本课讲义](lessons/023/README.md)。运行 `node lessons/023/pay.mjs`，对照同一服务上的两份 Skill 与澄清分支。 [初版提交](https://github.com/eventang2015/build-ai-workspace/commit/0b4ee5b5e647997cacecca4027374c11abe542ba)。原课记录按当时版本阅读，最新包请从[选课页](https://github.com/eventang2015/build-ai-workspace#选课与下载)获取。
+
 **当前快照 · [023 把周报工作方法提炼成 Skill](lessons/023/README.md)**
 
 本地按需读取周报或风险规则，检查权限交集，用两版实测学习回退。
