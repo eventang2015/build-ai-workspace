@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 059 课](../lessons/059/README.md) · 用三组独立预期检验停止条件，个人项目开放选型 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-059-fix1.zip)
+本次更新　[第 072 课](../lessons/072/README.md) · 用排队时间判断个人项目是否需要并行 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-072-fix1.zip)
 
 ## 原始版本历史
 

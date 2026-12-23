@@ -48,4 +48,10 @@
 
 先跟 PAY 比较手写与图，再跑 `node lessons/059/audit.mjs`，用独立预期查六条轨迹。个人项目可以只交一种实现。
 
-[讲义](../lessons/059/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/a6ee66e866a947ec5c9d96644c18d6d57d83b906)　`a6ee66e866a947ec5c9d96644c18d6d57d83b906`。本地独立归档通过。本机模型补证、独立图测试和工作台回归通过。复核六条轨迹，识别两条人为追加的越界记录和一次故意写反的路由。 下载待复验 lesson-059-fix1
+[讲义](../lessons/059/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/a6ee66e866a947ec5c9d96644c18d6d57d83b906)　`a6ee66e866a947ec5c9d96644c18d6d57d83b906`。本地独立归档通过。本机模型补证、独立图测试和工作台回归通过。复核六条轨迹，识别两条人为追加的越界记录和一次故意写反的路由。 GitHub ZIP 复验通过，502 个文件与本地归档逐一相同。主线提交 `da4b743fbde90f49d99b2e436e56f725dde9461d`。
+
+## [lesson-072-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-072-fix1.zip)　用排队时间判断个人项目是否需要并行
+
+PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界，再传入 .local/queue.json 比较实测。个人项目先验重投再决定并发。
+
+[讲义](../lessons/072/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/1b6912fffc6c86e88d0bd222bf91a4c5c1e244eb)　`1b6912fffc6c86e88d0bd222bf91a4c5c1e244eb`。本地独立归档通过。队列、权限与工作台回归通过，实跑三个任务、三份回执，按起止事件复算峰值为二。人工等待不能用于推算吞吐量。 下载待复验 lesson-072-fix1

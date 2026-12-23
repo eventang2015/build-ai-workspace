@@ -149,7 +149,7 @@ npm run workspace
 | 069 | [沿数据血缘收回失效的会议纪要](lessons/069/README.md) | [下载 069 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-069.zip) |
 | 070 | [只收回一名成员的资料权限](lessons/070/README.md) | [下载 070 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-070.zip) |
 | 071 | [从 SQLite 并发领取到 PostgreSQL 迁移对照](lessons/071/README.md) | [下载 071 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-071.zip) |
-| 072 | [从本地队列理解 Redis 与 BullMQ 的分工](lessons/072/README.md) | [下载 072 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-072.zip) |
+| 072 | [从本地队列理解 Redis 与 BullMQ 的分工](lessons/072/README.md) | [下载 072 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-072-fix1.zip) |
 | 073 | [让失联任务安全转交给新执行者](lessons/073/README.md) | [下载 073 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-073.zip) |
 | 074 | [区分可重试失败、取消和人工接管](lessons/074/README.md) | [下载 074 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-074.zip) |
 | 075 | [跨天审批恢复与 Temporal 的执行历史](lessons/075/README.md) | [下载 075 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-075.zip) |
