@@ -17,4 +17,10 @@
 
 用 [个人项目档案](https://github.com/eventang2015/build-ai-workspace/blob/lesson-018-fix1/docs/portfolio.md) 从 018 保存起点。`node --test lessons/018/portfolio.test.ts` 测试拒绝覆盖、跳篇、换题和丢记录。
 
-[讲义](../lessons/018/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/64f5da510cafe2b6f19b94173105a8f2df038982)　`64f5da510cafe2b6f19b94173105a8f2df038982`。本地独立归档通过。本机 Qwen 评测、复算、维修样例与跨目录档案验证。文件检查不证明学员立项或答辩通过。 下载待复验 lesson-018-fix1
+[讲义](../lessons/018/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/64f5da510cafe2b6f19b94173105a8f2df038982)　`64f5da510cafe2b6f19b94173105a8f2df038982`。本地独立归档通过。本机 Qwen 评测、复算、维修样例与跨目录档案验证。文件检查不证明学员立项或答辩通过。 GitHub ZIP 复验通过，131 个文件与本地归档逐一相同。主线提交 `a674df841129915f92127d6f2d12ca3fb3b250e0`。
+
+## [lesson-031-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-031-fix1.zip)　从原文地址到真实向量检索的三个停点
+
+先测人工向量和 SQLite，再测 BGE，建库后执行 `node lessons/031/trace.ts`。用 029 的片段编号核对名次、撤回和回滚。
+
+[讲义](../lessons/031/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/adb3d5f4572a08ad39ab9d9da7a269614a88ade4)　`adb3d5f4572a08ad39ab9d9da7a269614a88ade4`。本地独立归档通过。本机 BGE 编码新问题，复查原文、前五命中与失权，回归 BM25 及三单。命中率不能由两个示例外推。 本地归档 112 项根测试通过。两次新问法的目标排名分别为 2 和 30，撤回后均不可查。 下载待复验 lesson-031-fix1
