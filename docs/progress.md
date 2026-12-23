@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 068 课](../lessons/068/README.md) · 撤销林的许可，陈的在途下载受影响吗 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-068-fix1.zip)
+本次更新　[第 069 课](../lessons/069/README.md) · 断一条边后，凭什么知道撤回漏了成果 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-069-fix1.zip)
 
 ## 原始版本历史
 

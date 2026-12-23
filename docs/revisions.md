@@ -462,4 +462,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 用 `node lessons/068/other.mjs` 在同一库交错两人的导出请求。核对撤权对象和无关对象的旧编号及新编号。
 
-[讲义](../lessons/068/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/8562be1d7810908e6cb2c5755053a5763708df2e)　`8562be1d7810908e6cb2c5755053a5763708df2e`。本地独立归档通过。两份独立私稿在发送前共用一个权限时钟。旧编号全部停止，其中无关成员误拒一次，新编号按实际权限恢复。 下载待复验 lesson-068-fix1
+[讲义](../lessons/068/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/8562be1d7810908e6cb2c5755053a5763708df2e)　`8562be1d7810908e6cb2c5755053a5763708df2e`。本地独立归档通过。两份独立私稿在发送前共用一个权限时钟。旧编号全部停止，其中无关成员误拒一次，新编号按实际权限恢复。 GitHub ZIP 复验通过，643 个文件与本地归档逐一相同。主线提交 `36b121b2bb1d93114a2262a821537b68f8f27c9c`。
+
+## [lesson-069-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-069-fix1.zip)　断一条边后，凭什么知道撤回漏了成果
+
+运行 `node lessons/069/waves.mjs`，手算四节点传播，再对照独立的生成清单找出缺边。
+
+[讲义](../lessons/069/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/fac7aeb25c8df95fd9b605c884391e9a7f120cb9)　`fac7aeb25c8df95fd9b605c884391e9a7f120cb9`。本地独立归档通过。小图完整时找到四项，删边后从起点分别只到三项和一项，独立清单检出断边。原应用的受理、阻断和清理另测。 下载待复验 lesson-069-fix1
