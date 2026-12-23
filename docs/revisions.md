@@ -162,4 +162,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `node lessons/012/phrases.ts`，先看相同的拒绝结果，再逐句说明缺的是格式还是依据。
 
-[讲义](../lessons/012/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/924196d29b226f18c27569a2a50785a2ff4313ef)　`924196d29b226f18c27569a2a50785a2ff4313ef`。本地独立归档通过。本机四题回归及 D、R 三句注入对照通过。程序只检查封闭短语，语义判断另做。 下载待复验 lesson-012-fix1
+[讲义](../lessons/012/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/924196d29b226f18c27569a2a50785a2ff4313ef)　`924196d29b226f18c27569a2a50785a2ff4313ef`。本地独立归档通过。本机四题回归及 D、R 三句注入对照通过。程序只检查封闭短语，语义判断另做。 GitHub ZIP 复验通过，93 个文件与本地归档逐一相同。主线提交 `ab9ca481d00bc03d6ad59e95c00e28f8ddd86bf1`。
+
+## [lesson-013-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-013-fix1.zip)　遮住两次回答，只读请求定位串话
+
+执行 `node lessons/013/inspect.mjs` 看两份请求和会话键。先定位越界，再加 --check 验证。
+
+[讲义](../lessons/013/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/8cac26220e2ce37752f2c106c1631082db43a14e)　`8cac26220e2ce37752f2c106c1631082db43a14e`。本地独立归档通过。本机五次对话、原因核查及会话测试通过。用实际请求在内存中重放错误选键，核对污染发生在生成之前。 下载待复验 lesson-013-fix1
