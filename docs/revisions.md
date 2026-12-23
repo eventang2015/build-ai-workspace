@@ -660,4 +660,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 用 `node lessons/096/bound.mjs` 分开核对拒绝、产物和观察范围，明确未验证的隔离结论。
 
-[讲义](../lessons/096/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/c79603c08c6809701ba901177b3e445cff7d38c6)　`c79603c08c6809701ba901177b3e445cff7d38c6`。本地独立归档通过。六种无效提议被拒，拒绝后无导出，成功结果与原三单一致。未执行任意代码或 Docker 沙箱。 下载待复验 lesson-096-fix1
+[讲义](../lessons/096/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/c79603c08c6809701ba901177b3e445cff7d38c6)　`c79603c08c6809701ba901177b3e445cff7d38c6`。本地独立归档通过。六种无效提议被拒，拒绝后无导出，成功结果与原三单一致。未执行任意代码或 Docker 沙箱。 GitHub ZIP 复验通过，913 个文件与本地归档逐一相同。主线提交 `afca1569971fb1c06ad2e768a13983ccecb1cd92`。
+
+## [lesson-097-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-097-fix1.zip)　沿三条时间线恢复，先查撤权
+
+用 `node lessons/097/clocks.mjs` 核对两次停止、一次恢复与非重叠耗时。
+
+[讲义](../lessons/097/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/68b983b3cbdcfc43c057b54f09e8fff93ced6698)　`68b983b3cbdcfc43c057b54f09e8fff93ced6698`。本地独立归档通过。缺失与过期授权均停止。补齐后周两次 403、陈两次 200，原通知仍只写一次。 下载待复验 lesson-097-fix1
