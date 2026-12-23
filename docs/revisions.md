@@ -468,4 +468,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `node lessons/069/waves.mjs`，手算四节点传播，再对照独立的生成清单找出缺边。
 
-[讲义](../lessons/069/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/fac7aeb25c8df95fd9b605c884391e9a7f120cb9)　`fac7aeb25c8df95fd9b605c884391e9a7f120cb9`。本地独立归档通过。小图完整时找到四项，删边后从起点分别只到三项和一项，独立清单检出断边。原应用的受理、阻断和清理另测。 下载待复验 lesson-069-fix1
+[讲义](../lessons/069/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/fac7aeb25c8df95fd9b605c884391e9a7f120cb9)　`fac7aeb25c8df95fd9b605c884391e9a7f120cb9`。本地独立归档通过。小图完整时找到四项，删边后从起点分别只到三项和一项，独立清单检出断边。原应用的受理、阻断和清理另测。 GitHub ZIP 复验通过，652 个文件与本地归档逐一相同。主线提交 `4b7a31e6425665a46a99d018aeeae06cf19e30c6`。
+
+## [lesson-070-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-070-fix1.zip)　把原本无权、应撤回和误拒分开数
+
+先判周的八个节点，运行 `node lessons/070/labels.mjs` 按身份和阶段核对差异，归档 070。
+
+[讲义](../lessons/070/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/4182b9f84572bde6e8650ad46e9e672cc27cc0bc)　`4182b9f84572bde6e8650ad46e9e672cc27cc0bc`。本地独立归档通过。随书及本机数据分列六个应撤和两个原无权。全局方法误拒 14，按人方法误拒 0。两轮原始矩阵复算通过。 下载待复验 lesson-070-fix1
