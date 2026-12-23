@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 088 课](../lessons/088/README.md) · 先用纯 Python 列表填充，再逐位比对张量 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-088-fix1.zip)
+本次更新　[第 089 课](../lessons/089/README.md) · 用两次损失测量推到链式法则 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-089-fix1.zip)
 
 ## 原始版本历史
 

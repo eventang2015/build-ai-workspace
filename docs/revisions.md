@@ -66,4 +66,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 先运行 `& $py -m lessons.088.lists`，预测两个方向的计数，再加 --compare 验证。支持传入自选项目的两行编号。
 
-[讲义](../lessons/088/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/334ba285db574dff56ade2d7f922c6de569affe8)　`334ba285db574dff56ade2d7f922c6de569affe8`。本地独立归档通过。独立 CPU 环境通过列表、张量、相邻目标对照及错误掩码测试，自选格式可读，预填零被拒绝。权限和工作台回归通过。 下载待复验 lesson-088-fix1
+[讲义](../lessons/088/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/334ba285db574dff56ade2d7f922c6de569affe8)　`334ba285db574dff56ade2d7f922c6de569affe8`。本地独立归档通过。独立 CPU 环境通过列表、张量、相邻目标对照及错误掩码测试，自选格式可读，预填零被拒绝。权限和工作台回归通过。 GitHub ZIP 复验通过，764 个文件与本地归档逐一相同。主线提交 `cf330f056895da09904cd64c93ad66af4501e42c`。
+
+## [lesson-089-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-089-fix1.zip)　用两次损失测量推到链式法则
+
+从 004 的左右试探出发。`& $py -m lessons.089.slope` 分别核算分数和权重对损失的影响，再与自动求导比较。
+
+[讲义](../lessons/089/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/1a20a16550fe8f924816635e32b6e1ffd7bd8e4a)　`1a20a16550fe8f924816635e32b6e1ffd7bd8e4a`。本地独立归档通过。在初值 0、0.4 运行差分、手推和自动梯度对照，另验学习率 0.3 与 0 的训练、下一词预测及工作台回归。 下载待复验 lesson-089-fix1
