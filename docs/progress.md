@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 023 课](../lessons/023/README.md) · 换掉技能正文的存放方式，重验权限交集 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-023-fix1.zip)
+本次更新　[第 024 课](../lessons/024/README.md) · 补上从业务结果到框架消息的一步 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-024-fix1.zip)
 
 ## 原始版本历史
 

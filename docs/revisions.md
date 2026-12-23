@@ -222,4 +222,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `node lessons/023/layout.mjs`，把正文按版本分组，从不同位置加载同一工作说明，核对澄清、授权和回退。
 
-[讲义](../lessons/023/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/2fb90ace0db4471d831d442f4d428fa97cbf646a)　`2fb90ace0db4471d831d442f4d428fa97cbf646a`。本地独立归档通过。新目录映射与默认文件的散列和工具交集相同，歧义零加载、空授权和回退测试通过，另验本机技能及工具链。 下载待复验 lesson-023-fix1
+[讲义](../lessons/023/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/2fb90ace0db4471d831d442f4d428fa97cbf646a)　`2fb90ace0db4471d831d442f4d428fa97cbf646a`。本地独立归档通过。新目录映射与默认文件的散列和工具交集相同，歧义零加载、空授权和回退测试通过，另验本机技能及工具链。 GitHub ZIP 复验通过，197 个文件与本地归档逐一相同。主线提交 `638cce564098f9cd27c89ee1b7436fb0cc3e8058`。
+
+## [lesson-024-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-024-fix1.zip)　补上从业务结果到框架消息的一步
+
+遮住 invoke 的结尾，写 `.local/bridge.mjs`，再运行 `node lessons/024/bridge.mjs --mine`。手写与框架仍走相同的越界验收。
+
+[讲义](../lessons/024/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/09bac71361b303b48b39ec535396c6968b9a6cdf)　`09bac71361b303b48b39ec535396c6968b9a6cdf`。本地独立归档通过。真实框架与手写回归通过。用宿主结果核对正确转换和漏掉状态更新的错误实现，另验越权零次读取。 下载待复验 lesson-024-fix1
