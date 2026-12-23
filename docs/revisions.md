@@ -294,4 +294,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `node lessons/036/grid.mjs`，沿横向检查证据，沿纵向检查段序，复用 035 的跟踪题。
 
-[讲义](../lessons/036/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/abd44a530c400e1eac0b47980b9fcc2bf526b517)　`abd44a530c400e1eac0b47980b9fcc2bf526b517`。本地独立归档通过。用录制原答和真实查库、撤权、排版验证四种组合。模型命令和程序对照分开验。 下载待复验 lesson-036-fix1
+[讲义](../lessons/036/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/abd44a530c400e1eac0b47980b9fcc2bf526b517)　`abd44a530c400e1eac0b47980b9fcc2bf526b517`。本地独立归档通过。用录制原答和真实查库、撤权、排版验证四种组合。模型命令和程序对照分开验。 GitHub ZIP 复验通过，343 个文件与本地归档逐一相同。主线提交 `b22e1873fd125663142f2f4213d1ae4f42a2e32d`。
+
+## [lesson-037-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-037-fix1.zip)　交错确认，再从新进程读取赢家
+
+用 `node lessons/037/race.mjs` 切换先确认的窗口，观察过时确认被拒，核对重启值。
+
+[讲义](../lessons/037/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/6c94c7d69e7475492fd81f26c27bf7310f76c35b)　`6c94c7d69e7475492fd81f26c27bf7310f76c35b`。本地独立归档通过。两条相反次序都只保存首个确认，旧候选不能重用，独立 Node 进程读回相同 id 和详略。候选为固定输入。 下载待复验 lesson-037-fix1
