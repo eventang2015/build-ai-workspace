@@ -672,4 +672,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `node lessons/098/direct.mjs`，把 12 项正常查询按相同键、负载与交付结果配对。
 
-[讲义](../lessons/098/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/d977340912a0db5b9b4b2aec30833fbfe1b47600)　`d977340912a0db5b9b4b2aec30833fbfe1b47600`。本地独立归档通过。直接统计单独建库落盘，三档各四份与核准回执一致，推理 token 为零。另保留原模型故障实验。 下载待复验 lesson-098-fix1
+[讲义](../lessons/098/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/d977340912a0db5b9b4b2aec30833fbfe1b47600)　`d977340912a0db5b9b4b2aec30833fbfe1b47600`。本地独立归档通过。直接统计单独建库落盘，三档各四份与核准回执一致，推理 token 为零。另保留原模型故障实验。 GitHub ZIP 复验通过，933 个文件与本地归档逐一相同。主线提交 `c347b5c80266a5feaba1ab338d15bab40ee3c417`。
+
+## [lesson-100-fix2](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-100-fix2.zip)　从第一行输出解释取舍，沿原题复核最终交付
+
+先运行 `node lessons/000/check.mjs` 和 `node lessons/019/pay.mjs`。对照最终入口，再用 018 的原题解释一项可省略的组件，最后由复核人另出未见题。
+
+[讲义](../lessons/100/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/0d1935fa514f5591a9d43e7f65d11a34af0b6a64)　`0d1935fa514f5591a9d43e7f65d11a34af0b6a64`。本地独立归档通过。终版重查控制台和工具服务返回的同一张 PAY-103。实跑公开批次和 R2BACK，核对原题、接收结果、超时、撤权、错题拒绝与档案缺项。PAY 回归通过。没有代学员完成个人答辩，真人复核待验。 下载待复验 lesson-100-fix2

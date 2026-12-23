@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 098 课](../lessons/098/README.md) · 让同一批查询绕开模型再跑一次 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-098-fix1.zip)
+本次更新　[第 100 课](../lessons/100/README.md) · 从第一行输出解释取舍，沿原题复核最终交付 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-100-fix2.zip)
 
 ## 原始版本历史
 
