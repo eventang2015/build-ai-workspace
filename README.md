@@ -1,10 +1,10 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [093 保存和装卸模型适配器](lessons/093/README.md)**
+**当前快照 · [094 用未见样本盲测微调收益](lessons/094/README.md)**
 
-单独保存六张低秩矩阵。在新进程核对兼容性、启用与卸载结果，比较两种解码方式，并在最终评测前登记采用条件。
+用冻结的 16 个交接事件做配对评估。分别检验微型模型的适配器、Qwen 的提示修改和补取证据，逐项检查旧任务是否退步。
 
-先使用 [Windows x64、Python 3.11 与 CPU 包](training/README.md) 建立独立环境。预期 ADAPTER PASS。新进程启用时复现训练选中点，卸载后恢复原分数。错词表、错基座在推理前应被拒，先查登记摘要。 以下命令从完整快照根目录运行。
+先使用 [Windows x64、Python 3.11 与 CPU 包](training/README.md) 建立独立环境。本课将揭开最终组。首次评估前先阅读讲义中的冻结约定。预期 BLIND PASS 60 3 2。若数据变化，应停止并核对 090 清单。 以下命令从完整快照根目录运行。
 
 ```powershell
 $env:PYTHONUTF8 = '1'
@@ -12,17 +12,23 @@ $env:PYTHONDONTWRITEBYTECODE = '1'
 $py = (Resolve-Path .local/learn/Scripts/python.exe).Path
 & $py -m training.lora
 & $py -m training.restart
-& $py -m unittest discover -s lessons/093 -v
+$env:PAY_SCORE_FINAL='1'
+& $py -m training.blind
 ```
 
-结束 Python 实验后再启动工作台。在完整快照根目录使用 [Node 24](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 和 [031](lessons/031/README.md) 准备 CPU 模型或导入资源。工作台依赖、手动试用与浏览器复验见本课。
+在同一 PowerShell 中继续，保留本次的 PAY_SCORE_FINAL 变量。结束 Python 实验后再启动工作台。在完整快照根目录使用 [Node 24](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 和 [031](lessons/031/README.md) 准备 CPU 模型或导入资源。工作台依赖、手动试用与浏览器复验见本课。
 
-```sh
+```powershell
 npm ci
 npm ci --prefix workbench --registry=https://registry.npmjs.org --ignore-scripts
 npm ci --prefix encoder --ignore-scripts
 npm run models:prepare
 npm run encoder:prepare
+node --test test/blind.test.ts
+node qa/blind.mjs
+node lessons/094/score.ts --local
+node lessons/094/score.ts
+Remove-Item Env:PAY_SCORE_FINAL
 node lessons/000/check.mjs
 npm test
 npm run demo -- --model mock
@@ -38,6 +44,7 @@ npm run workspace
 
 ## 选课与下载
 
+- [094 用未见样本盲测微调收益](lessons/094/README.md)
 - [093 保存和装卸模型适配器](lessons/093/README.md)
 - [092 用 LoRA 完成参数高效微调](lessons/092/README.md)
 - [091 监督微调的输入与训练目标](lessons/091/README.md)

@@ -99,6 +99,13 @@
 | [lesson-090](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-090.zip) | `543b1d16c920329bde709bb62afc02f556489298` | 通过 | 一致 | 275 根测试，五项 Python 测试。三组事件交集为零，词表重建和错误拒绝、权限与工作台通过。最终组未评分 |
 | [lesson-091](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-091.zip) | `6cd75b053f687e7c01d91db65e782209815b2fb9` | 通过 | 一致 | 275 根测试，三项 Python 测试。微型基座重建、完整监督更新、验证选点与参数复核、权限和工作台通过 |
 | [lesson-092](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-092.zip) | `ce53cb131b258d40462dfebc4d6303b6bd1442ac` | 通过 | 一致 | 275 根测试，三项 Python 测试。同一起点两组训练，核对八份适配检查点的冻结基座、验证损失、权限与工作台 |
+| [lesson-093](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-093.zip) | `27a3586974b38e6b3ee296ade34bd52bbf58f4e3` | 通过 | 一致 | 275 根测试，三项 Python 测试。新进程复现选中版本，卸载恢复 198 个分数，兼容性拒绝、权限和工作台通过。评分约定已冻结 |
+
+## [094 用未见样本盲测微调收益](../lessons/094/README.md) · lesson-094
+
+- 前置 086、090、093。原理区分同基座的成对变化，技术复算受限标签与全词表输出，工程冻结规则并按事件查回证据。工作台维持原配置，个人项目写出采用决定。
+- [实测](../lessons/094/observed.json)微型模型漏报 7 → 3，误报 5 → 8，旧任务新增 39 个错误。Qwen 共 60 次请求，三种输入的有据完成分别 5、3、7 条，误报分别 0、5、8 条。所有候选均未达到预先登记的采用条件，未用最终题改参数。
+- 根测试 277 项、分块测试两项、本地身份测试两项、接收端测试两项、发布资源测试两项、追踪测试两项通过。Edge 145.0.3800.82 在隔离教学库的工作台回归完成两份文档的权限隔离、偏好与遗忘、Word 读回（11,337 字节）。重启后原回执仍只有一张，六位接收人读到同版，访客被拒，恢复未再请求模型。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。下一课单独验证应用层配置回滚。
 
 ## [093 保存和装卸模型适配器](../lessons/093/README.md) · lesson-093
 

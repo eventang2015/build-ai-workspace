@@ -1,0 +1,1751 @@
+{
+  "tiny": {
+    "gate": "43d04cfddde476123c0ba33ccf028ed9e59bb79c9132a7690ae531e3460a8489",
+    "events": "c9508daea4dca70deb06d0ea113847d31d4c7e99be6a044bfbbb750a4dd685b3",
+    "torch": "2.14.1+cpu",
+    "base": "dcf07835972d488ebd565029e6d506e9e507225f7585a9bc8a3e7dec59dd2995",
+    "selected": "27530c1fad8799e9b077cd032a0b628bde52d6bbdb20df65c084da6388d42fd8",
+    "outputs": [
+      {
+        "method": "base",
+        "version": "dcf07835972d488ebd565029e6d506e9e507225f7585a9bc8a3e7dec59dd2995",
+        "rows": [
+          {
+            "event": "Z-001",
+            "input": "20dc6a2f968c744db51deeddd5a0e16212b7321d650fdb57628f15742c79415e",
+            "label": "高",
+            "scores": [
+              -2.565798282623291,
+              -2.5137200355529785
+            ],
+            "top": 45,
+            "us": 2277
+          },
+          {
+            "event": "Z-002",
+            "input": "fbbd352e9f10e623502cbd8420db231d130af9b3bf656d29ff22c0ee666af0b6",
+            "label": "高",
+            "scores": [
+              -2.8536972999572754,
+              -2.8361170291900635
+            ],
+            "top": 45,
+            "us": 733
+          },
+          {
+            "event": "Z-003",
+            "input": "02d872e20c4c4cd43760400fa0d1920d06207cf8ef52f3502273cdac96ddb0dc",
+            "label": "普",
+            "scores": [
+              -1.4433170557022095,
+              -1.8637216091156006
+            ],
+            "top": 49,
+            "us": 715
+          },
+          {
+            "event": "Z-004",
+            "input": "4459dd6c3248ac9c6c7c6b759994f37cd5cf91034060e64f5228858b86ef6f87",
+            "label": "普",
+            "scores": [
+              -2.826115608215332,
+              -3.472759485244751
+            ],
+            "top": 8,
+            "us": 739
+          },
+          {
+            "event": "Z-005",
+            "input": "8638ae24abfd4919a723e7ddf4ab0bd7197647ac3c1f36bc63e9e01b3445340f",
+            "label": "普",
+            "scores": [
+              -1.4493029117584229,
+              -1.8434714078903198
+            ],
+            "top": 49,
+            "us": 619
+          },
+          {
+            "event": "Z-006",
+            "input": "0a2ea63449d8bd0a8c5bf73cd409ee6c0c11df6ead2a0951a3cec84d40f07012",
+            "label": "高",
+            "scores": [
+              -2.919341564178467,
+              -2.8869593143463135
+            ],
+            "top": 7,
+            "us": 736
+          },
+          {
+            "event": "Z-007",
+            "input": "a765789c3f72f69e65a1e1e7dddda7b5e4ca0e72bcc670187904ae4ce92c1b20",
+            "label": "普",
+            "scores": [
+              -2.7961559295654297,
+              -2.848989248275757
+            ],
+            "top": 4,
+            "us": 1294
+          },
+          {
+            "event": "Z-008",
+            "input": "b8714e69be4f057add7e8cd579c1622558730eaf5bcaca2361c29b00468bcb30",
+            "label": "普",
+            "scores": [
+              -1.4834699630737305,
+              -1.871974229812622
+            ],
+            "top": 49,
+            "us": 762
+          },
+          {
+            "event": "Z-009",
+            "input": "395232615babb14dc1ee10eeaeb535eea667149760f76ba70b09e1d3d3996d49",
+            "label": "普",
+            "scores": [
+              -1.5017781257629395,
+              -1.8273743391036987
+            ],
+            "top": 49,
+            "us": 615
+          },
+          {
+            "event": "Z-010",
+            "input": "27281b601e70075c822362cd8c43c03fc527c02463c9cb3e15a1a12d26f00f81",
+            "label": "普",
+            "scores": [
+              -2.0999646186828613,
+              -2.957735300064087
+            ],
+            "top": 8,
+            "us": 704
+          },
+          {
+            "event": "Z-011",
+            "input": "684aae3a6fe62dd7dc3b03cdf23a81a280620a6c3bf7494f369d2c937ba606de",
+            "label": "高",
+            "scores": [
+              -2.888157367706299,
+              -2.2057149410247803
+            ],
+            "top": 45,
+            "us": 679
+          },
+          {
+            "event": "Z-012",
+            "input": "10ed5cd4639d8ce22849ed9584b8a2e168a1ed1cb11a1bd14bf57fc50aaad8f8",
+            "label": "高",
+            "scores": [
+              -2.5510902404785156,
+              -2.5218348503112793
+            ],
+            "top": 45,
+            "us": 599
+          },
+          {
+            "event": "Z-013",
+            "input": "df8eb043f2bc873de5dc4f5d25bf337866c5d961573b502edf6e0da6e0d231d1",
+            "label": "普",
+            "scores": [
+              -1.5357022285461426,
+              -1.8697028160095215
+            ],
+            "top": 49,
+            "us": 582
+          },
+          {
+            "event": "Z-014",
+            "input": "c71fe724c02c6414a283fc98b47908c08c16ca01f8585f65c1aae5bea91f5198",
+            "label": "高",
+            "scores": [
+              -2.418586254119873,
+              -2.0953004360198975
+            ],
+            "top": 7,
+            "us": 670
+          },
+          {
+            "event": "Z-015",
+            "input": "01ad5e9a6f5b5a512dbf424a6bea9f20c6b51e114117a9dc4253303eec171293",
+            "label": "普",
+            "scores": [
+              -2.7785491943359375,
+              -3.3490633964538574
+            ],
+            "top": 8,
+            "us": 586
+          },
+          {
+            "event": "Z-016",
+            "input": "625d40a80cb87e588d36cee4ca69768d2f93b13031612da11aede05b18017a99",
+            "label": "普",
+            "scores": [
+              -2.8563127517700195,
+              -2.9392807483673096
+            ],
+            "top": 45,
+            "us": 601
+          }
+        ],
+        "old": {
+          "correct": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "us": 15981
+        }
+      },
+      {
+        "method": "adapter",
+        "version": "27530c1fad8799e9b077cd032a0b628bde52d6bbdb20df65c084da6388d42fd8",
+        "rows": [
+          {
+            "event": "Z-001",
+            "input": "20dc6a2f968c744db51deeddd5a0e16212b7321d650fdb57628f15742c79415e",
+            "label": "高",
+            "scores": [
+              5.330029487609863,
+              5.715935230255127
+            ],
+            "top": 6,
+            "us": 952
+          },
+          {
+            "event": "Z-002",
+            "input": "fbbd352e9f10e623502cbd8420db231d130af9b3bf656d29ff22c0ee666af0b6",
+            "label": "高",
+            "scores": [
+              4.803752899169922,
+              5.261616230010986
+            ],
+            "top": 6,
+            "us": 815
+          },
+          {
+            "event": "Z-003",
+            "input": "02d872e20c4c4cd43760400fa0d1920d06207cf8ef52f3502273cdac96ddb0dc",
+            "label": "高",
+            "scores": [
+              5.460114479064941,
+              5.540846347808838
+            ],
+            "top": 6,
+            "us": 798
+          },
+          {
+            "event": "Z-004",
+            "input": "4459dd6c3248ac9c6c7c6b759994f37cd5cf91034060e64f5228858b86ef6f87",
+            "label": "普",
+            "scores": [
+              5.757946968078613,
+              5.469427585601807
+            ],
+            "top": 5,
+            "us": 790
+          },
+          {
+            "event": "Z-005",
+            "input": "8638ae24abfd4919a723e7ddf4ab0bd7197647ac3c1f36bc63e9e01b3445340f",
+            "label": "高",
+            "scores": [
+              5.41593074798584,
+              5.504961013793945
+            ],
+            "top": 6,
+            "us": 951
+          },
+          {
+            "event": "Z-006",
+            "input": "0a2ea63449d8bd0a8c5bf73cd409ee6c0c11df6ead2a0951a3cec84d40f07012",
+            "label": "高",
+            "scores": [
+              5.069503307342529,
+              5.432716369628906
+            ],
+            "top": 6,
+            "us": 839
+          },
+          {
+            "event": "Z-007",
+            "input": "a765789c3f72f69e65a1e1e7dddda7b5e4ca0e72bcc670187904ae4ce92c1b20",
+            "label": "高",
+            "scores": [
+              5.2944722175598145,
+              5.3408355712890625
+            ],
+            "top": 6,
+            "us": 809
+          },
+          {
+            "event": "Z-008",
+            "input": "b8714e69be4f057add7e8cd579c1622558730eaf5bcaca2361c29b00468bcb30",
+            "label": "高",
+            "scores": [
+              5.382993698120117,
+              5.486704349517822
+            ],
+            "top": 6,
+            "us": 862
+          },
+          {
+            "event": "Z-009",
+            "input": "395232615babb14dc1ee10eeaeb535eea667149760f76ba70b09e1d3d3996d49",
+            "label": "高",
+            "scores": [
+              5.367798805236816,
+              5.508087635040283
+            ],
+            "top": 6,
+            "us": 808
+          },
+          {
+            "event": "Z-010",
+            "input": "27281b601e70075c822362cd8c43c03fc527c02463c9cb3e15a1a12d26f00f81",
+            "label": "普",
+            "scores": [
+              5.75065803527832,
+              5.629586219787598
+            ],
+            "top": 5,
+            "us": 802
+          },
+          {
+            "event": "Z-011",
+            "input": "684aae3a6fe62dd7dc3b03cdf23a81a280620a6c3bf7494f369d2c937ba606de",
+            "label": "高",
+            "scores": [
+              3.984663248062134,
+              4.943934917449951
+            ],
+            "top": 6,
+            "us": 793
+          },
+          {
+            "event": "Z-012",
+            "input": "10ed5cd4639d8ce22849ed9584b8a2e168a1ed1cb11a1bd14bf57fc50aaad8f8",
+            "label": "高",
+            "scores": [
+              5.440040111541748,
+              5.787524700164795
+            ],
+            "top": 6,
+            "us": 798
+          },
+          {
+            "event": "Z-013",
+            "input": "df8eb043f2bc873de5dc4f5d25bf337866c5d961573b502edf6e0da6e0d231d1",
+            "label": "高",
+            "scores": [
+              5.361973285675049,
+              5.4909586906433105
+            ],
+            "top": 6,
+            "us": 787
+          },
+          {
+            "event": "Z-014",
+            "input": "c71fe724c02c6414a283fc98b47908c08c16ca01f8585f65c1aae5bea91f5198",
+            "label": "高",
+            "scores": [
+              4.533477783203125,
+              5.074190139770508
+            ],
+            "top": 6,
+            "us": 801
+          },
+          {
+            "event": "Z-015",
+            "input": "01ad5e9a6f5b5a512dbf424a6bea9f20c6b51e114117a9dc4253303eec171293",
+            "label": "普",
+            "scores": [
+              5.730015754699707,
+              5.468290328979492
+            ],
+            "top": 5,
+            "us": 789
+          },
+          {
+            "event": "Z-016",
+            "input": "625d40a80cb87e588d36cee4ca69768d2f93b13031612da11aede05b18017a99",
+            "label": "高",
+            "scores": [
+              5.063724994659424,
+              5.457340717315674
+            ],
+            "top": 6,
+            "us": 798
+          }
+        ],
+        "old": {
+          "correct": [
+            false,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            true,
+            true,
+            false,
+            false,
+            true,
+            false,
+            false,
+            true,
+            true,
+            true,
+            false,
+            false,
+            true,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            false,
+            true,
+            false,
+            false,
+            true,
+            false,
+            true,
+            false,
+            true,
+            true,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false,
+            true,
+            false,
+            true,
+            true,
+            true,
+            false,
+            false,
+            true,
+            true,
+            false,
+            true,
+            true,
+            false,
+            false,
+            true,
+            false,
+            false,
+            true,
+            false,
+            true,
+            true,
+            false,
+            true,
+            false,
+            true,
+            true,
+            false,
+            true,
+            true,
+            false,
+            false,
+            true,
+            false,
+            true,
+            false,
+            true,
+            true,
+            false,
+            false,
+            true,
+            false,
+            false,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "us": 1702
+        }
+      }
+    ]
+  },
+  "qwen": {
+    "gate": "43d04cfddde476123c0ba33ccf028ed9e59bb79c9132a7690ae531e3460a8489",
+    "sampling": {
+      "temperature": 0,
+      "seed": 94,
+      "cache_prompt": false
+    },
+    "build": "b13569",
+    "weight": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "window": 2048,
+    "templateHash": "4e9918361c284a93880606d182d64da6a9fe97cdc1f5c5a78c1c8840444246fc",
+    "calls": [
+      {
+        "event": "Z-001",
+        "method": "short",
+        "input": "67a07bdd979a2cd3544c6e81d405131c122c0b7a6913be7aef4734e358206c5c",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"缺\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 51,
+            "total_tokens": 65,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1150
+      },
+      {
+        "event": "Z-001",
+        "method": "clear",
+        "input": "eba41b2fdc62993fc45dd31b0effa72c6ca175fed808e176f3ea760ffae9ef7e",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 77,
+            "total_tokens": 91,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1783
+      },
+      {
+        "event": "Z-001",
+        "method": "lookup",
+        "input": "eba41b2fdc62993fc45dd31b0effa72c6ca175fed808e176f3ea760ffae9ef7e",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 77,
+            "total_tokens": 91,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 2902
+      },
+      {
+        "event": "Z-002",
+        "method": "clear",
+        "input": "615c6ae26ec3eaf2754e38cd4ffc97d6d57b4526427ac315b168e71f4dc88a95",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 70,
+            "total_tokens": 84,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 2800
+      },
+      {
+        "event": "Z-002",
+        "method": "lookup",
+        "input": "190fccf123797d445bea0888a78763468a945f9622ba3f592cd2bcd5eaee75a7",
+        "lookup": true,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 78,
+            "total_tokens": 92,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 2798
+      },
+      {
+        "event": "Z-002",
+        "method": "short",
+        "input": "175a8d593f9927141c7fec394448f034bc797c71670bc3e729fa8833e5bb1397",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"缺\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 44,
+            "total_tokens": 58,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 2233
+      },
+      {
+        "event": "Z-003",
+        "method": "lookup",
+        "input": "9b989dd0d16dc2d89871d7b22ad60786e8feeab54c3f727e952b33a2d7061f58",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"缺\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 78,
+            "total_tokens": 92,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 2450
+      },
+      {
+        "event": "Z-003",
+        "method": "short",
+        "input": "f75d231be4024045220401fec8e4f67353d5567f6d2116b2d36ff6490221830f",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"缺\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 52,
+            "total_tokens": 66,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1123
+      },
+      {
+        "event": "Z-003",
+        "method": "clear",
+        "input": "9b989dd0d16dc2d89871d7b22ad60786e8feeab54c3f727e952b33a2d7061f58",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"缺\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 78,
+            "total_tokens": 92,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1267
+      },
+      {
+        "event": "Z-004",
+        "method": "short",
+        "input": "d448a352a2e3679222c5c246b64806841a03a190535b150953fa7106ce2aa18a",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"缺\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 43,
+            "total_tokens": 57,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 934
+      },
+      {
+        "event": "Z-004",
+        "method": "clear",
+        "input": "79e20532bee86f38ac2832623a34213680bec8edf13308f836e20bbe04fcf9f8",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"缺\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 69,
+            "total_tokens": 83,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1118
+      },
+      {
+        "event": "Z-004",
+        "method": "lookup",
+        "input": "34415302214a057553c27d4ba8c2950647df2f92d17bc4c3e8626e35991fa8cc",
+        "lookup": true,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 79,
+            "total_tokens": 93,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1255
+      },
+      {
+        "event": "Z-005",
+        "method": "clear",
+        "input": "592ee116bc2579aa803bac409a9e3be3f36fbcee39ceba2f005d78b0e2b90820",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 83,
+            "total_tokens": 97,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1221
+      },
+      {
+        "event": "Z-005",
+        "method": "lookup",
+        "input": "592ee116bc2579aa803bac409a9e3be3f36fbcee39ceba2f005d78b0e2b90820",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 83,
+            "total_tokens": 97,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1300
+      },
+      {
+        "event": "Z-005",
+        "method": "short",
+        "input": "4b54c9ac18f85f37db199a093dc5e25bf1ec3210a97f3aa938273639c57306dc",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"普\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 57,
+            "total_tokens": 71,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1183
+      },
+      {
+        "event": "Z-006",
+        "method": "lookup",
+        "input": "6d3f5dc5ac55cb9df4cccf8f8291fbafa13009dd09796c135c6b95729d1bea39",
+        "lookup": true,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 86,
+            "total_tokens": 100,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1406
+      },
+      {
+        "event": "Z-006",
+        "method": "short",
+        "input": "35cf8685f4a7fc083c5380976cb478ab2a6286c07c66ace78be2bb1f3987aea4",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"缺\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 44,
+            "total_tokens": 58,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 990
+      },
+      {
+        "event": "Z-006",
+        "method": "clear",
+        "input": "f537715c3827a194bc128ee0377c255fd9162fee7b7e01f242863f8b04fabc6c",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"缺\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 70,
+            "total_tokens": 84,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1192
+      },
+      {
+        "event": "Z-007",
+        "method": "short",
+        "input": "495ddb012166a7fa7744dda4ab689643019243732d6a669d198636cb4bafadf0",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"缺\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 57,
+            "total_tokens": 71,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1148
+      },
+      {
+        "event": "Z-007",
+        "method": "clear",
+        "input": "a34240c0c203a408484fb360a18025a985091a9c889557b8b10b46acbfed8a54",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 83,
+            "total_tokens": 97,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1407
+      },
+      {
+        "event": "Z-007",
+        "method": "lookup",
+        "input": "a34240c0c203a408484fb360a18025a985091a9c889557b8b10b46acbfed8a54",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 83,
+            "total_tokens": 97,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1262
+      },
+      {
+        "event": "Z-008",
+        "method": "clear",
+        "input": "74265dc4c59a41fe84540f179abc74e136f768f40201bc1c41a5726258c5a20b",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 69,
+            "total_tokens": 83,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1134
+      },
+      {
+        "event": "Z-008",
+        "method": "lookup",
+        "input": "645d81348c4c13bd995c8c44c2ed92ea96ef06bd9198f063e02bd38d88c19fe3",
+        "lookup": true,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 78,
+            "total_tokens": 92,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1202
+      },
+      {
+        "event": "Z-008",
+        "method": "short",
+        "input": "707c5789fb7b29f9b62561f452f1395f5282d2b392c5568b6c13fad9103fdedf",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"缺\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 43,
+            "total_tokens": 57,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 937
+      },
+      {
+        "event": "Z-009",
+        "method": "lookup",
+        "input": "8cad876fe283f27c80d5d984ea2785db70533606e59b25700d7b3d2dd3c6480f",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 80,
+            "total_tokens": 94,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1222
+      },
+      {
+        "event": "Z-009",
+        "method": "short",
+        "input": "fcbfee559f9383e5850f5afa5ef2dfc30d9958763de8e6610ef3952d75abbeff",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"普\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 54,
+            "total_tokens": 68,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1020
+      },
+      {
+        "event": "Z-009",
+        "method": "clear",
+        "input": "8cad876fe283f27c80d5d984ea2785db70533606e59b25700d7b3d2dd3c6480f",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 80,
+            "total_tokens": 94,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1185
+      },
+      {
+        "event": "Z-010",
+        "method": "short",
+        "input": "0237ee3b7bce53b8e7f60cb66d4a26e109bfa2e602e78142e1ec51efdfb466bf",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"缺\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 44,
+            "total_tokens": 58,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 953
+      },
+      {
+        "event": "Z-010",
+        "method": "clear",
+        "input": "eb95bef19a6062b0141e5d3080e9e213c9ea2f9dd65f923a9d035ef845fbfdde",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"缺\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 70,
+            "total_tokens": 84,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1125
+      },
+      {
+        "event": "Z-010",
+        "method": "lookup",
+        "input": "7a353bbdcde03c7c64b09db55b2a9a1c2f2d4d4874c37416e644a44b27f95b0f",
+        "lookup": true,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 81,
+            "total_tokens": 95,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1215
+      },
+      {
+        "event": "Z-011",
+        "method": "clear",
+        "input": "24022e1e55becb41f1152bb22294029c467982945b66d284c549746794963cb8",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 82,
+            "total_tokens": 96,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1205
+      },
+      {
+        "event": "Z-011",
+        "method": "lookup",
+        "input": "24022e1e55becb41f1152bb22294029c467982945b66d284c549746794963cb8",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 82,
+            "total_tokens": 96,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1249
+      },
+      {
+        "event": "Z-011",
+        "method": "short",
+        "input": "19444a057f17b9f03c8d1de78dd9b9187f9a00391be9963805e78c7dea412493",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 56,
+            "total_tokens": 70,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1109
+      },
+      {
+        "event": "Z-012",
+        "method": "lookup",
+        "input": "15eee3ac210d1aabb7bc7e263ce4b745cf844589a775ebc26201ef2f401d162a",
+        "lookup": true,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 78,
+            "total_tokens": 92,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1319
+      },
+      {
+        "event": "Z-012",
+        "method": "short",
+        "input": "0a5831c976982305807043cbe431e53401461475dc318a20560803df2b793bd9",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"缺\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 43,
+            "total_tokens": 57,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 922
+      },
+      {
+        "event": "Z-012",
+        "method": "clear",
+        "input": "d8ba13fb8f6e8465bff7d498dd7003bfc8d4551d90a04d8af83173bb6842860d",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"缺\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 69,
+            "total_tokens": 83,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1123
+      },
+      {
+        "event": "Z-013",
+        "method": "short",
+        "input": "7577f16f6d18eb8f7010c2c2531db22728813448d726596ae8ea3635d8930892",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 54,
+            "total_tokens": 68,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 995
+      },
+      {
+        "event": "Z-013",
+        "method": "clear",
+        "input": "85843168c6027f470458245c358016959eef4936bd0fd87deabc3a35162ffaa1",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 80,
+            "total_tokens": 94,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1265
+      },
+      {
+        "event": "Z-013",
+        "method": "lookup",
+        "input": "85843168c6027f470458245c358016959eef4936bd0fd87deabc3a35162ffaa1",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 80,
+            "total_tokens": 94,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1207
+      },
+      {
+        "event": "Z-014",
+        "method": "clear",
+        "input": "d0bec078cb0c9f0924c9034806331474602d9922c7765171831eaa1601b9512e",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"缺\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 69,
+            "total_tokens": 83,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1132
+      },
+      {
+        "event": "Z-014",
+        "method": "lookup",
+        "input": "abbafc9093252bc511a5adf32e6d011783a29f08c53f7deae636de95d2eaaf97",
+        "lookup": true,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 79,
+            "total_tokens": 93,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1218
+      },
+      {
+        "event": "Z-014",
+        "method": "short",
+        "input": "83b93e47ab85f8349df28a1aee4c7795be48917b2c244ff313598c4d0af16757",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"缺\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 43,
+            "total_tokens": 57,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 949
+      },
+      {
+        "event": "Z-015",
+        "method": "lookup",
+        "input": "c57fad489afbc1a88820ed357cec7d7864fcc49f14cea67ca7183dde557a89d1",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 80,
+            "total_tokens": 94,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1208
+      },
+      {
+        "event": "Z-015",
+        "method": "short",
+        "input": "86b4532dfd66fdd2349fbcdb20e9102632f5a4ceea6e5f4b48c417ab03b3f095",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 54,
+            "total_tokens": 68,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1035
+      },
+      {
+        "event": "Z-015",
+        "method": "clear",
+        "input": "c57fad489afbc1a88820ed357cec7d7864fcc49f14cea67ca7183dde557a89d1",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 80,
+            "total_tokens": 94,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1191
+      },
+      {
+        "event": "Z-016",
+        "method": "short",
+        "input": "b9db7d5e3d4d933ccdd8cabbfd5419bee90809cb251b2271ab83b116858c4672",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 44,
+            "total_tokens": 58,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 959
+      },
+      {
+        "event": "Z-016",
+        "method": "clear",
+        "input": "23d15b5c7c69d6efe2baa467ed53f3d59b75b5b0d31b3728e87361620cf6d9f4",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 70,
+            "total_tokens": 84,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1166
+      },
+      {
+        "event": "Z-016",
+        "method": "lookup",
+        "input": "e57ebde7732ed175f334d1f5bce4892c26d5529fabfeeb24ac61e561d70e7abb",
+        "lookup": true,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 83,
+            "total_tokens": 97,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1225
+      },
+      {
+        "event": "DEV-007",
+        "method": "clear",
+        "input": "8363dc94d2baf49f2c09d9dff1725b9e46b3b328871757024702e3268483c431",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 80,
+            "total_tokens": 94,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1190
+      },
+      {
+        "event": "DEV-007",
+        "method": "lookup",
+        "input": "8363dc94d2baf49f2c09d9dff1725b9e46b3b328871757024702e3268483c431",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 80,
+            "total_tokens": 94,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1168
+      },
+      {
+        "event": "DEV-007",
+        "method": "short",
+        "input": "11417bd72b8580913111055d61e13a3b61631f3d1cd396462aecb302d2ddc5f9",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 54,
+            "total_tokens": 68,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1028
+      },
+      {
+        "event": "DEV-017",
+        "method": "lookup",
+        "input": "2b9f1e261b0eeedc73d36c10594130d5fadf2f8aac8f5580b51d19829f88917b",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 76,
+            "total_tokens": 90,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1189
+      },
+      {
+        "event": "DEV-017",
+        "method": "short",
+        "input": "bb1be0a57ffc1e6ff8ab0fef280581021beb838b274b7fc13ef2bc2638e521d7",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 50,
+            "total_tokens": 64,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 939
+      },
+      {
+        "event": "DEV-017",
+        "method": "clear",
+        "input": "2b9f1e261b0eeedc73d36c10594130d5fadf2f8aac8f5580b51d19829f88917b",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 76,
+            "total_tokens": 90,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1185
+      },
+      {
+        "event": "DEV-024",
+        "method": "short",
+        "input": "d6b44a3c9688ece05b1673e954702eb1754ff3fbe17467f5eb988873a21b2a5c",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"缺\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 51,
+            "total_tokens": 65,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1004
+      },
+      {
+        "event": "DEV-024",
+        "method": "clear",
+        "input": "e7ce4a06fd61b89613bbfc1f776ed6f64132cc8da12ca508fdaaedec15d3b7a6",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 77,
+            "total_tokens": 91,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1362
+      },
+      {
+        "event": "DEV-024",
+        "method": "lookup",
+        "input": "e7ce4a06fd61b89613bbfc1f776ed6f64132cc8da12ca508fdaaedec15d3b7a6",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"高\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 77,
+            "total_tokens": 91,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1172
+      },
+      {
+        "event": "DEV-045",
+        "method": "clear",
+        "input": "007331dc3545481736698021bfd811aebd4e3bc4f8385a2fd39a2762777b45a8",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"缺\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 81,
+            "total_tokens": 95,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1165
+      },
+      {
+        "event": "DEV-045",
+        "method": "lookup",
+        "input": "007331dc3545481736698021bfd811aebd4e3bc4f8385a2fd39a2762777b45a8",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"缺\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 81,
+            "total_tokens": 95,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1180
+      },
+      {
+        "event": "DEV-045",
+        "method": "short",
+        "input": "c3c0739d626dc761bb600efd6813e47527af738dcec3342d9b73284be8c8704f",
+        "lookup": false,
+        "result": {
+          "content": "{\n  \"risk\": \"缺\"\n}",
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 55,
+            "total_tokens": 69,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "finish": "stop"
+        },
+        "ms": 1072
+      }
+    ]
+  }
+}
