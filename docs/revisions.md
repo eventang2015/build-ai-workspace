@@ -84,4 +84,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 执行 training.lora 后，用 `& $py -m lessons.092.twosteps` 比较正常与双零初始化，分开记录冻结、零梯度与参数变化。
 
-[讲义](../lessons/092/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/4261c4f83cc53310e134f5d773f36e23b3585e46)　`4261c4f83cc53310e134f5d773f36e23b3585e46`。本地独立归档通过。本机 CPU 全量与低秩监督训练、head 和 value 两步重放、双零反例、基座冻结核对及工作台回归通过。 下载待复验 lesson-092-fix1
+[讲义](../lessons/092/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/4261c4f83cc53310e134f5d773f36e23b3585e46)　`4261c4f83cc53310e134f5d773f36e23b3585e46`。本地独立归档通过。本机 CPU 全量与低秩监督训练、head 和 value 两步重放、双零反例、基座冻结核对及工作台回归通过。 GitHub ZIP 复验通过，794 个文件与本地归档逐一相同。主线提交 `a4c9d2dd9351a301d671b9dfca59fed03c474b7f`。
+
+## [lesson-099-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-099-fix1.zip)　区分调查和交付，独立补入交样原句并重审
+
+先跑 `node qa/graduate.mjs` 核对只改第三段的原交付，再运行 `node lessons/099/supplement.mjs`，查明 v5 没有写进哪条约定。
+
+[讲义](../lessons/099/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/a86056df7c9b2032941b0ff1ed4b36e9510c21a4)　`a86056df7c9b2032941b0ff1ed4b36e9510c21a4`。本地独立归档通过。实跑主任务、独立故障回归与本机补证任务。v5 保持原验收，另库 v6 绑定纪要第 2 页、旧确认冲突、新版重审，补证实验零交付。 下载待复验 lesson-099-fix1

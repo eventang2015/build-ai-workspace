@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 092 课](../lessons/092/README.md) · 沿链式法则跟踪适配器的两次更新 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-092-fix1.zip)
+本次更新　[第 099 课](../lessons/099/README.md) · 区分调查和交付，独立补入交样原句并重审 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-099-fix1.zip)
 
 ## 原始版本历史
 
