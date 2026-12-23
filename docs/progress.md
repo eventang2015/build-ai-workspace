@@ -1,8 +1,10 @@
 # 课程进度与复现记录
 
-**[推荐下载修订版](revisions.md)**　保留原标签。已修订课程优先选 `lesson-NNN-fix1`，其余课程沿用原版。　最近修订 [042](../lessons/042/README.md)。
+**[按课号下载当前课程](../README.md#选课与下载)**　每课只需一份完整 ZIP。[更新与复验记录](revisions.md)。以下记录保留原始提交和原标签。
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
+
+## 原始版本历史
 
 000 导读和 001–100 正课共 101 份完整快照。下表只收录实际复验过的 GitHub ZIP。参阅[十二个阶段的证据与限制](review.md)和[归档清单](archives.json)。单课标签内的进度页随提交冻结，当课提交号与下载复验在后续提交补记。
 

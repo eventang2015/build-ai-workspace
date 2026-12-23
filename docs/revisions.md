@@ -1,12 +1,13 @@
 # 修订版下载与复验
 
-每一行对应一份单课快照，包含当课所需的完整源码及当次已修订的早期材料。需要的模型和依赖按快照首页准备。原始版本仍可在[原版进度表](progress.md)下载。发布后从 GitHub 下载复跑，结果在下一次更新补记。环境为 Windows x64、Node 24，测试进程限制外网并保留回环。真人、整机物理断网、低配设备和生产效果另验。
+学习请直接[按课号下载](../README.md#选课与下载)，每课只需一个包。以下每一项对应一份单课快照，包含当课所需的完整源码及当次已修订的早期材料。需要的模型和依赖按快照首页准备。原始版本仍可在[原版进度表](progress.md)下载。发布后从 GitHub 下载复跑，结果在下一次更新补记。环境为 Windows x64、Node 24，测试进程限制外网并保留回环。真人、整机物理断网、低配设备和生产效果另验。
 
 ## [lesson-001-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-001-fix1.zip)　独立写出请求并区分协议与事实错误
 
 先合上实现，按请求与响应契约写调用。用 `node lessons/001/practice.ts --reference` 对照自己的 `--mine`，再查缺字段、服务错误与合规错数。
 
 [讲义](../lessons/001/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/b0aa3035198d77b8ba4d7dc5cc1ec99ca74b6350)　`b0aa3035198d77b8ba4d7dc5cc1ec99ca74b6350`。本地独立归档通过。验收覆盖 000、自测和类型检查、模拟正反例、换单、客服、停机、手写调用与错误候选。未在本课重跑模型。 GitHub ZIP 复验通过，22 个文件与本地归档逐一相同。主线提交 `346adaea6bbcaaf74561d07814c504f3074e6fa9`。
+
 ## [lesson-010-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-010-fix1.zip)　分两轮手算注意力和候选概率
 
 先跑 `node lessons/010/axes.ts position`，再跑 `node lessons/010/axes.ts word`。追加一个未来位置，让两组数等长，判断各自下标。
@@ -29,4 +30,4 @@
 
 用 `node lessons/042/join.ts` 复现只按项目连接的计数错误，再用两个知悉时点复查 T17。
 
-[讲义](../lessons/042/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/06d67ec78bbe4c6fbf70e726f238739d3ef43f0f)　`06d67ec78bbe4c6fbf70e726f238739d3ef43f0f`。本地独立归档通过。验证错误连接放大计数、独立复算、补录前后规则版本与延期原因边界。 下载待复验 lesson-042-fix1
+[讲义](../lessons/042/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/06d67ec78bbe4c6fbf70e726f238739d3ef43f0f)　`06d67ec78bbe4c6fbf70e726f238739d3ef43f0f`。本地独立归档通过。验证错误连接放大计数、独立复算、补录前后规则版本与延期原因边界。 GitHub ZIP 复验通过，356 个文件与本地归档逐一相同。主线提交 `905496c9f049a1836ebb4fcd7eb1121bdf508acc`。
