@@ -96,6 +96,13 @@
 | [lesson-087](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-087.zip) | `02c4f9482bc788dfdd8806e7dc0a7ee96bbb8816` | 通过 | 一致 | 275 根测试。首十条后恢复九十条，开发目录与两份独立 ZIP 的百项判定逐条一致。配置追踪、权限与工作台通过 |
 | [lesson-088](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-088.zip) | `2017a86fdd7d0eadc38878c68437c6f6404491dd` | 通过 | 一致 | 275 根测试，四项 Python 测试。独立 CPU 环境安装、两种语言编号、掩码拒绝与工作台通过 |
 | [lesson-089](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-089.zip) | `d813f98da6194816dd248c827e702edc309e1907` | 通过 | 一致 | 275 根测试，三项 Python 测试。两种学习率复算、检查集异错与下一词预测、权限和工作台通过 |
+| [lesson-090](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-090.zip) | `543b1d16c920329bde709bb62afc02f556489298` | 通过 | 一致 | 275 根测试，五项 Python 测试。三组事件交集为零，词表重建和错误拒绝、权限与工作台通过。最终组未评分 |
+
+## [091 监督微调的输入与训练目标](../lessons/091/README.md) · lesson-091
+
+- 前置 010、089、090。原理区分因果掩码与损失掩码，技术从玩具预训练过渡到监督微调，工程按验证损失选点并重载。产品继续用 Qwen，个人项目标注审批回答的计分位置。
+- [实测](../lessons/091/observed.json)预训练 32 步，监督更新 48 步，选中第 42 步。重载验证损失约 0.704195，22,406 个可训练参数中有 21,094 个值变化。三项 Python 测试通过，截断后无答案被拒绝。未评最终组，未微调 Qwen。
+- 根测试 275 项、分块测试两项、本地身份测试两项、接收端测试两项、发布资源测试两项、追踪测试两项通过。Edge 145.0.3800.82 在隔离教学库的工作台回归完成两份文档的权限隔离、偏好与遗忘、Word 读回（11,341 字节）。重启后原回执仍只有一张，六位接收人读到同版，访客被拒，恢复未再请求模型。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。下一课在同一起点和批次顺序下比较低秩适配与全参数更新。
 
 ## [090 按业务事件切分数据并防止泄漏](../lessons/090/README.md) · lesson-090
 
