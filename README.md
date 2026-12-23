@@ -158,7 +158,7 @@ npm run workspace
 | 078 | [把本地查工单工具接到分页服务](lessons/078/README.md) | [下载 078 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-078-fix1.zip) |
 | 079 | [让项目助手按订阅生成周五草稿](lessons/079/README.md) | [下载 079 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-079-fix1.zip) |
 | 080 | [审批后只创建一张跟进工单](lessons/080/README.md) | [下载 080 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-080-fix1.zip) |
-| 081 | [比较 Saga、TCC 与混合发布](lessons/081/README.md) | [下载 081 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-081.zip) |
+| 081 | [比较 Saga、TCC 与混合发布](lessons/081/README.md) | [下载 081 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-081-fix1.zip) |
 | 082 | [评估模型答案与业务结果](lessons/082/README.md) | [下载 082 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-082.zip) |
 | 083 | [沿一次请求追查错误来源](lessons/083/README.md) | [下载 083 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-083.zip) |
 | 084 | [统一模型网关与预算受控的路由](lessons/084/README.md) | [下载 084 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-084.zip) |

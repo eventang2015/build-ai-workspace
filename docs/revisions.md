@@ -588,4 +588,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 用 `node lessons/079/calendar.mjs` 调用真实 windowFor，分开算周期、任务和提醒。
 
-[讲义](../lessons/079/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/e2a52bdc89221f2a93636115f6619a19231bc027)　`e2a52bdc89221f2a93636115f6619a19231bc027`。本地独立归档通过。上海 09:05 命中、10:00 不命中，双会话实测两任务一提醒、批准与交付均为零。常驻调度待验。 下载待复验 lesson-079-fix1
+[讲义](../lessons/079/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/e2a52bdc89221f2a93636115f6619a19231bc027)　`e2a52bdc89221f2a93636115f6619a19231bc027`。本地独立归档通过。上海 09:05 命中、10:00 不命中，双会话实测两任务一提醒、批准与交付均为零。常驻调度待验。 GitHub ZIP 复验通过，760 个文件与本地归档逐一相同。主线提交 `618745d9fff892e852c65ea3c2ef9f3269c6cbed`。
+
+## [lesson-081-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-081-fix1.zip)　按两种发布约束盲选方案
+
+先运行 `node lessons/081/blind.mjs`，再加 `--reveal` 核对九次暂停记录。
+
+[讲义](../lessons/081/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/45f4bae3f19987397a7fd1d415eeb69e62e8d45d)　`45f4bae3f19987397a7fd1d415eeb69e62e8d45d`。本地独立归档通过。确认权限前不许读有两种候选，其中一种登记了通知预留。未证明真实容量保证。核对撤回后双入口 403。 下载待复验 lesson-081-fix1

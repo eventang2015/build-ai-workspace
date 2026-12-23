@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 079 课](../lessons/079/README.md) · 同一毫秒的两地订阅 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-079-fix1.zip)
+本次更新　[第 081 课](../lessons/081/README.md) · 按两种发布约束盲选方案 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-081-fix1.zip)
 
 ## 原始版本历史
 
