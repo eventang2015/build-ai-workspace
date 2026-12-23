@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-028-fix1`**　[本课讲义](lessons/028/README.md)。执行 `node lessons/028/order.mjs`。用四条页面记录在内存 SQLite 验证两种查询顺序。 原版 `lesson-028` 保留。以下原课记录按当时版本阅读。
+
 **当前快照 · [028 让需求文档与会议纪要带着出处入库](lessons/028/README.md)**
 
 把需求、纪要和扫描件写入本地 SQLite，重启后按项目和受众回读。
