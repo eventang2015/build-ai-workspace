@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-010-fix1`**　[本课讲义](lessons/010/README.md)。先跑 `node lessons/010/axes.ts position`，再跑 `node lessons/010/axes.ts word`。追加一个未来位置，让两组数等长，判断各自下标。 原版 `lesson-010` 保留。以下原课记录按当时版本阅读。
+
 **当前快照 · [010 Transformer 怎样读取前文](lessons/010/README.md)**
 
 改第三张工单，前两行会跟着变吗？从三行向量追到下一步的四个候选。
