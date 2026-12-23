@@ -54,4 +54,10 @@
 
 PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界，再传入 .local/queue.json 比较实测。个人项目先验重投再决定并发。
 
-[讲义](../lessons/072/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/1b6912fffc6c86e88d0bd222bf91a4c5c1e244eb)　`1b6912fffc6c86e88d0bd222bf91a4c5c1e244eb`。本地独立归档通过。队列、权限与工作台回归通过，实跑三个任务、三份回执，按起止事件复算峰值为二。人工等待不能用于推算吞吐量。 下载待复验 lesson-072-fix1
+[讲义](../lessons/072/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/1b6912fffc6c86e88d0bd222bf91a4c5c1e244eb)　`1b6912fffc6c86e88d0bd222bf91a4c5c1e244eb`。本地独立归档通过。队列、权限与工作台回归通过，实跑三个任务、三份回执，按起止事件复算峰值为二。人工等待不能用于推算吞吐量。 GitHub ZIP 复验通过，621 个文件与本地归档逐一相同。主线提交 `24ca2105ef46d6d337095b8c9e43b290eaaaddd4`。
+
+## [lesson-080-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-080-fix1.zip)　对照只读查询和获准写入的实际请求
+
+用 `node lessons/080/readonly.mjs` 查一份旧单并拒绝三次越界提议。个人项目根据原有承诺选择只读或受控写入。
+
+[讲义](../lessons/080/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/ed6fea213a15d0333b804ca2f8225412b60b7733)　`ed6fea213a15d0333b804ca2f8225412b60b7733`。本地独立归档通过。在独立库和本机回环接收端验证一次 GET、零次 POST，注入同号同参 POST 能被识别。PAY 丢响应、权限与工作台回归通过。 下载待复验 lesson-080-fix1
