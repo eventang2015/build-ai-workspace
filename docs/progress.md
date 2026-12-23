@@ -1,33 +1,35 @@
 # 课程进度与复现记录
 
+**修订版 `lesson-022-fix2`**　[本课讲义](../lessons/022/README.md)。运行 `node lessons/022/pay.mjs`。只换读取函数，逐段看谁在跟谁说话。 [初版提交](https://github.com/eventang2015/build-ai-workspace/commit/7a10c31a1980672c1cc365cbd528d16cae193c15)。原课记录按当时版本阅读，最新包请从[选课页](https://github.com/eventang2015/build-ai-workspace#选课与下载)获取。
+
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
 本页随提交冻结。当课提交号及下载回执在后续提交补记。下表只收录实际复验过的 GitHub ZIP。
 
 | 标签与下载 | 提交 | 本地归档 | 远端提交与标签 | 下载复验 |
 |---|---|---|---|---|
-| [lesson-000](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-000.zip) | `f3a8587d61e3327f7d28503b15789f834e4bfbd9` | 通过 | 一致 | 自测通过，9 个文件一致 |
-| [lesson-001](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-001.zip) | `fe99b300556ab00f6754d0468f418883d3effe29` | 通过 | 一致 | 8 测试、模拟正反例、换单、停机及客服迁移通过 |
-| [lesson-002](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-002.zip) | `1da74cc26f4474da423eeeaa9a7e849335e959c6` | 通过 | 一致 | 11 测试、三张卡、错误说明及周报回归通过 |
-| [lesson-003](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-003.zip) | `c011c532983f2d91d2135323f2c5ebbfe3834c0a` | 通过 | 一致 | 15 测试、风险预测、去除完成日和周报回归通过 |
-| [lesson-004](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-004.zip) | `f904b407272a42ad8c03ee0e939d59bb27ea5f1a` | 通过 | 一致 | 18 测试、两条曲线、风险与周报回归通过 |
-| [lesson-005](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-005.zip) | `c7167df485c270b0ca6aed7c66b8ae490041d81c` | 通过 | 一致 | 20 测试、模型卡预算、004 推理与周报回归通过 |
-| [lesson-006](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-006.zip) | `bec35ced7eeb6c0b73375b63deb56541de99cd3e` | 通过 | 一致 | 24 测试、真实 Qwen 原题与换单、超时和停机通过（应用层离线） |
-| [lesson-007](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-007.zip) | `80227140729c84f2ab28efe27315bb3b9644d777` | 通过 | 一致 | 26 测试、六组真实分词比对及 006 推理回归通过 |
-| [lesson-008](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-008.zip) | `7c17bbb5b9df04b229c4e8eea3121b8f8bfcbfd0` | 通过 | 一致 | 29 测试、向量反例、分词记录与周报回归通过 |
-| [lesson-009](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-009.zip) | `c86e56793947bde670aeaa6c64ff25fc8111b3fb` | 通过 | 一致 | 32 测试、权重及向量实验和周报回归通过 |
-| [lesson-010](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-010.zip) | `c27a6dc5b2b8d40be1e2f631e38e2aaec7d5b02a` | 通过 | 一致 | 35 测试、因果掩码反例、权重与周报回归通过 |
-| [lesson-011](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-011.zip) | `1e4291b25f4345b59d10ec319739d9461e929281` | 通过 | 一致 | 38 测试、手算路径、四次真实采样与周报回归通过 |
-| [lesson-012](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-012.zip) | `40489e75fb1fc26bb0331d0474efe833a5c95893` | 通过 | 一致 | 45 测试、四组真实证据问题与错误归因拦截通过 |
-| [lesson-013](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-013.zip) | `3183dd9738e878a5e56017e7d9ff139ebc7eb47c` | 通过 | 一致 | 49 测试、真实消息隔离和 012 证据回归通过 |
-| [lesson-014](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-014.zip) | `a01951172412900825e98219b7fc413f744d7f6d` | 通过 | 一致 | 53 测试、双模板四次真实请求及误引反例通过 |
-| [lesson-015](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-015.zip) | `8730f5860a6294414f291f0b075cd8233716e4a9` | 通过 | 一致 | 57 测试、五次重新生成、污染检测及记录复算通过 |
-| [lesson-016](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-016.zip) | `c8aeceda332bba25294eda3d5e48d2b15f3bdd85` | 通过 | 一致 | 62 测试、两组真实生成、错数与漏单拦截、合法私稿通过 |
-| [lesson-017](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-017.zip) | `e073ec0ed3db7f9bd5ce87a19d616362131e0deb` | 通过 | 一致 | 66 测试、三种窗口边界、零生成和五轮会话通过 |
-| [lesson-018](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-018.zip) | `ddfd23750d5abe6bb50d79e19a6928a7f2eaaec2` | 通过 | 一致 | 71 测试、16 次真实推理、空目录复算、错数及第二领域对照通过 |
-| [lesson-019](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-019.zip) | `e38d7fca564fda89d83542a2692dabead1d2e9c0` | 通过 | 一致 | 75 测试、两种协议真实请求与回传、查单及空结果通过 |
-| [lesson-020](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-020.zip) | `c9f639dc98147d081dfe76d3c0977050f5ef6c57` | 通过 | 一致 | 80 测试、四条真实轨迹及私稿复核、早停和多余查询回放通过 |
-| [lesson-021](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-021.zip) | `d2d8ad02764181f493cad9094b1bde7c85157a03` | 通过 | 一致 | 85 测试、真实取消、正常生成、七种故障与四条周报轨迹通过 |
+| [lesson-000](https://github.com/eventang2015/build-ai-workspace/archive/f3a8587d61e3327f7d28503b15789f834e4bfbd9.zip) | `f3a8587d61e3327f7d28503b15789f834e4bfbd9` | 通过 | 一致 | 自测通过，9 个文件一致 |
+| [lesson-001](https://github.com/eventang2015/build-ai-workspace/archive/fe99b300556ab00f6754d0468f418883d3effe29.zip) | `fe99b300556ab00f6754d0468f418883d3effe29` | 通过 | 一致 | 8 测试、模拟正反例、换单、停机及客服迁移通过 |
+| [lesson-002](https://github.com/eventang2015/build-ai-workspace/archive/1da74cc26f4474da423eeeaa9a7e849335e959c6.zip) | `1da74cc26f4474da423eeeaa9a7e849335e959c6` | 通过 | 一致 | 11 测试、三张卡、错误说明及周报回归通过 |
+| [lesson-003](https://github.com/eventang2015/build-ai-workspace/archive/c011c532983f2d91d2135323f2c5ebbfe3834c0a.zip) | `c011c532983f2d91d2135323f2c5ebbfe3834c0a` | 通过 | 一致 | 15 测试、风险预测、去除完成日和周报回归通过 |
+| [lesson-004](https://github.com/eventang2015/build-ai-workspace/archive/f904b407272a42ad8c03ee0e939d59bb27ea5f1a.zip) | `f904b407272a42ad8c03ee0e939d59bb27ea5f1a` | 通过 | 一致 | 18 测试、两条曲线、风险与周报回归通过 |
+| [lesson-005](https://github.com/eventang2015/build-ai-workspace/archive/c7167df485c270b0ca6aed7c66b8ae490041d81c.zip) | `c7167df485c270b0ca6aed7c66b8ae490041d81c` | 通过 | 一致 | 20 测试、模型卡预算、004 推理与周报回归通过 |
+| [lesson-006](https://github.com/eventang2015/build-ai-workspace/archive/bec35ced7eeb6c0b73375b63deb56541de99cd3e.zip) | `bec35ced7eeb6c0b73375b63deb56541de99cd3e` | 通过 | 一致 | 24 测试、真实 Qwen 原题与换单、超时和停机通过（应用层离线） |
+| [lesson-007](https://github.com/eventang2015/build-ai-workspace/archive/80227140729c84f2ab28efe27315bb3b9644d777.zip) | `80227140729c84f2ab28efe27315bb3b9644d777` | 通过 | 一致 | 26 测试、六组真实分词比对及 006 推理回归通过 |
+| [lesson-008](https://github.com/eventang2015/build-ai-workspace/archive/7c17bbb5b9df04b229c4e8eea3121b8f8bfcbfd0.zip) | `7c17bbb5b9df04b229c4e8eea3121b8f8bfcbfd0` | 通过 | 一致 | 29 测试、向量反例、分词记录与周报回归通过 |
+| [lesson-009](https://github.com/eventang2015/build-ai-workspace/archive/c86e56793947bde670aeaa6c64ff25fc8111b3fb.zip) | `c86e56793947bde670aeaa6c64ff25fc8111b3fb` | 通过 | 一致 | 32 测试、权重及向量实验和周报回归通过 |
+| [lesson-010](https://github.com/eventang2015/build-ai-workspace/archive/c27a6dc5b2b8d40be1e2f631e38e2aaec7d5b02a.zip) | `c27a6dc5b2b8d40be1e2f631e38e2aaec7d5b02a` | 通过 | 一致 | 35 测试、因果掩码反例、权重与周报回归通过 |
+| [lesson-011](https://github.com/eventang2015/build-ai-workspace/archive/1e4291b25f4345b59d10ec319739d9461e929281.zip) | `1e4291b25f4345b59d10ec319739d9461e929281` | 通过 | 一致 | 38 测试、手算路径、四次真实采样与周报回归通过 |
+| [lesson-012](https://github.com/eventang2015/build-ai-workspace/archive/40489e75fb1fc26bb0331d0474efe833a5c95893.zip) | `40489e75fb1fc26bb0331d0474efe833a5c95893` | 通过 | 一致 | 45 测试、四组真实证据问题与错误归因拦截通过 |
+| [lesson-013](https://github.com/eventang2015/build-ai-workspace/archive/3183dd9738e878a5e56017e7d9ff139ebc7eb47c.zip) | `3183dd9738e878a5e56017e7d9ff139ebc7eb47c` | 通过 | 一致 | 49 测试、真实消息隔离和 012 证据回归通过 |
+| [lesson-014](https://github.com/eventang2015/build-ai-workspace/archive/a01951172412900825e98219b7fc413f744d7f6d.zip) | `a01951172412900825e98219b7fc413f744d7f6d` | 通过 | 一致 | 53 测试、双模板四次真实请求及误引反例通过 |
+| [lesson-015](https://github.com/eventang2015/build-ai-workspace/archive/8730f5860a6294414f291f0b075cd8233716e4a9.zip) | `8730f5860a6294414f291f0b075cd8233716e4a9` | 通过 | 一致 | 57 测试、五次重新生成、污染检测及记录复算通过 |
+| [lesson-016](https://github.com/eventang2015/build-ai-workspace/archive/c8aeceda332bba25294eda3d5e48d2b15f3bdd85.zip) | `c8aeceda332bba25294eda3d5e48d2b15f3bdd85` | 通过 | 一致 | 62 测试、两组真实生成、错数与漏单拦截、合法私稿通过 |
+| [lesson-017](https://github.com/eventang2015/build-ai-workspace/archive/e073ec0ed3db7f9bd5ce87a19d616362131e0deb.zip) | `e073ec0ed3db7f9bd5ce87a19d616362131e0deb` | 通过 | 一致 | 66 测试、三种窗口边界、零生成和五轮会话通过 |
+| [lesson-018](https://github.com/eventang2015/build-ai-workspace/archive/ddfd23750d5abe6bb50d79e19a6928a7f2eaaec2.zip) | `ddfd23750d5abe6bb50d79e19a6928a7f2eaaec2` | 通过 | 一致 | 71 测试、16 次真实推理、空目录复算、错数及第二领域对照通过 |
+| [lesson-019](https://github.com/eventang2015/build-ai-workspace/archive/e38d7fca564fda89d83542a2692dabead1d2e9c0.zip) | `e38d7fca564fda89d83542a2692dabead1d2e9c0` | 通过 | 一致 | 75 测试、两种协议真实请求与回传、查单及空结果通过 |
+| [lesson-020](https://github.com/eventang2015/build-ai-workspace/archive/c9f639dc98147d081dfe76d3c0977050f5ef6c57.zip) | `c9f639dc98147d081dfe76d3c0977050f5ef6c57` | 通过 | 一致 | 80 测试、四条真实轨迹及私稿复核、早停和多余查询回放通过 |
+| [lesson-021](https://github.com/eventang2015/build-ai-workspace/archive/d2d8ad02764181f493cad9094b1bde7c85157a03.zip) | `d2d8ad02764181f493cad9094b1bde7c85157a03` | 通过 | 一致 | 85 测试、真实取消、正常生成、七种故障与四条周报轨迹通过 |
 
 ## [022 让 Agent 通过 MCP 发现工具](../lessons/022/README.md) · lesson-022
 

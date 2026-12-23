@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-022-fix2`**　[本课讲义](lessons/022/README.md)。运行 `node lessons/022/pay.mjs`。只换读取函数，逐段看谁在跟谁说话。 [初版提交](https://github.com/eventang2015/build-ai-workspace/commit/7a10c31a1980672c1cc365cbd528d16cae193c15)。原课记录按当时版本阅读，最新包请从[选课页](https://github.com/eventang2015/build-ai-workspace#选课与下载)获取。
+
 **当前快照 · [022 让 Agent 通过 MCP 发现工具](lessons/022/README.md)**
 
 用真实标准输入输出连接工具子进程，从工单 HTTP 接口查询 PAY-103，再做两次断连检查。
