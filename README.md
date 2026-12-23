@@ -84,7 +84,7 @@ npm run workspace
 | 004 | [一次参数更新里发生了什么](lessons/004/README.md) | [下载 004 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-004-fix1.zip) |
 | 005 | [为周报选择合适的模型](lessons/005/README.md) | [下载 005 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-005-fix1.zip) |
 | 006 | [让同一份脚本连接本地推理服务](lessons/006/README.md) | [下载 006 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-006-fix1.zip) |
-| 007 | [一个工单编号会占多少 Token](lessons/007/README.md) | [下载 007 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-007.zip) |
+| 007 | [一个工单编号会占多少 Token](lessons/007/README.md) | [下载 007 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-007-fix1.zip) |
 | 008 | [从编号查表到向量相似度](lessons/008/README.md) | [下载 008 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-008.zip) |
 | 009 | [把分数变成权重与加权结果](lessons/009/README.md) | [下载 009 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-009.zip) |
 | 010 | [Transformer 怎样读取前文](lessons/010/README.md) | [下载 010 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-010-fix1.zip) |

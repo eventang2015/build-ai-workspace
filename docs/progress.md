@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 006 课](../lessons/006/README.md) · 从资源摘要到首次原答，分三次定位故障 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-006-fix1.zip)
+本次更新　[第 007 课](../lessons/007/README.md) · 给同一道工单题只加一条空历史消息 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-007-fix1.zip)
 
 ## 原始版本历史
 

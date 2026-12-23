@@ -132,4 +132,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 依次看 doctor、`node lessons/006/probe.ts` 和 npm start。实测后把本机窗口、推理峰值填回 005，最后再比较第二个型号。
 
-[讲义](../lessons/006/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/161fc96393f057cc8196e4f9bbd7bcd7a14e9da1)　`161fc96393f057cc8196e4f9bbd7bcd7a14e9da1`。本地独立归档通过。CPU 默认与小型号分别完成换单、超时和停机实验，默认服务健康与窗口实测，复跑早期练习本机生成，核对同文件预算。 下载待复验 lesson-006-fix1
+[讲义](../lessons/006/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/161fc96393f057cc8196e4f9bbd7bcd7a14e9da1)　`161fc96393f057cc8196e4f9bbd7bcd7a14e9da1`。本地独立归档通过。CPU 默认与小型号分别完成换单、超时和停机实验，默认服务健康与窗口实测，复跑早期练习本机生成，核对同文件预算。 GitHub ZIP 复验通过，56 个文件与本地归档逐一相同。主线提交 `1c207c161ff4c15987eb42549406b740ce2ce5be`。
+
+## [lesson-007-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-007-fix1.zip)　给同一道工单题只加一条空历史消息
+
+运行 `node lessons/007/history.ts`，对照两次模板渲染、分词长度和真实服务用量。
+
+[讲义](../lessons/007/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/6d62c28e1b591a506263f6e2009d9b8623af5cd2)　`6d62c28e1b591a506263f6e2009d9b8623af5cd2`。本地独立归档通过。本机 Qwen 对照空历史和无历史两种输入，核对模板与服务计数。另验原六组样本、超时及停机。 下载待复验 lesson-007-fix1
