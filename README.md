@@ -80,7 +80,7 @@ npm run workspace
 | 000 | [导读与起点自测](lessons/000/README.md) | [下载 000 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-000-fix1.zip) |
 | 001 | [三张工单与第一份 AI 周报](lessons/001/README.md) | [下载 001 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-001-fix1.zip) |
 | 002 | [规则、机器学习和生成模型各能做什么](lessons/002/README.md) | [下载 002 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-002-fix1.zip) |
-| 003 | [从历史工单学一个风险分类器](lessons/003/README.md) | [下载 003 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-003.zip) |
+| 003 | [从历史工单学一个风险分类器](lessons/003/README.md) | [下载 003 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-003-fix1.zip) |
 | 004 | [一次参数更新里发生了什么](lessons/004/README.md) | [下载 004 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-004.zip) |
 | 005 | [为周报选择合适的模型](lessons/005/README.md) | [下载 005 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-005.zip) |
 | 006 | [让同一份脚本连接本地推理服务](lessons/006/README.md) | [下载 006 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-006.zip) |

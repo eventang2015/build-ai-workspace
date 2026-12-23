@@ -108,4 +108,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 先跑 `node lessons/002/explain.ts` 观察固定句子和错例。按 006 准备本机服务后加 --qwen，比对生成候选与程序采用的正文。
 
-[讲义](../lessons/002/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/c2ae01748ea805661c61dabddd1a759bb79d3896)　`c2ae01748ea805661c61dabddd1a759bb79d3896`。本地独立归档通过。三张卡、截止边界和拒绝路径通过。借用本机 CPU 服务分别运行模板、故意越界的候选与实际 Qwen 生成，后两者均不改变事实判断。 下载待复验 lesson-002-fix1
+[讲义](../lessons/002/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/c2ae01748ea805661c61dabddd1a759bb79d3896)　`c2ae01748ea805661c61dabddd1a759bb79d3896`。本地独立归档通过。三张卡、截止边界和拒绝路径通过。借用本机 CPU 服务分别运行模板、故意越界的候选与实际 Qwen 生成，后两者均不改变事实判断。 GitHub ZIP 复验通过，27 个文件与本地归档逐一相同。主线提交 `24a76cae75e846764369e05d1e946fe47b52889c`。
+
+## [lesson-003-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-003-fix1.zip)　先封存再评分，改阈值另给两张单
+
+从 `node lessons/003/lock.ts first` 开始，先对四单封存预测，调参后另用两单比较。两轮分开报告。
+
+[讲义](../lessons/003/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/f439380f68fc83311b5a855b786c21eb78322992)　`f439380f68fc83311b5a855b786c21eb78322992`。本地独立归档通过。实测两轮封存、评分、重复写入拒绝和旧实验去除完成日期前后的一致性。 下载待复验 lesson-003-fix1

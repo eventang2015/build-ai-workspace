@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 002 课](../lessons/002/README.md) · 让模板和本机模型解释同一个判断 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-002-fix1.zip)
+本次更新　[第 003 课](../lessons/003/README.md) · 先封存再评分，改阈值另给两张单 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-003-fix1.zip)
 
 ## 原始版本历史
 
