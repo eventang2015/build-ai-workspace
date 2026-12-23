@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-084-fix1`**　[本课讲义](lessons/084/README.md)。用 `node lessons/084/ledger.mjs` 沿同一问答核对两次尝试、复用输入与用量。 [初版提交](https://github.com/eventang2015/build-ai-workspace/commit/040ac99ef3e09dd3a06b6ccbc8def77140c2f8e9)。原课记录按当时版本阅读，最新包请从[选课页](https://github.com/eventang2015/build-ai-workspace#选课与下载)获取。
+
 **当前快照 · [084 统一模型网关与预算受控的路由](lessons/084/README.md)**
 
 比较固定与动态路由，检查问答、周报和调查的实际模型配置。关闭提示缓存再测一次，另验证预算不足与受限任务不会越界发送。
