@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-001-fix1`**　[本课讲义](lessons/001/README.md)。先合上实现，按请求与响应契约写调用。用 `node lessons/001/practice.ts --reference` 对照自己的 `--mine`，再查缺字段、服务错误与合规错数。 原版 `lesson-001` 保留。以下原课记录按当时版本阅读。
+
 **当前快照 · [001 三张工单与第一份 AI 周报](lessons/001/README.md)**
 
 PAY 负责人想知道本批完成几项、卡在哪张单。用 TypeScript 请求候选周报，再从原始数据复核。适合会一门语言、初学 AI 的开发者。
