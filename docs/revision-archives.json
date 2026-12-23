@@ -1,0 +1,2524 @@
+[
+  {
+    "number": "000",
+    "tag": "lesson-000-fix2",
+    "commit": "6a7f82b887b71fb8df9d3b62d9b9dd15c98a2624",
+    "main": "03153991bd68aee3360d8dc8e002c329822aca63",
+    "files": 9,
+    "copies": 1,
+    "links": 14,
+    "json": 1,
+    "tests": [],
+    "archives": {
+      "local": {
+        "sha256": "25977e3c79ab90cc3c016a4f121692b9860724db2ad8e963ba21d3005d0509b3",
+        "bytes": 12746
+      },
+      "github": {
+        "sha256": "6d9d3c21b1da5273f9ecdab6df2918f2166ca7e2d3bf7b0e9051da2a2c08a811",
+        "bytes": 13750
+      }
+    },
+    "tree": "fec1b0667548aecb549d1dada1a30a2cea117706"
+  },
+  {
+    "number": "001",
+    "tag": "lesson-001-fix1",
+    "commit": "b0aa3035198d77b8ba4d7dc5cc1ec99ca74b6350",
+    "main": "346adaea6bbcaaf74561d07814c504f3074e6fa9",
+    "files": 22,
+    "copies": 2,
+    "links": 30,
+    "json": 6,
+    "tests": [
+      8,
+      8
+    ],
+    "archives": {
+      "local": {
+        "sha256": "32f5df21521543b2f231b5388b94c9c15826d6dc8cc1bf6a8cef1a7f05da6355",
+        "bytes": 26551
+      },
+      "github": {
+        "sha256": "705aa3813612cf91e2c3ef20a71d65f9dc06305964e522420c83572f4ff8a72f",
+        "bytes": 28675
+      }
+    },
+    "tree": "00621f4b0619ed7804b1cd818fe73f8cb0543c24"
+  },
+  {
+    "number": "002",
+    "tag": "lesson-002-fix1",
+    "commit": "c2ae01748ea805661c61dabddd1a759bb79d3896",
+    "main": "24a76cae75e846764369e05d1e946fe47b52889c",
+    "files": 27,
+    "copies": 3,
+    "links": 37,
+    "json": 6,
+    "tests": [
+      11,
+      11
+    ],
+    "archives": {
+      "local": {
+        "sha256": "5dda277328af425917a025533848664dcf039eb46f70571f026789d4cb3f74bc",
+        "bytes": 35111
+      },
+      "github": {
+        "sha256": "ab0f1759dbd076918c76b1f2be5fed91fa4a1df23e29b7b0133d4af37dd1bc71",
+        "bytes": 37655
+      }
+    },
+    "tree": "a6308b1e90bbc95523c714cc33ba984dc0f0b0bf"
+  },
+  {
+    "number": "003",
+    "tag": "lesson-003-fix1",
+    "commit": "f439380f68fc83311b5a855b786c21eb78322992",
+    "main": "fe207a0e524dbce20de66d0aff304f2edb25e6b4",
+    "files": 34,
+    "copies": 4,
+    "links": 45,
+    "json": 8,
+    "tests": [
+      15,
+      15
+    ],
+    "archives": {
+      "local": {
+        "sha256": "696350a86f0db42e38fbec17867defc9e54044a4f60134aa82e392d902864679",
+        "bytes": 44271
+      },
+      "github": {
+        "sha256": "0bfc3e682670c357ba49982c7d9831382aeecda3fb645b2ae0a4da54abbb2a2c",
+        "bytes": 47375
+      }
+    },
+    "tree": "701f454e19d732ff908215ef7abfed0fdd88f50a"
+  },
+  {
+    "number": "004",
+    "tag": "lesson-004-fix1",
+    "commit": "7258e672c47b71604ae76667b2089911219d3e5d",
+    "main": "13baf53c103ab840241718bf52f1e5ee4e45d4f5",
+    "files": 39,
+    "copies": 5,
+    "links": 52,
+    "json": 8,
+    "tests": [
+      18,
+      18
+    ],
+    "archives": {
+      "local": {
+        "sha256": "11d4ae3dbabded58838d15cda6b31dddbcac32e2d04544ae7b6c9dac5c9b94e7",
+        "bytes": 51033
+      },
+      "github": {
+        "sha256": "efbfa59a7ebb54c9d849592e46379a85eba0acff91e4278d3a49c31ca9e569c9",
+        "bytes": 54557
+      }
+    },
+    "tree": "a18c1bf9fde0a0f845d2850ac49fa6dd2a173ab8"
+  },
+  {
+    "number": "005",
+    "tag": "lesson-005-fix1",
+    "commit": "465aef1c4579982f8c6d892eec023636817f3ccc",
+    "main": "1b6872a4c7d48d6c36253542df9b5c9c86515ad7",
+    "files": 45,
+    "copies": 6,
+    "links": 60,
+    "json": 9,
+    "tests": [
+      20,
+      20
+    ],
+    "archives": {
+      "local": {
+        "sha256": "0fb5e4a19f22a0faee4d0099b617da223dd9ffa0b57f2b5dd9fe129ad9a84671",
+        "bytes": 58589
+      },
+      "github": {
+        "sha256": "fe122341b4e20a15b09250f9522283379665aa1ecf3f7660023b562dde9827f2",
+        "bytes": 62603
+      }
+    },
+    "tree": "626164f86a2807b3659ae5901218b57c9f8691c6"
+  },
+  {
+    "number": "006",
+    "tag": "lesson-006-fix1",
+    "commit": "161fc96393f057cc8196e4f9bbd7bcd7a14e9da1",
+    "main": "1c207c161ff4c15987eb42549406b740ce2ce5be",
+    "files": 56,
+    "copies": 7,
+    "links": 83,
+    "json": 12,
+    "tests": [
+      24,
+      24
+    ],
+    "archives": {
+      "local": {
+        "sha256": "89e7a3cdf632076c2e099f83ea5e59a1352bf76729eb971ef1fd3a0d6fc4d46b",
+        "bytes": 81523
+      },
+      "github": {
+        "sha256": "46c041e54964d889347661471344932674a528b664060a5e582a5b335d7b8529",
+        "bytes": 86447
+      }
+    },
+    "tree": "efb2b13d7443a5d594342c5363a090e94469fe43"
+  },
+  {
+    "number": "007",
+    "tag": "lesson-007-fix1",
+    "commit": "6d62c28e1b591a506263f6e2009d9b8623af5cd2",
+    "main": "edc0620f301b392e50555a212151ea95d68796ae",
+    "files": 63,
+    "copies": 8,
+    "links": 92,
+    "json": 13,
+    "tests": [
+      26,
+      26
+    ],
+    "archives": {
+      "local": {
+        "sha256": "8f27c763625ce540887186b48484e0d561824f173953431b6bf022843470a099",
+        "bytes": 92043
+      },
+      "github": {
+        "sha256": "c5b0c8003e687776a669808110c84ad3e30728999726a606396d54471576f791",
+        "bytes": 97527
+      }
+    },
+    "tree": "616b5f65eb1dc266798b4ac328f57f02ba188326"
+  },
+  {
+    "number": "008",
+    "tag": "lesson-008-fix1",
+    "commit": "6c899f47a641b980dbf37b9f3bebf2952a4cd9a8",
+    "main": "36f4d309ac619288d084a9f120349d752006a6a7",
+    "files": 68,
+    "copies": 9,
+    "links": 96,
+    "json": 13,
+    "tests": [
+      29,
+      29
+    ],
+    "archives": {
+      "local": {
+        "sha256": "825a1313f50add5354abe1edbf6464e57a6f4156619edd311beb96d3bf796cd7",
+        "bytes": 97925
+      },
+      "github": {
+        "sha256": "9f28b14234b197678b4622f9577df6535bb7ebeb0ba9ef95ae27bad26250c875",
+        "bytes": 103829
+      }
+    },
+    "tree": "bf53a369a13d6e5542d9471e175c44a3b264d874"
+  },
+  {
+    "number": "009",
+    "tag": "lesson-009-fix1",
+    "commit": "b02ab346fea9215c4b4fdaae3d83b1261b126c41",
+    "main": "e62a26b730b9f70e7dbfa0cd87e55f1ff2d13833",
+    "files": 73,
+    "copies": 10,
+    "links": 103,
+    "json": 13,
+    "tests": [
+      32,
+      32
+    ],
+    "archives": {
+      "local": {
+        "sha256": "e66c0a523434df53e2b96b85581346fa4218e4655a55711419e1a11bafd3712e",
+        "bytes": 104147
+      },
+      "github": {
+        "sha256": "6cdec11e97e118dfb71217098d2a4cab21c1627e999a79cdf1730a8b7e4fd7d9",
+        "bytes": 110471
+      }
+    },
+    "tree": "34cc868ba372c89b08baf199956fd2827b2d7525"
+  },
+  {
+    "number": "010",
+    "tag": "lesson-010-fix1",
+    "commit": "88a3f8853ec35264dd28e0bb21f4264075b5f933",
+    "main": "3c11e9d808130e726a2e405529cd0adbe33dbd99",
+    "files": 68,
+    "copies": 11,
+    "links": 103,
+    "json": 12,
+    "tests": [
+      35,
+      35
+    ],
+    "archives": {
+      "local": {
+        "sha256": "4ed4c4f88a670cb8410618ec9fe5afb767498fbaec556fdcef8cfc5553267ff3",
+        "bytes": 97731
+      },
+      "github": {
+        "sha256": "9fe147ac2520ca7c7530f7dff897cc857443065c5ce1df408cb5820ee8c55707",
+        "bytes": 103775
+      }
+    },
+    "tree": "5fb25f81b1d24729655b73dcd313e83cc82d353d"
+  },
+  {
+    "number": "011",
+    "tag": "lesson-011-fix1",
+    "commit": "25ab5e1a066acfab36d578d20260820b48d86eb1",
+    "main": "320a7358612423bc216958dac3f438afe73e1922",
+    "files": 85,
+    "copies": 12,
+    "links": 125,
+    "json": 14,
+    "tests": [
+      38,
+      38
+    ],
+    "archives": {
+      "local": {
+        "sha256": "1365eb7f088af53acf180c32e622891e7562e68badc6dcd683320ed4a09bd330",
+        "bytes": 121313
+      },
+      "github": {
+        "sha256": "d43a844130e6ee669a78349872bdc0d11aa41d002e5f36f75f42b12f149c30b8",
+        "bytes": 128617
+      }
+    },
+    "tree": "97c48935e23a3bae096b9462fdee690d3601a950"
+  },
+  {
+    "number": "012",
+    "tag": "lesson-012-fix1",
+    "commit": "924196d29b226f18c27569a2a50785a2ff4313ef",
+    "main": "ab9ca481d00bc03d6ad59e95c00e28f8ddd86bf1",
+    "files": 93,
+    "copies": 13,
+    "links": 137,
+    "json": 16,
+    "tests": [
+      45,
+      45
+    ],
+    "archives": {
+      "local": {
+        "sha256": "e6d294496cd9702eb1d2dd52944cd833344cdfa8cc4fa16f418ae756def666f1",
+        "bytes": 132776
+      },
+      "github": {
+        "sha256": "6a4a5a63097c55e48d88589f694be44b4022e9127ec90f7625d9e4bd10362176",
+        "bytes": 140710
+      }
+    },
+    "tree": "704f6c000e9b2043223770fabc0c3b08bc0faa8a"
+  },
+  {
+    "number": "013",
+    "tag": "lesson-013-fix1",
+    "commit": "8cac26220e2ce37752f2c106c1631082db43a14e",
+    "main": "3cb62d8765ab6e98dbbeef32ef14452481a596d0",
+    "files": 99,
+    "copies": 14,
+    "links": 149,
+    "json": 17,
+    "tests": [
+      49,
+      49
+    ],
+    "archives": {
+      "local": {
+        "sha256": "b42bda37ce77067c63eaf47098cb43b936fe81e874fdc16c8071dfa073b48580",
+        "bytes": 141940
+      },
+      "github": {
+        "sha256": "bc7cdfdcc99c220a9f6cf16a4fcc9cd605608ae75318c6530f03085abfbca0c3",
+        "bytes": 150364
+      }
+    },
+    "tree": "09401ecb382330e3a771ab9cdd8297418754520b"
+  },
+  {
+    "number": "014",
+    "tag": "lesson-014-fix1",
+    "commit": "e4516af7d5e88e5e13e3358472d62174293e82d9",
+    "main": "09abbb60e313d7244f75eb6b4b4a209b3ee05875",
+    "files": 107,
+    "copies": 15,
+    "links": 162,
+    "json": 19,
+    "tests": [
+      53,
+      53
+    ],
+    "archives": {
+      "local": {
+        "sha256": "515a78cb844aeda77426c00d2afd4e6116d53211fbd498bc11ad11c963550923",
+        "bytes": 152272
+      },
+      "github": {
+        "sha256": "470fb64ca29e08237acf81d7d907525b5d90a5945aa0d6c0cd05c5e50225144f",
+        "bytes": 161326
+      }
+    },
+    "tree": "6975127ea0c119a78a65173f7b9ee15f553bd0ce"
+  },
+  {
+    "number": "015",
+    "tag": "lesson-015-fix1",
+    "commit": "e4ee4499c9ee8851114a2d0900f663c32d48b7e5",
+    "main": "b8f2a927dd2e77e13d0bcd0624a5acaa4ef9a97b",
+    "files": 116,
+    "copies": 16,
+    "links": 173,
+    "json": 22,
+    "tests": [
+      57,
+      57
+    ],
+    "archives": {
+      "local": {
+        "sha256": "2ef2dae71b33878ad115079cff116edad5443c3e462443d2a3be3f9a675d5b4c",
+        "bytes": 163680
+      },
+      "github": {
+        "sha256": "22a22b2d9469a320063555ef4d7aff9ded673443775852e111233f8d43ad0265",
+        "bytes": 173434
+      }
+    },
+    "tree": "6132c354b901dc8eb5194c9e85e23596854281f4"
+  },
+  {
+    "number": "016",
+    "tag": "lesson-016-fix1",
+    "commit": "e3b0931fe4fbd0c283cea3c1d81889b6afcc76bf",
+    "main": "783158975ef3bc4251ac2c1eb5b886225d40729c",
+    "files": 125,
+    "copies": 17,
+    "links": 189,
+    "json": 24,
+    "tests": [
+      62,
+      62
+    ],
+    "archives": {
+      "local": {
+        "sha256": "a883d8af4169aa58321caa77763583675ec75933ce6fac06237646c69386289d",
+        "bytes": 175002
+      },
+      "github": {
+        "sha256": "62ed4ccc7d9022e4851cd8bc0f2c43393af61b00a4d9552d8e9edb2bc311a4fe",
+        "bytes": 185456
+      }
+    },
+    "tree": "44c549147e249cc3b1eaff5218836e671ae3458f"
+  },
+  {
+    "number": "017",
+    "tag": "lesson-017-fix1",
+    "commit": "1a1a951373ead1c61110af3729d8c37982ecb10f",
+    "main": "23511687f90053769802adecc0e8ecab84809fb2",
+    "files": 133,
+    "copies": 18,
+    "links": 205,
+    "json": 25,
+    "tests": [
+      66,
+      66
+    ],
+    "archives": {
+      "local": {
+        "sha256": "63335784e0a4d8e92739e706b4707f42b87da26e843802b158b691b4ecd6266f",
+        "bytes": 186751
+      },
+      "github": {
+        "sha256": "a45b30dcda83c64bd1a4981abe4a04859e3e0786ad2998c95e88181b813385d6",
+        "bytes": 197835
+      }
+    },
+    "tree": "52e485cfb77f29001cbdbd0594ec2bc8088360f9"
+  },
+  {
+    "number": "018",
+    "tag": "lesson-018-fix1",
+    "commit": "64f5da510cafe2b6f19b94173105a8f2df038982",
+    "main": "a674df841129915f92127d6f2d12ca3fb3b250e0",
+    "files": 131,
+    "copies": 19,
+    "links": 212,
+    "json": 30,
+    "tests": [
+      71,
+      71
+    ],
+    "archives": {
+      "local": {
+        "sha256": "890e542584afd23cb78d4c14db965a4394c726f99b43b3e4edd1cee675fd58d5",
+        "bytes": 184710
+      },
+      "github": {
+        "sha256": "1386f811c88e7d371eef823f49e4c25801d3e34bcb53f66d9adb2c74255b92b8",
+        "bytes": 195724
+      }
+    },
+    "tree": "19c64d5ca45d58634e2606746886f1f441ed8238"
+  },
+  {
+    "number": "019",
+    "tag": "lesson-019-fix2",
+    "commit": "e2ff0f2e5775ce40cb6ec672e0eb2919985e6c8c",
+    "main": "c21765b9513303966ee9821fe6bda3981be60f1d",
+    "files": 158,
+    "copies": 20,
+    "links": 247,
+    "json": 33,
+    "tests": [
+      75,
+      75
+    ],
+    "archives": {
+      "local": {
+        "sha256": "38aafd7c4bfeee3cdc7dc4b0a9a7e61c738284fc1b25a3c01e856769318de6cd",
+        "bytes": 225457
+      },
+      "github": {
+        "sha256": "b157945b509606cba775269396687edb0e5c87276b412a7b3786380486fdc13b",
+        "bytes": 238431
+      }
+    },
+    "tree": "652007c4c0be46b9688976ac7bd807dc0cd3bd4b"
+  },
+  {
+    "number": "020",
+    "tag": "lesson-020-fix2",
+    "commit": "781f9666ffd8a7066590074d23605a646fd9fe27",
+    "main": "40329e36a08e809fc7c8da908cb50846ea2519f1",
+    "files": 170,
+    "copies": 21,
+    "links": 268,
+    "json": 37,
+    "tests": [
+      80,
+      80
+    ],
+    "archives": {
+      "local": {
+        "sha256": "269ad86a253e927a8931295437f3d613b53c7b9f04ea722c7c690aad9fec4412",
+        "bytes": 242986
+      },
+      "github": {
+        "sha256": "0884f8672c0c989988edd335192b4aea7b52b66c4c20954b67f2db83e7233da3",
+        "bytes": 256870
+      }
+    },
+    "tree": "1f29ce64f63f9fa8d9f626955bc56c062ec42142"
+  },
+  {
+    "number": "021",
+    "tag": "lesson-021-fix2",
+    "commit": "55f3059192d9c08b9a474713d8e5abef272d6dcb",
+    "main": "b2cbc073fd23a26eb9235412b59ebce94e3d8bc6",
+    "files": 180,
+    "copies": 22,
+    "links": 290,
+    "json": 39,
+    "tests": [
+      85,
+      85
+    ],
+    "archives": {
+      "local": {
+        "sha256": "a5652a2fb8ca0d913360cda97967be4bc550c82ffaefc77efe1d6dff3478939d",
+        "bytes": 257929
+      },
+      "github": {
+        "sha256": "9871c85678c0b1642fac06cb6006ddc24938011a95eafd61a1904e469cbce6ca",
+        "bytes": 272583
+      }
+    },
+    "tree": "eff414df85feed507d5960f8aebfa51255b0a02e"
+  },
+  {
+    "number": "022",
+    "tag": "lesson-022-fix2",
+    "commit": "94ed281061112cef6c4f56106e996173729c9524",
+    "main": "c4b16befd6f0db116305619485265aa269214e94",
+    "files": 190,
+    "copies": 23,
+    "links": 309,
+    "json": 40,
+    "tests": [
+      89,
+      89
+    ],
+    "archives": {
+      "local": {
+        "sha256": "2ec8883ada9b7ee5a8bcf1f27d7dff894561fbc91fb82cf8171826ffc8a99b01",
+        "bytes": 274816
+      },
+      "github": {
+        "sha256": "293b2ea9d6cf842e33c1ec20fdd690b9138b2795eccffb01a08511c39bd530bc",
+        "bytes": 290240
+      }
+    },
+    "tree": "192188388c3d58e616a1108c93f458141adf32f0"
+  },
+  {
+    "number": "023",
+    "tag": "lesson-023-fix2",
+    "commit": "db0de11eef31defaab99dfa63392cc7a106cb1fb",
+    "main": "4276d5a0a761e56512429d093f4c281f64ee0de8",
+    "files": 202,
+    "copies": 24,
+    "links": 329,
+    "json": 45,
+    "tests": [
+      93,
+      93
+    ],
+    "archives": {
+      "local": {
+        "sha256": "319f247f6961303a9a08c6e2ea7a5b6eb09fa536cadeeeff91f02c78425f89e6",
+        "bytes": 290402
+      },
+      "github": {
+        "sha256": "841d7e1f50e2cb2b404957f8728b0988985d3de88332ab595d9ea63619c14ac8",
+        "bytes": 306736
+      }
+    },
+    "tree": "c74cca8d39a895f2e0dff2b84a798bee6340611f"
+  },
+  {
+    "number": "024",
+    "tag": "lesson-024-fix2",
+    "commit": "6b7f083114db8da8e9c08b338abf5cf6acd4c92b",
+    "main": "f76860500557ee0f0fa0d990e2271021bc3dff1a",
+    "files": 215,
+    "copies": 25,
+    "links": 347,
+    "json": 49,
+    "tests": [
+      94,
+      94
+    ],
+    "archives": {
+      "local": {
+        "sha256": "c959ba1771e3a8d42fb47a5fa439c3a4aa07fa000741dd6e805a4f854b5ec652",
+        "bytes": 309398
+      },
+      "github": {
+        "sha256": "832826fd445e2bc5d7e1861aa357f9d9421759a41ce9b93fb473f101f7a22ad4",
+        "bytes": 326782
+      }
+    },
+    "tree": "baa2a2ba3b1cdacc192959e57128d6609c1afc0f"
+  },
+  {
+    "number": "025",
+    "tag": "lesson-025-fix2",
+    "commit": "ff55f56df0e46a29554b3b3aa5052f9a1dbc7aa9",
+    "main": "154095b6c191bfa6cad755fe086c4aec1c6cce25",
+    "files": 224,
+    "copies": 26,
+    "links": 364,
+    "json": 50,
+    "tests": [
+      96,
+      96
+    ],
+    "archives": {
+      "local": {
+        "sha256": "c1e5c401f7a842d60765655b97cbca9a4a1a41fbf9c0f77516ac8aaa9c31906b",
+        "bytes": 322026
+      },
+      "github": {
+        "sha256": "5cc19cc4efc1b6762e7bd85686812f35a0ce558d0949f31bda14372ad7d2620b",
+        "bytes": 340110
+      }
+    },
+    "tree": "11ebac938b36bbe1b52f177c4bae3d1b63e901b8"
+  },
+  {
+    "number": "026",
+    "tag": "lesson-026-fix2",
+    "commit": "2d872ebd45088246f9aa79d2102009c5eeb5f99c",
+    "main": "1013b62c232241d2ca5b4715fdd03facff1cce4f",
+    "files": 240,
+    "copies": 27,
+    "links": 396,
+    "json": 52,
+    "tests": [
+      98,
+      98
+    ],
+    "archives": {
+      "local": {
+        "sha256": "718d9f6f9e2e108c36db2c05151ca896110109bbe83bfac66e5d5741f30aeb9f",
+        "bytes": 466950
+      },
+      "github": {
+        "sha256": "e816d456eba76450ba523fc2cbed57fb26104024b98c1eea46de85026b945ee4",
+        "bytes": 486364
+      }
+    },
+    "tree": "8efdc61d62201b5bf8c45ece2f6f95add5b4cd8e"
+  },
+  {
+    "number": "027",
+    "tag": "lesson-027-fix2",
+    "commit": "d6918fbdab213f82417a0fc0b2741fdaa8459e70",
+    "main": "c4bd449996346ac95afd053a4910c844e0387931",
+    "files": 248,
+    "copies": 28,
+    "links": 414,
+    "json": 54,
+    "tests": [
+      102,
+      102
+    ],
+    "archives": {
+      "local": {
+        "sha256": "8e0d1162f63f4e2aecd5ed0dadd05be7bd757d8c89c4f163b0bdcd197d2e4652",
+        "bytes": 478952
+      },
+      "github": {
+        "sha256": "82129e682044e6f9f28e7b61515e1aa59464ca717d8f72492f3bd165f3f0a686",
+        "bytes": 498996
+      }
+    },
+    "tree": "e2ce1514f913b5a507ae8c511f03f4387b02e22d"
+  },
+  {
+    "number": "028",
+    "tag": "lesson-028-fix1",
+    "commit": "84ef46d1516b2fc3621c876335d51c173b9ceaea",
+    "main": "4d9134349b56d7e54a8a699667c70c8e0414ecec",
+    "files": 256,
+    "copies": 29,
+    "links": 411,
+    "json": 56,
+    "tests": [
+      104,
+      104
+    ],
+    "archives": {
+      "local": {
+        "sha256": "72bb364a06c9d33666576f96a36783493f41e0235b0ef4393ef8e22194564e18",
+        "bytes": 657089
+      },
+      "github": {
+        "sha256": "cae174e32247eba078e9d0e10c8f50a64b6500803d62816dcdb2054fa28d0aa7",
+        "bytes": 677833
+      }
+    },
+    "tree": "6dfd0fa9afbcc1653462c4a85fb02d8950056e7d"
+  },
+  {
+    "number": "029",
+    "tag": "lesson-029-fix1",
+    "commit": "2087d9d355ee310727023da0822e43473b26b847",
+    "main": "7f7540c1bc15a5560098c030de8a24cc98bcc468",
+    "files": 263,
+    "copies": 30,
+    "links": 425,
+    "json": 56,
+    "tests": [
+      106,
+      106
+    ],
+    "archives": {
+      "local": {
+        "sha256": "8dc4e64129fb6463e5e986e8d7ffd203e6dd5f73453f1f8c1cb4823d161a7fa1",
+        "bytes": 666999
+      },
+      "github": {
+        "sha256": "2b382844aa3b6254c7f776eee2f73891cbe2221b5ce93154653bb2170441e303",
+        "bytes": 688303
+      }
+    },
+    "tree": "ac4166f0d6039ee5ca52f67d0aba2eff9aa626db"
+  },
+  {
+    "number": "030",
+    "tag": "lesson-030-fix1",
+    "commit": "2a54e2c34f42d002057304013499920eee7dce31",
+    "main": "4f72321460aa18e1b5f8ac8552aace3f185fd495",
+    "files": 273,
+    "copies": 31,
+    "links": 444,
+    "json": 57,
+    "tests": [
+      109,
+      109
+    ],
+    "archives": {
+      "local": {
+        "sha256": "e0126921fe1de975841e5a3c9e588130064b8aab706f6c0e6a4f588756386a05",
+        "bytes": 680971
+      },
+      "github": {
+        "sha256": "9c1bc8cb517eb52b4792b6b54c3acd5518bd4a43e41fad9c1bfdf338ab4f82c0",
+        "bytes": 703045
+      }
+    },
+    "tree": "8acbf4e1204e9fd9373b790b34262b74d247bb29"
+  },
+  {
+    "number": "031",
+    "tag": "lesson-031-fix1",
+    "commit": "adb3d5f4572a08ad39ab9d9da7a269614a88ade4",
+    "main": "583f08e7756e31d2047223b6d7d6c8ee70bd3e43",
+    "files": 263,
+    "copies": 32,
+    "links": 422,
+    "json": 60,
+    "tests": [
+      112,
+      112
+    ],
+    "archives": {
+      "local": {
+        "sha256": "d78179fee08c0722551c000a44ef62446050290bd5104f339677bb42ccf0644d",
+        "bytes": 671891
+      },
+      "github": {
+        "sha256": "d79d3dfdb828ca30bc4d7d7d35cc04ad85e3907de378d97e56ed63f881bc7434",
+        "bytes": 693405
+      }
+    },
+    "tree": "e21aaa5770eee77442937431579bf4bb7032ebab"
+  },
+  {
+    "number": "032",
+    "tag": "lesson-032-fix1",
+    "commit": "431b87e089314d2118dd3af4673cc7605a33ed0d",
+    "main": "46cf251a41d7eaf0e924fb3c20b2b13dbfb36127",
+    "files": 299,
+    "copies": 33,
+    "links": 480,
+    "json": 62,
+    "tests": [
+      115,
+      115
+    ],
+    "archives": {
+      "local": {
+        "sha256": "ce7a5368f130e671aba39bf5a2b59f5489cba3173acc1325b70117c72c3dcaff",
+        "bytes": 725430
+      },
+      "github": {
+        "sha256": "9b275349a1e926ad79fa85e0f7d9f3d72d39beb5d2996cccf577996effda07c7",
+        "bytes": 749534
+      }
+    },
+    "tree": "bc9c1aa22679e6ff749ea229b9ad25129084050e"
+  },
+  {
+    "number": "033",
+    "tag": "lesson-033-fix1",
+    "commit": "d36333797f04b26dad5cc70bbf36f509e32abca5",
+    "main": "4c7f51546e06109afbbbc231fb0808ffdb600349",
+    "files": 314,
+    "copies": 34,
+    "links": 502,
+    "json": 65,
+    "tests": [
+      118,
+      118
+    ],
+    "archives": {
+      "local": {
+        "sha256": "04f51dcf58adbd5a1d574d65ae3da10d96bb276dc7d6209ff04478d22453d302",
+        "bytes": 742993
+      },
+      "github": {
+        "sha256": "bd3ebd0b736b226997d178a64f153b12ea56c958e2dcedb24757860716dba967",
+        "bytes": 768217
+      }
+    },
+    "tree": "c9d37817905470a5c1669f0cfc463b10aa1a8bf7"
+  },
+  {
+    "number": "034",
+    "tag": "lesson-034-fix1",
+    "commit": "82e36ed61f2c4c8e7d88771fce96a5f026060a89",
+    "main": "b6d549bce349ff9fcfbf911038b953e87306f5c0",
+    "files": 322,
+    "copies": 35,
+    "links": 520,
+    "json": 67,
+    "tests": [
+      122,
+      122
+    ],
+    "archives": {
+      "local": {
+        "sha256": "bff2203b8d679a83b19c65cdb1216717fc408959c5876c62f20a41a47b9dcd53",
+        "bytes": 760504
+      },
+      "github": {
+        "sha256": "26251f3ed42629860e1ee8680562dd612429d205f8b70a7f49654f2fe17316fe",
+        "bytes": 786358
+      }
+    },
+    "tree": "41d00c762a4224a6c6aed5c28f6595ba9fce8de6"
+  },
+  {
+    "number": "035",
+    "tag": "lesson-035-fix1",
+    "commit": "38d389c48d8d4743991567939c2fc2d22ea137fe",
+    "main": "bbc6cf038b09a3f052e59211bcf59f1fa1f2bb90",
+    "files": 334,
+    "copies": 36,
+    "links": 548,
+    "json": 69,
+    "tests": [
+      127,
+      127
+    ],
+    "archives": {
+      "local": {
+        "sha256": "ce05caf467d9bbe1460b1783e9fe49456369ece53bb881d195a55c904c5af6de",
+        "bytes": 782856
+      },
+      "github": {
+        "sha256": "49fdc296ecd6dab413b1f16df1fd0aa8c0613a9bd5dc7383de33623a6d90345a",
+        "bytes": 809620
+      }
+    },
+    "tree": "fa18b00af1e6203045424248c681b7a03dd26049"
+  },
+  {
+    "number": "036",
+    "tag": "lesson-036-fix1",
+    "commit": "abd44a530c400e1eac0b47980b9fcc2bf526b517",
+    "main": "b22e1873fd125663142f2f4213d1ae4f42a2e32d",
+    "files": 343,
+    "copies": 37,
+    "links": 565,
+    "json": 70,
+    "tests": [
+      130,
+      130
+    ],
+    "archives": {
+      "local": {
+        "sha256": "68947a634a2916e3dd268ab2e6c36f19254a9f1c1cd98dc726d07c59ab3763b9",
+        "bytes": 795471
+      },
+      "github": {
+        "sha256": "196da7bd0a3a803d5be43c6f259cb9445b9cb24bc8d3a67d0ea67c60f43871fb",
+        "bytes": 822935
+      }
+    },
+    "tree": "df30bf6689114eefd1ba78c09ea1132329e87629"
+  },
+  {
+    "number": "037",
+    "tag": "lesson-037-fix1",
+    "commit": "6c94c7d69e7475492fd81f26c27bf7310f76c35b",
+    "main": "40aeb9e3288815c298bd8eae9e591603ff4fdda5",
+    "files": 352,
+    "copies": 38,
+    "links": 582,
+    "json": 72,
+    "tests": [
+      135,
+      135
+    ],
+    "archives": {
+      "local": {
+        "sha256": "8c79314648e8361cb322975c2eb35b20a16991d0a9dbaac8a0685a1719501843",
+        "bytes": 812423
+      },
+      "github": {
+        "sha256": "543904e0ab670542399f61be75aa291da48821f67d4f063bdca6bdd14b747822",
+        "bytes": 840587
+      }
+    },
+    "tree": "5ca987aeb0029357afc9ae823cc2987a5e7442b8"
+  },
+  {
+    "number": "038",
+    "tag": "lesson-038-fix1",
+    "commit": "02964b5ea76becf512010294008372e6763f49a1",
+    "main": "8e4dfae37a8f4bdd3e1fed53c071f7e89faf8173",
+    "files": 361,
+    "copies": 39,
+    "links": 599,
+    "json": 74,
+    "tests": [
+      140,
+      140
+    ],
+    "archives": {
+      "local": {
+        "sha256": "a758965e55a55eeb9edd39a7849009974e4afcbc2838d08caeeae76429830267",
+        "bytes": 830682
+      },
+      "github": {
+        "sha256": "9f88f4e9a251acb66ed068acd934169656911141e797cfb8071002050f65a167",
+        "bytes": 859546
+      }
+    },
+    "tree": "5cda20ff190548c11263d45eec87691094dc5750"
+  },
+  {
+    "number": "039",
+    "tag": "lesson-039-fix1",
+    "commit": "bfa130ed97bc5421abe9d52ec16aae101e6d3719",
+    "main": "0af102e4a660ad58f8e8657dc13dbb01c60255c0",
+    "files": 370,
+    "copies": 40,
+    "links": 613,
+    "json": 76,
+    "tests": [
+      145,
+      145
+    ],
+    "archives": {
+      "local": {
+        "sha256": "06a4509da4988d2de8f148a16b231b0c891043b50deb223089b8e245e98c8315",
+        "bytes": 846824
+      },
+      "github": {
+        "sha256": "b0f41322e867547534517518b5c9bcfc41f7b101af1f8a1c97dc84dd01548f4d",
+        "bytes": 876388
+      }
+    },
+    "tree": "20e750397027191f272fc316a286255c8f9323af"
+  },
+  {
+    "number": "040",
+    "tag": "lesson-040-fix1",
+    "commit": "3ac2029044a300f22ecc6950a9ad19b1a46d9667",
+    "main": "d1c59bb7192f94c44e6c4e0fa2a9e6544941a50d",
+    "files": 381,
+    "copies": 41,
+    "links": 631,
+    "json": 79,
+    "tests": [
+      149,
+      149
+    ],
+    "archives": {
+      "local": {
+        "sha256": "03e487c2c4012eb0dd52b16dcaa1336466f76ead5dfbd3aed49d3118cb05a175",
+        "bytes": 865583
+      },
+      "github": {
+        "sha256": "0d8390255902e878820a55b4d537932c6863c63d74774bb479298c98f0c292ea",
+        "bytes": 895987
+      }
+    },
+    "tree": "e098f4fe33e226c6da98607595a3bf317f82d39c"
+  },
+  {
+    "number": "041",
+    "tag": "lesson-041-fix1",
+    "commit": "e28547119947812ebb3d17400b8e3a410c978c39",
+    "main": "b049d4421dfcb925a252b7c5565a14691e350963",
+    "files": 388,
+    "copies": 42,
+    "links": 644,
+    "json": 80,
+    "tests": [
+      153,
+      153
+    ],
+    "archives": {
+      "local": {
+        "sha256": "fc1a2f222f94dfda5efe82bb0a40b50151da7ce1fb86dcc119449252c3701b6e",
+        "bytes": 880706
+      },
+      "github": {
+        "sha256": "48f3ce1a1ea1ac149aa4a93f87bade4cd60d150520cc6990ebdaf41d93cefd62",
+        "bytes": 911670
+      }
+    },
+    "tree": "5a72fb659194edbe24d6ed80193dd9c16cdb398e"
+  },
+  {
+    "number": "042",
+    "tag": "lesson-042-fix1",
+    "commit": "06d67ec78bbe4c6fbf70e726f238739d3ef43f0f",
+    "main": "905496c9f049a1836ebb4fcd7eb1121bdf508acc",
+    "files": 356,
+    "copies": 43,
+    "links": 579,
+    "json": 80,
+    "tests": [
+      157,
+      157
+    ],
+    "archives": {
+      "local": {
+        "sha256": "b5664157ab5dff716964b1fcb04553c675d3d14cf101d09a7373a56df841db76",
+        "bytes": 832489
+      },
+      "github": {
+        "sha256": "734df789471d47ada04490583a4b767f30c3868e1fb63049421ef47d86532df6",
+        "bytes": 861283
+      }
+    },
+    "tree": "755eb87adb8c4693e7c1b19dd7f3a679c0318d8b"
+  },
+  {
+    "number": "043",
+    "tag": "lesson-043-fix1",
+    "commit": "a4903a46dfda181ef579836cbb9e17cb60d4906f",
+    "main": "48337996044b2c202ca10971154f6011baaf8b70",
+    "files": 403,
+    "copies": 44,
+    "links": 672,
+    "json": 82,
+    "tests": [
+      162,
+      162
+    ],
+    "archives": {
+      "local": {
+        "sha256": "a05e8ba9b976b8cbfcdc4b93b659f9b1612b72c5716fabb5eb71e23df80fcc6a",
+        "bytes": 905664
+      },
+      "github": {
+        "sha256": "1175af99238e0aa9bd761c09634250bd538605dcdd9c5428688ec31e33243cc9",
+        "bytes": 937818
+      }
+    },
+    "tree": "c3891333403955bde03f5b40c78c6e06907026a0"
+  },
+  {
+    "number": "044",
+    "tag": "lesson-044-fix1",
+    "commit": "face2276e31e9623bb199939e274f8ef363a1df2",
+    "main": "6e62a586e994f0b7306d2f44dba41c42ff89dc0f",
+    "files": 411,
+    "copies": 45,
+    "links": 692,
+    "json": 83,
+    "tests": [
+      166,
+      166
+    ],
+    "archives": {
+      "local": {
+        "sha256": "e0e5d7c0a69476993b061b4da880e7d1ffe9f624b87f1e34837186bc1b684195",
+        "bytes": 920008
+      },
+      "github": {
+        "sha256": "5c0954d1d802693502997548fccc6c51c5d16ca2b2cd0d0c90556a859ab970df",
+        "bytes": 952792
+      }
+    },
+    "tree": "1de7c7498bda8049ff87390d5ec4c5ecf074619c"
+  },
+  {
+    "number": "045",
+    "tag": "lesson-045-fix1",
+    "commit": "569176f8192e666a3ac5a696e759f5dc70521da0",
+    "main": "959a777b22f86012c3ba72f8a8e35d9d703193a3",
+    "files": 418,
+    "copies": 46,
+    "links": 709,
+    "json": 83,
+    "tests": [
+      170,
+      170
+    ],
+    "archives": {
+      "local": {
+        "sha256": "a9172ccedc9075077661ddf9dcc95e039c3f824895ba4756af4b1fcb482e361c",
+        "bytes": 934692
+      },
+      "github": {
+        "sha256": "d5adef92fa1ba88ecb6d2d9695e7ac2cb01610a6b9440b90a045daaa0541e9ac",
+        "bytes": 968036
+      }
+    },
+    "tree": "bf974408da3e4361eaf3ba18c39c43db2257faad"
+  },
+  {
+    "number": "046",
+    "tag": "lesson-046-fix1",
+    "commit": "59c2a4396fb086d31f7fb501c385fd0ceab29418",
+    "main": "a49ccf079a92aefbd4cb278727175b06531ccb57",
+    "files": 429,
+    "copies": 47,
+    "links": 729,
+    "json": 85,
+    "tests": [
+      173,
+      173
+    ],
+    "archives": {
+      "local": {
+        "sha256": "5f5a1504438d333b544c95584c7c5d415be2c8974816214d6e02157baf2c6756",
+        "bytes": 961913
+      },
+      "github": {
+        "sha256": "e2e892b094db54828c073d418b5cd57f6dd085c6ae0ea198a417af2ce0a1537e",
+        "bytes": 996167
+      }
+    },
+    "tree": "0315851602c535ad69c22df0e00fc6bec7862778"
+  },
+  {
+    "number": "047",
+    "tag": "lesson-047-fix1",
+    "commit": "3d85cb24bc29d624ceaee4150c447c312b764197",
+    "main": "50ee79b1f9dee162a89e776586b62dca3da9ff91",
+    "files": 437,
+    "copies": 48,
+    "links": 741,
+    "json": 85,
+    "tests": [
+      177,
+      177
+    ],
+    "archives": {
+      "local": {
+        "sha256": "5bb1c956f416511fa88773b5c62f441862dd75f6bbe436205be0bb3c007ec524",
+        "bytes": 977580
+      },
+      "github": {
+        "sha256": "b86b34f5778bf108f61290365242773af7727a729e65fe305b43ce9d9cb503b7",
+        "bytes": 1012464
+      }
+    },
+    "tree": "5afd18b08884a6508f71742cc5a49eebf665efd8"
+  },
+  {
+    "number": "048",
+    "tag": "lesson-048-fix1",
+    "commit": "8ac4edcc51aa43f6e2c03cf03b22fc53b408b1bd",
+    "main": "6b78166ef53d11dc7d0bd9f3f62d31b39064bb7b",
+    "files": 408,
+    "copies": 49,
+    "links": 683,
+    "json": 84,
+    "tests": [
+      181,
+      181
+    ],
+    "archives": {
+      "local": {
+        "sha256": "18937fedf4e23a1d225c70244083d6f1da9874be808c9adf25767ff03bd45b6d",
+        "bytes": 1116101
+      },
+      "github": {
+        "sha256": "6c0ec34781536663eafddd8e800c01a207a5f30a434dea96dc077d149f9ba2c7",
+        "bytes": 1149095
+      }
+    },
+    "tree": "7198b69766acd605d2af509061f7cee15ebd9f06"
+  },
+  {
+    "number": "049",
+    "tag": "lesson-049-fix1",
+    "commit": "928b431d79a969729bece7294bfb7d5caac9f9d3",
+    "main": "7892f05251cd585310a6b1c664fb7d9d896a90ba",
+    "files": 461,
+    "copies": 50,
+    "links": 794,
+    "json": 85,
+    "tests": [
+      183,
+      183
+    ],
+    "archives": {
+      "local": {
+        "sha256": "eea66cc12fab5823a8c4aca2dffaec9c9e8f46976f21386576573d0efc098ad4",
+        "bytes": 1295604
+      },
+      "github": {
+        "sha256": "3afcb87133808a3f8f327d70aa64774128432c69e39a072c08e52f6eb7207e26",
+        "bytes": 1332378
+      }
+    },
+    "tree": "18760c5e7b88ae8ebe63adf0b416a41c8a33662d"
+  },
+  {
+    "number": "050",
+    "tag": "lesson-050-fix1",
+    "commit": "3285e5beae8b1540e37a63dcc36f294cb6e17040",
+    "main": "7749a88e470fa6c316d78cdc17e4627f6cdd9943",
+    "files": 472,
+    "copies": 51,
+    "links": 820,
+    "json": 85,
+    "tests": [
+      186,
+      186
+    ],
+    "archives": {
+      "local": {
+        "sha256": "b548b809a3182b14f5f1cb706ab5066ed1405b673c17c83fc63dfc9cc2466d51",
+        "bytes": 1438250
+      },
+      "github": {
+        "sha256": "a6f784bf9cc7e33f6a10ddd767e81666cc4515dba1a3d8d6936a7805234f6c72",
+        "bytes": 1475864
+      }
+    },
+    "tree": "0b355dadba511f28fc642fafb0b280df33a53010"
+  },
+  {
+    "number": "051",
+    "tag": "lesson-051-fix1",
+    "commit": "4adf82fd8c1f9ecfc33be7507b61951263580808",
+    "main": "b38ff18bbdb2feda6d55b6a78f0c115ee49a2657",
+    "files": 483,
+    "copies": 52,
+    "links": 841,
+    "json": 85,
+    "tests": [
+      190,
+      190
+    ],
+    "archives": {
+      "local": {
+        "sha256": "a14beb5cebea22d2c341910943549899e160276eefc88358e2e6328e69ba598c",
+        "bytes": 1530034
+      },
+      "github": {
+        "sha256": "e9a7bcf2e7a66c0fa562c3a28ee8c28eb2dc8501ef929b3cb0b06c8919024564",
+        "bytes": 1568488
+      }
+    },
+    "tree": "51375528b158ba318c160be4081ac804607963e9"
+  },
+  {
+    "number": "052",
+    "tag": "lesson-052-fix1",
+    "commit": "dabdb6587ad547c1fe50b0bba7a67f39e6c69947",
+    "main": "e5bbf53d586af0785210133e547c40cbdfc7b1a1",
+    "files": 450,
+    "copies": 53,
+    "links": 770,
+    "json": 85,
+    "tests": [
+      193,
+      193
+    ],
+    "archives": {
+      "local": {
+        "sha256": "e8a734643387982f8724d9f9a41b5f2e908847d606f8912e5bf9420ba0f81809",
+        "bytes": 1479486
+      },
+      "github": {
+        "sha256": "1f577f1819fa3389cc55a26d6531f35cdbe570bb935055faa3b9741aa0dc2628",
+        "bytes": 1515700
+      }
+    },
+    "tree": "1cc6f80fb5270b00212fae9ff38fdc17a2758097"
+  },
+  {
+    "number": "053",
+    "tag": "lesson-053-fix1",
+    "commit": "1bb60bb0ac146403608ea540a01c6424746aeee2",
+    "main": "969ea485dc2985d887e9a265f5c9e55b90ace3a2",
+    "files": 503,
+    "copies": 54,
+    "links": 879,
+    "json": 86,
+    "tests": [
+      195,
+      195
+    ],
+    "archives": {
+      "local": {
+        "sha256": "9f40775cf316a593af16b282d809e70e4961d137d76d68b8b01dc7ddada274f1",
+        "bytes": 1592433
+      },
+      "github": {
+        "sha256": "d54e6023e2cf4bbc8fd6e5ea094d022c688c52bc95f554efa7feca8e5606a5a0",
+        "bytes": 1632427
+      }
+    },
+    "tree": "c14548b94c9bcd3e93d9297a22000de687b40d70"
+  },
+  {
+    "number": "054",
+    "tag": "lesson-054-fix1",
+    "commit": "014351388a3ee77dd80d1c93bf9b00dd7704ce6a",
+    "main": "b925fe36f6f47afdf17d35c683d89572895789a9",
+    "files": 511,
+    "copies": 55,
+    "links": 896,
+    "json": 87,
+    "tests": [
+      198,
+      198
+    ],
+    "archives": {
+      "local": {
+        "sha256": "f2485e3f7224c63a249d6cdefc690d1b3206408e6d234fdc7f0a4f60cbcd17e7",
+        "bytes": 1607054
+      },
+      "github": {
+        "sha256": "e8feee9b97637fd098be51202287da62e55f8419635e41dc4bab07a9922a705b",
+        "bytes": 1647678
+      }
+    },
+    "tree": "ee1ede100454734e302c9cce7f2a8e31c5d7b6ab"
+  },
+  {
+    "number": "055",
+    "tag": "lesson-055-fix1",
+    "commit": "fff39db6afeeec718e558b8842ea39b05007b224",
+    "main": "d5b8ca2c3ecaf67e8569613c9f02d4318403df50",
+    "files": 519,
+    "copies": 56,
+    "links": 911,
+    "json": 87,
+    "tests": [
+      200,
+      200
+    ],
+    "archives": {
+      "local": {
+        "sha256": "f32eb7215a10a3e5174087eb79023f556613cbb4f997c7998d4f4a794b296631",
+        "bytes": 1653524
+      },
+      "github": {
+        "sha256": "436da0fe3efcf56dba6fdf00ab03bda2d40daa0efdc6d569d7941415014d8add",
+        "bytes": 1694778
+      }
+    },
+    "tree": "5ef0df71a9e8a55e138594c5d894fd6f7dd24c37"
+  },
+  {
+    "number": "056",
+    "tag": "lesson-056-fix1",
+    "commit": "dd6360f877d746d9bc62454b2f35049572124cda",
+    "main": "2205c81d0620e9b90716282649ae41a8c1bfd592",
+    "files": 527,
+    "copies": 57,
+    "links": 929,
+    "json": 88,
+    "tests": [
+      204,
+      204
+    ],
+    "archives": {
+      "local": {
+        "sha256": "a64f58e8e19dbc3bbd15924208a80e5ce537584af44a4a01c57b24a7c3af8f56",
+        "bytes": 1675174
+      },
+      "github": {
+        "sha256": "94bc576ebb3c94eb9e566315f922d136d359c97c102cfc0d7ff93193d91a60b1",
+        "bytes": 1717058
+      }
+    },
+    "tree": "d18104c5d3115d51220aa462137c0fcb85f2ecc1"
+  },
+  {
+    "number": "057",
+    "tag": "lesson-057-fix1",
+    "commit": "d23521c1a38a417db0fe72b93bea3621dd23f55d",
+    "main": "f23913a161e099416ec858947682b6ed7727d90d",
+    "files": 534,
+    "copies": 58,
+    "links": 947,
+    "json": 89,
+    "tests": [
+      207,
+      207
+    ],
+    "archives": {
+      "local": {
+        "sha256": "83718b72b85de682702461e6c358158e832ee9ffd34930fde26859c77ac48b5e",
+        "bytes": 1689601
+      },
+      "github": {
+        "sha256": "d0574de49bc645c498e1fdfce8c9c982f673342406bdfa7fe76184c2b8cdac61",
+        "bytes": 1732045
+      }
+    },
+    "tree": "787363f2201fd5872c60c02bd40ba338f6794257"
+  },
+  {
+    "number": "058",
+    "tag": "lesson-058-fix1",
+    "commit": "7bfb7d74531a1dbb94f0553107d6aec8db60de73",
+    "main": "9e366121a28ea7b322b2997dea6f0b06a57afac5",
+    "files": 543,
+    "copies": 59,
+    "links": 963,
+    "json": 90,
+    "tests": [
+      210,
+      210
+    ],
+    "archives": {
+      "local": {
+        "sha256": "dffc9857d086ed94528a0f8bd24f312f8a4bb74e50aa48666a95fc5bfc0b4ac8",
+        "bytes": 1706770
+      },
+      "github": {
+        "sha256": "9f36e27703ed4284a64af527f206c353a91bdd7122edc73ba292fc0a2074fae2",
+        "bytes": 1749914
+      }
+    },
+    "tree": "fb8bd95fc515e2fb7083d4f4fd18b9b9667da8a2"
+  },
+  {
+    "number": "059",
+    "tag": "lesson-059-fix1",
+    "commit": "a6ee66e866a947ec5c9d96644c18d6d57d83b906",
+    "main": "da4b743fbde90f49d99b2e436e56f725dde9461d",
+    "files": 502,
+    "copies": 60,
+    "links": 869,
+    "json": 93,
+    "tests": [
+      210,
+      210
+    ],
+    "archives": {
+      "local": {
+        "sha256": "0bacd8633bbed218623d6e91901d5861132b14d54bb67bfe59883be3aa264986",
+        "bytes": 1639874
+      },
+      "github": {
+        "sha256": "0d9495aeee887228282722e5820fb380400046024fb783825c357a163d132398",
+        "bytes": 1680288
+      }
+    },
+    "tree": "2d2ff63c015223d5e3c1e44777ce72fde2032a57"
+  },
+  {
+    "number": "060",
+    "tag": "lesson-060-fix1",
+    "commit": "df2fec6eb1c338c5608ad2d1ccfbc1856c183027",
+    "main": "a61738e5bf877b116b4a8abc088c175d866cbfc8",
+    "files": 563,
+    "copies": 61,
+    "links": 995,
+    "json": 95,
+    "tests": [
+      210,
+      210
+    ],
+    "archives": {
+      "local": {
+        "sha256": "f45c836a0225b32b1f05809864b3fae9ee07b80621af102654b51d440bd3e471",
+        "bytes": 1742063
+      },
+      "github": {
+        "sha256": "b87afe24aa0654811c2f341727b92375fcc7a48af499fed6a9fda09ab8776429",
+        "bytes": 1786817
+      }
+    },
+    "tree": "0b4a885defc65b7105173cc54a00d09c8991cd9e"
+  },
+  {
+    "number": "061",
+    "tag": "lesson-061-fix1",
+    "commit": "c3f555369e471ba4ee8c770b4c2de0b41eb460f4",
+    "main": "66b351e23e11d83a1c6212c18b8d0320faf84845",
+    "files": 572,
+    "copies": 62,
+    "links": 1013,
+    "json": 95,
+    "tests": [
+      212,
+      212
+    ],
+    "archives": {
+      "local": {
+        "sha256": "b533c163e7d7e58769a3f5d3fbbea1b564a7da3086efa050fc5721310ff3aced",
+        "bytes": 1769316
+      },
+      "github": {
+        "sha256": "9d11609e8a424755af7c860f822c37285901117776206847cfe8e72d58a8e411",
+        "bytes": 1814770
+      }
+    },
+    "tree": "4549df797cd57b9204e833be59b88016623300a5"
+  },
+  {
+    "number": "062",
+    "tag": "lesson-062-fix1",
+    "commit": "8528599e5fc1297cc700886887f615dc640abd38",
+    "main": "c3483eeb84fae7a4bc07df873b022438e96ad1b2",
+    "files": 583,
+    "copies": 63,
+    "links": 1032,
+    "json": 96,
+    "tests": [
+      215,
+      215
+    ],
+    "archives": {
+      "local": {
+        "sha256": "0995daf5d8681d53b80f119aa3c653f2f1f95de9ae71fe8b6e7c402f33790cec",
+        "bytes": 1824048
+      },
+      "github": {
+        "sha256": "f67340e12c0ccca872dd6fc7460d18183b597ad105494e1f8a06a854abec1058",
+        "bytes": 1870342
+      }
+    },
+    "tree": "009b67067fa828ff82b74f66270bb2aea9e6b9a5"
+  },
+  {
+    "number": "063",
+    "tag": "lesson-063-fix1",
+    "commit": "035ad8cc58255d4af6568aba5017b641b64f288e",
+    "main": "f1de1fa61b2a174d068c12525ea2ced12a9fe712",
+    "files": 595,
+    "copies": 64,
+    "links": 1051,
+    "json": 98,
+    "tests": [
+      218,
+      218
+    ],
+    "archives": {
+      "local": {
+        "sha256": "1dc74a1608fd29f10ae3a9038dadc503f04d071f4ca2da5d1059ab41420e95a3",
+        "bytes": 1845392
+      },
+      "github": {
+        "sha256": "b88687e68173480aff2d1026f2dfc10ce231ee1ecae38b09d45ed6d37774041c",
+        "bytes": 1892596
+      }
+    },
+    "tree": "32942a1e9fa27b70898249858dcb1d224c6131db"
+  },
+  {
+    "number": "064",
+    "tag": "lesson-064-fix1",
+    "commit": "83cc39b6920a51200038bc1ab62d88c389c0b131",
+    "main": "a979b200e3dc43425f00ea9c6685a02ffd3dea98",
+    "files": 610,
+    "copies": 65,
+    "links": 1079,
+    "json": 99,
+    "tests": [
+      222,
+      222
+    ],
+    "archives": {
+      "local": {
+        "sha256": "38d61c4a70c31a43f5129f210ba8358d837df0365eecf86c0e836e6ed84e3b15",
+        "bytes": 1884133
+      },
+      "github": {
+        "sha256": "8fb826d9742a5a1be9f64e4201a151e18cd06d5417cf8c0fdbc0fc3e21e3b5f4",
+        "bytes": 1932457
+      }
+    },
+    "tree": "6e20f5ba6c8671e502b8ac567a57d4d6363ae650"
+  },
+  {
+    "number": "065",
+    "tag": "lesson-065-fix1",
+    "commit": "8587672739a477ccdb0fd0bc645cb9e65bfd4739",
+    "main": "05064a05014b4fe131530b6a8a664200f27abd7d",
+    "files": 618,
+    "copies": 66,
+    "links": 1097,
+    "json": 100,
+    "tests": [
+      222,
+      222
+    ],
+    "archives": {
+      "local": {
+        "sha256": "9d7c86dbfa76084c4164995d5bf10852e94afad087a2419c913cdf26366d0a31",
+        "bytes": 1917404
+      },
+      "github": {
+        "sha256": "e91dfe879f7045f0743e5853f8e1a162a1e31888caddb43525b8c23f8f6bddd4",
+        "bytes": 1966358
+      }
+    },
+    "tree": "729625f7c4bd3c02b73ac9a4079c4c3ceb6a3dab"
+  },
+  {
+    "number": "066",
+    "tag": "lesson-066-fix1",
+    "commit": "6e564b67e0138938954e034f6a7115b59e293a81",
+    "main": "fe0b3dd6dbf0021cb3d830425f29a0fb6ed49b33",
+    "files": 628,
+    "copies": 67,
+    "links": 1115,
+    "json": 102,
+    "tests": [
+      224,
+      224
+    ],
+    "archives": {
+      "local": {
+        "sha256": "413a4451e1bccb8ca460289f390df968a9393e01c5d4a89332910867cd286643",
+        "bytes": 1983301
+      },
+      "github": {
+        "sha256": "fd87e9bac265b9487824ebbbdd74cf00e2ebbcf301c21262f8e2b686eb70155c",
+        "bytes": 2033025
+      }
+    },
+    "tree": "b343eaf92d7a1dd97d496969c5e36536c32c9f2a"
+  },
+  {
+    "number": "067",
+    "tag": "lesson-067-fix1",
+    "commit": "f20c0608c66262466e83e2598520319fd5650e68",
+    "main": "9937a6cb7913abe5318f98297b94ad26e8ef561f",
+    "files": 636,
+    "copies": 68,
+    "links": 1129,
+    "json": 103,
+    "tests": [
+      227,
+      227
+    ],
+    "archives": {
+      "local": {
+        "sha256": "687ac558d9f02bb71e75951d82231a3dca33f0f678b46f391c4183937d55716a",
+        "bytes": 1998141
+      },
+      "github": {
+        "sha256": "2d5185adecb0dd237dab35836e5abbfe22f3294aadb09b6c103b1c9a2dbce63a",
+        "bytes": 2048495
+      }
+    },
+    "tree": "43b8c1e079dce368accd6a575fccea006c283d1a"
+  },
+  {
+    "number": "068",
+    "tag": "lesson-068-fix1",
+    "commit": "8562be1d7810908e6cb2c5755053a5763708df2e",
+    "main": "36b121b2bb1d93114a2262a821537b68f8f27c9c",
+    "files": 643,
+    "copies": 69,
+    "links": 1143,
+    "json": 104,
+    "tests": [
+      229,
+      229
+    ],
+    "archives": {
+      "local": {
+        "sha256": "15cb6675d4245b2cd89678a8d5bc63dcd5bf923be74941123bdfd30ee2fbc7c6",
+        "bytes": 2013201
+      },
+      "github": {
+        "sha256": "c788906ccc62130cfd41fc9e9a282d1466491a10cb6a5e976e63a0363d7092ed",
+        "bytes": 2064115
+      }
+    },
+    "tree": "db4aabd68a7b0b138fcb674b968ec4904bc14742"
+  },
+  {
+    "number": "069",
+    "tag": "lesson-069-fix1",
+    "commit": "fac7aeb25c8df95fd9b605c884391e9a7f120cb9",
+    "main": "4b7a31e6425665a46a99d018aeeae06cf19e30c6",
+    "files": 652,
+    "copies": 70,
+    "links": 1160,
+    "json": 105,
+    "tests": [
+      232,
+      232
+    ],
+    "archives": {
+      "local": {
+        "sha256": "9456c4e4508ce670496b9dce8b54739be322c68d0003de1d86f83e9709482e3f",
+        "bytes": 2031540
+      },
+      "github": {
+        "sha256": "6aecde99a2bd6f35a0ea0aa20e5f9bad5961ba7143d6d3931c0e56d8ea672241",
+        "bytes": 2083154
+      }
+    },
+    "tree": "bc18f30d34b1a5a8107b1ca049c2254980aba7a8"
+  },
+  {
+    "number": "070",
+    "tag": "lesson-070-fix1",
+    "commit": "4182b9f84572bde6e8650ad46e9e672cc27cc0bc",
+    "main": "67d9325c72a0cd5b273a60b1c8bfecb403068b0c",
+    "files": 661,
+    "copies": 71,
+    "links": 1184,
+    "json": 107,
+    "tests": [
+      235,
+      235
+    ],
+    "archives": {
+      "local": {
+        "sha256": "7ea3d13edf61449f0e3076b83e20d97c8b4d8d921578e8034189f9dae3c7e757",
+        "bytes": 2051545
+      },
+      "github": {
+        "sha256": "2090840e1f323eeb2d3f12c6701fc65c759f540054f7164be8e375d020a4a2f4",
+        "bytes": 2103859
+      }
+    },
+    "tree": "195caf411328f6d1a02e9ea72bd16fb04dd23147"
+  },
+  {
+    "number": "071",
+    "tag": "lesson-071-fix2",
+    "commit": "54382f58adba1ecf9fd418a5ac8e45de5d0cd9dc",
+    "main": "895328c5763acfd5bab7aff6e3b8c0b6538611a7",
+    "files": 675,
+    "copies": 72,
+    "links": 1204,
+    "json": 108,
+    "tests": [
+      237,
+      237
+    ],
+    "archives": {
+      "local": {
+        "sha256": "e27803d6548024fc24a6a6c05c91674ce5daf2c49c9c210f64758663ede29b67",
+        "bytes": 2074332
+      },
+      "github": {
+        "sha256": "88d2dfc07501289eb2cab901b2d6c3383618f71305b8e412855835d30e34eddb",
+        "bytes": 2127696
+      }
+    },
+    "tree": "0eee6065a24234baa1bc0199da8a470194e600be"
+  },
+  {
+    "number": "072",
+    "tag": "lesson-072-fix1",
+    "commit": "1b6912fffc6c86e88d0bd222bf91a4c5c1e244eb",
+    "main": "24ca2105ef46d6d337095b8c9e43b290eaaaddd4",
+    "files": 621,
+    "copies": 73,
+    "links": 1078,
+    "json": 108,
+    "tests": [
+      239,
+      239
+    ],
+    "archives": {
+      "local": {
+        "sha256": "ed6dcd6d9548f913d9070b8c83b40dbfc108088297f6ed100ad350346f0af8c8",
+        "bytes": 2043260
+      },
+      "github": {
+        "sha256": "939265318b1d4d327fa3a3e84182ebdad84f730acd815c9259220fc8fd0388e9",
+        "bytes": 2092914
+      }
+    },
+    "tree": "b1db8a136eb63b417bce58a3f889f7dc1e17ed21"
+  },
+  {
+    "number": "073",
+    "tag": "lesson-073-fix1",
+    "commit": "1f0d6655d8b73ce87e8cad95059106057b7439ad",
+    "main": "d96b3165a18d92d57138106a780aa9aa69682fad",
+    "files": 695,
+    "copies": 74,
+    "links": 1238,
+    "json": 110,
+    "tests": [
+      241,
+      241
+    ],
+    "archives": {
+      "local": {
+        "sha256": "9fd0573d4596f765b6fe1d925eb368b2566d7d800f4a10fed43747d5597d8982",
+        "bytes": 2168050
+      },
+      "github": {
+        "sha256": "c328ffd4e06dd64bfd61becb44e7a68017152e9f423592235ba84eb9884c8681",
+        "bytes": 2222954
+      }
+    },
+    "tree": "ff2d29537023f8d3b0008704679adca46128a891"
+  },
+  {
+    "number": "074",
+    "tag": "lesson-074-fix1",
+    "commit": "d0c7c93d087301d37b14f076553c21a12274940c",
+    "main": "b111f7cbba62c8d55d3b327bd7852b4e5892b524",
+    "files": 705,
+    "copies": 75,
+    "links": 1256,
+    "json": 111,
+    "tests": [
+      244,
+      244
+    ],
+    "archives": {
+      "local": {
+        "sha256": "1fc24ee3163f346881d83d7e37bbc303f5e7db2391fa38f8d1c468c41850eba4",
+        "bytes": 2213403
+      },
+      "github": {
+        "sha256": "41a737b03538ddd19e4a971550675e5824526fb18ea197dab0eebdea37ff654e",
+        "bytes": 2269077
+      }
+    },
+    "tree": "c047dfd73cbd6224d1f784a485005ca54f60445e"
+  },
+  {
+    "number": "075",
+    "tag": "lesson-075-fix1",
+    "commit": "f2f8ea3f37a3e3929151cee6dd8bd76fa0f20818",
+    "main": "cf9295af487e381b02f86a818451b329f6516c42",
+    "files": 715,
+    "copies": 76,
+    "links": 1273,
+    "json": 113,
+    "tests": [
+      246,
+      246
+    ],
+    "archives": {
+      "local": {
+        "sha256": "66423258d48dd2fc9834e19cbb41d8641c4d161e4d19a71bc524a7f8f06af03b",
+        "bytes": 2229054
+      },
+      "github": {
+        "sha256": "a758fea9674d641cba09e38219f30d2e4b6fcbb831264650cb79d41010e96022",
+        "bytes": 2285498
+      }
+    },
+    "tree": "e13ec40464423ddc378a81545278ea5e740dacf4"
+  },
+  {
+    "number": "076",
+    "tag": "lesson-076-fix1",
+    "commit": "165fd372b4125c17fe368b201d9bbe63e939b16a",
+    "main": "94fa4e62732e2858d65fe2140806d29abf7dfd7a",
+    "files": 725,
+    "copies": 77,
+    "links": 1292,
+    "json": 114,
+    "tests": [
+      248,
+      248
+    ],
+    "archives": {
+      "local": {
+        "sha256": "80f84487d6997e9773e987134d1c127c9a799f2cd5ad12e7295e40c2d606e195",
+        "bytes": 2244894
+      },
+      "github": {
+        "sha256": "f514fb94a4f7b5ba5417870bd32325e82ba03b1a65a0458e3a2b92b770724252",
+        "bytes": 2302108
+      }
+    },
+    "tree": "a1bbe871fba26aff12d2bf87e487064d9d0bbc50"
+  },
+  {
+    "number": "077",
+    "tag": "lesson-077-fix1",
+    "commit": "bd65336c68c245b11ed05efe17e8075173f1520a",
+    "main": "c1998b4e70a994080d26afe669091650985da103",
+    "files": 734,
+    "copies": 78,
+    "links": 1315,
+    "json": 115,
+    "tests": [
+      250,
+      250
+    ],
+    "archives": {
+      "local": {
+        "sha256": "b9ad6b6cb6d34d7a7be40deaa05677560a8dad54f9dd5cb6d9085cfcdfb76304",
+        "bytes": 2263413
+      },
+      "github": {
+        "sha256": "5ac1b59377b9c59cd307eb41eaa3ca2548017fbc11a33cc70ed0949c7799d4a6",
+        "bytes": 2321327
+      }
+    },
+    "tree": "66ebb298862c914ce51ff35abe9839fc06f661d3"
+  },
+  {
+    "number": "078",
+    "tag": "lesson-078-fix1",
+    "commit": "4cd447d66ab70325820e9a1d8b4e0e1b376d6400",
+    "main": "f5104c738165b45f2d6a57ab70634aef72cbb660",
+    "files": 745,
+    "copies": 79,
+    "links": 1336,
+    "json": 117,
+    "tests": [
+      254,
+      254
+    ],
+    "archives": {
+      "local": {
+        "sha256": "a65dc77c34dd60632fcb6fc9766f7cafc961ac5dc4da8b09dcf672acd5d5f242",
+        "bytes": 2281743
+      },
+      "github": {
+        "sha256": "ab396d21216ed22545552fdc6adeddc78be4c2a7ea884862e382c506bcfa50a0",
+        "bytes": 2340497
+      }
+    },
+    "tree": "726ba4355f77e92d624752a5ccef5fce02486782"
+  },
+  {
+    "number": "079",
+    "tag": "lesson-079-fix1",
+    "commit": "e2a52bdc89221f2a93636115f6619a19231bc027",
+    "main": "618745d9fff892e852c65ea3c2ef9f3269c6cbed",
+    "files": 760,
+    "copies": 80,
+    "links": 1373,
+    "json": 118,
+    "tests": [
+      258,
+      258
+    ],
+    "archives": {
+      "local": {
+        "sha256": "62873b2a769c6eb8fb583af9852325ea4ece4d15a3f98da4ba5636766447625c",
+        "bytes": 2337525
+      },
+      "github": {
+        "sha256": "3c709c25bb7a1951018bda9712ced3ff9d14da64604c5ac395ceb6facec2f144",
+        "bytes": 2397399
+      }
+    },
+    "tree": "2bf9b0eca45a0c4a82f29dfb6741ee9a04447936"
+  },
+  {
+    "number": "080",
+    "tag": "lesson-080-fix1",
+    "commit": "ed6fea213a15d0333b804ca2f8225412b60b7733",
+    "main": "1dd4982b5b88224587c5c72e646959078944e07b",
+    "files": 693,
+    "copies": 81,
+    "links": 1208,
+    "json": 118,
+    "tests": [
+      262,
+      262
+    ],
+    "archives": {
+      "local": {
+        "sha256": "c483047bbbf6d705fd4d0ed2762eab05e522331152bdfc7a5bcf8fe11808e7bd",
+        "bytes": 2244496
+      },
+      "github": {
+        "sha256": "8cc5b13ee819c21676b227381d6e6b0ec65d62f174088aa6c02188b891ab2ecd",
+        "bytes": 2299750
+      }
+    },
+    "tree": "5543caa9557fd6e9dce8a7e5966192cea9d34297"
+  },
+  {
+    "number": "081",
+    "tag": "lesson-081-fix1",
+    "commit": "45f4bae3f19987397a7fd1d415eeb69e62e8d45d",
+    "main": "032eddc46536876adb8fc940df984b6b789ee696",
+    "files": 782,
+    "copies": 82,
+    "links": 1408,
+    "json": 120,
+    "tests": [
+      262,
+      262
+    ],
+    "archives": {
+      "local": {
+        "sha256": "65d00f488d3a3015ce7ec86c6ad5e7d750decd3f29abbdd90271b714a127bdc1",
+        "bytes": 2416875
+      },
+      "github": {
+        "sha256": "7c97c255737e9c2f2868f4d6a12edc14ae3ee10741033970ce0496c7011d0fd6",
+        "bytes": 2478429
+      }
+    },
+    "tree": "69e7ab47e1c63bf14bf655937abcfb1aca267344"
+  },
+  {
+    "number": "082",
+    "tag": "lesson-082-fix1",
+    "commit": "2ec7102994e00247f3c2adc24de89e33e5d0394e",
+    "main": "b6ae5f503f3df86645106456fef82bf1fe03272b",
+    "files": 792,
+    "copies": 83,
+    "links": 1430,
+    "json": 123,
+    "tests": [
+      265,
+      265
+    ],
+    "archives": {
+      "local": {
+        "sha256": "d7ec3527d6704adf432c251f33f94f11f43c4b0f8e4c1965e292b3764da15bbb",
+        "bytes": 2433948
+      },
+      "github": {
+        "sha256": "1358d8e031689f071686ce91029d53ad2730fb3f8c5b69c00adcede904216a2a",
+        "bytes": 2496272
+      }
+    },
+    "tree": "83f230b34d5a6fca32d0c95b2a936e5ba41ebc5d"
+  },
+  {
+    "number": "083",
+    "tag": "lesson-083-fix1",
+    "commit": "b9e6c913a3341c4252ec60f6224a7245c56dde36",
+    "main": "8146956f2169ab9eeb6242804f125f2febda9722",
+    "files": 803,
+    "copies": 84,
+    "links": 1453,
+    "json": 124,
+    "tests": [
+      265,
+      265
+    ],
+    "archives": {
+      "local": {
+        "sha256": "8516afe0bcc77b8f5e4f19d0b37038c52c2ddc5a621ff55302879ac3e7862120",
+        "bytes": 2519922
+      },
+      "github": {
+        "sha256": "61baa046fa5754a7ad630a19b18864c00658bc2aa437ecb0a01eb87088b41b1e",
+        "bytes": 2583086
+      }
+    },
+    "tree": "72553726cc414305bdbdd19984b9ea0ee93d4d1e"
+  },
+  {
+    "number": "084",
+    "tag": "lesson-084-fix1",
+    "commit": "26f2c8f1e1c02e531220f678524c5cdc6809d189",
+    "main": "a30e0d9fc016702cadc2832b5bb43ef20be96689",
+    "files": 812,
+    "copies": 85,
+    "links": 1478,
+    "json": 125,
+    "tests": [
+      268,
+      268
+    ],
+    "archives": {
+      "local": {
+        "sha256": "0f60073bd16c154d69fee278b2df7a8e6cf3196f54fafb4f93a66eeeb6caeb3d",
+        "bytes": 2593029
+      },
+      "github": {
+        "sha256": "28c815efde30e9d07bdab145adbca67a708ca11d58db11e58a17ff2fc57cfb2a",
+        "bytes": 2656893
+      }
+    },
+    "tree": "e32d4f7e8482301a7d34f78bcf4a5e1c042b0526"
+  },
+  {
+    "number": "085",
+    "tag": "lesson-085-fix1",
+    "commit": "29491371cd22d285ee2bddf39e05a21107ad20d3",
+    "main": "e67905f59add191c8dbc3d1ac2a6fa646e585c93",
+    "files": 823,
+    "copies": 86,
+    "links": 1499,
+    "json": 130,
+    "tests": [
+      270,
+      270
+    ],
+    "archives": {
+      "local": {
+        "sha256": "62f1eae27ea30524e8e9ec663a9e13f4bae47878be97cf7e1059009c3b2f3b13",
+        "bytes": 2609430
+      },
+      "github": {
+        "sha256": "bfddfcaa6b5f8215774409229ae46bc7eabe4346bd90f3d850c39e6e7b3acccf",
+        "bytes": 2674134
+      }
+    },
+    "tree": "527440afb9b5f07f6d39638ab82d1bb066fc336a"
+  },
+  {
+    "number": "086",
+    "tag": "lesson-086-fix1",
+    "commit": "950ae30834584e031905d0179d6fff96a582bb8e",
+    "main": "6e832a31877c2b4d49c5d9e59b719d4431f6e7f6",
+    "files": 830,
+    "copies": 87,
+    "links": 1517,
+    "json": 131,
+    "tests": [
+      272,
+      272
+    ],
+    "archives": {
+      "local": {
+        "sha256": "b8877ba9893b1fab3bfa486e661429e1d5a5572cd0a83f64cffd9ef4c9db3527",
+        "bytes": 2624421
+      },
+      "github": {
+        "sha256": "f2a030b70dd4fa28075f09dc57a3b608aecdf27c00f9ec17fb4aeb00c7dbb410",
+        "bytes": 2689685
+      }
+    },
+    "tree": "0aed9df6d2da057be5ac49d42b7aa4bb37e82603"
+  },
+  {
+    "number": "087",
+    "tag": "lesson-087-fix1",
+    "commit": "413907b0b3b6612206821d5398091278dfc98106",
+    "main": "7079a743d60428ecb94667e571a68cad2bd77b54",
+    "files": 838,
+    "copies": 88,
+    "links": 1538,
+    "json": 132,
+    "tests": [
+      275,
+      275
+    ],
+    "archives": {
+      "local": {
+        "sha256": "6423c60821175b3d05cdc670ac434153ae39b198f827e64f60e7315959628b03",
+        "bytes": 2648470
+      },
+      "github": {
+        "sha256": "d325ca4dbc4706c6df8d05e0eeec8d839518f4892dce85cd50cf68f2b6f7de42",
+        "bytes": 2714364
+      }
+    },
+    "tree": "7fa7f003bdf8593bca230a9474c1639148de2d7b"
+  },
+  {
+    "number": "088",
+    "tag": "lesson-088-fix1",
+    "commit": "334ba285db574dff56ade2d7f922c6de569affe8",
+    "main": "cf330f056895da09904cd64c93ad66af4501e42c",
+    "files": 764,
+    "copies": 89,
+    "links": 1354,
+    "json": 132,
+    "tests": [
+      275,
+      275
+    ],
+    "archives": {
+      "local": {
+        "sha256": "aabc04643bb18f265a5937997423035be81f0965e1969ab735589aa877ba98ac",
+        "bytes": 2516505
+      },
+      "github": {
+        "sha256": "be47afc621c656a4ad134c995d466ed1034405f5fd836327eca10f8feb7540a6",
+        "bytes": 2577359
+      }
+    },
+    "tree": "79a71081b36cab424ee37b7349e0320f3ea87a3f"
+  },
+  {
+    "number": "089",
+    "tag": "lesson-089-fix1",
+    "commit": "1a20a16550fe8f924816635e32b6e1ffd7bd8e4a",
+    "main": "5498d64224bb8aa70a0d1918f48b770690b14f5e",
+    "files": 771,
+    "copies": 90,
+    "links": 1370,
+    "json": 134,
+    "tests": [
+      275,
+      275
+    ],
+    "archives": {
+      "local": {
+        "sha256": "e22a1b5417563375932850f5f48282d1a08cb7b74ff47b42bc224c544b6b5ae9",
+        "bytes": 2529784
+      },
+      "github": {
+        "sha256": "d0063321b7c6b38f81495b7423eadc9eef8ea245c0101874aee979c5f6dc88d0",
+        "bytes": 2591198
+      }
+    },
+    "tree": "0ba280be4f366497743859caf6ebbee9fd22f264"
+  },
+  {
+    "number": "090",
+    "tag": "lesson-090-fix1",
+    "commit": "b7d446a89d2abff7406e7b0baa3c610941d00b75",
+    "main": "4372dc95214ea17f85a922ecbeb79167f82a1b96",
+    "files": 867,
+    "copies": 91,
+    "links": 1589,
+    "json": 137,
+    "tests": [
+      275,
+      275
+    ],
+    "archives": {
+      "local": {
+        "sha256": "5a7d9fb1b45ff629e01213c943899bbdf327f38f92c7f1a8197831c769a6bb1d",
+        "bytes": 2695814
+      },
+      "github": {
+        "sha256": "a2d30df4c306c5e4e2fb37d1c0702b73231fe1ddd611048cb4278a030b5293c3",
+        "bytes": 2764018
+      }
+    },
+    "tree": "8742bc4a0cc2467fa047dd9e6fc9d3e0ee5986aa"
+  },
+  {
+    "number": "091",
+    "tag": "lesson-091-fix1",
+    "commit": "41b3c55530c0402e9dc6ae42bb107c02194b4dd3",
+    "main": "36a0b17edd0970114a471bd3f93f85eff684f857",
+    "files": 788,
+    "copies": 92,
+    "links": 1401,
+    "json": 137,
+    "tests": [
+      275,
+      275
+    ],
+    "archives": {
+      "local": {
+        "sha256": "cc618a5d5719a733fd82454901e55efb1d50854be5974f646d0650753508b649",
+        "bytes": 2563441
+      },
+      "github": {
+        "sha256": "438ad92abfadcb5683db1d82f03532fcb4bfcbac594eee201e41e5689d87761d",
+        "bytes": 2626185
+      }
+    },
+    "tree": "d72a0c220f56ec36a497f6ca4e16d1e1b9bd8b17"
+  },
+  {
+    "number": "092",
+    "tag": "lesson-092-fix1",
+    "commit": "4261c4f83cc53310e134f5d773f36e23b3585e46",
+    "main": "a4c9d2dd9351a301d671b9dfca59fed03c474b7f",
+    "files": 794,
+    "copies": 93,
+    "links": 1417,
+    "json": 138,
+    "tests": [
+      275,
+      275
+    ],
+    "archives": {
+      "local": {
+        "sha256": "cb54658071e7fca10cb30e80f5059532374e8d4e44a889b4b3d29443d424a8fd",
+        "bytes": 2583833
+      },
+      "github": {
+        "sha256": "4366f312b5e6afb060025b09413bfe0392c64b74ec2d5279817b158fb8c27451",
+        "bytes": 2647067
+      }
+    },
+    "tree": "1b2a8cd18d90079873cc4f80006e8bd49ef0f672"
+  },
+  {
+    "number": "093",
+    "tag": "lesson-093-fix1",
+    "commit": "4a0e0b26b5f71b219d5998ac1667c99408509bd4",
+    "main": "7a27e35cdb0f8559b6d08c5721c5a4b88e08487b",
+    "files": 889,
+    "copies": 94,
+    "links": 1640,
+    "json": 141,
+    "tests": [
+      275,
+      275
+    ],
+    "archives": {
+      "local": {
+        "sha256": "fd014b36ec8e3769b9d96e1feb830fbfc5db3d5c1f5294f58d169d17522973a3",
+        "bytes": 2749483
+      },
+      "github": {
+        "sha256": "9ff50cd9cdce00d46a44f7f451484d6607b822eaf7ef290adf581e48518f18de",
+        "bytes": 2819437
+      }
+    },
+    "tree": "132ef2206b288b686cffa74facff07a040b317d5"
+  },
+  {
+    "number": "094",
+    "tag": "lesson-094-fix1",
+    "commit": "756b9a832652c48822e50f4a2022c9b6330f9a09",
+    "main": "2856d13e826d6617d2ab8c758d820071bc0cdf2e",
+    "files": 897,
+    "copies": 95,
+    "links": 1660,
+    "json": 142,
+    "tests": [
+      277,
+      277
+    ],
+    "archives": {
+      "local": {
+        "sha256": "3ee1ebbe80882fd5f0f2df52847651f10ec0c5955d09644b426e74ffc947abac",
+        "bytes": 2771433
+      },
+      "github": {
+        "sha256": "27330312a07461fba4b210e4cf2316123b014c1bde05a14b2445fefdda297de9",
+        "bytes": 2842017
+      }
+    },
+    "tree": "6df63d936e4bd934cd7e4a37cf5a8b18d02c43be"
+  },
+  {
+    "number": "095",
+    "tag": "lesson-095-fix1",
+    "commit": "53916ba660196aa52b527e42e718ba19f4c5280f",
+    "main": "f648595c0c7ddf2f3b9d35a183b8439115f1377d",
+    "files": 905,
+    "copies": 96,
+    "links": 1685,
+    "json": 144,
+    "tests": [
+      281,
+      281
+    ],
+    "archives": {
+      "local": {
+        "sha256": "f94e5627acb2c9ed9193b52535c6638f5773007aadd4e92917ff55449807aacb",
+        "bytes": 2790962
+      },
+      "github": {
+        "sha256": "c409964855a93c5173064933967cb14e84de87a3fbfad9a1605811a7be037c38",
+        "bytes": 2862176
+      }
+    },
+    "tree": "f1fce65a324f2cdc56c74c5d1a1cc5e1878becbc"
+  },
+  {
+    "number": "096",
+    "tag": "lesson-096-fix1",
+    "commit": "c79603c08c6809701ba901177b3e445cff7d38c6",
+    "main": "afca1569971fb1c06ad2e768a13983ccecb1cd92",
+    "files": 913,
+    "copies": 97,
+    "links": 1703,
+    "json": 146,
+    "tests": [
+      284,
+      284
+    ],
+    "archives": {
+      "local": {
+        "sha256": "0add650040158a6e7497185a67be7009f5183c96dde7727093ce835ae62a291e",
+        "bytes": 2804609
+      },
+      "github": {
+        "sha256": "c580d9e81fed1d703c826e012e03ba7eb5a10ee2b19811a46f25c37740ced8bb",
+        "bytes": 2876453
+      }
+    },
+    "tree": "f9f4e0c3a7a746d7d129a858e5e661b84249f180"
+  },
+  {
+    "number": "097",
+    "tag": "lesson-097-fix1",
+    "commit": "68b983b3cbdcfc43c057b54f09e8fff93ced6698",
+    "main": "ba52fda5ec7a7f46d604e5f893bf06e6ef24699b",
+    "files": 922,
+    "copies": 98,
+    "links": 1724,
+    "json": 147,
+    "tests": [
+      287,
+      287
+    ],
+    "archives": {
+      "local": {
+        "sha256": "fe9671c770d207672979134bd8b655da15767aa3acec3f40eea005af2d038daa",
+        "bytes": 2823126
+      },
+      "github": {
+        "sha256": "ebee4cc199006bd9dd20c511a128d4a333ecf7f46531e5e9c1dc00877d6bde61",
+        "bytes": 2895670
+      }
+    },
+    "tree": "a3eb771160e9b0a6874063b862a98ff7b56cde01"
+  },
+  {
+    "number": "098",
+    "tag": "lesson-098-fix1",
+    "commit": "d977340912a0db5b9b4b2aec30833fbfe1b47600",
+    "main": "c347b5c80266a5feaba1ab338d15bab40ee3c417",
+    "files": 933,
+    "copies": 99,
+    "links": 1743,
+    "json": 149,
+    "tests": [
+      290,
+      290
+    ],
+    "archives": {
+      "local": {
+        "sha256": "a6677b2ec95049e50807b0d112c7d1e819d62a2fb40d17be3ce3e0b7babc8f96",
+        "bytes": 2845315
+      },
+      "github": {
+        "sha256": "599ce420c4e43cc7d85b928f9f5c55dbc7dec693ce42324cfbcecef3c67b1c70",
+        "bytes": 2918699
+      }
+    },
+    "tree": "6c45151e2d2b20a480716895b652dec3faf8f444"
+  },
+  {
+    "number": "099",
+    "tag": "lesson-099-fix1",
+    "commit": "a86056df7c9b2032941b0ff1ed4b36e9510c21a4",
+    "main": "dbc7080e6e41328e5dae11df7f91c83d5abd6a88",
+    "files": 851,
+    "copies": 100,
+    "links": 1546,
+    "json": 150,
+    "tests": [
+      293,
+      293
+    ],
+    "archives": {
+      "local": {
+        "sha256": "90a7ebad179d76c293c2071148379f732949a18d7915ed8dc70a539a27d68697",
+        "bytes": 2778652
+      },
+      "github": {
+        "sha256": "9b322769cc74668d59447fa5ce9a01b5ef2b246942a2d0f73814f6fd9f8cf392",
+        "bytes": 2846366
+      }
+    },
+    "tree": "79ff9b6f016ba8accd9bdde92a92fc3dd1b04afc"
+  },
+  {
+    "number": "100",
+    "tag": "lesson-100-fix2",
+    "commit": "0d1935fa514f5591a9d43e7f65d11a34af0b6a64",
+    "main": "967f890a940c0560d2694b957524d3cde34e69f1",
+    "files": 962,
+    "copies": 101,
+    "links": 1897,
+    "json": 159,
+    "tests": [
+      297,
+      297
+    ],
+    "archives": {
+      "local": {
+        "sha256": "6e417cb4cc6dd9e637a80530a2786fc6267d2ca017e0ca0e4c5a93be0f1a88eb",
+        "bytes": 2977317
+      },
+      "github": {
+        "sha256": "d5039cc05d758f8f850843377d7df10a4227074306daac857b8c099a7dd1409b",
+        "bytes": 3052871
+      }
+    },
+    "tree": "4f23df7c196729c47f3c5a1560ebe188091403e4"
+  }
+]

@@ -1,6 +1,6 @@
 # 修订版下载与复验
 
-学习请直接[按课号下载](../README.md#选课与下载)，每课只需一个包。以下每一项对应一份单课快照，包含当课所需的完整源码及当次已修订的早期材料。需要的模型和依赖按快照首页准备。原始版本仍可在[原版进度表](progress.md)下载。发布后从 GitHub 下载复跑，结果在下一次更新补记。环境为 Windows x64、Node 24，测试进程限制外网并保留回环。真人、整机物理断网、低配设备和生产效果另验。
+学习请直接[按课号下载](../README.md#选课与下载)，每课只需一个包。以下每一项对应一份单课快照，包含当课所需的完整源码及当次已修订的早期材料。需要的模型和依赖按快照首页准备。[最新逐课实测和追问](revision-index.md)按课号排列。下文保留修订顺序，旧名称链接到历史提交，初版查[进度表](progress.md)。环境为 Windows x64、Node 24，测试进程限制外网并保留回环。真人、整机物理断网、低配设备和生产效果另验。
 
 ## [lesson-001-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-001-fix1.zip)　独立写出请求并区分协议与事实错误
 
@@ -92,13 +92,13 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 [讲义](../lessons/099/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/a86056df7c9b2032941b0ff1ed4b36e9510c21a4)　`a86056df7c9b2032941b0ff1ed4b36e9510c21a4`。本地独立归档通过。实跑主任务、独立故障回归与本机补证任务。v5 保持原验收，另库 v6 绑定纪要第 2 页、旧确认冲突、新版重审，补证实验零交付。 GitHub ZIP 复验通过，851 个文件与本地归档逐一相同。主线提交 `dbc7080e6e41328e5dae11df7f91c83d5abd6a88`。
 
-## [lesson-100-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-100-fix1.zip)　重跑最初的编号反例，让独立复核人沿原题查档
+## [lesson-100-fix1](https://github.com/eventang2015/build-ai-workspace/commit/29f0b605c3fecc77e4fbc3876129908d197b3167)　重跑最初的编号反例，让独立复核人沿原题查档
 
 运行 `node lessons/100/trace.ts` 查看证据边界。把 018 的 R2 带回本机交付实验，另由复核人抽查跨篇记录、未见输入与最终决定。
 
 [讲义](../lessons/100/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/29f0b605c3fecc77e4fbc3876129908d197b3167)　`29f0b605c3fecc77e4fbc3876129908d197b3167`。本地独立归档通过。实跑公开批次和 R2BACK，核对原题、接收结果、超时、撤权、错题拒绝与档案缺项。PAY 回归通过。没有代学员完成个人答辩，真人复核待验。 GitHub ZIP 复验通过，869 个文件与本地归档逐一相同。主线提交 `9aa377a699cb46f9dd0151473907c7178674f51d`。
 
-## [lesson-000-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-000-fix1.zip)　把第一条命令变成一次可以复现的自测
+## [lesson-000-fix1](https://github.com/eventang2015/build-ai-workspace/commit/202baeb2fe76bb3d90b2ffb07cd12eeef8b2f73c)　把第一条命令变成一次可以复现的自测
 
 先认准当前快照和运行根目录。仅需 Node 24，试着使正反测试从成功变为失败，再恢复。
 
@@ -194,55 +194,55 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 [讲义](../lessons/017/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/1a1a951373ead1c61110af3729d8c37982ecb10f)　`1a1a951373ead1c61110af3729d8c37982ecb10f`。本地独立归档通过。本机窗口、上下文裁剪与会话回归，回环故障实测请求已到达但无响应。单列已知的零次生成和用量未知。 GitHub ZIP 复验通过，133 个文件与本地归档逐一相同。主线提交 `23511687f90053769802adecc0e8ecab84809fb2`。
 
-## [lesson-019-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-019-fix1.zip)　用同一组参数比较正文和原生工具调用
+## [lesson-019-fix1](https://github.com/eventang2015/build-ai-workspace/commit/d85630d5ab1bea83490a484ecd8fd26043f41c0a)　用同一组参数比较正文和原生工具调用
 
 执行 `node lessons/019/envelope.mjs`。把同一个动作放在两个位置，先猜会走到几次业务读取。
 
 [讲义](../lessons/019/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/d85630d5ab1bea83490a484ecd8fd26043f41c0a)　`d85630d5ab1bea83490a484ecd8fd26043f41c0a`。本地独立归档通过。本机两种协议回归。固定信封实验复用真实查询函数，检查原生模式只给正文与跨项目申请均零读取。 GitHub ZIP 复验通过，157 个文件与本地归档逐一相同。主线提交 `f69bc0ec31c3676c1dcd943de84e2953acd12100`。
 
-## [lesson-020-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-020-fix1.zip)　删去一次观察，区分未查、无待查项和仍缺详情
+## [lesson-020-fix1](https://github.com/eventang2015/build-ai-workspace/commit/f6a91a7958b549cb6abf2275b05e4ade3893efaf)　删去一次观察，区分未查、无待查项和仍缺详情
 
 执行 `node lessons/020/gap.mjs`。遮住下一步，先据已拿到的业务结果恢复状态，再验证错误停止。
 
 [讲义](../lessons/020/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/f6a91a7958b549cb6abf2275b05e4ade3893efaf)　`f6a91a7958b549cb6abf2275b05e4ade3893efaf`。本地独立归档通过。本机固定和模型路径、删观察反例、空列表停止以及完整私稿核对通过。 GitHub ZIP 复验通过，168 个文件与本地归档逐一相同。主线提交 `5f4367e44eca93d0b5b19dbd6e8ae160e746e208`。
 
-## [lesson-021-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-021-fix1.zip)　并排记录宿主停止和工具迟到，验证不再派发
+## [lesson-021-fix1](https://github.com/eventang2015/build-ai-workspace/commit/35172e74b9f0ae7c7c724c0e6052b6cd8b1a5c07)　并排记录宿主停止和工具迟到，验证不再派发
 
 运行 `node lessons/021/late.mjs`，在宿主超时后才让工具返回，分开核对已开始读取和后续读取。
 
 [讲义](../lessons/021/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/35172e74b9f0ae7c7c724c0e6052b6cd8b1a5c07)　`35172e74b9f0ae7c7c724c0e6052b6cd8b1a5c07`。本地独立归档通过。实际等待总时限并释放迟到工具，核对已开始一次、后续零次。另跑本机取消、正常调用及循环回归。 GitHub ZIP 复验通过，177 个文件与本地归档逐一相同。主线提交 `73fca6e7450a85144268dd72a0ce0fc550982f39`。
 
-## [lesson-022-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-022-fix1.zip)　从最后一次成功的往返定位两段断连
+## [lesson-022-fix1](https://github.com/eventang2015/build-ai-workspace/commit/a580fc75822d7b5e4be0f00c835486b41d1c9587)　从最后一次成功的往返定位两段断连
 
 先运行 `node lessons/022/pair.mjs`，配对一次只读调用，再比较停 HTTP 和停 MCP 后的记录。
 
 [讲义](../lessons/022/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/a580fc75822d7b5e4be0f00c835486b41d1c9587)　`a580fc75822d7b5e4be0f00c835486b41d1c9587`。本地独立归档通过。回环 HTTP、实际 MCP 子进程分别断开，核对一次成功、一次错误回包和一次未进入连接的读取。本机模型两条访问路径回归通过。 GitHub ZIP 复验通过，186 个文件与本地归档逐一相同。主线提交 `16a86ffdf6a660579764e1905ea326635fbec9f8`。
 
-## [lesson-023-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-023-fix1.zip)　换掉技能正文的存放方式，重验权限交集
+## [lesson-023-fix1](https://github.com/eventang2015/build-ai-workspace/commit/2fb90ace0db4471d831d442f4d428fa97cbf646a)　换掉技能正文的存放方式，重验权限交集
 
 运行 `node lessons/023/layout.mjs`，把正文按版本分组，从不同位置加载同一工作说明，核对澄清、授权和回退。
 
 [讲义](../lessons/023/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/2fb90ace0db4471d831d442f4d428fa97cbf646a)　`2fb90ace0db4471d831d442f4d428fa97cbf646a`。本地独立归档通过。新目录映射与默认文件的散列和工具交集相同，歧义零加载、空授权和回退测试通过，另验本机技能及工具链。 GitHub ZIP 复验通过，197 个文件与本地归档逐一相同。主线提交 `638cce564098f9cd27c89ee1b7436fb0cc3e8058`。
 
-## [lesson-024-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-024-fix1.zip)　补上从业务结果到框架消息的一步
+## [lesson-024-fix1](https://github.com/eventang2015/build-ai-workspace/commit/09bac71361b303b48b39ec535396c6968b9a6cdf)　补上从业务结果到框架消息的一步
 
 遮住 invoke 的结尾，写 `.local/bridge.mjs`，再运行 `node lessons/024/bridge.mjs --mine`。手写与框架仍走相同的越界验收。
 
 [讲义](../lessons/024/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/09bac71361b303b48b39ec535396c6968b9a6cdf)　`09bac71361b303b48b39ec535396c6968b9a6cdf`。本地独立归档通过。真实框架与手写回归通过。用宿主结果核对正确转换和漏掉状态更新的错误实现，另验越权零次读取。 GitHub ZIP 复验通过，210 个文件与本地归档逐一相同。主线提交 `e5e716afa25e164f6f06462331fe3f4c1d4e46ff`。
 
-## [lesson-025-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-025-fix1.zip)　在看均值前，先标四次配对差值的方向
+## [lesson-025-fix1](https://github.com/eventang2015/build-ai-workspace/commit/db4e8c8d6cd891a36e910d93c2b091c576ed2ddc)　在看均值前，先标四次配对差值的方向
 
 先用 `node lessons/025/pairs.mjs` 查看同一输入的两次计时，手填差值符号，最后加 --show。
 
 [讲义](../lessons/025/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/db4e8c8d6cd891a36e910d93c2b091c576ed2ddc)　`db4e8c8d6cd891a36e910d93c2b091c576ed2ddc`。本地独立归档通过。对照随课与本机运行记录，分开热身、固定输入和实际推理，检查正式四对的次序、差值与均值。 GitHub ZIP 复验通过，219 个文件与本地归档逐一相同。主线提交 `403df9bd814387e100b853765d3630bd981427e4`。
 
-## [lesson-026-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-026-fix1.zip)　用无提示任务检验来源与旧稿，归档第一次只读契约
+## [lesson-026-fix1](https://github.com/eventang2015/build-ai-workspace/commit/dfba574c03ff81bbef7d7fe2137f290977150157)　用无提示任务检验来源与旧稿，归档第一次只读契约
 
 交给同伴一张任务卡，自己查观察表。用 018 的原题做常规、越界、断连三次操作，026 追加首份项目迭代。
 
 [讲义](../lessons/026/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/dfba574c03ff81bbef7d7fe2137f290977150157)　`dfba574c03ff81bbef7d7fe2137f290977150157`。本地独立归档通过。本机 Qwen 命令行与 Edge 复验来源、切换及断连后的旧稿清空。档案顺序和错误归档拒绝测试通过。首次真人操作待验。 GitHub ZIP 复验通过，235 个文件与本地归档逐一相同。主线提交 `c21e9170127449ea7d21d09dca4957760a3fc2ba`。
 
-## [lesson-027-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-027-fix1.zip)　只有责任组没有日期时，逐字段判定证据
+## [lesson-027-fix1](https://github.com/eventang2015/build-ai-workspace/commit/c60747649afabf80d6b5443a8f2cde9e38133066)　只有责任组没有日期时，逐字段判定证据
 
 在生成周报后运行 `node lessons/027/partial.mjs`，对照原文能证明的责任和当前程序实际交付的字段。
 
@@ -476,7 +476,7 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 [讲义](../lessons/070/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/4182b9f84572bde6e8650ad46e9e672cc27cc0bc)　`4182b9f84572bde6e8650ad46e9e672cc27cc0bc`。本地独立归档通过。随书及本机数据分列六个应撤和两个原无权。全局方法误拒 14，按人方法误拒 0。两轮原始矩阵复算通过。 GitHub ZIP 复验通过，661 个文件与本地归档逐一相同。主线提交 `67d9325c72a0cd5b273a60b1c8bfecb403068b0c`。
 
-## [lesson-071-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-071-fix1.zip)　领取竞争是必做，迁移另核授权
+## [lesson-071-fix1](https://github.com/eventang2015/build-ai-workspace/commit/fc139a878aeebc864ee2df2360f98be2f269fed6)　领取竞争是必做，迁移另核授权
 
 先跑 `node lessons/071/line.mjs` 看两次领取的交集和回滚。选做迁移对照，用导出副本少一条授权复核。
 
@@ -678,4 +678,7 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 先运行 `node lessons/000/check.mjs` 和 `node lessons/019/pay.mjs`。对照最终入口，再用 018 的原题解释一项可省略的组件，最后由复核人另出未见题。
 
-[讲义](../lessons/100/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/0d1935fa514f5591a9d43e7f65d11a34af0b6a64)　`0d1935fa514f5591a9d43e7f65d11a34af0b6a64`。本地独立归档通过。终版重查控制台和工具服务返回的同一张 PAY-103。实跑公开批次和 R2BACK，核对原题、接收结果、超时、撤权、错题拒绝与档案缺项。PAY 回归通过。没有代学员完成个人答辩，真人复核待验。 下载待复验 lesson-100-fix2
+[讲义](../lessons/100/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/0d1935fa514f5591a9d43e7f65d11a34af0b6a64)　`0d1935fa514f5591a9d43e7f65d11a34af0b6a64`。本地独立归档通过。终版重查控制台和工具服务返回的同一张 PAY-103。实跑公开批次和 R2BACK，核对原题、接收结果、超时、撤权、错题拒绝与档案缺项。PAY 回归通过。没有代学员完成个人答辩，真人复核待验。 GitHub ZIP 复验通过，962 个文件与本地归档逐一相同。主线提交 `967f890a940c0560d2694b957524d3cde34e69f1`。
+
+
+最后一次汇总中 K53 的本地和下载验收各遇到一次 `fetch failed`。上文通过结果均为另取干净目录完整复跑后的结果。详见[综合复审](review-fix.md)。

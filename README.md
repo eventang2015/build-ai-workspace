@@ -8,7 +8,9 @@
 
 用三批虚构单据复核设备交接，修改事实、制造超时、核对重试并撤权。工具与示例可独立运行。学员的自选作品和现场答辩单独验收。
 
-第一次来请先读 [000 导读](lessons/000/README.md)。单课实验请用下方下载表中的同一行讲义和源码。需要复查结果时可查看[更新记录](docs/revisions.md)和[十二次阶段检查](docs/review.md)。
+[修订后综合复审](docs/review-fix.md) · [逐课练习与复核证据](docs/revision-index.md) · [个人项目从 018 到 100](docs/portfolio.md)
+
+第一次来请先读 [000 导读](lessons/000/README.md)。单课实验请用下方下载表中的同一行讲义和源码。需要复查结果时可查看[更新记录](docs/revisions.md)和[初版的十二次阶段检查](docs/review.md)。
 
 本课示例使用 [Node 24](lessons/001/README.md#install)。从新目录执行。先按 [006](lessons/006/README.md) 准备 CPU 运行器和 Qwen 或导入已校验缓存。离线使用时保留回环，18081 端口留给本次脚本。
 
