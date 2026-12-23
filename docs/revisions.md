@@ -486,4 +486,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 保留竞争和授权练习。运行 `node --test lessons/071/gate.test.mjs`，观察读者尚未离开时谁能开始写事务。
 
-[讲义](../lessons/071/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/54382f58adba1ecf9fd418a5ac8e45de5d0cd9dc)　`54382f58adba1ecf9fd418a5ac8e45de5d0cd9dc`。本地独立归档通过。读事务保持期间，旧放行方式可复现 SQLite 错误码 5。回滚父进程的空事务后用例通过。两进程竞争仍只允许一个胜者，恢复后只有一份成果和一张回执。 下载待复验 lesson-071-fix2
+[讲义](../lessons/071/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/54382f58adba1ecf9fd418a5ac8e45de5d0cd9dc)　`54382f58adba1ecf9fd418a5ac8e45de5d0cd9dc`。本地独立归档通过。读事务保持期间，旧放行方式可复现 SQLite 错误码 5。回滚父进程的空事务后用例通过。两进程竞争仍只允许一个胜者，恢复后只有一份成果和一张回执。 GitHub ZIP 复验通过，675 个文件与本地归档逐一相同。主线提交 `895328c5763acfd5bab7aff6e3b8c0b6538611a7`。
+
+## [lesson-073-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-073-fix1.zip)　先验故障确实发生，再验接管
+
+用 `node lessons/073/proof.mjs` 分开检查停报与退出证据、到期和换序号。缺失退出记录要单独判失败。
+
+[讲义](../lessons/073/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/1f0d6655d8b73ce87e8cad95059106057b7439ad)　`1f0d6655d8b73ce87e8cad95059106057b7439ad`。本地独立归档通过。逐项复算随书和本机两条轨迹，去掉退出记录的副本被拒。真实子进程实验另核成果和回执唯一性。 下载待复验 lesson-073-fix1

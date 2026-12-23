@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 071 课](../lessons/071/README.md) · 父进程用空事务放行，复查读锁与业务提交 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-071-fix2.zip)
+本次更新　[第 073 课](../lessons/073/README.md) · 先验故障确实发生，再验接管 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-073-fix1.zip)
 
 ## 原始版本历史
 
