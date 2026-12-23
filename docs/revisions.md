@@ -642,4 +642,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 在 restart 后运行 `python -m lessons.093.swap`，只给清单不给参数文件，定位校验先后。
 
-[讲义](../lessons/093/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/4a0e0b26b5f71b219d5998ac1667c99408509bd4)　`4a0e0b26b5f71b219d5998ac1667c99408509bd4`。本地独立归档通过。词表等长换位在读取权重前被拒，原模型未改。比较装卸的二分类分数和完整向量摘要。 下载待复验 lesson-093-fix1
+[讲义](../lessons/093/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/4a0e0b26b5f71b219d5998ac1667c99408509bd4)　`4a0e0b26b5f71b219d5998ac1667c99408509bd4`。本地独立归档通过。词表等长换位在读取权重前被拒，原模型未改。比较装卸的二分类分数和完整向量摘要。 GitHub ZIP 复验通过，889 个文件与本地归档逐一相同。主线提交 `7a27e35cdb0f8559b6d08c5721c5a4b88e08487b`。
+
+## [lesson-094-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-094-fix1.zip)　新误报和误报净增分别算
+
+先封存新题规则，运行 `node lessons/094/pairs.mjs`，同基座逐项追新增误报和旧任务退化。
+
+[讲义](../lessons/094/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/756b9a832652c48822e50f4a2022c9b6330f9a09)　`756b9a832652c48822e50f4a2022c9b6330f9a09`。本地独立归档通过。独立复算微型模型一组与 Qwen 两组，列出新误报编号、净增、旧任务单位及采用决定。外部未见题待验。 下载待复验 lesson-094-fix1

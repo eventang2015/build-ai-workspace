@@ -171,7 +171,7 @@ npm run workspace
 | 091 | [监督微调的输入与训练目标](lessons/091/README.md) | [下载 091 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-091-fix1.zip) |
 | 092 | [用 LoRA 完成参数高效微调](lessons/092/README.md) | [下载 092 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-092-fix1.zip) |
 | 093 | [保存和装卸模型适配器](lessons/093/README.md) | [下载 093 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-093-fix1.zip) |
-| 094 | [用未见样本盲测微调收益](lessons/094/README.md) | [下载 094 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-094.zip) |
+| 094 | [用未见样本盲测微调收益](lessons/094/README.md) | [下载 094 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-094-fix1.zip) |
 | 095 | [本地模型配置注册、灰度与回滚](lessons/095/README.md) | [下载 095 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-095.zip) |
 | 096 | [在固定分析与 Docker Sandbox 之间划定执行边界](lessons/096/README.md) | [下载 096 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-096.zip) |
 | 097 | [从干净环境部署并恢复工作台](lessons/097/README.md) | [下载 097 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-097.zip) |
