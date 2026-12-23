@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 065 课](../lessons/065/README.md) · 沿一次私稿读取找到四个检查点 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-065-fix1.zip)
+本次更新　[第 066 课](../lessons/066/README.md) · 相同的 403，两种读者该看到什么 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-066-fix1.zip)
 
 ## 原始版本历史
 

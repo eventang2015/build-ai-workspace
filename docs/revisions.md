@@ -444,4 +444,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `node lessons/065/stops.mjs`，分别拿走会话、任务归属、项目成员资格和材料许可，定位拒绝层。
 
-[讲义](../lessons/065/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/8587672739a477ccdb0fd0bc645cb9e65bfd4739)　`8587672739a477ccdb0fd0bc645cb9e65bfd4739`。本地独立归档通过。内存库单变量实验分别触发 LoginRequired、MissingTask 和两种 ReportDenied。真实企业登录另走原浏览器实验。 下载待复验 lesson-065-fix1
+[讲义](../lessons/065/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/8587672739a477ccdb0fd0bc645cb9e65bfd4739)　`8587672739a477ccdb0fd0bc645cb9e65bfd4739`。本地独立归档通过。内存库单变量实验分别触发 LoginRequired、MissingTask 和两种 ReportDenied。真实企业登录另走原浏览器实验。 GitHub ZIP 复验通过，618 个文件与本地归档逐一相同。主线提交 `05064a05014b4fe131530b6a8a664200f27abd7d`。
+
+## [lesson-066-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-066-fix1.zip)　相同的 403，两种读者该看到什么
+
+运行 `node lessons/066/reasons.mjs`，从实际请求中分开核对部门拒绝、角色上限与密级不足。
+
+[讲义](../lessons/066/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/6e564b67e0138938954e034f6a7115b59e293a81)　`6e564b67e0138938954e034f6a7115b59e293a81`。本地独立归档通过。用本机 access.json 核对 18 格以及周的个人允许与部门拒绝并存。页面普通提示由浏览器实验单独断言。 下载待复验 lesson-066-fix1
