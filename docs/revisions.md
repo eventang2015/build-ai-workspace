@@ -246,4 +246,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 在生成周报后运行 `node lessons/027/partial.mjs`，对照原文能证明的责任和当前程序实际交付的字段。
 
-[讲义](../lessons/027/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/c60747649afabf80d6b5443a8f2cde9e38133066)　`c60747649afabf80d6b5443a8f2cde9e38133066`。本地独立归档通过。原有三组本机推理及命令行通过。新增 M3 用本机 Qwen 推理，另以部分答案反例核实当前整句匹配边界。 下载待复验 lesson-027-fix1
+[讲义](../lessons/027/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/c60747649afabf80d6b5443a8f2cde9e38133066)　`c60747649afabf80d6b5443a8f2cde9e38133066`。本地独立归档通过。原有三组本机推理及命令行通过。新增 M3 用本机 Qwen 推理，另以部分答案反例核实当前整句匹配边界。 GitHub ZIP 复验通过，243 个文件与本地归档逐一相同。主线提交 `ca55c71a614db57098e2c103313f4e59024261f1`。
+
+## [lesson-028-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-028-fix1.zip)　把选最新版和过滤空页的顺序反过来试一次
+
+执行 `node lessons/028/order.mjs`。用四条页面记录在内存 SQLite 验证两种查询顺序。
+
+[讲义](../lessons/028/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/84ef46d1516b2fc3621c876335d51c173b9ceaea)　`84ef46d1516b2fc3621c876335d51c173b9ceaea`。本地独立归档通过。真实导入、读取、重复导入、OCR 练习和新旧查询对照通过。空白更正后正式查询不返回旧承诺。 下载待复验 lesson-028-fix1

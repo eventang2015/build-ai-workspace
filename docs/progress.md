@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 027 课](../lessons/027/README.md) · 只有责任组没有日期时，逐字段判定证据 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-027-fix1.zip)
+本次更新　[第 028 课](../lessons/028/README.md) · 把选最新版和过滤空页的顺序反过来试一次 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-028-fix1.zip)
 
 ## 原始版本历史
 
