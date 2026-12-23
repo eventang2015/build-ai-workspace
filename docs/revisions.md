@@ -438,4 +438,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `node lessons/064/transfer.mjs` 另测三条路线对变化任务数的响应。将配对证据和取舍归档到 064。
 
-[讲义](../lessons/064/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/83cc39b6920a51200038bc1ab62d88c389c0b131)　`83cc39b6920a51200038bc1ab62d88c389c0b131`。本地独立归档通过。在本机 Qwen 上重算一份合成变体并逐路运行。核对原答、词元、请求数和错误交付，新增样本不并入原排名。 下载待复验 lesson-064-fix1
+[讲义](../lessons/064/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/83cc39b6920a51200038bc1ab62d88c389c0b131)　`83cc39b6920a51200038bc1ab62d88c389c0b131`。本地独立归档通过。在本机 Qwen 上重算一份合成变体并逐路运行。核对原答、词元、请求数和错误交付，新增样本不并入原排名。 GitHub ZIP 复验通过，610 个文件与本地归档逐一相同。主线提交 `a979b200e3dc43425f00ea9c6685a02ffd3dea98`。
+
+## [lesson-065-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-065-fix1.zip)　沿一次私稿读取找到四个检查点
+
+运行 `node lessons/065/stops.mjs`，分别拿走会话、任务归属、项目成员资格和材料许可，定位拒绝层。
+
+[讲义](../lessons/065/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/8587672739a477ccdb0fd0bc645cb9e65bfd4739)　`8587672739a477ccdb0fd0bc645cb9e65bfd4739`。本地独立归档通过。内存库单变量实验分别触发 LoginRequired、MissingTask 和两种 ReportDenied。真实企业登录另走原浏览器实验。 下载待复验 lesson-065-fix1

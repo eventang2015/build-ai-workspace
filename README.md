@@ -142,7 +142,7 @@ npm run workspace
 | 062 | [让 Agent 先提交延期调查计划](lessons/062/README.md) | [下载 062 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-062-fix1.zip) |
 | 063 | [拆分风险分析与数据核对任务](lessons/063/README.md) | [下载 063 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-063-fix1.zip) |
 | 064 | [比较固定流程、单 Agent 和多 Agent](lessons/064/README.md) | [下载 064 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-064-fix1.zip) |
-| 065 | [把模拟用户换成可验证的登录身份](lessons/065/README.md) | [下载 065 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-065.zip) |
+| 065 | [把模拟用户换成可验证的登录身份](lessons/065/README.md) | [下载 065 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-065-fix1.zip) |
 | 066 | [计算谁能读、审或导出周报](lessons/066/README.md) | [下载 066 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-066.zip) |
 | 067 | [阻断资料中的伪指令与越权调用](lessons/067/README.md) | [下载 067 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-067.zip) |
 | 068 | [撤权后立即拒绝旧请求](lessons/068/README.md) | [下载 068 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-068.zip) |
