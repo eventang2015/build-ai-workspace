@@ -103,6 +103,13 @@
 | [lesson-094](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-094.zip) | `7cc03c81bc39eca980a044d2c00a4d85472c591d` | 通过 | 一致 | 277 根测试。两份独立 ZIP 均复现微型模型两类分数、旧任务判定与 Qwen 全部 60 条原答。三个改动均未达到采用条件，权限与工作台通过 |
 | [lesson-095](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-095.zip) | `21a8cde7e2d8e3178a59fb6468e1968e1854169c` | 通过 | 一致 | 281 根测试。两版真实分流，配置异常与注入漏报被阻断，恢复后页面和后台均使用 A。追踪、权限、工作台和 094 复算通过 |
 | [lesson-096](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-096.zip) | `cd155eb5e776eaf497cbbe95f04b4d5500b7a92e` | 通过 | 一致 | 284 根测试。两次选操作和报表读回一致，六条越界输入被拒，拒绝后无文件，分析期间未观察到新子进程。权限与工作台通过 |
+| [lesson-097](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-097.zip) | `0c99182b7261b281590eda42e04ecc3ec0628c59` | 通过 | 一致 | 287 根测试。新目录恢复五库七附件，重建 33 条向量，撤权不复活，待审与通知写入各一条。权限与工作台通过 |
+
+## [098 容量、成本与故障恢复演练](../lessons/098/README.md) · lesson-098
+
+- 前置 074、084、097。原理区分排队、预填充和解码，技术读取本机流，工程按唯一交付核算重试。产品保留工作台审批，个人项目提交容量和降级依据。
+- [首次](../lessons/098/interrupted.json)第四项出现 read ECONNRESET，未计为完整批次。[重测](../lessons/098/observed.json)15 次推理原答全错，宿主核数交付 14 份，平均 99.71 token。注入超时重试一次，写入后退出再查原号。未测货币成本及生产容量。
+- 根测试 290 项、分块测试两项、本地身份测试两项、接收端测试两项、发布资源测试两项、追踪测试两项通过。Edge 145.0.3800.82 在隔离教学库的工作台回归完成两份文档的权限隔离、偏好与遗忘、Word 读回（11,339 字节）。重启后原回执仍只有一张，六位接收人读到同版，访客被拒，恢复未再请求模型。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。下一课在同一套工作台上验收完整交付。
 
 ## [097 从干净环境部署并恢复工作台](../lessons/097/README.md) · lesson-097
 

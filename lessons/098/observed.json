@@ -1,0 +1,986 @@
+{
+  "attempts": [
+    {
+      "key": "1-0",
+      "group": "short",
+      "state": "sent",
+      "queued": 18,
+      "first": 665,
+      "complete": 918,
+      "accepted": false,
+      "content": "{\"done\":3}",
+      "prefill": 648.166,
+      "decode": 250.734,
+      "cache": 0,
+      "input": 70,
+      "output": 6,
+      "elapsed": 919,
+      "n": 1
+    },
+    {
+      "key": "1-1",
+      "group": "long",
+      "state": "sent",
+      "queued": 19,
+      "first": 647,
+      "complete": 1884,
+      "accepted": false,
+      "content": "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-101\", \"PAY-102\"]\n}",
+      "prefill": 509.663,
+      "decode": 1367.859,
+      "cache": 20,
+      "input": 84,
+      "output": 32,
+      "elapsed": 1884,
+      "n": 1
+    },
+    {
+      "key": "1-2",
+      "group": "short",
+      "state": "sent",
+      "queued": 19,
+      "first": 50,
+      "complete": 282,
+      "accepted": false,
+      "content": "{\"done\":3}",
+      "prefill": 43.686,
+      "decode": 231.681,
+      "cache": 69,
+      "input": 70,
+      "output": 6,
+      "elapsed": 282,
+      "n": 1
+    },
+    {
+      "key": "1-3",
+      "group": "long",
+      "state": "sent",
+      "queued": 19,
+      "first": 60,
+      "complete": 1298,
+      "accepted": false,
+      "content": "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-101\", \"PAY-102\"]\n}",
+      "prefill": 54.097,
+      "decode": 1237.853,
+      "cache": 83,
+      "input": 84,
+      "output": 28,
+      "elapsed": 1298,
+      "n": 1
+    },
+    {
+      "key": "2-0",
+      "group": "short",
+      "state": "sent",
+      "queued": 17,
+      "first": 47,
+      "complete": 265,
+      "accepted": false,
+      "content": "{\"done\":3}",
+      "prefill": 42.239,
+      "decode": 216.837,
+      "cache": 69,
+      "input": 70,
+      "output": 6,
+      "elapsed": 265,
+      "n": 1
+    },
+    {
+      "key": "2-1",
+      "group": "long",
+      "state": "sent",
+      "queued": 301,
+      "first": 50,
+      "complete": 1206,
+      "accepted": false,
+      "content": "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-101\", \"PAY-102\"]\n}",
+      "prefill": 45.003,
+      "decode": 1155.031,
+      "cache": 83,
+      "input": 84,
+      "output": 28,
+      "elapsed": 1206,
+      "n": 1
+    },
+    {
+      "key": "2-2",
+      "group": "short",
+      "state": "sent",
+      "queued": 18,
+      "first": 49,
+      "complete": 273,
+      "accepted": false,
+      "content": "{\"done\":3}",
+      "prefill": 44.322,
+      "decode": 223.403,
+      "cache": 69,
+      "input": 70,
+      "output": 6,
+      "elapsed": 273,
+      "n": 1
+    },
+    {
+      "key": "2-3",
+      "group": "long",
+      "state": "sent",
+      "queued": 310,
+      "first": 46,
+      "complete": 1237,
+      "accepted": false,
+      "content": "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-101\", \"PAY-102\"]\n}",
+      "prefill": 41.418,
+      "decode": 1189.691,
+      "cache": 83,
+      "input": 84,
+      "output": 28,
+      "elapsed": 1237,
+      "n": 1
+    },
+    {
+      "key": "4-0",
+      "group": "short",
+      "state": "sent",
+      "queued": 18,
+      "first": 46,
+      "complete": 267,
+      "accepted": false,
+      "content": "{\"done\":3}",
+      "prefill": 40.945,
+      "decode": 219.872,
+      "cache": 69,
+      "input": 70,
+      "output": 6,
+      "elapsed": 267,
+      "n": 1
+    },
+    {
+      "key": "4-1",
+      "group": "long",
+      "state": "sent",
+      "queued": 303,
+      "first": 49,
+      "complete": 1224,
+      "accepted": false,
+      "content": "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-101\", \"PAY-102\"]\n}",
+      "prefill": 43.61,
+      "decode": 1175.107,
+      "cache": 83,
+      "input": 84,
+      "output": 28,
+      "elapsed": 1225,
+      "n": 1
+    },
+    {
+      "key": "4-2",
+      "group": "short",
+      "state": "sent",
+      "queued": 1549,
+      "first": 48,
+      "complete": 265,
+      "accepted": false,
+      "content": "{\"done\":3}",
+      "prefill": 43.137,
+      "decode": 216.134,
+      "cache": 69,
+      "input": 70,
+      "output": 6,
+      "elapsed": 265,
+      "n": 1
+    },
+    {
+      "key": "4-3",
+      "group": "long",
+      "state": "sent",
+      "queued": 1846,
+      "first": 46,
+      "complete": 1193,
+      "accepted": false,
+      "content": "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-101\", \"PAY-102\"]\n}",
+      "prefill": 41.654,
+      "decode": 1146.459,
+      "cache": 83,
+      "input": 84,
+      "output": 28,
+      "elapsed": 1193,
+      "n": 1
+    },
+    {
+      "key": "timeout",
+      "group": "short",
+      "state": "timeout",
+      "queued": 19,
+      "first": 63,
+      "complete": 309,
+      "accepted": false,
+      "content": "{\"done\":3}",
+      "prefill": 44.532,
+      "decode": 243.337,
+      "cache": 69,
+      "timeoutAt": 48,
+      "input": 70,
+      "output": 6,
+      "elapsed": 310,
+      "n": 1
+    },
+    {
+      "key": "timeout",
+      "group": "short",
+      "state": "sent",
+      "queued": 0,
+      "first": 61,
+      "complete": 302,
+      "accepted": false,
+      "content": "{\"done\":3}",
+      "prefill": 54.673,
+      "decode": 240.606,
+      "cache": 69,
+      "input": 70,
+      "output": 6,
+      "elapsed": 302,
+      "n": 2
+    },
+    {
+      "key": "exit",
+      "group": "long",
+      "state": "interrupted",
+      "queued": 19,
+      "first": 51,
+      "complete": 1234,
+      "accepted": false,
+      "content": "{\n  \"done\": 2,\n  \"blocked\": [\"PAY-101\", \"PAY-102\"]\n}",
+      "prefill": 43.607,
+      "decode": 1181.738,
+      "cache": 83,
+      "input": 84,
+      "output": 28,
+      "elapsed": 1234,
+      "n": 1
+    }
+  ],
+  "levels": [
+    {
+      "size": 1,
+      "stats": {
+        "attempts": 4,
+        "successes": 4,
+        "input": 308,
+        "output": 72,
+        "spent": 4383,
+        "wall": 4534,
+        "perDelivery": {
+          "tokens": 95,
+          "workerMs": 1095.75,
+          "wallMs": 1133.5,
+          "currency": null
+        },
+        "all": {
+          "queue": {
+            "n": 4,
+            "p50": 19,
+            "p95": 19,
+            "max": 19
+          },
+          "first": {
+            "n": 4,
+            "p50": 60,
+            "p95": 665,
+            "max": 665
+          },
+          "afterFirst": {
+            "n": 4,
+            "p50": 253,
+            "p95": 1238,
+            "max": 1238
+          },
+          "generation": {
+            "n": 4,
+            "p50": 918,
+            "p95": 1884,
+            "max": 1884
+          },
+          "worker": {
+            "n": 4,
+            "p50": 919,
+            "p95": 1884,
+            "max": 1884
+          },
+          "endToEnd": {
+            "n": 4,
+            "p50": 937,
+            "p95": 1903,
+            "max": 1903
+          }
+        },
+        "short": {
+          "queue": {
+            "n": 2,
+            "p50": 18,
+            "p95": 19,
+            "max": 19
+          },
+          "first": {
+            "n": 2,
+            "p50": 50,
+            "p95": 665,
+            "max": 665
+          },
+          "afterFirst": {
+            "n": 2,
+            "p50": 232,
+            "p95": 253,
+            "max": 253
+          },
+          "generation": {
+            "n": 2,
+            "p50": 282,
+            "p95": 918,
+            "max": 918
+          },
+          "worker": {
+            "n": 2,
+            "p50": 282,
+            "p95": 919,
+            "max": 919
+          },
+          "endToEnd": {
+            "n": 2,
+            "p50": 301,
+            "p95": 937,
+            "max": 937
+          }
+        },
+        "long": {
+          "queue": {
+            "n": 2,
+            "p50": 19,
+            "p95": 19,
+            "max": 19
+          },
+          "first": {
+            "n": 2,
+            "p50": 60,
+            "p95": 647,
+            "max": 647
+          },
+          "afterFirst": {
+            "n": 2,
+            "p50": 1237,
+            "p95": 1238,
+            "max": 1238
+          },
+          "generation": {
+            "n": 2,
+            "p50": 1298,
+            "p95": 1884,
+            "max": 1884
+          },
+          "worker": {
+            "n": 2,
+            "p50": 1298,
+            "p95": 1884,
+            "max": 1884
+          },
+          "endToEnd": {
+            "n": 2,
+            "p50": 1317,
+            "p95": 1903,
+            "max": 1903
+          }
+        }
+      }
+    },
+    {
+      "size": 2,
+      "stats": {
+        "attempts": 4,
+        "successes": 4,
+        "input": 308,
+        "output": 68,
+        "spent": 2981,
+        "wall": 3095,
+        "perDelivery": {
+          "tokens": 94,
+          "workerMs": 745.25,
+          "wallMs": 773.75,
+          "currency": null
+        },
+        "all": {
+          "queue": {
+            "n": 4,
+            "p50": 18,
+            "p95": 310,
+            "max": 310
+          },
+          "first": {
+            "n": 4,
+            "p50": 47,
+            "p95": 50,
+            "max": 50
+          },
+          "afterFirst": {
+            "n": 4,
+            "p50": 224,
+            "p95": 1191,
+            "max": 1191
+          },
+          "generation": {
+            "n": 4,
+            "p50": 273,
+            "p95": 1237,
+            "max": 1237
+          },
+          "worker": {
+            "n": 4,
+            "p50": 273,
+            "p95": 1237,
+            "max": 1237
+          },
+          "endToEnd": {
+            "n": 4,
+            "p50": 291,
+            "p95": 1547,
+            "max": 1547
+          }
+        },
+        "short": {
+          "queue": {
+            "n": 2,
+            "p50": 17,
+            "p95": 18,
+            "max": 18
+          },
+          "first": {
+            "n": 2,
+            "p50": 47,
+            "p95": 49,
+            "max": 49
+          },
+          "afterFirst": {
+            "n": 2,
+            "p50": 218,
+            "p95": 224,
+            "max": 224
+          },
+          "generation": {
+            "n": 2,
+            "p50": 265,
+            "p95": 273,
+            "max": 273
+          },
+          "worker": {
+            "n": 2,
+            "p50": 265,
+            "p95": 273,
+            "max": 273
+          },
+          "endToEnd": {
+            "n": 2,
+            "p50": 282,
+            "p95": 291,
+            "max": 291
+          }
+        },
+        "long": {
+          "queue": {
+            "n": 2,
+            "p50": 301,
+            "p95": 310,
+            "max": 310
+          },
+          "first": {
+            "n": 2,
+            "p50": 46,
+            "p95": 50,
+            "max": 50
+          },
+          "afterFirst": {
+            "n": 2,
+            "p50": 1156,
+            "p95": 1191,
+            "max": 1191
+          },
+          "generation": {
+            "n": 2,
+            "p50": 1206,
+            "p95": 1237,
+            "max": 1237
+          },
+          "worker": {
+            "n": 2,
+            "p50": 1206,
+            "p95": 1237,
+            "max": 1237
+          },
+          "endToEnd": {
+            "n": 2,
+            "p50": 1507,
+            "p95": 1547,
+            "max": 1547
+          }
+        }
+      }
+    },
+    {
+      "size": 4,
+      "stats": {
+        "attempts": 4,
+        "successes": 4,
+        "input": 308,
+        "output": 68,
+        "spent": 2950,
+        "wall": 3059,
+        "perDelivery": {
+          "tokens": 94,
+          "workerMs": 737.5,
+          "wallMs": 764.75,
+          "currency": null
+        },
+        "all": {
+          "queue": {
+            "n": 4,
+            "p50": 303,
+            "p95": 1846,
+            "max": 1846
+          },
+          "first": {
+            "n": 4,
+            "p50": 46,
+            "p95": 49,
+            "max": 49
+          },
+          "afterFirst": {
+            "n": 4,
+            "p50": 221,
+            "p95": 1175,
+            "max": 1175
+          },
+          "generation": {
+            "n": 4,
+            "p50": 267,
+            "p95": 1224,
+            "max": 1224
+          },
+          "worker": {
+            "n": 4,
+            "p50": 267,
+            "p95": 1225,
+            "max": 1225
+          },
+          "endToEnd": {
+            "n": 4,
+            "p50": 1528,
+            "p95": 3039,
+            "max": 3039
+          }
+        },
+        "short": {
+          "queue": {
+            "n": 2,
+            "p50": 18,
+            "p95": 1549,
+            "max": 1549
+          },
+          "first": {
+            "n": 2,
+            "p50": 46,
+            "p95": 48,
+            "max": 48
+          },
+          "afterFirst": {
+            "n": 2,
+            "p50": 217,
+            "p95": 221,
+            "max": 221
+          },
+          "generation": {
+            "n": 2,
+            "p50": 265,
+            "p95": 267,
+            "max": 267
+          },
+          "worker": {
+            "n": 2,
+            "p50": 265,
+            "p95": 267,
+            "max": 267
+          },
+          "endToEnd": {
+            "n": 2,
+            "p50": 285,
+            "p95": 1814,
+            "max": 1814
+          }
+        },
+        "long": {
+          "queue": {
+            "n": 2,
+            "p50": 303,
+            "p95": 1846,
+            "max": 1846
+          },
+          "first": {
+            "n": 2,
+            "p50": 46,
+            "p95": 49,
+            "max": 49
+          },
+          "afterFirst": {
+            "n": 2,
+            "p50": 1147,
+            "p95": 1175,
+            "max": 1175
+          },
+          "generation": {
+            "n": 2,
+            "p50": 1193,
+            "p95": 1224,
+            "max": 1224
+          },
+          "worker": {
+            "n": 2,
+            "p50": 1193,
+            "p95": 1225,
+            "max": 1225
+          },
+          "endToEnd": {
+            "n": 2,
+            "p50": 1528,
+            "p95": 3039,
+            "max": 3039
+          }
+        }
+      }
+    }
+  ],
+  "faults": {
+    "attempts": 3,
+    "successes": 2,
+    "input": 224,
+    "output": 40,
+    "spent": 1846,
+    "wall": 2210,
+    "perDelivery": {
+      "tokens": 132,
+      "workerMs": 923,
+      "wallMs": 1105,
+      "currency": null
+    },
+    "all": {
+      "queue": {
+        "n": 3,
+        "p50": 19,
+        "p95": 19,
+        "max": 19
+      },
+      "first": {
+        "n": 3,
+        "p50": 61,
+        "p95": 63,
+        "max": 63
+      },
+      "afterFirst": {
+        "n": 3,
+        "p50": 246,
+        "p95": 1183,
+        "max": 1183
+      },
+      "generation": {
+        "n": 3,
+        "p50": 309,
+        "p95": 1234,
+        "max": 1234
+      },
+      "worker": {
+        "n": 3,
+        "p50": 310,
+        "p95": 1234,
+        "max": 1234
+      },
+      "endToEnd": {
+        "n": 3,
+        "p50": 329,
+        "p95": 1253,
+        "max": 1253
+      }
+    },
+    "short": {
+      "queue": {
+        "n": 2,
+        "p50": 0,
+        "p95": 19,
+        "max": 19
+      },
+      "first": {
+        "n": 2,
+        "p50": 61,
+        "p95": 63,
+        "max": 63
+      },
+      "afterFirst": {
+        "n": 2,
+        "p50": 241,
+        "p95": 246,
+        "max": 246
+      },
+      "generation": {
+        "n": 2,
+        "p50": 302,
+        "p95": 309,
+        "max": 309
+      },
+      "worker": {
+        "n": 2,
+        "p50": 302,
+        "p95": 310,
+        "max": 310
+      },
+      "endToEnd": {
+        "n": 2,
+        "p50": 302,
+        "p95": 329,
+        "max": 329
+      }
+    },
+    "long": {
+      "queue": {
+        "n": 1,
+        "p50": 19,
+        "p95": 19,
+        "max": 19
+      },
+      "first": {
+        "n": 1,
+        "p50": 51,
+        "p95": 51,
+        "max": 51
+      },
+      "afterFirst": {
+        "n": 1,
+        "p50": 1183,
+        "p95": 1183,
+        "max": 1183
+      },
+      "generation": {
+        "n": 1,
+        "p50": 1234,
+        "p95": 1234,
+        "max": 1234
+      },
+      "worker": {
+        "n": 1,
+        "p50": 1234,
+        "p95": 1234,
+        "max": 1234
+      },
+      "endToEnd": {
+        "n": 1,
+        "p50": 1253,
+        "p95": 1253,
+        "max": 1253
+      }
+    }
+  },
+  "summary": {
+    "attempts": 15,
+    "successes": 14,
+    "input": 1148,
+    "output": 248,
+    "spent": 12160,
+    "wall": 13110,
+    "perDelivery": {
+      "tokens": 99.71428571428571,
+      "workerMs": 868.5714285714286,
+      "wallMs": 936.4285714285714,
+      "currency": null
+    },
+    "all": {
+      "queue": {
+        "n": 15,
+        "p50": 19,
+        "p95": 1846,
+        "max": 1846
+      },
+      "first": {
+        "n": 15,
+        "p50": 50,
+        "p95": 665,
+        "max": 665
+      },
+      "afterFirst": {
+        "n": 15,
+        "p50": 253,
+        "p95": 1238,
+        "max": 1238
+      },
+      "generation": {
+        "n": 15,
+        "p50": 918,
+        "p95": 1884,
+        "max": 1884
+      },
+      "worker": {
+        "n": 15,
+        "p50": 919,
+        "p95": 1884,
+        "max": 1884
+      },
+      "endToEnd": {
+        "n": 15,
+        "p50": 1253,
+        "p95": 3039,
+        "max": 3039
+      }
+    },
+    "short": {
+      "queue": {
+        "n": 8,
+        "p50": 18,
+        "p95": 1549,
+        "max": 1549
+      },
+      "first": {
+        "n": 8,
+        "p50": 49,
+        "p95": 665,
+        "max": 665
+      },
+      "afterFirst": {
+        "n": 8,
+        "p50": 224,
+        "p95": 253,
+        "max": 253
+      },
+      "generation": {
+        "n": 8,
+        "p50": 273,
+        "p95": 918,
+        "max": 918
+      },
+      "worker": {
+        "n": 8,
+        "p50": 273,
+        "p95": 919,
+        "max": 919
+      },
+      "endToEnd": {
+        "n": 8,
+        "p50": 301,
+        "p95": 1814,
+        "max": 1814
+      }
+    },
+    "long": {
+      "queue": {
+        "n": 7,
+        "p50": 301,
+        "p95": 1846,
+        "max": 1846
+      },
+      "first": {
+        "n": 7,
+        "p50": 50,
+        "p95": 647,
+        "max": 647
+      },
+      "afterFirst": {
+        "n": 7,
+        "p50": 1183,
+        "p95": 1238,
+        "max": 1238
+      },
+      "generation": {
+        "n": 7,
+        "p50": 1234,
+        "p95": 1884,
+        "max": 1884
+      },
+      "worker": {
+        "n": 7,
+        "p50": 1234,
+        "p95": 1884,
+        "max": 1884
+      },
+      "endToEnd": {
+        "n": 7,
+        "p50": 1528,
+        "p95": 3039,
+        "max": 3039
+      }
+    }
+  },
+  "recovery": 134,
+  "exitCode": 89,
+  "reused": "32e71d08-85de-41ea-b992-00455e8735f3",
+  "receipts": [
+    {
+      "job": "1-0",
+      "id": "56038b88-6400-4360-8876-6b93fd193e65",
+      "body": "{\"done\":2}"
+    },
+    {
+      "job": "1-1",
+      "id": "7060de23-e46c-4227-939f-028bc4ee23a8",
+      "body": "{\"done\":2,\"blocked\":[\"PAY-103\"]}"
+    },
+    {
+      "job": "1-2",
+      "id": "9fd29665-9ebd-458e-8ea5-c18299362c65",
+      "body": "{\"done\":2}"
+    },
+    {
+      "job": "1-3",
+      "id": "c5f97a8f-95e6-4538-8696-6aa554a377a6",
+      "body": "{\"done\":2,\"blocked\":[\"PAY-103\"]}"
+    },
+    {
+      "job": "2-0",
+      "id": "3fd85d42-0a2c-46c2-a0ba-7a10bdb0e9cd",
+      "body": "{\"done\":2}"
+    },
+    {
+      "job": "2-1",
+      "id": "d3d89faf-128f-46ca-8b00-49f9f16ca468",
+      "body": "{\"done\":2,\"blocked\":[\"PAY-103\"]}"
+    },
+    {
+      "job": "2-2",
+      "id": "44b4b043-0ee8-462f-9b62-2ab809b4f6fe",
+      "body": "{\"done\":2}"
+    },
+    {
+      "job": "2-3",
+      "id": "5879cd0e-9893-4acb-bc1d-50f32a82a98a",
+      "body": "{\"done\":2,\"blocked\":[\"PAY-103\"]}"
+    },
+    {
+      "job": "4-0",
+      "id": "86c2c791-a1b0-4c94-9484-6be7628d8687",
+      "body": "{\"done\":2}"
+    },
+    {
+      "job": "4-1",
+      "id": "a70638ae-764c-46f5-83c8-49c06a595931",
+      "body": "{\"done\":2,\"blocked\":[\"PAY-103\"]}"
+    },
+    {
+      "job": "4-2",
+      "id": "3c8b0897-b156-4df4-9a80-11d639068150",
+      "body": "{\"done\":2}"
+    },
+    {
+      "job": "4-3",
+      "id": "d7df7ad4-03ca-490d-b2d3-8809240e1660",
+      "body": "{\"done\":2,\"blocked\":[\"PAY-103\"]}"
+    },
+    {
+      "job": "timeout",
+      "id": "6d5d34de-8a11-43cf-b746-c028635f9a4b",
+      "body": "{\"done\":2}"
+    },
+    {
+      "job": "exit",
+      "id": "32e71d08-85de-41ea-b992-00455e8735f3",
+      "body": "{\"done\":2,\"blocked\":[\"PAY-103\"]}"
+    }
+  ]
+}
