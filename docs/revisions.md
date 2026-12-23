@@ -534,4 +534,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 先跑 `node lessons/019/pay.mjs`。保留真实读取，把填请求交给模型。
 
-[讲义](../lessons/019/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/e2ff0f2e5775ce40cb6ec672e0eb2919985e6c8c)　`e2ff0f2e5775ce40cb6ec672e0eb2919985e6c8c`。本地独立归档通过。手填请求读出 PAY-103、阻塞、备注、来源 D 和版本 1。 本机两种协议回归。固定信封实验复用真实查询函数，检查原生模式只给正文与跨项目申请均零读取。 下载待复验 lesson-019-fix2
+[讲义](../lessons/019/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/e2ff0f2e5775ce40cb6ec672e0eb2919985e6c8c)　`e2ff0f2e5775ce40cb6ec672e0eb2919985e6c8c`。本地独立归档通过。手填请求读出 PAY-103、阻塞、备注、来源 D 和版本 1。 本机两种协议回归。固定信封实验复用真实查询函数，检查原生模式只给正文与跨项目申请均零读取。 GitHub ZIP 复验通过，158 个文件与本地归档逐一相同。主线提交 `c21765b9513303966ee9821fe6bda3981be60f1d`。
+
+## [lesson-020-fix2](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-020-fix2.zip)　拿掉写死的工单号，谁来决定下一步
+
+跑 `node lessons/020/pay.mjs`，对照固定分支和 Agent Loop。
+
+[讲义](../lessons/020/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/781f9666ffd8a7066590074d23605a646fd9fe27)　`781f9666ffd8a7066590074d23605a646fd9fe27`。本地独立归档通过。三单私稿一致，固定分支与模型决策分别请求 1、4 次。 本机固定和模型路径、删观察反例、空列表停止以及完整私稿核对通过。 下载待复验 lesson-020-fix2

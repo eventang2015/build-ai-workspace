@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 019 课](../lessons/019/README.md) · 给三张单添一个查询函数 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-019-fix2.zip)
+本次更新　[第 020 课](../lessons/020/README.md) · 拿掉写死的工单号，谁来决定下一步 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-020-fix2.zip)
 
 ## 原始版本历史
 
