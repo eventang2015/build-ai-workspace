@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-087-fix1`**　[本课讲义](lessons/087/README.md)。给 DEV-045 同时填混淆矩阵与 082 证据栏，运行 `node lessons/087/price.mjs`，再换损失比。 [初版提交](https://github.com/eventang2015/build-ai-workspace/commit/02c4f9482bc788dfdd8806e7dc0a7ee96bbb8816)。原课记录按当时版本阅读，最新包请从[选课页](https://github.com/eventang2015/build-ai-workspace#选课与下载)获取。
+
 **当前快照 · [087 为风险分类建立微调前基线](lessons/087/README.md)**
 
 用一百个交接事件测三种风险分类办法。按编号断点续跑，分开核算误报、漏报和证据缺失，写下试训前的采用条件。
