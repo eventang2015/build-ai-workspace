@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 100 课](../lessons/100/README.md) · 重跑最初的编号反例，让独立复核人沿原题查档 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-100-fix1.zip)
+本次更新　[第 000 课](../lessons/000/README.md) · 把第一条命令变成一次可以复现的自测 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-000-fix1.zip)
 
 ## 原始版本历史
 

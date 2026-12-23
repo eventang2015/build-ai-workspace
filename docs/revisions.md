@@ -96,4 +96,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 运行 `node lessons/100/trace.ts` 查看证据边界。把 018 的 R2 带回本机交付实验，另由复核人抽查跨篇记录、未见输入与最终决定。
 
-[讲义](../lessons/100/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/29f0b605c3fecc77e4fbc3876129908d197b3167)　`29f0b605c3fecc77e4fbc3876129908d197b3167`。本地独立归档通过。实跑公开批次和 R2BACK，核对原题、接收结果、超时、撤权、错题拒绝与档案缺项。PAY 回归通过。没有代学员完成个人答辩，真人复核待验。 下载待复验 lesson-100-fix1
+[讲义](../lessons/100/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/29f0b605c3fecc77e4fbc3876129908d197b3167)　`29f0b605c3fecc77e4fbc3876129908d197b3167`。本地独立归档通过。实跑公开批次和 R2BACK，核对原题、接收结果、超时、撤权、错题拒绝与档案缺项。PAY 回归通过。没有代学员完成个人答辩，真人复核待验。 GitHub ZIP 复验通过，869 个文件与本地归档逐一相同。主线提交 `9aa377a699cb46f9dd0151473907c7178674f51d`。
+
+## [lesson-000-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-000-fix1.zip)　把第一条命令变成一次可以复现的自测
+
+先认准当前快照和运行根目录。仅需 Node 24，试着使正反测试从成功变为失败，再恢复。
+
+[讲义](../lessons/000/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/202baeb2fe76bb3d90b2ffb07cd12eeef8b2f73c)　`202baeb2fe76bb3d90b2ffb07cd12eeef8b2f73c`。本地独立归档通过。新目录无依赖运行成功。只在临时副本改动反例，实际退出码依次为 0、1、0。 下载待复验 lesson-000-fix1
