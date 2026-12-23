@@ -1,0 +1,118 @@
+{
+  "expected": "418ccf036b14f2b5cda149afb781b37d1b03ebe36ecc2605bd88857f49570bb3",
+  "backupMs": 237,
+  "storageMs": 193,
+  "ready": 2393,
+  "verifiedMs": 3281,
+  "missing": "停止",
+  "stale": "停止",
+  "restored": {
+    "revoked": 1,
+    "first": {
+      "before": 0,
+      "after": 1,
+      "count": 2
+    },
+    "retry": {
+      "before": 1,
+      "after": 1,
+      "count": 2
+    },
+    "vectors": 33,
+    "files": 5,
+    "attachments": 7,
+    "claims": {
+      "drafts": [
+        {
+          "task": "850a7a50-0ad0-411c-a550-88c647d378b9",
+          "hash": "aac227cb56b24498b989372448a37dde2ac6bec1430bcb3a8455302a5425403e"
+        },
+        {
+          "task": "b4aa5d27-538f-4981-8476-40fe4659b0c6",
+          "hash": "faccc061368295563dd4802aae08c25c224689db30c5ee2a5108c7f66f950fc2"
+        }
+      ],
+      "reports": [
+        {
+          "task": "850a7a50-0ad0-411c-a550-88c647d378b9",
+          "version": 4,
+          "digest": "0a028eba974c03125714a1ebd2f27a1da4e5385a8c439c77c098b3b2055a1bc6"
+        },
+        {
+          "task": "b4aa5d27-538f-4981-8476-40fe4659b0c6",
+          "version": 4,
+          "digest": "9adf86e6e53ebcd59479731779fb75a4342fd3f68dffc5048fd4fbd4c2eca8cc"
+        }
+      ],
+      "assignments": [
+        {
+          "id": "17ebf169-4189-4c06-b09f-3a5386c9a356",
+          "assignee": "陈",
+          "task": "850a7a50-0ad0-411c-a550-88c647d378b9",
+          "version": 4
+        },
+        {
+          "id": "d734151a-af17-459b-b2e8-44a7f7376300",
+          "assignee": "陈",
+          "task": "b4aa5d27-538f-4981-8476-40fe4659b0c6",
+          "version": 4
+        }
+      ],
+      "receipts": [
+        {
+          "id": "38028b12-96f6-41e1-8154-838633403bcb",
+          "task": "b4aa5d27-538f-4981-8476-40fe4659b0c6",
+          "version": 4,
+          "digest": "9adf86e6e53ebcd59479731779fb75a4342fd3f68dffc5048fd4fbd4c2eca8cc",
+          "approval": "7bdf3e57-b583-4041-83df-6dc5e1ef375d",
+          "actor": "陈",
+          "receipt": "dbba15c8-4422-48cb-943a-76a8543c19b4"
+        }
+      ],
+      "inbox": [
+        {
+          "delivery": "38028b12-96f6-41e1-8154-838633403bcb",
+          "user": "何"
+        },
+        {
+          "delivery": "38028b12-96f6-41e1-8154-838633403bcb",
+          "user": "吴"
+        },
+        {
+          "delivery": "38028b12-96f6-41e1-8154-838633403bcb",
+          "user": "周"
+        },
+        {
+          "delivery": "38028b12-96f6-41e1-8154-838633403bcb",
+          "user": "许"
+        },
+        {
+          "delivery": "38028b12-96f6-41e1-8154-838633403bcb",
+          "user": "赵"
+        },
+        {
+          "delivery": "38028b12-96f6-41e1-8154-838633403bcb",
+          "user": "陈"
+        }
+      ]
+    }
+  },
+  "verified": {
+    "oldSession": 401,
+    "results": [
+      403,
+      403,
+      200,
+      200
+    ],
+    "pending": 1,
+    "assignedTo": "陈",
+    "writes": 1,
+    "delivered": 1
+  },
+  "citation": {
+    "id": "U576EEB24DE85",
+    "key": "U576EEB24DE85:1:1:line:0:29",
+    "version": 1
+  }
+}

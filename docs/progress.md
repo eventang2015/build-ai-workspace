@@ -102,6 +102,13 @@
 | [lesson-093](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-093.zip) | `27a3586974b38e6b3ee296ade34bd52bbf58f4e3` | 通过 | 一致 | 275 根测试，三项 Python 测试。新进程复现选中版本，卸载恢复 198 个分数，兼容性拒绝、权限和工作台通过。评分约定已冻结 |
 | [lesson-094](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-094.zip) | `7cc03c81bc39eca980a044d2c00a4d85472c591d` | 通过 | 一致 | 277 根测试。两份独立 ZIP 均复现微型模型两类分数、旧任务判定与 Qwen 全部 60 条原答。三个改动均未达到采用条件，权限与工作台通过 |
 | [lesson-095](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-095.zip) | `21a8cde7e2d8e3178a59fb6468e1968e1854169c` | 通过 | 一致 | 281 根测试。两版真实分流，配置异常与注入漏报被阻断，恢复后页面和后台均使用 A。追踪、权限、工作台和 094 复算通过 |
+| [lesson-096](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-096.zip) | `cd155eb5e776eaf497cbbe95f04b4d5500b7a92e` | 通过 | 一致 | 284 根测试。两次选操作和报表读回一致，六条越界输入被拒，拒绝后无文件，分析期间未观察到新子进程。权限与工作台通过 |
+
+## [097 从干净环境部署并恢复工作台](../lessons/097/README.md) · lesson-097
+
+- 前置 081、095、096。原理区分原始状态和可重建索引，技术用 SQLite 备份与版本迁移，工程核对最新授权。产品在新站点重新登录查回两份 v4，个人项目设计停写和恢复检查单。
+- [实测](../lessons/097/observed.json)恢复 5 库、7 附件、33 向量。缺失或过期授权均停止，补入撤权后周查原件和链接均为 403，陈均为 200。待审一条，写入一次。从有效恢复到复核并关站共 3,281 ms。外部数据库与跨机恢复待验。
+- 根测试 287 项、分块测试两项、本地身份测试两项、接收端测试两项、发布资源测试两项、追踪测试两项通过。Edge 145.0.3800.82 在隔离教学库的工作台回归完成两份文档的权限隔离、偏好与遗忘、Word 读回（11,340 字节）。重启后原回执仍只有一张，六位接收人读到同版，访客被拒，恢复未再请求模型。固定响应的报告与任务回归通过，资料处理仍显示 3/5，PAY-103 保持阻塞。本机资源已备，测试进程使用限制外连的代理并保留回环，付费 API 费用 0。未验证整机断网、8 GB 设备、桌面 Word、真人协作或生产环境。下一课测量低并发、排队和重试。
 
 ## [096 在固定分析与 Docker Sandbox 之间划定执行边界](../lessons/096/README.md) · lesson-096
 

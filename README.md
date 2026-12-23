@@ -1,12 +1,12 @@
 # 从零构建企业级 AI 产品
 
-**当前快照 · [096 在固定分析与 Docker Sandbox 之间划定执行边界](lessons/096/README.md)**
+**当前快照 · [097 从干净环境部署并恢复工作台](lessons/097/README.md)**
 
-让 Qwen 选择数量或阻塞清单。宿主只读授权工单，重新核对数字和编号，检查六个越界提议有没有启动子进程或留下文件。
+从空库造出一份已交付周报和一份待审周报。备份后撤销一人的许可，恢复到新目录，重建向量，查回原任务和回执。
 
 在完整快照根目录使用 [Node 24](lessons/001/README.md#install)。按 [006](lessons/006/README.md) 和 [031](lessons/031/README.md) 准备 CPU 模型或导入资源。工作台依赖、手动试用与浏览器复验见本课。
 
-运行 `node qa/analysis.mjs`，观察拒绝后没有导出、获准后生成两份 JSON。发生操作不符先查原答与确认范围。 需要 18081 端口时，先退出自己启动的工作台。
+运行 `node qa/restore.mjs`，从空目录恢复两份周报和授权，核对回执与新索引。缺最新授权必须停止。 需要 18081 端口时，先退出自己启动的工作台。
 
 ```sh
 npm ci
@@ -25,10 +25,11 @@ node --test workbench/identity.test.mjs workbench/telemetry.test.mjs workbench/p
 npm run workspace
 ```
 
-在本机交互终端查看两家虚构企业的地址和临时口令。每次重启轮换口令，旧会话失效。不要转发终端输出。用 Ctrl+C 停止本次启动的服务。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/analysis.mjs`、`node qa/access.mjs` 和 `node qa/product.mjs`。
+在本机交互终端查看两家虚构企业的地址和临时口令。每次重启轮换口令，旧会话失效。不要转发终端输出。用 Ctrl+C 停止本次启动的服务。已有 Edge 时执行 `npm ci --prefix qa --ignore-scripts`、`node qa/restore.mjs`、`node qa/access.mjs` 和 `node qa/product.mjs`。
 
 ## 选课与下载
 
+- [097 从干净环境部署并恢复工作台](lessons/097/README.md)
 - [096 在固定分析与 Docker Sandbox 之间划定执行边界](lessons/096/README.md)
 - [095 本地模型配置注册、灰度与回滚](lessons/095/README.md)
 - [094 用未见样本盲测微调收益](lessons/094/README.md)
