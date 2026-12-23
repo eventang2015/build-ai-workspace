@@ -1,5 +1,7 @@
 # 从零构建企业级 AI 产品
 
+**修订版 `lesson-026-fix2`**　[本课讲义](lessons/026/README.md)。先运行 `npm run pay -- --ticket PAY-103`。跟进同一个 runTask，看页面为何选用固定流程。 [初版提交](https://github.com/eventang2015/build-ai-workspace/commit/e6cac33f0375dd19b77e4517d04b750b2d319d66)。原课记录按当时版本阅读，最新包请从[选课页](https://github.com/eventang2015/build-ai-workspace#选课与下载)获取。
+
 **当前快照 · [026 在浏览器里演示只读项目助手](lessons/026/README.md)**
 
 用同一个 PAY 入口生成本周私稿、核对工单和来源。页面与命令行共用手写执行器，无需安装框架。
