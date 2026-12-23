@@ -1,5 +1,7 @@
 # 课程进度与复现记录
 
+**修订版 `lesson-026-fix1`**　[本课讲义](../lessons/026/README.md)。交给同伴一张任务卡，自己查观察表。用 018 的原题做常规、越界、断连三次操作，026 追加首份项目迭代。 原版 `lesson-026` 保留。以下原课记录按当时版本阅读。
+
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
 本页随提交冻结。当课提交号及下载回执在后续提交补记。下表只收录实际复验过的 GitHub ZIP。
