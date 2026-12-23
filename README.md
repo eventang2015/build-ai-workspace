@@ -135,7 +135,7 @@ npm run workspace
 | 055 | [把评论和复核任务交给已有权限的同事](lessons/055/README.md) | [下载 055 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-055-fix1.zip) |
 | 056 | [让审核只对确认过的版本和受众生效](lessons/056/README.md) | [下载 056 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-056-fix1.zip) |
 | 057 | [这套工作台到底为谁节省了时间](lessons/057/README.md) | [下载 057 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-057-fix1.zip) |
-| 058 | [用状态机管理周报审核](lessons/058/README.md) | [下载 058 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-058.zip) |
+| 058 | [用状态机管理周报审核](lessons/058/README.md) | [下载 058 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-058-fix1.zip) |
 | 059 | [用 LangGraph 重组补证流程](lessons/059/README.md) | [下载 059 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-059-fix1.zip) |
 | 060 | [让审批在进程重启后继续](lessons/060/README.md) | [下载 060 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-060.zip) |
 | 061 | [处理退回重做与过期审批](lessons/061/README.md) | [下载 061 完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-061.zip) |

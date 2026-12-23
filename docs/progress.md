@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 057 课](../lessons/057/README.md) · 把总节时拆回每个人和每次接管 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-057-fix1.zip)
+本次更新　[第 058 课](../lessons/058/README.md) · 旧回执、旧版本和非法动作是三件事 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-058-fix1.zip)
 
 ## 原始版本历史
 

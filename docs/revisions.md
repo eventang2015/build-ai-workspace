@@ -402,4 +402,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 用 `node lessons/057/people.mjs` 看谁变慢，接回 052 的同伴任务，分开登记到场、自愿复用与质量。
 
-[讲义](../lessons/057/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/d23521c1a38a417db0fe72b93bea3621dd23f55d)　`d23521c1a38a417db0fe72b93bea3621dd23f55d`。本地独立归档通过。复算八对模拟记录，丙慢 350 秒，丁有一次交付错误。第二周期出现次数不作复用意愿，真人效果待验。 下载待复验 lesson-057-fix1
+[讲义](../lessons/057/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/d23521c1a38a417db0fe72b93bea3621dd23f55d)　`d23521c1a38a417db0fe72b93bea3621dd23f55d`。本地独立归档通过。复算八对模拟记录，丙慢 350 秒，丁有一次交付错误。第二周期出现次数不作复用意愿，真人效果待验。 GitHub ZIP 复验通过，534 个文件与本地归档逐一相同。主线提交 `f23913a161e099416ec858947682b6ed7727d90d`。
+
+## [lesson-058-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-058-fix1.zip)　旧回执、旧版本和非法动作是三件事
+
+运行 `node lessons/058/retry.mjs`，对照同号原请求、同号换动作、新号旧版和新号当前版。
+
+[讲义](../lessons/058/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/7bfb7d74531a1dbb94f0553107d6aec8db60de73)　`7bfb7d74531a1dbb94f0553107d6aec8db60de73`。本地独立归档通过。固定输入走真实状态转移，补证只写一次，重试复用原结果，分别检出编号冲突、版本过期和非法转移。 下载待复验 lesson-058-fix1
