@@ -504,4 +504,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 按信号、活动开始和活动完成切开节选，运行 `node lessons/075/cuts.mjs`，再用自己的两次进程记录复算。
 
-[讲义](../lessons/075/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/f2f8ea3f37a3e3929151cee6dd8bd76fa0f20818)　`f2f8ea3f37a3e3929151cee6dd8bd76fa0f20818`。本地独立归档通过。两次 current 信号只有一个活动结果。PAY 恢复零次推理，旧版冲突，新版一张批准一张交付。未运行 Temporal。 下载待复验 lesson-075-fix1
+[讲义](../lessons/075/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/f2f8ea3f37a3e3929151cee6dd8bd76fa0f20818)　`f2f8ea3f37a3e3929151cee6dd8bd76fa0f20818`。本地独立归档通过。两次 current 信号只有一个活动结果。PAY 恢复零次推理，旧版冲突，新版一张批准一张交付。未运行 Temporal。 GitHub ZIP 复验通过，715 个文件与本地归档逐一相同。主线提交 `cf9295af487e381b02f86a818451b329f6516c42`。
+
+## [lesson-076-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-076-fix1.zip)　把两条通知和原链接分开计数
+
+补全反序表，运行 `node lessons/076/reverse.mjs`，再查工作台的两次读取。
+
+[讲义](../lessons/076/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/165fd372b4125c17fe368b201d9bbe63e939b16a)　`165fd372b4125c17fe368b201d9bbe63e939b16a`。本地独立归档通过。反序两条消息、两张回执、一次状态写入。撤回后两次原链接请求均被拒绝。 下载待复验 lesson-076-fix1
