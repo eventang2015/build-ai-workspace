@@ -4,7 +4,7 @@
 
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
-本次更新　[第 032 课](../lessons/032/README.md) · 只缩短一张榜，追踪缺席候选去了哪里 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-032-fix1.zip)
+本次更新　[第 033 课](../lessons/033/README.md) · 拿走一行后，第一名还能回答吗 · [完整 ZIP](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-033-fix1.zip)
 
 ## 原始版本历史
 

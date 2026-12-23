@@ -270,4 +270,10 @@ PAY 双进程保持不变。用 `node lessons/072/peak.mjs` 手算交接边界�
 
 用 `node lessons/032/depth.mjs` 检查一路少一条时，首位与候选集合为什么不一定一起变化。
 
-[讲义](../lessons/032/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/431b87e089314d2118dd3af4673cc7605a33ed0d)　`431b87e089314d2118dd3af4673cc7605a33ed0d`。本地独立归档通过。用融合函数复算一个换首位、一个集合缩小的反例，另验实际 BGE、关键词和权限回归。 下载待复验 lesson-032-fix1
+[讲义](../lessons/032/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/431b87e089314d2118dd3af4673cc7605a33ed0d)　`431b87e089314d2118dd3af4673cc7605a33ed0d`。本地独立归档通过。用融合函数复算一个换首位、一个集合缩小的反例，另验实际 BGE、关键词和权限回归。 GitHub ZIP 复验通过，299 个文件与本地归档逐一相同。主线提交 `46cf251a41d7eaf0e924fb3c20b2b13dbfb36127`。
+
+## [lesson-033-fix1](https://github.com/eventang2015/build-ai-workspace/archive/refs/tags/lesson-033-fix1.zip)　拿走一行后，第一名还能回答吗
+
+用 `node lessons/033/missing.mjs` 给同一组候选做减法，再把故障定位到召回、重排或证据检查。
+
+[讲义](../lessons/033/README.md) · [快照提交](https://github.com/eventang2015/build-ai-workspace/commit/d36333797f04b26dad5cc70bbf36f509e32abca5)　`d36333797f04b26dad5cc70bbf36f509e32abca5`。本地独立归档通过。BGE 重建候选，单删约定后仍有有效编号命中、历史约定可读，可用答案降到零，规则与原记录复算回归。 下载待复验 lesson-033-fix1
