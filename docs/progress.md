@@ -1,5 +1,7 @@
 # 课程进度与复现记录
 
+**修订版 `lesson-050-fix1`**　[本课讲义](../lessons/050/README.md)。先用办公软件追 T17，再用 `node lessons/050/trace.mjs` 回读示例中的文字与凭证。记录来源缺口及显示问题。 原版 `lesson-050` 保留。以下原课记录按当时版本阅读。
+
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
 本页随提交冻结。当课提交号及下载回执在后续提交补记。下表只收录实际复验过的 GitHub ZIP。
