@@ -1,5 +1,7 @@
 # 课程进度与复现记录
 
+**修订版 `lesson-044-fix1`**　[本课讲义](../lessons/044/README.md)。运行 `node lessons/044/pack.mjs`，用 041 的装配逻辑区分额度不足与撤权。可选 --local 量本机词元。 原版 `lesson-044` 保留。以下原课记录按当时版本阅读。
+
 [课程首页](../README.md) · [公开教学约定](../AGENTS.md) · [远端标签](https://github.com/eventang2015/build-ai-workspace/tags)
 
 本页随提交冻结。当课提交号及下载回执在后续提交补记。下表只收录实际复验过的 GitHub ZIP。
